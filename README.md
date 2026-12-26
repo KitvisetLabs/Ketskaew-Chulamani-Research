@@ -74,3 +74,13 @@ Repository นี้เป็นแหล่งข้อมูลหลักส
 - ยังไม่มีการบันทึกผลการสร้างหรือผลการทดลองที่ยืนยันได้
 
 ดู [RESEARCH_STATUS.md](RESEARCH_STATUS.md) สำหรับรายการงานและประเด็นค้างล่าสุด.
+
+## Open-source governance and protection
+
+- [Open Source Principles & Community Statement](OPEN_SOURCE_PRINCIPLES.md)
+- [Open Source Protection System — Technical Blueprint](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md)
+- [Third-Party Notices and License Inventory](THIRD_PARTY_NOTICES.md)
+- [Provenance register](PROVENANCE.yml)
+- Automated records check: `.github/workflows/open-source-records.yml`
+
+The provenance and third-party registers are templates until maintainers complete a repository-wide audit. See the root LICENSE and license migration record for the exact legal terms.
