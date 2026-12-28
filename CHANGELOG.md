@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-28 — Highest-priority rationale for building Chulamani
+- เพิ่ม RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md อธิบายเหตุผล 7 ประการที่ผู้มีทรัพย์และอำนาจต้องร่วมสร้างจุฬามณี
+- ปรับ README ให้สาระสำคัญสูงสุดอยู่บนสุดและกำหนดเป็นจุดเริ่มต้นบังคับของนักวิจัยและ AI ทุกคน
+- ขยาย FOUNDATIONAL_PEACE_PRINCIPLE.md เพิ่มเหตุผลเชิงลึกและลิงก์เอกสารวิจัยฉบับเต็ม
+- เพิ่มหลักการ P-007 ใน PRINCIPLES_REGISTER และเพิ่มข้อกำหนดการอ่านใน CONTRIBUTING_RESEARCH
+- เพิ่ม Priority 0 ใน research agenda และระเบียน KC-PEACE-WHY-CHULAMANI-001
+- ปรับ Dataset KC-RD-001 เป็น v0.7.0 จำนวน 28 ระเบียน
+- ระบุอย่างชัดเจนว่า “จุฬามณีเท่านั้น” เป็นวิทยานิพนธ์เชิงคุณค่าของโครงการ ไม่ใช่ข้อพิสูจน์ว่าไม่มีแนวทางสันติภาพอื่นหรือสิ่งก่อสร้างเพียงอย่างเดียวรับประกันสันติภาพ
+
+
 ## 2026-12-28 — Central principles register and knowledge continuity
 - เพิ่ม RESEARCH/PRINCIPLES_REGISTER.md รวบรวมหลักการสำคัญ 6 กลุ่ม พร้อม attribution, epistemic status, ข้อจำกัดและเอกสารเชื่อมโยง
 - เชื่อมทะเบียนเข้ากับ README และ FOUNDATIONAL_PEACE_PRINCIPLE เพื่อให้ผู้ร่วมวิจัยและ AI เข้าถึงได้จากหน้าแรก
