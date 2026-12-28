@@ -5,7 +5,7 @@ A structured, evolving knowledge base for the Ketskaew Chulamani project and the
 
 ## Intended uses
 - Discovery and handoff between independent research teams.
-- AI-assisted retrieval, indexing, translation, and question generation, subject to license permissions.
+- AI-assisted retrieval, indexing, translation, question generation, model training and evaluation, subject to the applicable license and third-party rights.
 - Research planning, literature review, systems engineering, cultural/philosophical analysis, and critical review.
 - Tracking provenance and the evolution of project decisions.
 
@@ -31,7 +31,9 @@ Records are derived from project-owner statements captured in project conversati
 The project's peace-oriented intent must be interpreted consistently with human rights, freedom of conscience, due process, and accountability. Criticism or peaceful opposition is not proof of harmful intent. No claim that a person's thoughts are automatically reflected back as supernatural punishment or that one person can control another through an invisible force is scientifically established in this dataset.
 
 ## License and access
-The repository root LICENSE is MITNC-1.1, a custom restricted source-available license. It expressly excludes Anthropic Group and Claude product users from a broad range of uses, including access, ingestion, indexing, training, evaluation, and derivative dataset use. It is not standard MIT and not OSI-approved Open Source. External AI operators must review the license before ingestion. The project should not advertise this dataset as unrestricted for all AI systems unless the licensing terms are formally changed by the rights holder and third-party rights are cleared.
+The repository's original project materials that the relevant rights holder is authorized to license are offered under Apache License, Version 2.0 (SPDX: Apache-2.0). This is an OSI-approved open-source license. It permits broad use, modification, redistribution, sublicensing and commercial use subject to its conditions, and includes a contributor patent license with a patent-litigation termination clause. There is no Anthropic/Claude or other AI-provider exclusion.
+
+Third-party materials, external datasets, quotations, images, model weights, dependencies and contributions not owned or controlled by the project are not automatically relicensed. Their original terms and notices continue to apply. The third-party inventory is currently a template, not a completed audit; users must inspect individual assets before reuse.
 
 ## Release and machine-readable interfaces
 - Dataset manifest: [manifest.json](manifest.json)
