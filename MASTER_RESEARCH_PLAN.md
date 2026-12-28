@@ -1,60 +1,53 @@
-# Master Research Plan
+# Master Research Plan — Ketskaew Chulamani
 
-## แนวทางบริหารงาน
-ดำเนินงานแบบหลายสายวิจัย (parallel research lanes) โดยแต่ละสายมีเอกสารและผลส่งมอบของตนเอง ก่อนนำมาบูรณาการใน KC-08
+ดำเนินงานหลายสายคู่ขนาน (parallel research lanes) โดยใช้ทะเบียนข้อกำหนดและรหัสกลาง ก่อนบูรณาการใน KC-08 แยกจักรวาลทัศน์/วัฒนธรรมออกจากงานพิสูจน์ทางกายภาพ
 
 ## Workstreams
+### KC-01 — Origin, Cosmology and Concept
+บันทึกคติและความหมายตามคำยืนยันของเจ้าของโครงการ ทำอภิธานศัพท์ ประวัติแนวคิด และ provenance แยกข้อกำหนดเชิงสัญลักษณ์ออกจากวิศวกรรม
 
-### KC-01 — Origin and Concept
-- รวบรวมคำอธิบายและเจตนารมณ์จากเจ้าของโครงการ
-- ทำอภิธานศัพท์และประวัติการเปลี่ยนแปลงแนวคิด
-- แยกความหมายของชื่อออกจากข้อกำหนดเชิงวิศวกรรม
+### KC-02 — Architecture and Structural Design
+พัฒนาแบบเสา 7 เสา เจดีย์บริวาร 7 องค์ เจดีย์ประธาน ลูกนิมิตและสระ วิเคราะห์น้ำหนัก ลม แผ่นดินไหว ฐานราก วัสดุโปร่งแสง การระบายน้ำและการซ่อมบำรุง ให้ผู้เชี่ยวชาญตรวจแบบก่อนก่อสร้าง
 
-### KC-02 — Design and Architecture
-- สร้างข้อกำหนดการออกแบบจากข้อมูลที่ยืนยันแล้ว
-- พัฒนาภาพรวมระบบ แผนภาพองค์ประกอบ และทางเลือกการออกแบบ
-- ประเมิน trade-offs โดยระบุสมมติฐาน
+### KC-03 — Construction and Safety
+จัดทำวิธีสร้าง BOM และต้นทุนเมื่อแบบ/สถานที่ชัดเจน วิเคราะห์ fire, fall, electrical, corrosion, water hygiene, maintenance และข้อกำหนดอาคาร
 
-### KC-03 — Construction Methods
-- เมื่อข้อกำหนดชัดเจน จัดทำลำดับขั้นตอนสร้าง
-- ระบุวัสดุ เครื่องมือ ความคลาดเคลื่อน และความเสี่ยง
-- จัดทำ BOM และประมาณการต้นทุนเมื่อมีข้อมูลเพียงพอ
+### KC-04 — Integrated Operations
+ทำ process flow และ control logic สำหรับอากาศ ความร้อน MOF คอนเดนเซอร์ น้ำสระ ระบบกรองและ MAR ออกแบบ fail-safe, bypass, overflow และ maintenance mode
 
-### KC-04 — Operational Processes
-- อธิบายลำดับการทำงานและสถานะของระบบ
-- ระบุอินพุต เอาต์พุต การควบคุม และโหมดผิดปกติ
-- ใช้ state diagram / flowchart เมื่อเหมาะสม
+### KC-05A — Atmospheric Water Harvesting
+เปรียบเทียบ MOF-801 และ sorbents อื่นจาก isotherm, kinetics, regeneration temperature, stability, toxicity/leaching ออกแบบ passive airflow/windcatcher และ solar thermal ทดสอบ condenser และคุณภาพน้ำ ดู docs/ATMOSPHERIC_WATER_HARVESTING.md
 
-### KC-05 — Engineering and Technology
-- ตรวจสอบหลักการทางวิทยาศาสตร์และวิศวกรรมที่เกี่ยวข้อง
-- คำนวณด้วยสมมติฐานและหน่วยที่ชัดเจน
-- เปรียบเทียบเทคโนโลยีและชิ้นส่วนที่มีอยู่จริง
+### KC-05B — Hydrology and Managed Aquifer Recharge
+สำรวจลุ่มน้ำ น้ำผิวดินและชั้นหินอุ้มน้ำ คัดกรอง MAR จาก soil, aquifer, depth, slope, source-water quality, flood, land use ทำ water balance, aquifer tests, groundwater model และ monitoring ระยะ 60–100 km เป็นเพียงสมมติฐานที่ต้องทดสอบ ดู docs/MANAGED_AQUIFER_RECHARGE.md
 
-### KC-06 — Experiments and Testing
-- ตั้งสมมติฐานและเกณฑ์ผ่าน/ไม่ผ่านก่อนทดสอบ
-- บันทึกอุปกรณ์ วิธีการ ข้อมูลดิบ และผลวิเคราะห์
-- ทำซ้ำและประเมินความไม่แน่นอน
+### KC-05C — Pangola Biomass and Biorefinery
+วิเคราะห์หญ้าแพงโกล่าและชีวมวลร่วม เปรียบเทียบ combustion, gasification, fast pyrolysis ศึกษา bio-oil upgrading ก่อนใช้เป็นเชื้อเพลิงขนส่ง และพิสูจน์ graphene-like materials ด้วยเครื่องมือวิเคราะห์ ดู docs/BIOMASS_BIOREFINERY.md
 
-### KC-07 — Development and Optimization
-- จัดลำดับการปรับปรุงตามผลทดสอบ
-- วิเคราะห์ประสิทธิภาพ ต้นทุน ความทนทาน และการบำรุงรักษา
-- บันทึกเหตุผลการเลือกแบบและสิ่งที่ไม่เลือก
+### KC-06 — Experimental Design and Validation
+กำหนดสมมติฐานและเกณฑ์ผ่านก่อนทดลอง เก็บ raw data, calibration, uncertainty, control samples และผลลบ ทำซ้ำทั้งห้องทดลองและภาคสนาม
 
-### KC-08 — Knowledge Integration
-- สังเคราะห์ผลจากทุกสายเป็นภาพรวมเดียว
-- ตรวจสอบความสอดคล้องและข้อขัดแย้ง
-- จัดทำข้อเสนอรุ่นถัดไปและรายการตัดสินใจที่ต้องให้เจ้าของโครงการยืนยัน
+### KC-07 — Economic, Environmental and City Systems
+วิเคราะห์ supply chain, TEA, LCA, social impact, risk, ผังเมือง การมีส่วนร่วมของชุมชนและ tax mapping ดู docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md
 
-## Milestones
-1. **M0 — Repository foundation:** สร้างเอกสารพื้นฐานและกติกาการวิจัย
-2. **M1 — Requirements capture:** เก็บข้อมูลและยืนยันเป้าหมาย/ขอบเขต
-3. **M2 — Concept and architecture:** สร้างแบบแนวคิดและสถาปัตยกรรม
-4. **M3 — Feasibility:** วิเคราะห์ความเป็นไปได้และความเสี่ยง
-5. **M4 — Prototype/build plan:** จัดทำแผนสร้างต้นแบบและ BOM
-6. **M5 — Testing:** ทดสอบและบันทึกผล
-7. **M6 — Integration/revision:** สรุปผลและออกแบบรุ่นปรับปรุง
+### KC-08 — Knowledge Integration and Independent Review
+เชื่อมผลทุกสาย ตรวจความขัดแย้ง จัดทำ system architecture/interface control document/roadmap และ peer review
 
-Milestones เหล่านี้เป็นแผนงาน ไม่ใช่การยืนยันว่ากิจกรรมได้ดำเนินการแล้ว
+## Milestones and gates
+- M0 Foundation: repository, protocol, source register
+- M1 Requirements baseline: owner-confirmed requirements and open questions
+- M2 Site & data baseline: land, climate, hydrology, geology, feedstock data
+- M3 Feasibility: mass/energy/water balance, structural concept, risk, TEA/LCA
+- M4 Bench prototypes: AWH, water treatment, biomass conversion, materials tests
+- M5 Field pilots: seasonal monitoring, environmental and community safeguards
+- M6 Detailed design: licensed engineering, permits, procurement and construction plan
+- M7 Commissioning: performance acceptance and maintenance readiness
+- M8 Scale-up: only after independent review and demonstrated economics
 
-## การจัดลำดับความสำคัญ
-ให้เริ่ม KC-01 พร้อม KC-02 ในระดับรวบรวมข้อมูล; KC-05 ทำการศึกษาหลักการที่เกี่ยวข้องได้เมื่อมีข้อมูลตั้งต้น; KC-03, KC-04 และ KC-06 จะลงรายละเอียดเชิงปฏิบัติเมื่อข้อกำหนดได้รับการยืนยันแล้ว
+Milestones เป็นแผน ไม่ใช่การยืนยันว่าดำเนินการแล้ว
+
+## Dependencies
+AWH ต้องมีข้อมูลภูมิอากาศและวัสดุปลอดภัย; MAR ต้องมีข้อมูลชั้นน้ำและคุณภาพน้ำ; Biorefinery ต้องมี feedstock และตลาด; เมืองใหม่ต้องอาศัยงาน/บริการ/รายได้และการประเมินสิ่งแวดล้อม; สถาปัตยกรรมต้องผ่าน structural/fire/accessibility/building-code review
+
+## Integration rule
+ทุกสายต้องระบุ interface, input/output, units, operating envelope, failure modes, maintenance owner และ evidence level
