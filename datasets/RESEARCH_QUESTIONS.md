@@ -1,0 +1,71 @@
+# Research Agenda — KC-RD-001
+
+This agenda turns the current concept set into questions that external teams can investigate. Priority is provisional; no result is implied.
+
+## A. Architecture, site and safety (KC-02/KC-03)
+1. What are the intended building height, footprint, occupancy, wind/seismic loads, design life and maintenance strategy? These are currently missing inputs.
+2. Which structural systems and transparent/translucent materials can satisfy safety, durability, fire performance, maintainability and lifecycle cost?
+3. What geotechnical investigations are required before selecting foundations, underground structures or a deep well?
+4. How can the symbolic seven-pillar/seven-stupa arrangement be translated into a code-compliant architectural concept without changing its intended meaning?
+
+**Methods:** requirements workshops, site survey, geotechnical investigation, wind/seismic engineering, fire/egress analysis, lifecycle assessment and independent design review.
+
+## B. Atmospheric water harvesting (KC-05A)
+1. What is the hourly atmospheric water potential at the actual site across dry and wet seasons?
+2. Which MOF or alternative sorbent is suitable when capacity, kinetics, regeneration temperature, cycling stability, cost, toxicity and water quality are considered together?
+3. What is the net daily water yield after accounting for solar collection, thermal losses, condensation, fans/pumps and storage?
+4. Can a globe-shaped condenser be engineered as a maintainable heat exchanger, and what cooling/heat-rejection mechanism is required?
+5. What treatment and monitoring are needed before water can be classified for drinking or other uses?
+
+**Methods:** climate data analysis; sorbent characterization; controlled cycle testing; full water/energy balance; condensate chemistry and microbiology; seasonal field pilot. Report L/kg sorbent/cycle, L/m²/day, kWh/L, recovery, uncertainty and downtime.
+
+## C. Managed aquifer recharge and water security (KC-05B)
+1. What aquifer units, confining layers, groundwater flow directions and baseline water quality occur at the selected site?
+2. Is managed aquifer recharge technically and legally appropriate at this location?
+3. What pretreatment, clogging control, monitoring wells and recovery strategy would be needed?
+4. What measurable changes occur in groundwater levels and quality before/after a pilot?
+
+**Methods:** hydrogeological mapping, bore logs, pumping tests, water chemistry, tracer/hydraulic analysis, groundwater modelling, environmental review and regulatory consultation. Do not assume a 1 km bore or 30–50 km influence radius.
+
+## D. Pangola biomass and biorefinery (KC-05C)
+1. What are seasonal dry-matter yields, moisture, ash, elemental composition and delivered cost of local pangola biomass?
+2. Which conversion route has the best mass/energy balance and environmental performance for the target product?
+3. What upgrading is required for pyrolysis bio-oil to meet a specified fuel standard?
+4. Can a reproducible graphene-like material be produced, and does it meet structural and performance criteria beyond biochar/carbon black?
+5. What are the water, emissions, waste, land-use and logistics impacts?
+
+**Methods:** representative sampling, proximate/ultimate analysis, pilot conversion, mass/energy balance, fuel-property tests, Raman/XRD/TEM/AFM as appropriate, TEA and LCA.
+
+## E. Human experience, meditation and peace (KC-01/KC-PEACE)
+1. Which voluntary, evidence-informed practices are intended for visitors, and how will they be taught without coercion?
+2. Do participants report measurable changes in perceived stress, sleep, wellbeing or conflict-resolution outcomes?
+3. Which study design can separate intervention effects from selection effects and expectation/placebo effects?
+4. How will privacy, informed consent, adverse-event response and independent ethics review be ensured?
+5. How will the institution protect dissent, criticism, freedom of conscience and equal access?
+
+**Methods:** co-designed protocols, validated instruments, preregistration, comparison groups where ethical, anonymized data, independent ethics review and transparent reporting. Do not use the project to infer guilt, malicious intent or spiritual status.
+
+## F. Economy, governance and investment (KC-07)
+1. What legal entity and ownership model can separate concept authorship, land ownership, capital investment, construction and operations?
+2. What capital and operating costs, revenue assumptions, liabilities and downside scenarios apply?
+3. What governance protects local communities, public access, investor rights and independent audit?
+4. How can biomass value chains create durable local income without overestimating demand or tax revenue?
+5. What licenses, payment, consumer-protection and cybersecurity controls are required for any future digital marketplaces?
+
+**Methods:** feasibility study, legal review, stakeholder analysis, sensitivity analysis, TEA, audited financial model and public consultation.
+
+## G. Literature and narrative (LIT)
+1. Which Buddhist primary texts and scholarly sources should be cited for doctrinal references such as anapanasati and the 31 planes?
+2. Which narrative elements are intentionally fictional or symbolic, especially quantum language, supernatural control and cosmic computing?
+3. How can the 5-volume/94-chapter outline be expanded while preserving the owner's canonical titles and chapter counts?
+
+**Methods:** source criticism, bibliography, terminology register, canon versioning and editorial review.
+
+## Priority gates
+- **Gate 0 — Definition:** owner-confirmed requirements, site candidate, intended use and constraints.
+- **Gate 1 — Desktop evidence:** literature, public datasets, legal screening and preliminary models.
+- **Gate 2 — Feasibility:** site surveys, engineering, TEA/LCA and community consultation.
+- **Gate 3 — Pilot:** preregistered protocol, calibrated instruments, safety/ethics approvals and raw-data archive.
+- **Gate 4 — Scale decision:** independent review, reproducible results, financing and permits.
+
+Every research question should be assigned an owner, date, method, data requirement, acceptance criteria, risks and status before work begins.
