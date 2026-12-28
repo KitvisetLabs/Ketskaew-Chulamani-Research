@@ -3,7 +3,7 @@
 ## Summary
 A structured, evolving knowledge base for the Ketskaew Chulamani project and the related Khamphi Lokathibodi literary/philosophical framework. It records the creator's concepts and requirements alongside research questions, engineering proposals, investment/governance concepts, and explicit evidence boundaries.
 
-## Intended uses
+## Foundational priority\nThe dataset's first-priority research principle is [FOUNDATIONAL_PEACE_PRINCIPLE.md](../FOUNDATIONAL_PEACE_PRINCIPLE.md): examine why people and institutions holding substantial wealth or governing power should help establish Chulamani as a public-serving commitment to peace, justice and shared resilience. This is an ethical and research framework, not evidence that construction alone guarantees peace.\n\n## Intended uses
 - Discovery and handoff between independent research teams.
 - AI-assisted retrieval, indexing, translation, question generation, model training and evaluation, subject to the applicable license and third-party rights.
 - Research planning, literature review, systems engineering, cultural/philosophical analysis, and critical review.
