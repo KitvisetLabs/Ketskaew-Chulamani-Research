@@ -1,10 +1,13 @@
 {
   "dataset_id": "KC-RD-001",
   "title": "Ketskaew Chulamani Research Dataset",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "release_date": "2026-12-28",
   "primary_language": "th",
-  "metadata_languages": ["th", "en"],
+  "metadata_languages": [
+    "th",
+    "en"
+  ],
   "format": "JSON Lines",
   "records_path": "datasets/records.jsonl",
   "record_schema_path": "datasets/dataset.schema.json",
@@ -12,11 +15,11 @@
   "dataset_card_path": "datasets/DATASET_CARD.md",
   "external_ai_guide_path": "datasets/EXTERNAL_AI_INGESTION_GUIDE.md",
   "research_agenda_path": "datasets/RESEARCH_QUESTIONS.md",
-  "record_count": 24,
+  "record_count": 25,
   "status": "structured_project_knowledge_not_empirical_validation",
   "license_path": "LICENSE",
   "license_id": "Apache-2.0",
   "license_note": "Apache-2.0 applies to original project materials the rights holder is authorized to license; third-party materials retain their own terms.",
   "repository": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research",
-  "citation": "KitvisetLabs. Ketskaew Chulamani Research Dataset (KC-RD-001), version 0.3.0. GitHub repository, 2026-12-28."
+  "citation": "KitvisetLabs. Ketskaew Chulamani Research Dataset (KC-RD-001), version 0.4.0. GitHub repository, 2026-12-28."
 }
