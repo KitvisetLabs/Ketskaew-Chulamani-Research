@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-28 — Central principles register and knowledge continuity
+- เพิ่ม RESEARCH/PRINCIPLES_REGISTER.md รวบรวมหลักการสำคัญ 6 กลุ่ม พร้อม attribution, epistemic status, ข้อจำกัดและเอกสารเชื่อมโยง
+- เชื่อมทะเบียนเข้ากับ README และ FOUNDATIONAL_PEACE_PRINCIPLE เพื่อให้ผู้ร่วมวิจัยและ AI เข้าถึงได้จากหน้าแรก
+- เพิ่มระเบียน KC-PEACE-PRINCIPLES-REGISTER-001; Dataset KC-RD-001 v0.6.0 จำนวน 27 ระเบียน
+- กำหนดแนวทางเพิ่มรหัสหลักการใหม่ เก็บประวัติการแก้ไข รักษา provenance และแยกความเชื่อออกจากหลักฐาน
+
+
 ## 2026-12-28 — Karmic reflection and comparative scripture research
 - เพิ่ม RESEARCH/KARMIC_REFLECTION_AND_SCRIPTURAL_COMPARISON.md บันทึกข้อเสนอของเจ้าของโครงการเรื่องเจตนาร้ายสะท้อนกลับตามความบริสุทธิ์/กำลังภายใน
 - เพิ่มการศึกษา AN 5.129 และประเด็นกรรม/เจตนา พร้อมข้อจำกัดว่าพระสูตรไม่ได้ยืนยันตรง ๆ เรื่องการสะท้อนกลับอัตโนมัติทุกกรณี
