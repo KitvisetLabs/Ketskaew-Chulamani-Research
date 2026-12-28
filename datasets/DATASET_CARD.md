@@ -33,5 +33,15 @@ The project's peace-oriented intent must be interpreted consistently with human 
 ## License and access
 The repository root LICENSE is MITNC-1.1, a custom restricted source-available license. It expressly excludes Anthropic Group and Claude product users from a broad range of uses, including access, ingestion, indexing, training, evaluation, and derivative dataset use. It is not standard MIT and not OSI-approved Open Source. External AI operators must review the license before ingestion. The project should not advertise this dataset as unrestricted for all AI systems unless the licensing terms are formally changed by the rights holder and third-party rights are cleared.
 
+## Release and machine-readable interfaces
+- Dataset manifest: [manifest.json](manifest.json)
+- JSON Schema: [dataset.schema.json](dataset.schema.json)
+- External AI ingestion guide: [EXTERNAL_AI_INGESTION_GUIDE.md](EXTERNAL_AI_INGESTION_GUIDE.md)
+- Research agenda: [RESEARCH_QUESTIONS.md](RESEARCH_QUESTIONS.md)
+- Validation utility: [../scripts/validate_dataset.py](../scripts/validate_dataset.py)
+
+## Data quality and provenance
+The initial records are structured summaries of project-owner statements and project documents, not a set of measured experimental observations. Some source references point to prior conversations that are not independently accessible to a public reader; those records should be treated as owner-attributed statements until a public source document or approved transcript is added. The validator checks structural consistency, not scientific truth, source authenticity, legal rights or completeness.
+
 ## Maintenance
 Dataset version changes are recorded in the repository changelog. Contributors should preserve stable IDs, provenance, epistemic labels, and negative results. Submit corrections with source references and a clear change note.
