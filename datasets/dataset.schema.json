@@ -64,7 +64,8 @@
         "processed_data",
         "derived_data",
         "model_output",
-        "human_interpretation"
+        "human_interpretation",
+        "foundational_principle"
       ]
     },
     "epistemic_status": {
@@ -78,7 +79,8 @@
         "unknown",
         "empirically_observed",
         "independently_verified",
-        "retracted"
+        "retracted",
+        "owner_directed_research_principle"
       ]
     },
     "statement": {
