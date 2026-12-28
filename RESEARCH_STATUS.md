@@ -18,7 +18,7 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 | KC-08 บูรณาการ | Ongoing | จัดโครงสร้างเอกสารและ dependency |
 
 ## สิ่งที่ทำแล้วใน repository
-- เผยแพร่ชุดข้อมูลเครื่องอ่านได้ KC-RD-001 v0.1.0: JSONL records, schema และ dataset card
+- เผยแพร่ชุดข้อมูลเครื่องอ่านได้ KC-RD-001 v0.2.0: 23 ระเบียน JSONL, JSON Schema, manifest, research agenda, external AI ingestion guide และ validator
 - เพิ่มโมเดลบทบาทผู้ลงทุน/ผู้ออกแบบ โดยระบุชัดว่ายังไม่ใช่ข้อเสนอการลงทุนหรือสัญญา
 - เพิ่มข้อควรระวังเรื่องใบอนุญาตก่อนเชื่อมต่อระบบ AI ภายนอก
 - ตรวจพบ repository สาธารณะ KitvisetLabs/Ketskaew-Chulamani-Research, branch main
@@ -36,6 +36,12 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 - เชื้อเพลิงเบนซิน/ดีเซลจาก bio-oil: ต้องผ่าน upgrading และมาตรฐาน ไม่ใช่ผลิตภัณฑ์ดิบจาก pyrolysis
 - Graphene จากชีวมวล: หัวข้อวิจัย ต้องพิสูจน์โครงสร้างและคุณภาพ
 - ผลรักษาโรค อายุยืน พลังเหนือธรรมชาติ/สนามแม่เหล็ก: ยังไม่มีหลักฐานยืนยันทางวิทยาศาสตร์
+
+## Dataset quality status
+- เพิ่ม 10 ระเบียนใหม่ ครอบคลุมแก่นความเป็นมนุษย์เหนือ AI, ภพภูมิ 31/กาย 4, อานาปานสติ 16 ขั้น, สมการเชิงสัญลักษณ์, เส้นเรื่อง 5 เล่ม, เศรษฐกิจเปิด, ห่วงโซ่หญ้าแพงโกล่า, จริยธรรมสันติภาพ, data lineage และ FAIR principles
+- เพิ่มตัวตรวจ JSONL ด้วย Python standard library; ยังต้องรันทดสอบใน CI และเพิ่ม schema validation แบบเต็ม
+- ระเบียนบางส่วนอ้างอิงบทสนทนาที่บุคคลภายนอกเปิดดูไม่ได้ ต้องเพิ่มเอกสารต้นทางที่เผยแพร่ได้หรือ approved transcript เพื่อให้ตรวจสอบ provenance ได้
+- JSON Schema และ validator ตรวจโครงสร้าง ไม่ได้รับรองความถูกต้องทางวิทยาศาสตร์หรือสิทธิการใช้ข้อมูล
 
 ## Next actions
 - [ ] ตรวจสอบแหล่งปฐมภูมิจาก Nobel Prize และงานวิจัย MOF-AWH ที่บทความข่าวอ้างถึง
