@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-28 — Dataset KC-RD-001 v0.2.0
+- ขยาย records.jsonl จาก 13 เป็น 23 ระเบียน โดยเพิ่มปรัชญามนุษย์เหนือ AI, จักรวาลวิทยา/อานาปานสติ, สมการเชิงสัญลักษณ์, เส้นเรื่อง 5 เล่ม, เศรษฐกิจเปิด, ห่วงโซ่หญ้าแพงโกล่า, หลักสันติภาพ และ data lineage/FAIR
+- เพิ่ม JSON Schema, manifest, research agenda, external AI ingestion guide และ Python validator
+- เพิ่มข้อกำหนด provenance และระบุข้อจำกัดว่าบางแหล่งอ้างอิงจากบทสนทนายังไม่เปิดเผยต่อสาธารณะ
+- ย้ำว่าตัวตรวจรูปแบบข้อมูลไม่ใช่การรับรองข้อเท็จจริงทางวิทยาศาสตร์หรือสิทธิการใช้ข้อมูล
+
+
+
 ## 2026-12-28 — Structured research dataset KC-RD-001 v0.1.0
 - เพิ่ม datasets/records.jsonl เป็นชุดข้อมูล JSON Lines เริ่มต้น พร้อม record IDs และสถานะความรู้
 - เพิ่ม Dataset Card และ Schema เพื่อให้ระบบภายนอก parse และรักษา provenance ได้
