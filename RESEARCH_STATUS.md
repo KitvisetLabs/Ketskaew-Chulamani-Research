@@ -20,13 +20,13 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 ## สิ่งที่ทำแล้วใน repository
 - เผยแพร่ชุดข้อมูลเครื่องอ่านได้ KC-RD-001 v0.2.0: 23 ระเบียน JSONL, JSON Schema, manifest, research agenda, external AI ingestion guide และ validator
 - เพิ่มโมเดลบทบาทผู้ลงทุน/ผู้ออกแบบ โดยระบุชัดว่ายังไม่ใช่ข้อเสนอการลงทุนหรือสัญญา
-- เพิ่มข้อควรระวังเรื่องใบอนุญาตก่อนเชื่อมต่อระบบ AI ภายนอก
-- ตรวจพบ repository สาธารณะ KitvisetLabs/Ketskaew-Chulamani-Research, branch main
+- เปลี่ยนใบอนุญาตผลงานต้นฉบับที่มีสิทธิ์อนุญาตเป็น Apache License 2.0 และเพิ่ม NOTICE
+- ปรับ Dataset Card, External AI Ingestion Guide, manifest และเอกสารธรรมาภิบาลให้ตรงกับ Apache-2.0
+- ยังคงต้องตรวจสิทธิ์รายไฟล์และวัสดุบุคคลที่สาม; THIRD_PARTY_NOTICES.md และ PROVENANCE.yml ยังเป็นแม่แบบ ไม่ใช่การตรวจสอบครบถ้วน
 - จัดทำทะเบียนแนวคิด/ข้อกำหนดต้นฉบับ
 - เพิ่มเอกสารวิจัย AWH/MOF, MAR, biorefinery และ master plan เมืองใหม่
 - เพิ่ม source note KC-05A-SRC-006 จาก MGR Online และขยายแบบระบบผลิตน้ำ MOF รอบกลางคืน/กลางวัน
 - เพิ่มคู่มือผู้ร่วมวิจัยและการส่งต่องาน
-- ปรับ README และ master research plan ให้เชื่อมเอกสารใหม่
 
 ## ข้อเท็จจริง/ข้อเสนอ/สมมติฐานที่ต้องไม่ปะปน
 - เสา 7 เสา เจดีย์บริวาร 7 องค์ ลูกนิมิตสีดำ และสถานะดาวดึงส์เทวโลก: ข้อกำหนด/คติที่เจ้าของโครงการยืนยัน
@@ -38,7 +38,7 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 - ผลรักษาโรค อายุยืน พลังเหนือธรรมชาติ/สนามแม่เหล็ก: ยังไม่มีหลักฐานยืนยันทางวิทยาศาสตร์
 
 ## Dataset quality status
-- เพิ่ม 10 ระเบียนใหม่ ครอบคลุมแก่นความเป็นมนุษย์เหนือ AI, ภพภูมิ 31/กาย 4, อานาปานสติ 16 ขั้น, สมการเชิงสัญลักษณ์, เส้นเรื่อง 5 เล่ม, เศรษฐกิจเปิด, ห่วงโซ่หญ้าแพงโกล่า, จริยธรรมสันติภาพ, data lineage และ FAIR principles
+- มี 23 ระเบียนใน records.jsonl พร้อม JSON Schema และ manifest
 - เพิ่มตัวตรวจ JSONL ด้วย Python standard library; ยังต้องรันทดสอบใน CI และเพิ่ม schema validation แบบเต็ม
 - ระเบียนบางส่วนอ้างอิงบทสนทนาที่บุคคลภายนอกเปิดดูไม่ได้ ต้องเพิ่มเอกสารต้นทางที่เผยแพร่ได้หรือ approved transcript เพื่อให้ตรวจสอบ provenance ได้
 - JSON Schema และ validator ตรวจโครงสร้าง ไม่ได้รับรองความถูกต้องทางวิทยาศาสตร์หรือสิทธิการใช้ข้อมูล
