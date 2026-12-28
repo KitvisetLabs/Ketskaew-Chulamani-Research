@@ -38,8 +38,6 @@ Repository นี้เป็นแหล่งข้อมูลหลักส
 - [Dataset Validator](scripts/validate_dataset.py)
 - [โมเดลผู้ลงทุนและธรรมาภิบาล](docs/INVESTMENT_AND_GOVERNANCE_MODEL.md)
 
-หมายเหตุ: Repository เปิดเผยต่อสาธารณะ แต่ LICENSE ปัจจุบันเป็น MITNC-1.1 แบบจำกัดสิทธิ ไม่ใช่ MIT มาตรฐาน และมีข้อยกเว้นการใช้กับ Anthropic/Claude โปรดตรวจใบอนุญาตก่อนนำข้อมูลไป ingest หรือฝึก AI
-
 ## เอกสารหลัก
 - [แนวคิดต้นฉบับและทะเบียนข้อกำหนด](docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md)
 - [วัตถุประสงค์และขอบเขต](RESEARCH_OBJECTIVES.md)
@@ -69,11 +67,21 @@ Repository นี้เป็นแหล่งข้อมูลหลักส
 - ยังไม่มีผลทดลองภาคสนามหรือการรับรองแบบก่อสร้าง
 - งานถัดไป: สำรวจพื้นที่จริง ตรวจข้อมูลภูมิอากาศ/ธรณีวิทยา กำหนดขนาด/งบประมาณ ทำแบบจำลองและต้นแบบ
 
-ก่อนเริ่มงานให้ศึกษา README, RESEARCH_OBJECTIVES, MASTER_RESEARCH_PLAN, RESEARCH_STATUS และคู่มือ CONTRIBUTING_RESEARCH ตามลำดับ
-
 ## Open-source governance and protection
 - [Open Source Principles & Community Statement](OPEN_SOURCE_PRINCIPLES.md)
 - [Open Source Protection System](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md)
 - [Third-Party Notices and License Inventory](THIRD_PARTY_NOTICES.md)
 - [Provenance register](PROVENANCE.yml)
-- [LICENSE-ENFORCEMENT-AND-RECIPROCITY.md](LICENSE-ENFORCEMENT-AND-RECIPROCITY.md)
+- [License migration history](LICENSE-MIGRATION-PROPOSAL.md)
+- [NOTICE](NOTICE)
+
+## License
+โครงการใช้ Apache License 2.0 (SPDX: Apache-2.0) สำหรับผลงานต้นฉบับที่ผู้ให้สิทธิ์มีสิทธิ์อนุญาต ครอบคลุมการใช้งาน ดัดแปลง เผยแพร่ แจกจ่าย ใช้เชิงพาณิชย์ และสิทธิ์สิทธิบัตรตามเงื่อนไขของใบอนุญาต รวมถึงการใช้โดยระบบ AI ทุกค่าย
+
+- อ่าน [LICENSE](LICENSE) และ [NOTICE](NOTICE)
+- วัสดุบุคคลที่สามยังคงใช้ใบอนุญาตและเงื่อนไขของเจ้าของเดิม
+- รายการ THIRD_PARTY_NOTICES ยังเป็นแม่แบบและยังไม่ใช่การตรวจสอบครบถ้วน
+- Apache-2.0 ไม่ได้ให้สิทธิ์ใช้เครื่องหมายการค้าหรือชื่อโครงการโดยอัตโนมัติ
+- การส่ง contribution เพื่อรวมในโครงการให้เป็นไปตาม Apache-2.0 เว้นแต่ผู้ส่งจะระบุเป็นลายลักษณ์อักษรเป็นอย่างอื่นหรือมีข้อตกลงแยก
+
+ก่อนเริ่มงานให้ศึกษา README, RESEARCH_OBJECTIVES, MASTER_RESEARCH_PLAN, RESEARCH_STATUS และคู่มือ CONTRIBUTING_RESEARCH ตามลำดับ
