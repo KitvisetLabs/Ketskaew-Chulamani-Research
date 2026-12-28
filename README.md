@@ -27,6 +27,14 @@ Repository นี้เป็นแหล่งข้อมูลหลักส
 | KC-07 | เศรษฐศาสตร์และเมือง | เกษตร อุตสาหกรรม การค้า การเงิน และผังเมือง |
 | KC-08 | บูรณาการองค์ความรู้ | เชื่อมผลทุกสายและจัดลำดับการพัฒนา |
 
+## ชุดข้อมูลวิจัยสำหรับระบบภายนอก
+- [Dataset Card — KC-RD-001](datasets/DATASET_CARD.md)
+- [JSONL Research Records](datasets/records.jsonl)
+- [Dataset Schema](datasets/SCHEMA.md)
+- [โมเดลผู้ลงทุนและธรรมาภิบาล](docs/INVESTMENT_AND_GOVERNANCE_MODEL.md)
+
+หมายเหตุ: Repository เปิดเผยต่อสาธารณะ แต่ LICENSE ปัจจุบันเป็น MITNC-1.1 แบบจำกัดสิทธิ ไม่ใช่ MIT มาตรฐาน และมีข้อยกเว้นการใช้กับ Anthropic/Claude โปรดตรวจใบอนุญาตก่อนนำข้อมูลไป ingest หรือฝึก AI
+
 ## เอกสารหลัก
 - [แนวคิดต้นฉบับและทะเบียนข้อกำหนด](docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md)
 - [วัตถุประสงค์และขอบเขต](RESEARCH_OBJECTIVES.md)
