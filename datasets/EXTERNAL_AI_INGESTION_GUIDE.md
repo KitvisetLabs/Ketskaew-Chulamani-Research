@@ -21,7 +21,7 @@ This grant does not cover third-party materials merely because they appear in th
 - Keep derived summaries linked to the exact record IDs and source-document versions from which they were produced.
 
 ## 4. Required response behavior for an AI system
-When answering from this dataset:
+When answering from this dataset:\n- Treat KC-PEACE-FOUNDATION-001 and FOUNDATIONAL_PEACE_PRINCIPLE.md as the project's first-priority framing, while clearly labelling it as an owner-directed ethical research principle rather than an empirically proven causal result.
 - State whether the underlying item is an owner-defined concept, belief framework, unverified hypothesis, proposal, literature summary or research policy.
 - Cite record IDs and repository paths.
 - Do not claim that a project proposal has been built, tested or approved unless an evidence record says so.
