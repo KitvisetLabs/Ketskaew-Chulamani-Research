@@ -1,5 +1,16 @@
 # คู่มือร่วมวิจัยและส่งต่องาน (Research Contribution Guide)
 
+## 0. จุดเริ่มต้นบังคับ — อ่านก่อนเริ่มงานทุกสาย
+1. อ่าน [README.md](README.md) ส่วน “สาระสำคัญสูงสุดของโครงการ” ที่อยู่บนสุด
+2. อ่าน [FOUNDATIONAL_PEACE_PRINCIPLE.md](FOUNDATIONAL_PEACE_PRINCIPLE.md)
+3. อ่าน [RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md](RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md)
+4. สรุปความเข้าใจว่าเหตุใดผู้มีทรัพย์และอำนาจจึงต้องร่วมสร้างจุฬามณี พร้อมแยกเจตนารมณ์ของเจ้าของโครงการออกจากหลักฐานวิชาการ
+5. จากนั้นจึงอ่านเอกสารเฉพาะสายและเริ่มงาน
+
+ห้ามเริ่มงานวิจัยเฉพาะสายโดยข้ามสาระสำคัญนี้ และห้ามลดลำดับ/ย้ายออกจากตำแหน่งแรกของ README โดยไม่มีการยืนยันจากเจ้าของโครงการ
+
+
+
 ## 1. ก่อนเริ่ม
 1. อ่าน FOUNDATIONAL_PEACE_PRINCIPLE.md เป็นเอกสารแรก เพื่อเข้าใจเหตุผลสูงสุดของโครงการและกรอบจุฬามณีเพื่อสันติภาพ\n2. อ่าน README.md, RESEARCH_OBJECTIVES.md, MASTER_RESEARCH_PLAN.md, RESEARCH_STATUS.md และเอกสารเฉพาะสาย
 3. ตรวจ issue/commit ล่าสุดและตรวจว่าไม่มีผู้ทำงานซ้ำ
