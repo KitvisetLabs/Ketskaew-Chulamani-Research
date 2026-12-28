@@ -10,6 +10,9 @@
 ## Summary relevant to Ketskaew Chulamani
 The article reports the 2025 Nobel Prize in Chemistry awarded to Susumu Kitagawa, Richard Robson and Omar Yaghi, and describes metal-organic frameworks (MOFs) as porous materials whose structures can be tuned. It highlights applications including capture of water from air in arid environments, carbon dioxide capture, gas storage and catalysis. It describes a water-harvesting concept in which MOF captures atmospheric water vapour and solar heating helps release the water for collection.
 
+## Owner-provided contextual label
+สวนสาระธรรมวาสนาบารมี ศรัทธาสตาร์ทอัพ — บันทึกเป็นชื่อ/บริบทที่ผู้เสนอกล่าวประกอบแนวคิดระบบกักเก็บน้ำกลางคืนและปล่อยน้ำกลางวัน โดยยังไม่ตีความว่าเป็นชื่อสถานที่หรือหน่วยงานจนกว่าจะมีรายละเอียดเพิ่มเติม
+
 ## Design translation proposed by the project owner
 - Night mode: expose MOF sorbent modules to ambient air so they adsorb water vapour.
 - Day mode: use solar thermal energy to regenerate the sorbent and release water vapour.
