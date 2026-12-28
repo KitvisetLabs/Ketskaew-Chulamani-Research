@@ -69,3 +69,8 @@ This agenda turns the current concept set into questions that external teams can
 - **Gate 4 — Scale decision:** independent review, reproducible results, financing and permits.
 
 Every research question should be assigned an owner, date, method, data requirement, acceptance criteria, risks and status before work begins.
+
+## Priority 0A — Inner-power and non-retaliatory protection (KC-PEACE-INNERPOWER-001)
+**Research note:** [RESEARCH/INNER_POWER_NON_RETALIATORY_PROTECTION.md](../RESEARCH/INNER_POWER_NON_RETALIATORY_PROTECTION.md)
+
+Record the owner's proposal that presence within Chulamani increases inner power in every posture/activity and that harmful intent rebounds on the actor without retaliation. Treat this strictly as a spiritual belief / unverified supernatural hypothesis, not an established effect. Study definitions, reported experiences, measurable outcomes, alternative explanations, and safe voluntary research methods. Never infer that a named person has harmful intent or use this claim to justify coercion, surveillance, punishment or discrimination.
