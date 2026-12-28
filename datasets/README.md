@@ -12,6 +12,11 @@ This directory organizes the project's owner-defined concepts, spiritual/cultura
 - `records.jsonl`: one UTF-8 JSON object per line; each object is an independently addressable knowledge record.
 - `SCHEMA.md`: field definitions, controlled vocabularies, evidence labels, and ingestion guidance.
 - `DATASET_CARD.md`: scope, intended uses, limitations, provenance, and responsible-use notes.
+- `dataset.schema.json`: machine-readable JSON Schema.
+- `manifest.json`: dataset version and file entry points.
+- `RESEARCH_QUESTIONS.md`: prioritized open questions for research teams.
+- `EXTERNAL_AI_INGESTION_GUIDE.md`: ingestion, retrieval and citation rules.
+- `../scripts/validate_dataset.py`: standard-library structural validator.
 
 ## How to use
 1. Read the dataset card and schema before ingesting records.
@@ -21,6 +26,9 @@ This directory organizes the project's owner-defined concepts, spiritual/cultura
 5. Treat hypotheses and proposals as open questions. Do not train a model to present them as established scientific facts.
 6. Cite the repository path and record ID when reusing a record.
 7. Contribute corrections, evidence, translations, and new research as versioned additions; do not silently rewrite provenance.
+
+## Validate the dataset
+Run `python scripts/validate_dataset.py` from the repository root. This checks JSONL syntax, unique record IDs, required fields, date format and controlled epistemic status values. It does not validate scientific claims or licensing.
 
 ## Related project documents
 Start with [README](../README.md), [Research Objectives](../RESEARCH_OBJECTIVES.md), [Master Research Plan](../MASTER_RESEARCH_PLAN.md), [Research Status](../RESEARCH_STATUS.md), [Concept Requirements](../docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md), and [Research Contribution Guide](../CONTRIBUTING_RESEARCH.md).
