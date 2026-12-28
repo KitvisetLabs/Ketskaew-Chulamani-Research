@@ -36,6 +36,7 @@ Repository นี้เป็นแหล่งข้อมูลหลักส
 - [มาตรฐานหลักฐานและการทดลอง](EVIDENCE_AND_EXPERIMENT_PROTOCOL.md)
 - [คู่มือร่วมวิจัยและส่งต่องาน](CONTRIBUTING_RESEARCH.md)
 - [ผลิตน้ำจากอากาศด้วย MOF](docs/ATMOSPHERIC_WATER_HARVESTING.md)
+- [Source Note: MGR Online — MOF and 2025 Nobel Prize](sources/KC-05A-SRC-006-MGR-MOF-Nobel-2025.md)
 - [ธนาคารน้ำใต้ดินและ MAR](docs/MANAGED_AQUIFER_RECHARGE.md)
 - [ชีวมวลและ Biorefinery](docs/BIOMASS_BIOREFINERY.md)
 - [แม่บทเมืองใหม่และเศรษฐกิจท้องถิ่น](docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md)
