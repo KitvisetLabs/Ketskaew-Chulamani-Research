@@ -12,8 +12,8 @@ UTF-8 JSON Lines. Each line is one valid JSON object. Do not wrap the file in an
 | title | string | Human-readable title |
 | language | string[] | Languages used |
 | workstream | string[] | KC-01 through KC-08 and/or LIT |
-| record_type | string | concept, requirement, hypothesis, proposal, literature_outline, investment_model, research_question, safeguard |
-| epistemic_status | string | owner_confirmed, belief_framework, hypothesis_unverified, proposal, literature_summary, research_policy, unknown |
+| record_type | string | concept, requirement, hypothesis, proposal, literature_outline, investment_model, research_question, safeguard, foundational_principle |
+| epistemic_status | string | owner_confirmed, belief_framework, hypothesis_unverified, proposal, literature_summary, research_policy, owner_directed_research_principle, unknown |
 | statement | string | Concise content in source language |
 | attribution | string | Who asserted or defined it; use project_owner where appropriate |
 | source_refs | string[] | Repository paths, record IDs, or accessible URLs |
