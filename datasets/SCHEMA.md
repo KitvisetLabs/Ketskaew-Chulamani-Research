@@ -29,6 +29,16 @@ UTF-8 JSON Lines. Each line is one valid JSON object. Do not wrap the file in an
 - `change_note`: reason for an update.
 - `rights_note`: relevant rights or license warning.
 
+## 3A. Additional provenance and research fields
+
+For research-grade records, use these optional fields whenever applicable:
+- `data_kind`: `raw_data`, `processed_data`, `derived_data`, `model_output`, `human_interpretation`, or `conceptual_record`.
+- `license`: license identifier applying to this specific record or data asset; do not assume every third-party source has the repository license.
+- `uncertainty`: known uncertainty, confidence interval, measurement error or a plain-language statement that uncertainty has not been quantified.
+- `evidence_refs`: stable links or repository paths to evidence records, source documents, datasets or experiment IDs.
+- `change_note`: explain corrections or status changes; preserve earlier versions in Git history.
+- `rights_note`: rights, consent, privacy or redistribution restrictions.
+
 ## 4. Controlled epistemic labels
 - `owner_confirmed`: the project owner explicitly confirmed this as their requirement or intended concept. It is not automatically a verified physical fact.
 - `belief_framework`: spiritual, cosmological, philosophical, or cultural framing attributed to the project.
@@ -59,3 +69,11 @@ UTF-8 JSON Lines. Each line is one valid JSON object. Do not wrap the file in an
 - KC-PEACE-* — peace, governance, and safeguards
 - KC-LIT-* — literary canon and narrative structure
 - KC-METHOD-* — research methods and integrity
+
+
+## 7. Dataset-level files
+- `dataset.schema.json`: machine-readable JSON Schema for record validation.
+- `manifest.json`: dataset identity, release version, file entry points, count and license pointer.
+- `RESEARCH_QUESTIONS.md`: open research agenda grouped by workstream.
+- `EXTERNAL_AI_INGESTION_GUIDE.md`: ingestion, retrieval, citation and safety rules.
+- `../scripts/validate_dataset.py`: standard-library validator for JSONL structure, required fields, IDs, dates and controlled status values.
