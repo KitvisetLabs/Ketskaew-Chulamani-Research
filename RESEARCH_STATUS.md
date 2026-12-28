@@ -18,6 +18,9 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 | KC-08 บูรณาการ | Ongoing | จัดโครงสร้างเอกสารและ dependency |
 
 ## สิ่งที่ทำแล้วใน repository
+- เผยแพร่ชุดข้อมูลเครื่องอ่านได้ KC-RD-001 v0.1.0: JSONL records, schema และ dataset card
+- เพิ่มโมเดลบทบาทผู้ลงทุน/ผู้ออกแบบ โดยระบุชัดว่ายังไม่ใช่ข้อเสนอการลงทุนหรือสัญญา
+- เพิ่มข้อควรระวังเรื่องใบอนุญาตก่อนเชื่อมต่อระบบ AI ภายนอก
 - ตรวจพบ repository สาธารณะ KitvisetLabs/Ketskaew-Chulamani-Research, branch main
 - จัดทำทะเบียนแนวคิด/ข้อกำหนดต้นฉบับ
 - เพิ่มเอกสารวิจัย AWH/MOF, MAR, biorefinery และ master plan เมืองใหม่
