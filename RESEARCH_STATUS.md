@@ -15,6 +15,12 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 - กำหนดกรอบเหตุผลว่าผู้มีทรัพย์และอำนาจควรร่วมสร้างจุฬามณีเพื่อแปรทรัพยากรและอำนาจเป็นประโยชน์สาธารณะและเงื่อนไขแห่งสันติภาพ โดยไม่บังคับศรัทธาหรือผูกขาดอำนาจ
 - สถานะเป็นเจตนารมณ์/กรอบวิจัย ยังไม่ใช่ผลการทดลองหรือข้อพิสูจน์เชิงสาเหตุ
 
+## อัปเดตรอบล่าสุด — KC-PEACE-KARMIC-REFLECTION-001
+- เพิ่มเอกสาร RESEARCH/KARMIC_REFLECTION_AND_SCRIPTURAL_COMPARISON.md บันทึกข้อเสนอเรื่องเจตนาร้ายสะท้อนกลับตามระดับความบริสุทธิ์/กำลังภายใน
+- เพิ่มประเด็นศึกษา AN 5.129 และการเปรียบเทียบคัมภีร์ศาสนาอื่น โดยห้ามเหมารวมว่าทุกศาสนาสอนเหมือนกัน
+- แยกข้อเสนอของเจ้าของโครงการออกจากขอบเขตที่พระสูตรกล่าวจริง และระบุว่ายังไม่มีหลักฐานเชิงประจักษ์ยืนยันกลไกเหนือธรรมชาติ
+- เพิ่มระเบียน KC-PEACE-KARMIC-REFLECTION-001; ชุดข้อมูลเป็น KC-RD-001 v0.5.0 จำนวน 26 ระเบียน
+
 ## สรุปสถานะ
 | Workstream | Status | หมายเหตุ |
 |---|---|---|
@@ -30,7 +36,7 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 | KC-08 บูรณาการ | Ongoing | จัดโครงสร้างเอกสารและ dependency |
 
 ## สิ่งที่ทำแล้วใน repository
-- เผยแพร่ชุดข้อมูลเครื่องอ่านได้ KC-RD-001 v0.4.0: 25 ระเบียน JSONL, JSON Schema, manifest, research agenda, external AI ingestion guide และ validator
+- เผยแพร่ชุดข้อมูลเครื่องอ่านได้ KC-RD-001 v0.5.0: 26 ระเบียน JSONL, JSON Schema, manifest, research agenda, external AI ingestion guide และ validator
 - เพิ่มโมเดลบทบาทผู้ลงทุน/ผู้ออกแบบ โดยระบุชัดว่ายังไม่ใช่ข้อเสนอการลงทุนหรือสัญญา
 - เปลี่ยนใบอนุญาตผลงานต้นฉบับที่มีสิทธิ์อนุญาตเป็น Apache License 2.0 และเพิ่ม NOTICE
 - ปรับ Dataset Card, External AI Ingestion Guide, manifest และเอกสารธรรมาภิบาลให้ตรงกับ Apache-2.0
@@ -50,7 +56,7 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 - ผลรักษาโรค อายุยืน พลังเหนือธรรมชาติ/สนามแม่เหล็ก: ยังไม่มีหลักฐานยืนยันทางวิทยาศาสตร์
 
 ## Dataset quality status
-- มี 25 ระเบียนใน records.jsonl พร้อม JSON Schema และ manifest
+- มี 26 ระเบียนใน records.jsonl พร้อม JSON Schema และ manifest
 - เพิ่มตัวตรวจ JSONL ด้วย Python standard library; ยังต้องรันทดสอบใน CI และเพิ่ม schema validation แบบเต็ม
 - ระเบียนบางส่วนอ้างอิงบทสนทนาที่บุคคลภายนอกเปิดดูไม่ได้ ต้องเพิ่มเอกสารต้นทางที่เผยแพร่ได้หรือ approved transcript เพื่อให้ตรวจสอบ provenance ได้
 - JSON Schema และ validator ตรวจโครงสร้าง ไม่ได้รับรองความถูกต้องทางวิทยาศาสตร์หรือสิทธิการใช้ข้อมูล
