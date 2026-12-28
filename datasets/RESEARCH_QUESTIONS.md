@@ -74,3 +74,8 @@ Every research question should be assigned an owner, date, method, data requirem
 **Research note:** [RESEARCH/INNER_POWER_NON_RETALIATORY_PROTECTION.md](../RESEARCH/INNER_POWER_NON_RETALIATORY_PROTECTION.md)
 
 Record the owner's proposal that presence within Chulamani increases inner power in every posture/activity and that harmful intent rebounds on the actor without retaliation. Treat this strictly as a spiritual belief / unverified supernatural hypothesis, not an established effect. Study definitions, reported experiences, measurable outcomes, alternative explanations, and safe voluntary research methods. Never infer that a named person has harmful intent or use this claim to justify coercion, surveillance, punishment or discrimination.
+
+## Priority 0B — Karmic reflection, inner purity and scriptural comparison (KC-PEACE-KARMIC-REFLECTION-001)
+**Research note:** [RESEARCH/KARMIC_REFLECTION_AND_SCRIPTURAL_COMPARISON.md](../RESEARCH/KARMIC_REFLECTION_AND_SCRIPTURAL_COMPARISON.md)
+
+Study the owner's proposal that harmful intent (thought, speech or action) rebounds automatically on its sender, with stronger consequences when directed toward a person of greater inner purity/inner power. Compare this proposal with Buddhist teachings on cetanā, kamma, ariyūpavāda and ānantariya-kamma, including AN 5.129, then investigate other religious scriptures using primary texts and qualified reviewers. Do not presume all religions teach the same doctrine; document similarities, differences, context and uncertainty. Do not infer anyone's guilt or spiritual status from misfortune.
