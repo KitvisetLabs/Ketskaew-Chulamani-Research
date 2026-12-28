@@ -10,7 +10,7 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 | KC-02 สถาปัตยกรรม | Requirements captured / design open | ต้องกำหนดขนาด วัสดุ แบบร่างและข้อกำหนดโครงสร้าง |
 | KC-03 กระบวนการสร้าง | Not started | ต้องรอแบบและสำรวจสถานที่ |
 | KC-04 กระบวนการทำงาน | Conceptual | วางแนวคิด AWH/MAR/น้ำตก แต่ยังไม่มีแบบระบบที่คำนวณแล้ว |
-| KC-05A ผลิตน้ำจากอากาศ | Literature review started | มีกรอบ MOF/solar/passive; ยังไม่มีผลทดสอบพื้นที่จริง |
+| KC-05A ผลิตน้ำจากอากาศ | Literature review expanded | เพิ่มแหล่ง MGR Online เรื่อง MOF/โนเบล 2025 และแนวคิด adsorption กลางคืน–solar regeneration กลางวัน–condenser globe–ถังพัก–สายน้ำตก; ยังไม่มีผลทดสอบพื้นที่จริง |
 | KC-05B MAR/ธนาคารน้ำใต้ดิน | Literature review started | มีหลักการและ protocol; ยังไม่มีข้อมูลชั้นน้ำพื้นที่เป้าหมาย |
 | KC-05C Biorefinery | Literature review started | แยก pyrolysis, upgrading, carbon materials; ไม่มีข้อมูลทดลองวัตถุดิบโครงการ |
 | KC-06 ทดลองและทดสอบ | Protocol defined | ยังไม่มีการทดลองต้นแบบที่ยืนยัน |
@@ -21,6 +21,7 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 - ตรวจพบ repository สาธารณะ KitvisetLabs/Ketskaew-Chulamani-Research, branch main
 - จัดทำทะเบียนแนวคิด/ข้อกำหนดต้นฉบับ
 - เพิ่มเอกสารวิจัย AWH/MOF, MAR, biorefinery และ master plan เมืองใหม่
+- เพิ่ม source note KC-05A-SRC-006 จาก MGR Online และขยายแบบระบบผลิตน้ำ MOF รอบกลางคืน/กลางวัน
 - เพิ่มคู่มือผู้ร่วมวิจัยและการส่งต่องาน
 - ปรับ README และ master research plan ให้เชื่อมเอกสารใหม่
 
@@ -34,6 +35,8 @@ Overall phase: M1 — Requirements capture substantially started; M2 — Site/da
 - ผลรักษาโรค อายุยืน พลังเหนือธรรมชาติ/สนามแม่เหล็ก: ยังไม่มีหลักฐานยืนยันทางวิทยาศาสตร์
 
 ## Next actions
+- [ ] ตรวจสอบแหล่งปฐมภูมิจาก Nobel Prize และงานวิจัย MOF-AWH ที่บทความข่าวอ้างถึง
+- [ ] ออกแบบต้นแบบตลับ MOF + solar thermal + condenser globe + buffer tank และทดสอบอัตราการไหลสายน้ำตก
 1. [ ] เจ้าของโครงการยืนยันขนาด/ความสูง/งบประมาณ/รูปแบบการใช้งานของสถาปัตยกรรม
 2. [ ] ระบุแปลงที่ดินจริงและขอบเขตพื้นที่ลุ่มน้ำ; ตรวจกรรมสิทธิ์และผังเมือง
 3. [ ] เก็บข้อมูลภูมิอากาศรายชั่วโมงในพื้นที่เป้าหมาย (T, RH, wind, solar radiation)
