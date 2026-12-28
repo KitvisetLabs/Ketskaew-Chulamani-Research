@@ -1,10 +1,10 @@
 # คู่มือร่วมวิจัยและส่งต่องาน (Research Contribution Guide)
 
 ## 1. ก่อนเริ่ม
-1. อ่าน README.md, RESEARCH_OBJECTIVES.md, MASTER_RESEARCH_PLAN.md, RESEARCH_STATUS.md และเอกสารเฉพาะสาย
-2. ตรวจ issue/commit ล่าสุดและตรวจว่าไม่มีผู้ทำงานซ้ำ
-3. เลือก workstream ID และตั้งรหัสงาน/การทดลองที่ไม่ซ้ำ
-4. ระบุคำถามวิจัย ขอบเขต และสิ่งที่ไม่ครอบคลุม
+1. อ่าน FOUNDATIONAL_PEACE_PRINCIPLE.md เป็นเอกสารแรก เพื่อเข้าใจเหตุผลสูงสุดของโครงการและกรอบจุฬามณีเพื่อสันติภาพ\n2. อ่าน README.md, RESEARCH_OBJECTIVES.md, MASTER_RESEARCH_PLAN.md, RESEARCH_STATUS.md และเอกสารเฉพาะสาย
+3. ตรวจ issue/commit ล่าสุดและตรวจว่าไม่มีผู้ทำงานซ้ำ
+4. เลือก workstream ID และตั้งรหัสงาน/การทดลองที่ไม่ซ้ำ
+5. ระบุคำถามวิจัย ขอบเขต และสิ่งที่ไม่ครอบคลุม
 
 ## 2. Research brief ที่ต้องมี
 - Research ID / workstream
