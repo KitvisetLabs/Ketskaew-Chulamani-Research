@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-28 — Karmic reflection and comparative scripture research
+- เพิ่ม RESEARCH/KARMIC_REFLECTION_AND_SCRIPTURAL_COMPARISON.md บันทึกข้อเสนอของเจ้าของโครงการเรื่องเจตนาร้ายสะท้อนกลับตามความบริสุทธิ์/กำลังภายใน
+- เพิ่มการศึกษา AN 5.129 และประเด็นกรรม/เจตนา พร้อมข้อจำกัดว่าพระสูตรไม่ได้ยืนยันตรง ๆ เรื่องการสะท้อนกลับอัตโนมัติทุกกรณี
+- เพิ่มกรอบวิจัยคัมภีร์ศาสนาอื่น โดยไม่ตั้งสมมติฐานว่าทุกศาสนาสอนเหมือนกัน
+- เพิ่มระเบียน KC-PEACE-KARMIC-REFLECTION-001 และปรับ Dataset เป็น KC-RD-001 v0.5.0 จำนวน 26 ระเบียน
+
+
 ## 2026-12-28 — Inner-power and non-retaliatory protection principle
 - เพิ่ม RESEARCH/INNER_POWER_NON_RETALIATORY_PROTECTION.md บันทึกคำอธิบายเจ้าของโครงการเรื่องการเพิ่มกำลังภายใน/อาถรรพ์คอนโทรลเมื่ออยู่ในบริเวณจุฬามณีทุกอิริยาบถ และการคุ้มครองโดยไม่ตอบโต้
 - เพิ่มระเบียน KC-PEACE-INNERPOWER-001 ในชุดข้อมูล และปรับเป็น KC-RD-001 v0.4.0 จำนวน 25 ระเบียน
