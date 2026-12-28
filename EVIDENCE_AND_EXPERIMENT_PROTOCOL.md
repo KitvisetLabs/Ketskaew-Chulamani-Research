@@ -1,6 +1,6 @@
 # Evidence and Experiment Protocol
 
-## Evidence classes
+## Foundational project principle\nBefore designing a study, read [FOUNDATIONAL_PEACE_PRINCIPLE.md](FOUNDATIONAL_PEACE_PRINCIPLE.md). Research should examine how wealth and governing power can be converted into public benefit and peaceful cooperation while protecting freedom, consent, equality, dissent and accountability. Treat this as an ethical research framework, not as a proven causal claim that construction alone creates peace.\n\n## Evidence classes
 - Primary source: owner statements, original drawings, direct measurements
 - Secondary source: peer-reviewed papers, books, standards, government and manufacturer documentation
 - Derived result: calculation/model linked to source data
