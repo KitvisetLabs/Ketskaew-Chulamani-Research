@@ -79,3 +79,8 @@ Record the owner's proposal that presence within Chulamani increases inner power
 **Research note:** [RESEARCH/KARMIC_REFLECTION_AND_SCRIPTURAL_COMPARISON.md](../RESEARCH/KARMIC_REFLECTION_AND_SCRIPTURAL_COMPARISON.md)
 
 Study the owner's proposal that harmful intent (thought, speech or action) rebounds automatically on its sender, with stronger consequences when directed toward a person of greater inner purity/inner power. Compare this proposal with Buddhist teachings on cetanā, kamma, ariyūpavāda and ānantariya-kamma, including AN 5.129, then investigate other religious scriptures using primary texts and qualified reviewers. Do not presume all religions teach the same doctrine; document similarities, differences, context and uncertainty. Do not infer anyone's guilt or spiritual status from misfortune.
+
+## Priority 0C — Principles register and knowledge continuity (KC-PEACE-PRINCIPLES-REGISTER-001)
+**Register:** [RESEARCH/PRINCIPLES_REGISTER.md](../RESEARCH/PRINCIPLES_REGISTER.md)
+
+Maintain a canonical, versioned register of all owner-confirmed principles and owner-proposed belief frameworks. Preserve attribution and original meaning; distinguish spiritual commitments, metaphysical hypotheses, scriptural teachings, empirical observations and verified conclusions. Ensure every new principle receives a stable ID, dataset record, provenance, limitations and links from README. How can future human and AI researchers extend the knowledge base without conflating belief claims with evidence or overwriting earlier versions?
