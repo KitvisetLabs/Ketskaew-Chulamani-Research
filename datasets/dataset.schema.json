@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/datasets/dataset.schema.json",
+  "title": "KC-RD-001 Research Record",
+  "type": "object",
+  "required": [
+    "record_id",
+    "dataset_id",
+    "version",
+    "title",
+    "language",
+    "workstream",
+    "record_type",
+    "epistemic_status",
+    "statement",
+    "attribution",
+    "source_refs",
+    "limitations",
+    "tags",
+    "updated_at"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "pattern": "^KC-[A-Z0-9-]+$"
+    },
+    "dataset_id": {
+      "const": "KC-RD-001"
+    },
+    "version": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "workstream": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "record_type": {
+      "enum": [
+        "concept",
+        "requirement",
+        "hypothesis",
+        "proposal",
+        "literature_outline",
+        "investment_model",
+        "research_question",
+        "safeguard",
+        "research_policy",
+        "literature_summary",
+        "dataset",
+        "experiment",
+        "raw_data",
+        "processed_data",
+        "derived_data",
+        "model_output",
+        "human_interpretation"
+      ]
+    },
+    "epistemic_status": {
+      "enum": [
+        "owner_confirmed",
+        "belief_framework",
+        "hypothesis_unverified",
+        "proposal",
+        "literature_summary",
+        "research_policy",
+        "unknown",
+        "empirically_observed",
+        "independently_verified",
+        "retracted"
+      ]
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "details": {
+      "type": [
+        "object",
+        "string"
+      ]
+    },
+    "research_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "validation_methods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_records": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "change_note": {
+      "type": "string"
+    },
+    "rights_note": {
+      "type": "string"
+    },
+    "data_kind": {
+      "enum": [
+        "raw_data",
+        "processed_data",
+        "derived_data",
+        "model_output",
+        "human_interpretation",
+        "conceptual_record"
+      ]
+    },
+    "license": {
+      "type": "string"
+    },
+    "uncertainty": {
+      "type": "string"
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
