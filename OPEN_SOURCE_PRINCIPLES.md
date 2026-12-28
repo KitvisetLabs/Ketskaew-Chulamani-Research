@@ -1,44 +1,30 @@
 # KitvisetLabs Open Knowledge & Community Protection Statement
 
 ## Our principle
+KitvisetLabs supports open collaboration. Original project materials that the relevant rights holder is authorized to license are made available under Apache License 2.0. Everyone, including individuals, companies, institutions, governments, and AI providers, may use, study, copy, modify, redistribute, sublicense, and commercially exploit those covered materials subject to the license conditions.
 
-KitvisetLabs supports open collaboration. Our intended community rule is that people who respect open-source principles may use, study, copy, modify, develop, redistribute, and commercially exploit project materials without asking KitvisetLabs for separate, case-by-case permission, subject to the actual license and rights applicable to each component. This statement does not itself grant rights beyond the root LICENSE. We welcome respectful participation across backgrounds, tools, organizations, and viewpoints.
+Openness is reciprocal in the ethical sense: beneficiaries should respect authorship, preserve required notices, comply with applicable licenses, and avoid misrepresenting others' contributions. This ethical statement does not add restrictions to the Apache-2.0 grant.
 
-Openness is reciprocal in the ethical sense: a party that benefits from community work should respect authorship, preserve notices, comply with the applicable license, disclose material changes where required, and avoid using legal or technical power to misrepresent or suppress the contributions of others.
-
-KitvisetLabs does not endorse one-way appropriation: taking community-created work while advocating that others should be denied comparable access, study, modification, or sharing rights. We will not promote or provide special collaboration privileges to conduct that demonstrably follows this pattern. This ethical position does not, by itself, cancel rights already granted by an applicable license.
-
-We oppose conduct that undermines those principles, including:
-- knowingly taking advantage of open-source contributions while deliberately and demonstrably seeking to prevent others from exercising equivalent access, study, modification, or sharing freedoms in those same contributions; this is assessed by verifiable conduct, not by beliefs, criticism, identity, affiliation, or use of a particular AI or software product;
-- knowingly taking advantage of open-source contributions while deliberately and demonstrably seeking to prevent others from exercising equivalent access, study, modification, or sharing freedoms; this is assessed by verifiable conduct, not by beliefs, criticism, identity, affiliation, or use of a particular AI or software product;
+## Conduct and community expectations
+We oppose objectively evidenced conduct such as:
 - removing or falsifying copyright, authorship, provenance, or license notices;
-- presenting community work as exclusively one's own;
-- redistributing material contrary to its actual license;
-- using access to infrastructure or services to retaliate against contributors or suppress lawful forks;
-- knowingly misrepresenting the project's license or the rights of contributors.
+- falsely presenting community work as exclusively one's own;
+- redistributing third-party material contrary to its actual license;
+- using infrastructure access to retaliate against contributors or suppress lawful forks; or
+- knowingly misrepresenting the project's license or contributors' rights.
 
-## Confirmed definition and creator's viewpoint
+These expectations do not narrow rights granted by Apache-2.0. A person's criticism, beliefs, identity, affiliation, employer, nationality, choice of AI tool, or use of a particular product is not by itself evidence of misconduct and is not grounds to deny rights already granted.
 
-"Opposition to Open Source" means objectively evidenced conduct of benefiting from Open Source work while deliberately blocking other people from accessing, studying, modifying, or sharing their work. The focus is on conduct, not beliefs or criticism.
-
-The creator expresses strong personal disapproval of selfish, narrow-minded conduct that takes advantage of work intended for public benefit while denying comparable freedoms to others. This is an attributed personal viewpoint, not a finding about any named person and not an independent basis for legal liability or license enforcement.
-
-## Fair and evidence-based enforcement
-
-A person's criticism of open source, choice of software, AI assistant, employer, affiliation, or viewpoint is not by itself proof of misconduct. Reports must identify observable conduct and relevant evidence. Maintainers must assess reports consistently, give affected parties a reasonable opportunity to respond where appropriate, protect reporter privacy, and document decisions and appeals.
-
-This statement expresses project values and community expectations. It does not silently amend the root LICENSE, create a new copyright grant, or remove rights already granted under another applicable license. Enforceable restrictions are only those contained in the applicable license, contracts, platform terms, or law. A disagreement with open-source philosophy, standing alone, is not a license violation and is not grounds to deny rights already granted.
+## Fair and evidence-based handling
+Reports must identify observable conduct and relevant evidence. Maintainers should assess reports consistently, give affected parties a reasonable opportunity to respond where appropriate, protect privacy, document decisions, and provide an appeal path. No automated system should infer guilt from identity, opinions, or AI-tool use.
 
 ## License transparency
+The root LICENSE is the standard Apache License, Version 2.0 (SPDX: Apache-2.0). It is an OSI-approved open-source license. There is no provider-specific exclusion. The license includes conditions on redistribution, retention of notices, marking modified files, a contributor patent grant, and termination of that patent grant in specified patent litigation.
 
-The root LICENSE and LICENSE-MIGRATION-PROPOSAL.md govern the repository's licensing status and history. Where the repository uses the custom MITNC-1.1 text, it is a restricted, source-available license (SPDX: LicenseRef-MITNC-1.1), not the standard MIT License and not an OSI-approved Open Source license. Do not describe it as OSI-certified or OSI-compliant.
-
-Third-party components, datasets, model weights, external contributions, and previously granted rights retain their own applicable terms. No repository statement can relicense material that KitvisetLabs does not own or control.
+Third-party components, datasets, model weights, external contributions and other assets retain their own applicable terms unless their rights holders separately license them under Apache-2.0. No repository statement can relicense material KitvisetLabs does not own or control.
 
 ## Community commitment
-
-We aim to make project work auditable, attributable, reproducible, and fork-friendly to the extent permitted by each component's license. We will prefer transparent documentation, interoperable formats, public issue tracking, and proportionate remedies over opaque exclusion or retaliation.
+We aim to make project work auditable, attributable, reproducible, and fork-friendly. We prefer transparent documentation, interoperable formats, public issue tracking, and proportionate remedies over opaque exclusion or retaliation.
 
 ## Reporting
-
-To report suspected license or attribution violations, open a private security report using the repository's Security tab where available, or contact the maintainers through the repository's published contact channel. Include the affected paths, commit or release references, the relevant license clause, and evidence. Do not publish personal data or credentials in a public issue.
+To report suspected license, attribution, or security violations, use the repository's Security tab where available or the maintainers' published contact channel. Include affected paths, commit or release references, relevant license terms, and evidence. Do not publish personal data or credentials in a public issue.
