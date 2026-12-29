@@ -271,3 +271,7 @@ jobs:
         run: |
           python scripts/analyze_subsurface_quality_energy_stage_boundary.py
           python -m unittest discover -s scripts -p 'test_subsurface_quality_energy_stage_boundary.py' -v
+      - name: Check liberia adr peace tradeoff review
+        run: |
+          python scripts/analyze_liberia_adr_peace_tradeoff_review.py
+          python -m unittest discover -s scripts -p 'test_liberia_adr_peace_tradeoff_review.py' -v
