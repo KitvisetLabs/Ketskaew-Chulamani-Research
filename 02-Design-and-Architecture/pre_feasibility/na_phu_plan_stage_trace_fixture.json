@@ -1,0 +1,49 @@
+{
+  "source": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/942-399",
+  "status": "public_report_and_missing_claims",
+  "actual_site_values": null,
+  "cases": [
+    {
+      "id": "consultation",
+      "time": "2026-11-27T09:30:00+07:00",
+      "stage": "community_discussion",
+      "url": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/925-390",
+      "expect": "discussion_only"
+    },
+    {
+      "id": "draft_preparation",
+      "time": "2026-12-08T09:30:00+07:00",
+      "stage": "draft_preparation",
+      "url": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/940-397",
+      "expect": "draft_only"
+    },
+    {
+      "id": "draft_review",
+      "time": "2026-12-08T13:30:00+07:00",
+      "stage": "draft_review",
+      "url": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/942-399",
+      "expect": "draft_only"
+    },
+    {
+      "id": "unsupported_approval",
+      "time": null,
+      "stage": "kc_approval",
+      "url": null,
+      "expect": "not_established"
+    },
+    {
+      "id": "unsupported_budget",
+      "time": null,
+      "stage": "approved_budget",
+      "url": null,
+      "expect": "not_established"
+    },
+    {
+      "id": "unsupported_completion",
+      "time": null,
+      "stage": "completed_work",
+      "url": null,
+      "expect": "not_established"
+    }
+  ]
+}

@@ -211,3 +211,7 @@ jobs:
         run: |
           python scripts/analyze_lm002_c15_phase_cash_gate.py
           python -m unittest discover -s scripts -p 'test_lm002_c15_phase_cash_gate.py' -v
+      - name: Check na phu plan stage trace
+        run: |
+          python scripts/analyze_na_phu_plan_stage_trace.py
+          python -m unittest discover -s scripts -p 'test_na_phu_plan_stage_trace.py' -v
