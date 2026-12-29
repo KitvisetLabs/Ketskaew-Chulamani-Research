@@ -1,0 +1,48 @@
+{
+  "id": "KC-CF-R34",
+  "classification": "actual official municipal statements, separate stages and scopes",
+  "records": [
+    {
+      "id": "award-pachik",
+      "type": "winning_bid_notice",
+      "creator": "Na Phu SAO",
+      "url": "https://www.tambolnaphu.go.th/index.php/announcement-of-bid-winners/902-f5",
+      "pdf": "https://www.tambolnaphu.go.th/attachments/article/902/f5.pdf#page=1",
+      "date": "2026-10-22",
+      "bid_document": "3/2569 dated 29 Sep 2569",
+      "villages": [
+        6
+      ],
+      "scope": "surface-water distribution construction/improvement for domestic use, Ban Pa Chik",
+      "amount_thb": 9520000,
+      "includes": "VAT, taxes, transport, registration and other expenses",
+      "rights": "all rights reserved; values manually read",
+      "actual_completion": null,
+      "actual_payment": null
+    },
+    {
+      "id": "pump-response",
+      "type": "reported_activity",
+      "creator": "Na Phu SAO",
+      "url": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/975-411",
+      "date": "2026-12-24",
+      "villages": [
+        6,
+        7,
+        10
+      ],
+      "scope": "reported installation of pump diverting Lam Phang Chu creek water into shared village-waterworks pond for dry-season reserve",
+      "amount_thb": null,
+      "rights": "all rights reserved; facts paraphrased",
+      "actual_completion": null,
+      "actual_payment": null
+    }
+  ],
+  "accessed": "2026-12-29",
+  "same_project_verified": false,
+  "actual_flow": null,
+  "actual_water_quality": null,
+  "actual_KC_connection": null,
+  "actual_KC_water_right": null,
+  "actual_KC_cost": null
+}
