@@ -1,0 +1,54 @@
+{
+  "source": "Walailak University 24 Oct2026 primary institutional reports",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "reported",
+      "total": 14908321,
+      "major": [
+        2852190,
+        2036375,
+        4940775
+      ],
+      "capacity": 4000,
+      "reuse": 270.31,
+      "expect": [
+        9829340,
+        5078981,
+        6.76
+      ]
+    },
+    {
+      "id": "earlier_scope",
+      "total": 14908321,
+      "major": [
+        2852190,
+        2036375,
+        4940775
+      ],
+      "capacity": 4000,
+      "reuse": 729.88,
+      "expect": [
+        9829340,
+        5078981,
+        18.25
+      ]
+    },
+    {
+      "id": "actual_unknown",
+      "total": 14908321,
+      "major": [
+        2852190,
+        2036375,
+        4940775
+      ],
+      "capacity": 4000,
+      "reuse": null,
+      "expect": [
+        9829340,
+        5078981,
+        null
+      ]
+    }
+  ]
+}

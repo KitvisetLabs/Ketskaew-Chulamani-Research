@@ -467,3 +467,7 @@ jobs:
         run: |
           python scripts/analyze_peace_center_attendance_denominator_revision.py
           python -m unittest discover -s scripts -p 'test_peace_center_attendance_denominator_revision.py' -v
+      - name: Check kc walailak capacity policy endpoint scope
+        run: |
+          python scripts/analyze_kc_walailak_capacity_policy_endpoint_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_walailak_capacity_policy_endpoint_scope.py' -v
