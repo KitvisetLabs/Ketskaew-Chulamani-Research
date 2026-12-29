@@ -1,0 +1,38 @@
+{
+  "source": "Chaiwiwatworakul2024 primary Table4",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "reported",
+      "baseline": 1116.1,
+      "ceiling": 91.6,
+      "table": 49.8,
+      "cooling": 233.9,
+      "pv": 15.1,
+      "expect": [
+        375.3,
+        360.2,
+        755.9,
+        740.8,
+        2,
+        67.73
+      ]
+    },
+    {
+      "id": "without_pv_toy",
+      "baseline": 1116.1,
+      "ceiling": 91.6,
+      "table": 49.8,
+      "cooling": 233.9,
+      "pv": 0,
+      "expect": [
+        375.3,
+        375.3,
+        740.8,
+        740.8,
+        0,
+        66.37
+      ]
+    }
+  ]
+}
