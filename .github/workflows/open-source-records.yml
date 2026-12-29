@@ -219,3 +219,7 @@ jobs:
         run: |
           python scripts/analyze_public_space_network_access_review.py
           python -m unittest discover -s scripts -p 'test_public_space_network_access_review.py' -v
+      - name: Check public space area overlap review
+        run: |
+          python scripts/analyze_public_space_area_overlap_review.py
+          python -m unittest discover -s scripts -p 'test_public_space_area_overlap_review.py' -v
