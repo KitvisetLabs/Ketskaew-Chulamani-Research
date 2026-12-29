@@ -103,3 +103,7 @@ jobs:
         run: |
           python scripts/analyze_fountain_health_review.py
           python -m unittest discover -s scripts -p 'test_fountain_health_review.py' -v
+      - name: Validate solar fraction reference and unequal-incidence negative
+        run: |
+          python scripts/analyze_solar_glazing_reference.py
+          python -m unittest discover -s scripts -p 'test_solar_glazing_reference.py' -v

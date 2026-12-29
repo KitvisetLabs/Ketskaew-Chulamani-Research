@@ -1,0 +1,81 @@
+{
+  "id": "KC-CF-R20",
+  "status": "manufacturer_reference_and_synthetic_heat_term_only",
+  "sources": [
+    {
+      "creator": "Nippon Sheet Glass Co. / Pilkington",
+      "url": "https://www.pilkington.com/en/zz/products-training/product-categories/solar-control",
+      "version": "Solar Control Glass, live page copyright 2026, table 6 mm panes",
+      "rights": "manufacturer rights retained; only two factual reported g-values and context, no table or figures copied",
+      "accessed": "2026-12-29",
+      "point": "IGU with 6mm Optifloat Clear pane unless stated; Suncool 50/25 g=.27 and 70/40 g=.42; product names do not encode the reported values exactly"
+    },
+    {
+      "creator": "US Department of Energy Building Science Education",
+      "url": "https://bsesc.energy.gov/sites/default/files/Fenestration%20-%20Define%20Key%20Terms_0.pdf#page=1",
+      "version": "Fenestration – Define Key Terms, p.1, undated PDF",
+      "rights": "federal educational reference, no source figures/text copied; third-party rights separate",
+      "accessed": "2026-12-29",
+      "point": "solar heat gain fraction differs from visible transmittance and U-factor; frame and assembly context matter"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani (translator), Ayya Vimala (preparation)",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation license unverified; reference and interpretive analogy only",
+    "accessed": "2026-12-29",
+    "use": "Separate dependencies, explicit conditions, and negative controls; not technical evidence"
+  },
+  "requirements": [
+    "KC-REQ-003"
+  ],
+  "inputs": [
+    "C06",
+    "C09",
+    "C11",
+    "C16",
+    "C18",
+    "C19",
+    "C20",
+    "C21"
+  ],
+  "actual": {
+    "site": null,
+    "geometry": null,
+    "orientation": null,
+    "incident_solar_power": null,
+    "assembly_g": null,
+    "visible_transmittance": null,
+    "u_factor": null,
+    "fire_rating": null,
+    "cooling_load": null
+  },
+  "scenarios": [
+    {
+      "id": "reference-50-25",
+      "g": 0.27,
+      "incident_w": 1000,
+      "expected": 270
+    },
+    {
+      "id": "reference-70-40",
+      "g": 0.42,
+      "incident_w": 1000,
+      "expected": 420
+    },
+    {
+      "id": "unknown-radiation",
+      "g": 0.27,
+      "incident_w": null,
+      "expected": null
+    },
+    {
+      "id": "unknown-assembly",
+      "g": null,
+      "incident_w": 1000,
+      "expected": null
+    }
+  ],
+  "limits": "Toy admitted solar term only: equal invented incident 1000 W, manufacturer reported assembly-specific g values, not independent measurement or site condition, not cooling demand or glass recommendation. Visible transmission and non-solar thermal, geometric, structural/fire, UV, optics, water, mounting and maintenance review separate. Actual KC transparent stupa owner intent unchanged."
+}
