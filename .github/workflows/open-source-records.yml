@@ -463,3 +463,7 @@ jobs:
         run: |
           python scripts/analyze_kc_walailak_reported_reuse_denominator_conflict.py
           python -m unittest discover -s scripts -p 'test_kc_walailak_reported_reuse_denominator_conflict.py' -v
+      - name: Check peace center attendance denominator revision
+        run: |
+          python scripts/analyze_peace_center_attendance_denominator_revision.py
+          python -m unittest discover -s scripts -p 'test_peace_center_attendance_denominator_revision.py' -v

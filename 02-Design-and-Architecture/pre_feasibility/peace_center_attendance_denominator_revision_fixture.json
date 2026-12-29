@@ -1,0 +1,54 @@
+{
+  "source": "Sieverding et al 2026 Results and Table2/4",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "reported",
+      "attended": 70,
+      "completers": 92,
+      "lost_no_attend": 9,
+      "lost": 12,
+      "controls_visit": 16,
+      "controls_answered": 80,
+      "voluntary": true,
+      "expect": [
+        76.09,
+        70.19,
+        20,
+        "compare_only"
+      ]
+    },
+    {
+      "id": "forced",
+      "attended": 70,
+      "completers": 92,
+      "lost_no_attend": 9,
+      "lost": 12,
+      "controls_visit": 16,
+      "controls_answered": 80,
+      "voluntary": false,
+      "expect": [
+        76.09,
+        70.19,
+        20,
+        "stop"
+      ]
+    },
+    {
+      "id": "unknown",
+      "attended": 70,
+      "completers": 92,
+      "lost_no_attend": 9,
+      "lost": 12,
+      "controls_visit": 16,
+      "controls_answered": 80,
+      "voluntary": null,
+      "expect": [
+        76.09,
+        70.19,
+        20,
+        "hold"
+      ]
+    }
+  ]
+}
