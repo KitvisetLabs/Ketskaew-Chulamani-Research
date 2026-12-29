@@ -52,3 +52,7 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 ### Independent peace comparator: inclusive decisions
 
 [KC-CF-R44](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r44--independent-inclusive-decision-making-comparator-and-missing-responses) preserves two distinct perceived responsiveness/inclusion questions and unknown/refusal counts. Source-published illustration reproduced, not local results or spiritual efficacy. Real site and independent ethics remain prerequisites.
+
+### Actual independent peaceful cooperation evidence
+
+[KC-CF-R55](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r55--independent-non-kc-peace-comparator-actual-cooperative-contact-study) reviews published non-KC cooperative sport trial showing positive bounded within-activity behavior but no detectable broader behavioral effects. This supports investigating voluntary peaceful cooperation and testing generalization, not KC spiritual mechanism or universal necessity. Real construction separate and unapproved.

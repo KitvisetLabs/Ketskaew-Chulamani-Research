@@ -247,3 +247,7 @@ jobs:
         run: |
           python scripts/analyze_dgr_private_map_scope_review.py
           python -m unittest discover -s scripts -p 'test_dgr_private_map_scope_review.py' -v
+      - name: Check mousa peace contact scope review
+        run: |
+          python scripts/analyze_mousa_peace_contact_scope_review.py
+          python -m unittest discover -s scripts -p 'test_mousa_peace_contact_scope_review.py' -v
