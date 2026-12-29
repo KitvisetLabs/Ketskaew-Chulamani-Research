@@ -1,0 +1,120 @@
+{
+  "id": "KC-CF-R19",
+  "status": "source_grounded_health_evidence_review_not_safety_clearance",
+  "sources": [
+    {
+      "creator": "US Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/control-legionella/php/toolkit/decorative-fountain-module.html",
+      "version": "Controlling Legionella in Decorative Fountains, updated 2025-01-03",
+      "rights": "US public health agency source; factual summary only, agency/third-party rights remain",
+      "accessed": "2026-12-29",
+      "point": "decorative fountains aerosol exposure; sediment/biofilm, temperature, water age, disinfectant residual; design and management"
+    },
+    {
+      "creator": "O'Loughlin RE, Kightlinger L, Werpy MC et al.",
+      "url": "https://doi.org/10.1186/1471-2334-7-93",
+      "version": "BMC Infectious Diseases 7:93, 2007-08-09",
+      "archive": "https://stacks.cdc.gov/view/cdc/3400/cdc_3400_DS1.pdf",
+      "rights": "CC BY 2.0; factual observations paraphrased",
+      "accessed": "2026-12-29",
+      "point": "South Dakota individual outbreak investigation: 291 environmental samples; strain typing matched clinical and fountain isolates; fountain implicated despite no conspicuous aerosol capability. Not a KC risk probability."
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified, reference/analogy only",
+    "accessed": "2026-12-29",
+    "use": "Conditionality motivates distinguishing observation, interpretation and missing evidence; never technical or health proof"
+  },
+  "topics": [
+    "water_source_quality",
+    "feature_aerosol_exposure",
+    "sediment_biofilm",
+    "temperature",
+    "water_age",
+    "disinfectant_residual",
+    "maintenance_sampling",
+    "authority_review"
+  ],
+  "actual": {
+    "site": null,
+    "water_source_quality": null,
+    "feature_aerosol_exposure": null,
+    "sediment_biofilm": null,
+    "temperature": null,
+    "water_age": null,
+    "disinfectant_residual": null,
+    "maintenance_sampling": null,
+    "authority_review": null
+  },
+  "cases": [
+    {
+      "id": "all-evidence-marked",
+      "flags": {
+        "water_source_quality": true,
+        "feature_aerosol_exposure": true,
+        "sediment_biofilm": true,
+        "temperature": true,
+        "water_age": true,
+        "disinfectant_residual": true,
+        "maintenance_sampling": true,
+        "authority_review": true
+      },
+      "expected": "review_bundle_marked_not_clearance"
+    },
+    {
+      "id": "clear-looking-water-no-microbiology",
+      "flags": {
+        "water_source_quality": true,
+        "feature_aerosol_exposure": true,
+        "sediment_biofilm": true,
+        "temperature": true,
+        "water_age": true,
+        "disinfectant_residual": true,
+        "maintenance_sampling": null,
+        "authority_review": true
+      },
+      "expected": "hold"
+    },
+    {
+      "id": "recirculation-only-no-source-quality",
+      "flags": {
+        "water_source_quality": false,
+        "feature_aerosol_exposure": true,
+        "sediment_biofilm": true,
+        "temperature": true,
+        "water_age": true,
+        "disinfectant_residual": true,
+        "maintenance_sampling": true,
+        "authority_review": true
+      },
+      "expected": "hold"
+    },
+    {
+      "id": "no-authority",
+      "flags": {
+        "water_source_quality": true,
+        "feature_aerosol_exposure": true,
+        "sediment_biofilm": true,
+        "temperature": true,
+        "water_age": true,
+        "disinfectant_residual": true,
+        "maintenance_sampling": true,
+        "authority_review": null
+      },
+      "expected": "hold"
+    }
+  ],
+  "inputs": [
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C20",
+    "C21"
+  ],
+  "limits": "No hazard frequency or KC diagnosis; no design/treatment specification or concentration dosing; no operation or contact with persons. Sacred water display is conceptual, not potable or biologically safe by name, appearance or gross recirculation. Clinical/environmental evidence, qualified local public-health and engineering review plus authority applicable requirements mandatory."
+}
