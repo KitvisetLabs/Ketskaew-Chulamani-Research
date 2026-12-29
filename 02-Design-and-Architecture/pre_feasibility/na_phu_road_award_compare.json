@@ -1,0 +1,42 @@
+{
+  "id": "KC-CF-R36",
+  "classification": "two official historical award notices, not comparable price index",
+  "creator": "Na Phu SAO, Yang Si Surat, Maha Sarakham",
+  "rights": "all rights reserved; facts manually read",
+  "accessed": "2026-12-29",
+  "records": [
+    {
+      "date": "2023-01-19",
+      "scope": "Moo1 Ban Na Phu to Nong Kung boundary",
+      "url": "https://www.tambolnaphu.go.th/attachments/article/112/f1.pdf#page=1",
+      "width_m": "5",
+      "length_m": "3000",
+      "thickness_m": "0.15",
+      "minimum_m2": "15000",
+      "shoulder_each_m": "0.50",
+      "award_thb": "7730000",
+      "reported_budget_difference_thb": null,
+      "reported_discount_pct": null
+    },
+    {
+      "date": "2024-06-17",
+      "scope": "Moo10 Ban Pa Pho to Waeng Dong boundary",
+      "url": "https://www.tambolnaphu.go.th/attachments/article/260/f2.pdf#page=1",
+      "landing": "https://www.tambolnaphu.go.th/index.php/announcement-of-bid-winners/260-f2",
+      "bid_doc": "1/2567 dated 29 May 2567",
+      "width_m": "4",
+      "length_m": "1000",
+      "thickness_m": "0.15",
+      "minimum_m2": "4000",
+      "shoulder_each_m": "0.30",
+      "award_thb": "1650000",
+      "reported_budget_difference_thb": "453000",
+      "reported_discount_pct": "21.54"
+    }
+  ],
+  "actual_local_price_trend": null,
+  "actual_KC_access": null,
+  "actual_KC_road_cost": null,
+  "actual_as_built": null,
+  "actual_BQ": null
+}
