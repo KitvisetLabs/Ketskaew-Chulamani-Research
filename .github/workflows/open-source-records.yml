@@ -275,3 +275,7 @@ jobs:
         run: |
           python scripts/analyze_liberia_adr_peace_tradeoff_review.py
           python -m unittest discover -s scripts -p 'test_liberia_adr_peace_tradeoff_review.py' -v
+      - name: Check liberia adr longitudinal scope review
+        run: |
+          python scripts/analyze_liberia_adr_longitudinal_scope_review.py
+          python -m unittest discover -s scripts -p 'test_liberia_adr_longitudinal_scope_review.py' -v

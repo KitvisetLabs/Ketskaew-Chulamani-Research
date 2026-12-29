@@ -1,0 +1,61 @@
+{
+  "source": "https://doi.org/10.1086/709431",
+  "status": "published_followup_aggregate",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "resolution_year1",
+      "time": "1y",
+      "metric": "unresolved_land_dispute",
+      "pp": -2,
+      "relative": -28,
+      "scope": "all_residents",
+      "expect": "time_scoped_report"
+    },
+    {
+      "id": "resolution_year3",
+      "time": "3y",
+      "metric": "unresolved_land_dispute",
+      "pp": null,
+      "relative": null,
+      "scope": "all_residents",
+      "expect": "not_detected_not_zero"
+    },
+    {
+      "id": "violence_year3_all",
+      "time": "3y",
+      "metric": "threat_or_violence",
+      "pp": -1,
+      "relative": -29,
+      "scope": "all_residents",
+      "expect": "time_scoped_report"
+    },
+    {
+      "id": "violence_year3_conditional",
+      "time": "3y",
+      "metric": "threat_damage_or_violence",
+      "pp": -19,
+      "relative": -40,
+      "scope": "land_disputants",
+      "expect": "time_scoped_report"
+    },
+    {
+      "id": "damage_violence_conditional",
+      "time": "3y",
+      "metric": "damage_or_violence",
+      "pp": -9,
+      "relative": -37,
+      "scope": "land_disputants",
+      "expect": "time_scoped_report"
+    },
+    {
+      "id": "equity",
+      "time": "3y",
+      "metric": "security_rights_index",
+      "pp": null,
+      "relative": null,
+      "scope": "connectedness_heterogeneity",
+      "expect": "equity_review"
+    }
+  ]
+}
