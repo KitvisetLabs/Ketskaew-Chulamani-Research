@@ -47,3 +47,7 @@ jobs:
         run: |
           python scripts/analyze_transparent_material_reference.py
           python -m unittest discover -s scripts -p 'test_transparent_material_reference.py' -v
+      - name: Verify reference phase enthalpy bookkeeping
+        run: |
+          python scripts/analyze_phase_heat_reference.py
+          python -m unittest discover -s scripts -p 'test_phase_heat_reference.py' -v
