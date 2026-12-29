@@ -91,3 +91,7 @@ jobs:
         run: |
           python scripts/analyze_dynamic_pressure_reference.py
           python -m unittest discover -s scripts -p 'test_dynamic_pressure_reference.py' -v
+      - name: Check site-map metadata and nominal scale negative controls
+        run: |
+          python scripts/analyze_site_map_metadata.py
+          python -m unittest discover -s scripts -p 'test_site_map_metadata.py' -v

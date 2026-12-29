@@ -1,0 +1,106 @@
+{
+  "id": "KC-CF-R17",
+  "status": "official map metadata screening; no actual site, coordinates, geology or zoning",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "creator": "Thailand Department of Mineral Resources",
+      "url": "https://www.dmr.go.th/en/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%98%E0%B8%A3%E0%B8%93%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99-150000/",
+      "version": "Living geological map catalog page accessed 2026-12-29",
+      "rights": "Official reference only; actual map/product terms, fee, edition and redistribution rights pending; no map or payment requested",
+      "point": "1:50,000 geological map catalog notes new sheets WGS 1984 and some older Indian 1975; exact sheet CRS/datum not selected."
+    },
+    {
+      "creator": "Thailand Department of Public Works and Town & Country Planning",
+      "url": "https://townsquare.dpt.go.th/lup",
+      "version": "Living land-use screening page accessed 2026-12-29",
+      "rights": "Agency page rights reserved; no map data or certification requested",
+      "point": "1:4,000 digital physical-planning mapping service, online screening not equivalent to written determination."
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "rights": "Apache-2.0 authorized original material",
+      "accessed": "2026-12-29",
+      "point": "Na Phu proposed area, not a legal parcel or actual field location."
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Conditional data compatibility and unknowns; no spiritual/site risk inference."
+  },
+  "actual": {
+    "parcel": null,
+    "coordinates": null,
+    "geologic_sheet_id": null,
+    "geologic_layer_version": null,
+    "planning_layer_version": null,
+    "field_geology": null,
+    "datum_transform": null,
+    "actual_planning_clearance": null
+  },
+  "reference_scales": [
+    {
+      "label": "DMR catalog",
+      "denominator": 50000,
+      "nominal_mm": 1,
+      "expected_ground_m": "50"
+    },
+    {
+      "label": "DPT catalog",
+      "denominator": 4000,
+      "nominal_mm": 1,
+      "expected_ground_m": "4"
+    }
+  ],
+  "nominal_scale_note": "Pure representative-fraction arithmetic, not positional accuracy/resolution, map scale adequacy or cadastral proof.",
+  "synthetic_cases": [
+    {
+      "id": "matching_metadata",
+      "left_datum": "fictional-D1",
+      "right_datum": "fictional-D1",
+      "reviewed_transform": false,
+      "expected": "metadata_marked_only"
+    },
+    {
+      "id": "different_datums",
+      "left_datum": "fictional-D1",
+      "right_datum": "fictional-D2",
+      "reviewed_transform": false,
+      "expected": "hold"
+    },
+    {
+      "id": "missing_datum",
+      "left_datum": "fictional-D1",
+      "right_datum": null,
+      "reviewed_transform": false,
+      "expected": "hold"
+    },
+    {
+      "id": "transform_marked",
+      "left_datum": "fictional-D1",
+      "right_datum": "fictional-D2",
+      "reviewed_transform": true,
+      "expected": "metadata_marked_only"
+    }
+  ],
+  "required_metadata": [
+    "Actual authorized public-appropriate parcel extent and coordinates",
+    "Map sheet ID/version/date, agency, direct source, published scale and real positional accuracy limitations",
+    "Exact CRS including datum and projection/axis/units, reviewed transformation with uncertainty",
+    "Actual legally reviewed land-use determination, not portal only",
+    "Field survey/geotechnical/hydrogeology cross-check and professional design basis",
+    "Source usage terms/rights and private data handling"
+  ]
+}
