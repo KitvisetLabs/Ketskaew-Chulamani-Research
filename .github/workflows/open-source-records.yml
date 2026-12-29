@@ -119,3 +119,7 @@ jobs:
         run: |
           python scripts/analyze_rain_rate_review.py
           python -m unittest discover -s scripts -p 'test_rain_rate_review.py' -v
+      - name: Check synthetic specimen comparison and missing evidence
+        run: |
+          python scripts/analyze_concrete_sample_review.py
+          python -m unittest discover -s scripts -p 'test_concrete_sample_review.py' -v
