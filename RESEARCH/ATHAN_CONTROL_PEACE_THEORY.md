@@ -102,3 +102,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R101](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r101--independent-eastern-congo-infrastructure-and-cohesion-evidence) adds distinct contemporary reconstruction experiment showing infrastructure benefits without detected social or conflict benefits; preserve R97 longer-run evidence and voluntary rights, construction not peace efficacy.
 
 [KC-CF-R103](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r103--independent-wash-long-run-infrastructure-water-quality-and-health-endpoints) adds real material/institutional improvements but nonmatching household quality and health outcomes, explicit rights stop and no KC peace/health efficacy.
+
+[KC-CF-R105](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r105--same-wash-trial-early-and-late-access-estimates-overlap-not-independent-replication) adds early/late same-trial comparison; governance and reported access are not health or peace outcomes, and consent remains independent.

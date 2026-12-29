@@ -447,3 +447,7 @@ jobs:
         run: |
           python scripts/analyze_kc_bangkok_edge_category_gap.py
           python -m unittest discover -s scripts -p 'test_kc_bangkok_edge_category_gap.py' -v
+      - name: Check kc wash longitudinal same trial scope
+        run: |
+          python scripts/analyze_kc_wash_longitudinal_same_trial_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_wash_longitudinal_same_trial_scope.py' -v

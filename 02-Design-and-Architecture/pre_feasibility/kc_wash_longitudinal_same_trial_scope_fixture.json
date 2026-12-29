@@ -1,0 +1,66 @@
+{
+  "source": "Quattrochi et al 2021 and 2025 same trial AEARCTR-0004648",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "water",
+      "early": 33,
+      "late": 24,
+      "elo": 22,
+      "ehi": 45,
+      "llo": 12,
+      "lhi": 36,
+      "voluntary": true,
+      "expect": [
+        9,
+        true,
+        "compare_only"
+      ]
+    },
+    {
+      "id": "sanitation",
+      "early": 26,
+      "late": 18,
+      "elo": 14,
+      "ehi": 37,
+      "llo": 10,
+      "lhi": 25,
+      "voluntary": true,
+      "expect": [
+        8,
+        true,
+        "compare_only"
+      ]
+    },
+    {
+      "id": "coercion",
+      "early": 33,
+      "late": 24,
+      "elo": 22,
+      "ehi": 45,
+      "llo": 12,
+      "lhi": 36,
+      "voluntary": false,
+      "expect": [
+        9,
+        true,
+        "stop"
+      ]
+    },
+    {
+      "id": "unknown",
+      "early": 33,
+      "late": 24,
+      "elo": 22,
+      "ehi": 45,
+      "llo": 12,
+      "lhi": 36,
+      "voluntary": null,
+      "expect": [
+        9,
+        true,
+        "hold"
+      ]
+    }
+  ]
+}
