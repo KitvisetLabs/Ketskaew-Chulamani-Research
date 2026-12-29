@@ -11,6 +11,10 @@
 
 
 
+## 0A. เป้าหมายการก่อสร้างจริง
+
+เจ้าของโครงการยืนยัน 2026-12-29 ให้วิจัยเพื่อก่อสร้างสถานที่จริงเป็นหลักคู่กับ P-007. เลือก workstream ที่สนับสนุนผลส่งมอบจริงด้าน requirements, site, design, construction methods/BOM/cost, safety/permit, operations/maintenance และ validation; ไม่เปลี่ยนรูปทรงหรือข้ามการทวนสอบและการอนุมัติ.
+
 ## 1. ก่อนเริ่ม
 1. อ่าน FOUNDATIONAL_PEACE_PRINCIPLE.md เป็นเอกสารแรก เพื่อเข้าใจเหตุผลสูงสุดของโครงการและกรอบจุฬามณีเพื่อสันติภาพ\n2. อ่าน README.md, RESEARCH_OBJECTIVES.md, MASTER_RESEARCH_PLAN.md, RESEARCH_STATUS.md และเอกสารเฉพาะสาย
 3. ตรวจ issue/commit ล่าสุดและตรวจว่าไม่มีผู้ทำงานซ้ำ
