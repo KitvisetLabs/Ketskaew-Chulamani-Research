@@ -1,0 +1,42 @@
+{
+  "source": "Thaksin University SDG6 report p2 and separate campus production-capacity article",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "published",
+      "reuse": 23931,
+      "trucks": 797,
+      "liters_each": 3000,
+      "total_liters": 473212,
+      "expect": [
+        2391,
+        10.0088,
+        473.212
+      ]
+    },
+    {
+      "id": "toy_matching",
+      "reuse": 2391,
+      "trucks": 797,
+      "liters_each": 3000,
+      "total_liters": 473212,
+      "expect": [
+        2391,
+        1,
+        473.212
+      ]
+    },
+    {
+      "id": "toy_missing_total",
+      "reuse": 23931,
+      "trucks": 797,
+      "liters_each": 3000,
+      "total_liters": null,
+      "expect": [
+        2391,
+        10.0088,
+        null
+      ]
+    }
+  ]
+}
