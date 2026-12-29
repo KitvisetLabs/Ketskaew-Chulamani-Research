@@ -475,3 +475,7 @@ jobs:
         run: |
           python scripts/analyze_kc_thaksin_reported_reuse_unit_conflict.py
           python -m unittest discover -s scripts -p 'test_kc_thaksin_reported_reuse_unit_conflict.py' -v
+      - name: Check peace virtual contact mixed outcomes scope
+        run: |
+          python scripts/analyze_peace_virtual_contact_mixed_outcomes_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_virtual_contact_mixed_outcomes_scope.py' -v
