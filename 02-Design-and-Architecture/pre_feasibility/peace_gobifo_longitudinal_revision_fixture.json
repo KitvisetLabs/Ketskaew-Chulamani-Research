@@ -1,0 +1,51 @@
+{
+  "source": "Casey et al 2023 DOI10.1093/ej/uead001 pp1349–1350",
+  "observed": {
+    "hardware": {
+      "effect": 0.204,
+      "se": 0.04
+    },
+    "institution": {
+      "effect": 0.059,
+      "se": 0.024
+    }
+  },
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "short",
+      "year": 2009,
+      "positive": false,
+      "voluntary": true,
+      "expect": "material_only"
+    },
+    {
+      "id": "long",
+      "year": 2016,
+      "positive": true,
+      "voluntary": true,
+      "expect": "modest_comparative"
+    },
+    {
+      "id": "coerced",
+      "year": 2016,
+      "positive": true,
+      "voluntary": false,
+      "expect": "stop"
+    },
+    {
+      "id": "unknown_voluntary",
+      "year": 2016,
+      "positive": true,
+      "voluntary": null,
+      "expect": "hold"
+    },
+    {
+      "id": "unknown_time",
+      "year": null,
+      "positive": true,
+      "voluntary": true,
+      "expect": "hold"
+    }
+  ]
+}

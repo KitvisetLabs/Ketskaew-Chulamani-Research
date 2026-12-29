@@ -415,3 +415,7 @@ jobs:
         run: |
           python scripts/analyze_kc_sweihan_daily_sequence_scope.py
           python -m unittest discover -s scripts -p 'test_kc_sweihan_daily_sequence_scope.py' -v
+      - name: Check peace gobifo longitudinal revision
+        run: |
+          python scripts/analyze_peace_gobifo_longitudinal_revision.py
+          python -m unittest discover -s scripts -p 'test_peace_gobifo_longitudinal_revision.py' -v
