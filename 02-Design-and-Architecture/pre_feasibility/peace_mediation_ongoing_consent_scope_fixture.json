@@ -1,0 +1,91 @@
+{
+  "source": "https://peacemaker.un.org/en/documents/united-nations-guidance-effective-mediation-0",
+  "actual_consent": null,
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "all current",
+      "initial": true,
+      "current": true,
+      "impartial": true,
+      "rights": true,
+      "inclusion": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "one withdrawn",
+      "initial": true,
+      "current": false,
+      "impartial": true,
+      "rights": true,
+      "inclusion": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unknown current",
+      "initial": true,
+      "current": null,
+      "impartial": true,
+      "rights": true,
+      "inclusion": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "sponsor bias",
+      "initial": true,
+      "current": true,
+      "impartial": false,
+      "rights": true,
+      "inclusion": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "rights absent",
+      "initial": true,
+      "current": true,
+      "impartial": true,
+      "rights": false,
+      "inclusion": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "missing inclusion",
+      "initial": true,
+      "current": true,
+      "impartial": true,
+      "rights": true,
+      "inclusion": null,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "initial refused",
+      "initial": false,
+      "current": true,
+      "impartial": true,
+      "rights": true,
+      "inclusion": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    }
+  ]
+}
