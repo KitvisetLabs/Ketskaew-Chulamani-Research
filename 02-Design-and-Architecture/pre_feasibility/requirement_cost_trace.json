@@ -1,0 +1,328 @@
+{
+  "id": "KC-CF-R02",
+  "date": "2026-12-29",
+  "status": "research_screening_only",
+  "sources": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "license": "Apache-2.0 authorized originals only; third-party terms separate",
+      "accessed": "2026-12-29",
+      "point": "KC-REQ-001–010 exact requirement basis"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "license": "Apache-2.0 authorized originals only; third-party terms separate",
+      "accessed": "2026-12-29",
+      "point": "P-007 gate, M1–M8 and parallel research lanes"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/61f64d9951d824e055c4ec2f4e65a7dd9319155c/02-Design-and-Architecture/pre_feasibility/construction_sheet.json",
+      "version": "61f64d9951d824e055c4ec2f4e65a7dd9319155c",
+      "license": "Apache-2.0 authorized originals only; third-party terms separate",
+      "accessed": "2026-12-29",
+      "point": "C01–22 missing inputs, per-input original source attribution, site and water distinctions"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "KC-REQ-001",
+      "label": "owner-confirmed cosmology; distinguish representation",
+      "lanes": [
+        "KC-01",
+        "KC-08"
+      ],
+      "input_ids": [],
+      "earliest_review_milestone": "M1",
+      "reviewed": false,
+      "next": "Owner review of original concept and wording; not physical cosmology"
+    },
+    {
+      "id": "KC-REQ-002",
+      "label": "seven pillars and seven subsidiary stupas",
+      "lanes": [
+        "KC-02",
+        "KC-03"
+      ],
+      "input_ids": [
+        "C04",
+        "C05",
+        "C06",
+        "C08",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "earliest_review_milestone": "M3",
+      "reviewed": false,
+      "next": "Concept alternatives preserve count, later licensed dimensioned design"
+    },
+    {
+      "id": "KC-REQ-003",
+      "label": "transparent stupas and central stupa",
+      "lanes": [
+        "KC-02",
+        "KC-03"
+      ],
+      "input_ids": [
+        "C06",
+        "C09",
+        "C11",
+        "C20"
+      ],
+      "earliest_review_milestone": "M3",
+      "reviewed": false,
+      "next": "Material and maintenance alternatives, later structural/fire review"
+    },
+    {
+      "id": "KC-REQ-004",
+      "label": "black globe finial",
+      "lanes": [
+        "KC-02",
+        "KC-04"
+      ],
+      "input_ids": [
+        "C10",
+        "C11",
+        "C16",
+        "C21"
+      ],
+      "earliest_review_milestone": "M3",
+      "reviewed": false,
+      "next": "Concept mass/support/access/interface only; later reviewed design"
+    },
+    {
+      "id": "KC-REQ-005",
+      "label": "continuous water display to pool",
+      "lanes": [
+        "KC-04",
+        "KC-05"
+      ],
+      "input_ids": [
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C21"
+      ],
+      "earliest_review_milestone": "M3",
+      "reviewed": false,
+      "next": "Hydraulic/water quality and operating balance; measured trials later"
+    },
+    {
+      "id": "KC-REQ-006",
+      "label": "passive/natural energy engineering target",
+      "lanes": [
+        "KC-04",
+        "KC-05",
+        "KC-06"
+      ],
+      "input_ids": [
+        "C04",
+        "C16",
+        "C21"
+      ],
+      "earliest_review_milestone": "M3",
+      "reviewed": false,
+      "next": "Define passive fraction & energy envelope; no claim yet"
+    },
+    {
+      "id": "KC-REQ-007",
+      "label": "MOF/solar atmospheric water hypothesis",
+      "lanes": [
+        "KC-04",
+        "KC-05",
+        "KC-06"
+      ],
+      "input_ids": [
+        "C04",
+        "C13",
+        "C14",
+        "C15",
+        "C16"
+      ],
+      "earliest_review_milestone": "M3",
+      "reviewed": false,
+      "next": "Literature and measured yield/quality and climatic baseline; no assumed 1000 L/day"
+    },
+    {
+      "id": "KC-REQ-008",
+      "label": "managed recharge research objective",
+      "lanes": [
+        "KC-04",
+        "KC-05",
+        "KC-06"
+      ],
+      "input_ids": [
+        "C04",
+        "C05",
+        "C13",
+        "C15"
+      ],
+      "earliest_review_milestone": "M3",
+      "reviewed": false,
+      "next": "Site-specific hydrogeology and water quality, legal clearance before pilot"
+    },
+    {
+      "id": "KC-REQ-009",
+      "label": "local economy/community strategy",
+      "lanes": [
+        "KC-07",
+        "KC-08"
+      ],
+      "input_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C07",
+        "C19",
+        "C22"
+      ],
+      "earliest_review_milestone": "M3",
+      "reviewed": false,
+      "next": "Governance/access, TEA/LCA and feedstock/service evidence; not city approval"
+    },
+    {
+      "id": "KC-REQ-010",
+      "label": "safe maintainable auditable systems",
+      "lanes": [
+        "KC-02",
+        "KC-03",
+        "KC-06",
+        "KC-08"
+      ],
+      "input_ids": [
+        "C05",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21"
+      ],
+      "earliest_review_milestone": "M3",
+      "reviewed": false,
+      "next": "Qualified review/safety evidence; M6 permits and M7 commissioning remain open"
+    }
+  ],
+  "cost_template": [
+    {
+      "id": "B01",
+      "scope": "Foundations and site works",
+      "requires": [
+        "C01",
+        "C04",
+        "C05",
+        "C06",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "quantity": null,
+      "unit": null,
+      "unit_rate_thb": null
+    },
+    {
+      "id": "B02",
+      "scope": "Seven-pillar frame and connections",
+      "requires": [
+        "C06",
+        "C08",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "quantity": null,
+      "unit": null,
+      "unit_rate_thb": null
+    },
+    {
+      "id": "B03",
+      "scope": "Central and seven subsidiary stupa envelopes",
+      "requires": [
+        "C06",
+        "C09",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "quantity": null,
+      "unit": null,
+      "unit_rate_thb": null
+    },
+    {
+      "id": "B04",
+      "scope": "Globe, access and condenser interfaces",
+      "requires": [
+        "C10",
+        "C11",
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "quantity": null,
+      "unit": null,
+      "unit_rate_thb": null
+    },
+    {
+      "id": "B05",
+      "scope": "Water/power/monitoring systems",
+      "requires": [
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C18",
+        "C21"
+      ],
+      "quantity": null,
+      "unit": null,
+      "unit_rate_thb": null
+    },
+    {
+      "id": "B06",
+      "scope": "Public safety/accessibility/testing and approvals",
+      "requires": [
+        "C07",
+        "C17",
+        "C18",
+        "C20",
+        "C21"
+      ],
+      "quantity": null,
+      "unit": null,
+      "unit_rate_thb": null
+    }
+  ],
+  "actual_total_thb": null,
+  "peace_gate": {
+    "reviewed": false,
+    "acceptance": "Independent review of transparent governance, equitable and voluntary access, dignity, community participation, grievance response and distribution of benefits; purpose, not causal proof"
+  },
+  "synthetic_example": {
+    "description": "Abstract arithmetic only; unrelated to actual project dimensions, BOQ or market prices",
+    "lines": [
+      {
+        "quantity": 3,
+        "unit": "example_unit",
+        "unit_rate_thb": 20
+      },
+      {
+        "quantity": 2,
+        "unit": "example_unit",
+        "unit_rate_thb": 15
+      }
+    ],
+    "expected_subtotal_thb": 90
+  }
+}
