@@ -1,0 +1,62 @@
+{
+  "source": "https://research.rmutsb.ac.th/fullpaper/2555/25552391441149.pdf#page=3",
+  "actual_approval": null,
+  "cases": [
+    {
+      "id": "7d",
+      "days": 7,
+      "c": 291,
+      "t": 295,
+      "c28": 330,
+      "t28": 343,
+      "expect": {
+        "same_age_percent": 1.37457,
+        "control_fraction": 0.881818,
+        "test_fraction": 0.860058,
+        "actual_approval": null
+      }
+    },
+    {
+      "id": "14d",
+      "days": 14,
+      "c": 301,
+      "t": 302,
+      "c28": 330,
+      "t28": 343,
+      "expect": {
+        "same_age_percent": 0.332226,
+        "control_fraction": 0.912121,
+        "test_fraction": 0.880466,
+        "actual_approval": null
+      }
+    },
+    {
+      "id": "28d",
+      "days": 28,
+      "c": 330,
+      "t": 343,
+      "c28": 330,
+      "t28": 343,
+      "expect": {
+        "same_age_percent": 3.939394,
+        "control_fraction": 1,
+        "test_fraction": 1,
+        "actual_approval": null
+      }
+    },
+    {
+      "id": "missing",
+      "days": 7,
+      "c": null,
+      "t": 295,
+      "c28": 330,
+      "t28": 343,
+      "expect": {
+        "same_age_percent": null,
+        "control_fraction": null,
+        "test_fraction": 0.860058,
+        "actual_approval": null
+      }
+    }
+  ]
+}
