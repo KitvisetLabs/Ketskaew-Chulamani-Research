@@ -22,3 +22,7 @@ A new contributor can start from the README, locate the inputs at a known commit
 ## Follow-up result — KC-M2-R01 (2026-12-29)
 
 [Completed evidence dictionary and gap register](../datasets/m2-site-baseline/README.md): 14/14 definitions with explicit missing values; local validator and 7 regression cases passed. No site measurements or governance effect asserted. KC-M2-R02 remains open; confirm scope and source data before populating values.
+
+## Canonical scope re-study — 2026-12-29
+
+[Read the complete source-grounded scope correction](RESEARCH_SCOPE_RESTUDY_2026-12-29.md) before any technical lane task. P-007 is the mandatory highest-priority owner thesis, with canonical cosmology, architectural forms, comparative belief research and all eight lanes preserved. M2-R01 is only a partial metadata-support artifact. Owner clarification 2026-12-29 explicitly makes research toward actual real-world construction a primary objective alongside P-007 (D-016). Keep peace/governance, scriptural/owner-requirement study, architecture/engineering/construction methods/BOM/cost, site approvals, operations and phased validation in parallel; never infer a scientific finding from a belief or missing field. Update status and CHANGELOG and preserve per-source rights/review. No new science in this handoff correction.

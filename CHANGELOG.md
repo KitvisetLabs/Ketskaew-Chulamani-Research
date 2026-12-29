@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29 — Scope consistency and KC-M2-R01 record
+- เพิ่ม scope re-study เชื่อมเจตนารมณ์แกนกลาง P-007, ข้อกำหนด/รูปทรง, สายวิจัย และ gate ที่มีอยู่ ไม่เปลี่ยนหลักการหรืออ้างผลทางวิทยาศาสตร์ใหม่
+- เติม P-007 ที่ตกหล่นในทะเบียนกลางจาก WHY, D-015 และระเบียน KC-PEACE-WHY-CHULAMANI-001 เดิม; รักษา KC-RD-001 v0.7.0 28 records unchanged
+- บันทึก KC-M2-R01 จาก commit `37e538e49c98311352248033b781d75cb5cc104b`: 14 indicator definitions/14 null missing rows, 24 source references; 7 regression tests และ parent corpus check ผ่าน CI ([run 52472065862](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/actions/runs/52472065862)). ไม่ใช่ผลสำรวจหรือผลสันติภาพ
+- ปรับสถานะ/ดัชนีและคู่มือสายให้ตรงกับแผนเดิม; ไม่เปลี่ยนสิทธิ์หรือข้อกำหนดเจ้าของ
+- บันทึกคำชี้แจงของเจ้าของ 2026-12-29 (D-016) การวิจัยเพื่อก่อสร้างสถานที่จริงเป็นเป้าหมายหลักควบคู่ P-007; ไม่ใช่การอนุมัติก่อสร้าง/จัดซื้อหรือรับรองผล
+
 ## 2026-12-28 — Highest-priority rationale for building Chulamani
 - เพิ่ม RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md อธิบายเหตุผล 7 ประการที่ผู้มีทรัพย์และอำนาจต้องร่วมสร้างจุฬามณี
 - ปรับ README ให้สาระสำคัญสูงสุดอยู่บนสุดและกำหนดเป็นจุดเริ่มต้นบังคับของนักวิจัยและ AI ทุกคน

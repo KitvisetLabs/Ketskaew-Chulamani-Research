@@ -101,3 +101,7 @@ Maintain a canonical, versioned register of all owner-confirmed principles and o
 ## M2 baseline research status — 2026-12-29
 
 [KC-M2-R01](m2-site-baseline/README.md) delivered a validated field dictionary, 14 explicit missing-value entries and official-source lookup metadata. KC-M2-R02 remains OPEN: verify scope, acquire a versioned historical climate series and establish location/time-specific provenance. Do not infer resource availability or benefits from missing rows.
+
+## Owner clarification 2026-12-29 — actual construction research is a primary objective
+
+[P-007](../RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md) remains the highest-purpose gate. D-016 in [decision log](../DECISIONS.md) confirms research toward real-world construction as a primary objective in parallel. Research tasks should jointly address owner-confirmed concept, site/legal/technical baseline, architectural and structural design, construction methods/BOM/cost, operations, safety, approvals, phased validation and commissioning. Do not infer construction authorization, approved design, or completed measures. [Scope re-study](../docs/RESEARCH_SCOPE_RESTUDY_2026-12-29.md).
