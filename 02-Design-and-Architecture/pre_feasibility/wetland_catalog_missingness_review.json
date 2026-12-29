@@ -1,0 +1,70 @@
+{
+  "id": "KC-CF-R39",
+  "classification": "reported actual LDD provincial inventory completeness and district unresolved records",
+  "source": {
+    "creator": "LDD Wetland Management Planning Group",
+    "version": "02/05/2567, Oct2023–Sep2024 survey",
+    "url": "https://orgweb.ldd.go.th/sources/img/part_document/FILES_13244_690d9daab3686.pdf",
+    "sections": "printed pp4-48,4-49,4-64,4-72; sections4.3.1–4.3.3 tables4-2 through4-4",
+    "rights": "all rights retained; selected numeric facts and code references",
+    "accessed": "2026-12-29"
+  },
+  "province": {
+    "registered": 1479,
+    "located_retained": 1191,
+    "unresolved": 288,
+    "reported_located_pct": "80.53",
+    "reported_unresolved_pct": "19.47",
+    "located_type_counts": [
+      282,
+      2,
+      725,
+      127,
+      32,
+      23
+    ],
+    "unresolved_type_counts": [
+      187,
+      59,
+      19,
+      17,
+      6
+    ],
+    "reported_same_name_groups": 156,
+    "reported_codes_in_same_name_groups": 548
+  },
+  "district_unresolved": [
+    [
+      "NE07110058",
+      "Dong Mueang"
+    ],
+    [
+      "NE07110059",
+      "Dong Mueang"
+    ],
+    [
+      "NE07110061",
+      "Dong Mueang"
+    ],
+    [
+      "NE07110012",
+      "Na Kha"
+    ],
+    [
+      "NE07110055",
+      "Ban Ku"
+    ],
+    [
+      "NE07110027",
+      "Waeng Dong"
+    ],
+    [
+      "NE07110033",
+      "Waeng Dong"
+    ]
+  ],
+  "limitations": "report details old names, changes in boundaries, uncertain name/condition and local institutional knowledge; no complete site proof",
+  "actual_KC_parcel": null,
+  "actual_KC_wetland_absence": null,
+  "actual_KC_clearance": null
+}
