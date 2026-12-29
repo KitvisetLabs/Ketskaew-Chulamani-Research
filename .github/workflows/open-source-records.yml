@@ -107,3 +107,7 @@ jobs:
         run: |
           python scripts/analyze_solar_glazing_reference.py
           python -m unittest discover -s scripts -p 'test_solar_glazing_reference.py' -v
+      - name: Verify actual EPD source-version discrepancy and comparison holds
+        run: |
+          python scripts/analyze_epd_version_review.py
+          python -m unittest discover -s scripts -p 'test_epd_version_review.py' -v
