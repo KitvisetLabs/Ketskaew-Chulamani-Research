@@ -251,3 +251,7 @@ jobs:
         run: |
           python scripts/analyze_mousa_peace_contact_scope_review.py
           python -m unittest discover -s scripts -p 'test_mousa_peace_contact_scope_review.py' -v
+      - name: Check mexico condensate storage boundary
+        run: |
+          python scripts/analyze_mexico_condensate_storage_boundary.py
+          python -m unittest discover -s scripts -p 'test_mexico_condensate_storage_boundary.py' -v
