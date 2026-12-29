@@ -347,3 +347,7 @@ jobs:
         run: |
           python scripts/analyze_kc_thai_awg_time_denominator_scope.py
           python -m unittest discover -s scripts -p 'test_kc_thai_awg_time_denominator_scope.py' -v
+      - name: Check peace empathy contact spillover scope
+        run: |
+          python scripts/analyze_peace_empathy_contact_spillover_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_empathy_contact_spillover_scope.py' -v
