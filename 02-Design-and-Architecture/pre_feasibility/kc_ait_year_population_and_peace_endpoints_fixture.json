@@ -1,0 +1,35 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "matched_inbound",
+      "volume": 465853,
+      "volume_year": 2024,
+      "pop": 4013,
+      "pop_year": 2024,
+      "year_stipulated": true,
+      "rights": null,
+      "expect": {
+        "conditional_per_capita": 116.09,
+        "actual_reuse": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "mismatched_year",
+      "volume": 350600,
+      "volume_year": 2025,
+      "pop": 4013,
+      "pop_year": 2024,
+      "year_stipulated": false,
+      "rights": false,
+      "expect": {
+        "conditional_per_capita": null,
+        "actual_reuse": null,
+        "peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}

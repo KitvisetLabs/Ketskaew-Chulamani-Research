@@ -539,3 +539,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ait_backup_capacity_and_peace_context.py
           python -m unittest discover -s scripts -p 'test_kc_ait_backup_capacity_and_peace_context.py' -v
+      - name: Check kc ait year population and peace endpoints
+        run: |
+          python scripts/analyze_kc_ait_year_population_and_peace_endpoints.py
+          python -m unittest discover -s scripts -p 'test_kc_ait_year_population_and_peace_endpoints.py' -v

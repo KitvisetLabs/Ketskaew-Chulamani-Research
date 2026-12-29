@@ -126,3 +126,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R126](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r126--place-based-emotional-engagement-does-not-establish-peace) place-based museum comparison: emotion, approval, equivalent-small attitudes and rights remain distinct, no KC efficacy.
 
 [KC-CF-R127](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r127--facility-backup-inventory-and-distinct-place-based-peace-context) Chile positive attitude evidence contrasts Belfast null, different outcomes/context; no KC or spiritual evidence and no coerced participation.
+
+[KC-CF-R128](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r128--year-bound-water-population-and-separate-peace-outcomes) general political attitudes and specific prejudice remain distinct, no KC efficacy or compulsory participation.
