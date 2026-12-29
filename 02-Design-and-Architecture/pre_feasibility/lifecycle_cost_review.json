@@ -1,0 +1,105 @@
+{
+  "id": "KC-CF-R18",
+  "status": "synthetic_cost_method_no_estimate",
+  "source": {
+    "creator": "Joshua Kneifel and David Webb, NIST",
+    "url": "https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf#page=97",
+    "doi": "10.6028/NIST.HB.135e2025",
+    "version": "NIST HB 135e2025, August 2025, pp.68–69, eq.5-1 and 5-2",
+    "rights": "NIST publication rights and licensing statements; formula/factual method only; no source text or figures copied",
+    "accessed": "2026-12-29"
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent conditions and missing information must remain visible; interpretive lens, not empirical proof"
+  },
+  "actual": {
+    "site": null,
+    "costs": null,
+    "discount_rate": null,
+    "currency": null,
+    "study_period": null,
+    "comparable_service": null
+  },
+  "unit": "invented accounting units, not THB",
+  "scenarios": [
+    {
+      "id": "A",
+      "cash": [
+        100,
+        40,
+        40
+      ],
+      "rate": 0,
+      "comparable_service": true,
+      "expected": 180
+    },
+    {
+      "id": "B",
+      "cash": [
+        130,
+        10,
+        10
+      ],
+      "rate": 0,
+      "comparable_service": true,
+      "expected": 150
+    },
+    {
+      "id": "A10",
+      "cash": [
+        100,
+        40,
+        40
+      ],
+      "rate": 0.1,
+      "comparable_service": true,
+      "expected": 169.42148760330576
+    },
+    {
+      "id": "B10",
+      "cash": [
+        130,
+        10,
+        10
+      ],
+      "rate": 0.1,
+      "comparable_service": true,
+      "expected": 147.35537190082644
+    },
+    {
+      "id": "missing",
+      "cash": [
+        100,
+        null,
+        40
+      ],
+      "rate": 0.1,
+      "comparable_service": true,
+      "expected": null
+    },
+    {
+      "id": "not-comparable",
+      "cash": [
+        100,
+        40,
+        40
+      ],
+      "rate": 0.1,
+      "comparable_service": false,
+      "expected": null
+    }
+  ],
+  "inputs": [
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21"
+  ],
+  "limits": "Toy nonnegative real cost flow with specified end-of-year timing; no residual revenues, escalation, financing, taxes or service-life extrapolation. Actual comparable service must include safety, accessibility, maintenance and P007; no construction, cost, funding, choice, rate or procurement approval."
+}

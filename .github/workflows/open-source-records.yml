@@ -95,3 +95,7 @@ jobs:
         run: |
           python scripts/analyze_site_map_metadata.py
           python -m unittest discover -s scripts -p 'test_site_map_metadata.py' -v
+      - name: Verify synthetic lifecycle cost and missing-service controls
+        run: |
+          python scripts/analyze_lifecycle_cost_review.py
+          python -m unittest discover -s scripts -p 'test_lifecycle_cost_review.py' -v
