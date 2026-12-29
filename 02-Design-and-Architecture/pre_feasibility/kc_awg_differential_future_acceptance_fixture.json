@@ -1,0 +1,49 @@
+{
+  "source": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/0e5e82edd6ceb467b6b3393988cf3a3caf303d83/docs/AW_G03W_KC_PG_DIFFERENTIAL_FUTURE_QUALIFICATION_2026-12-29.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "unknown",
+      "daily": null,
+      "weekly": "0.6",
+      "expect": null
+    },
+    {
+      "id": "same_partial",
+      "daily": "0.6",
+      "weekly": "0.6",
+      "expect": [
+        "1932",
+        "1740",
+        "192"
+      ]
+    },
+    {
+      "id": "differential",
+      "daily": "0.5",
+      "weekly": "0.6",
+      "expect": [
+        "1610",
+        "1740",
+        "-130"
+      ]
+    },
+    {
+      "id": "zero_both",
+      "daily": "0",
+      "weekly": "0",
+      "expect": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "invalid_fraction",
+      "daily": "1.1",
+      "weekly": "0.6",
+      "expect": null
+    }
+  ]
+}

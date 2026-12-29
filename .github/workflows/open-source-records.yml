@@ -283,3 +283,7 @@ jobs:
         run: |
           python scripts/analyze_natural_resource_negotiation_peace_scope.py
           python -m unittest discover -s scripts -p 'test_natural_resource_negotiation_peace_scope.py' -v
+      - name: Check kc awg differential future acceptance
+        run: |
+          python scripts/analyze_kc_awg_differential_future_acceptance.py
+          python -m unittest discover -s scripts -p 'test_kc_awg_differential_future_acceptance.py' -v
