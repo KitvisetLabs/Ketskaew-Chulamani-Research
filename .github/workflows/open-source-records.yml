@@ -59,3 +59,7 @@ jobs:
         run: |
           python scripts/analyze_awg_makeup_timing.py
           python -m unittest discover -s scripts -p 'test_awg_makeup_timing.py' -v
+      - name: Verify canonical architecture object register without invented takeoff
+        run: |
+          python scripts/analyze_concept_object_register.py
+          python -m unittest discover -s scripts -p 'test_concept_object_register.py' -v

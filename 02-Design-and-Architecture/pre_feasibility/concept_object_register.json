@@ -1,0 +1,520 @@
+{
+  "id": "KC-CF-R09",
+  "status": "concept object identifiers only; no geometry model",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "license": "Apache-2.0 authorized project originals; third-party rights separate",
+      "accessed": "2026-12-29",
+      "point": "KC-REQ-002 seven pillars and seven subsidiary inverted bells, REQ-003 central + transparent stupas, REQ-004 black globe, REQ-005 central pool"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/36dbf88cacbdcde58387981b369a047d34553b74/02-Design-and-Architecture/pre_feasibility/requirement_cost_trace.json",
+      "version": "36dbf88cacbdcde58387981b369a047d34553b74",
+      "license": "Apache-2.0 authorized originals",
+      "accessed": "2026-12-29",
+      "point": "B01–B06 conceptual cost packages and actual quantity gaps"
+    },
+    {
+      "creator": "buildingSMART International",
+      "url": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcQuantityArea.htm",
+      "version": "IFC 4.3.2.0 release documentation accessed 2026-12-29",
+      "license": "Technical documentation copyrighted by buildingSMART; reference only; no schema or text copied",
+      "accessed": "2026-12-29",
+      "point": "Area value depends on physical geometry and agreed measurement rules; conceptual quantity distinction only"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Dependency-awareness analogy only; no spiritual meaning used to dimension structural components"
+  },
+  "objects": [
+    {
+      "id": "P-01",
+      "type": "pillar",
+      "symbolic_pair": "S-01",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B02",
+      "requires": [
+        "C04",
+        "C05",
+        "C06",
+        "C08",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "S-01",
+      "type": "subsidiary_stupa",
+      "symbolic_pair": "P-01",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-003",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B03",
+      "requires": [
+        "C06",
+        "C09",
+        "C11",
+        "C17",
+        "C18",
+        "C20"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "P-02",
+      "type": "pillar",
+      "symbolic_pair": "S-02",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B02",
+      "requires": [
+        "C04",
+        "C05",
+        "C06",
+        "C08",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "S-02",
+      "type": "subsidiary_stupa",
+      "symbolic_pair": "P-02",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-003",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B03",
+      "requires": [
+        "C06",
+        "C09",
+        "C11",
+        "C17",
+        "C18",
+        "C20"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "P-03",
+      "type": "pillar",
+      "symbolic_pair": "S-03",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B02",
+      "requires": [
+        "C04",
+        "C05",
+        "C06",
+        "C08",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "S-03",
+      "type": "subsidiary_stupa",
+      "symbolic_pair": "P-03",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-003",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B03",
+      "requires": [
+        "C06",
+        "C09",
+        "C11",
+        "C17",
+        "C18",
+        "C20"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "P-04",
+      "type": "pillar",
+      "symbolic_pair": "S-04",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B02",
+      "requires": [
+        "C04",
+        "C05",
+        "C06",
+        "C08",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "S-04",
+      "type": "subsidiary_stupa",
+      "symbolic_pair": "P-04",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-003",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B03",
+      "requires": [
+        "C06",
+        "C09",
+        "C11",
+        "C17",
+        "C18",
+        "C20"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "P-05",
+      "type": "pillar",
+      "symbolic_pair": "S-05",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B02",
+      "requires": [
+        "C04",
+        "C05",
+        "C06",
+        "C08",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "S-05",
+      "type": "subsidiary_stupa",
+      "symbolic_pair": "P-05",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-003",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B03",
+      "requires": [
+        "C06",
+        "C09",
+        "C11",
+        "C17",
+        "C18",
+        "C20"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "P-06",
+      "type": "pillar",
+      "symbolic_pair": "S-06",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B02",
+      "requires": [
+        "C04",
+        "C05",
+        "C06",
+        "C08",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "S-06",
+      "type": "subsidiary_stupa",
+      "symbolic_pair": "P-06",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-003",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B03",
+      "requires": [
+        "C06",
+        "C09",
+        "C11",
+        "C17",
+        "C18",
+        "C20"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "P-07",
+      "type": "pillar",
+      "symbolic_pair": "S-07",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B02",
+      "requires": [
+        "C04",
+        "C05",
+        "C06",
+        "C08",
+        "C11",
+        "C17",
+        "C18"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "S-07",
+      "type": "subsidiary_stupa",
+      "symbolic_pair": "P-07",
+      "requirements": [
+        "KC-REQ-002",
+        "KC-REQ-003",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B03",
+      "requires": [
+        "C06",
+        "C09",
+        "C11",
+        "C17",
+        "C18",
+        "C20"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "ST-C",
+      "type": "central_stupa",
+      "symbolic_pair": null,
+      "requirements": [
+        "KC-REQ-003",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B03",
+      "requires": [
+        "C06",
+        "C09",
+        "C11",
+        "C17",
+        "C18",
+        "C20"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "G-01",
+      "type": "globe_finial",
+      "symbolic_pair": null,
+      "requirements": [
+        "KC-REQ-004",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B04",
+      "requires": [
+        "C10",
+        "C11",
+        "C16",
+        "C17",
+        "C18",
+        "C21"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    },
+    {
+      "id": "W-01",
+      "type": "central_pool",
+      "symbolic_pair": null,
+      "requirements": [
+        "KC-REQ-005",
+        "KC-REQ-010"
+      ],
+      "cost_package": "B05",
+      "requires": [
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C18",
+        "C20",
+        "C21"
+      ],
+      "evidence_status": "concept_count_only",
+      "geometry_ref": null,
+      "area_m2": null,
+      "volume_m3": null,
+      "net_material_mass_kg": null,
+      "drawings_reviewed": false,
+      "actual_quantity": null,
+      "actual_rate_thb": null
+    }
+  ],
+  "expected_concept_counts": {
+    "pillar": 7,
+    "subsidiary_stupa": 7,
+    "central_stupa": 1,
+    "globe_finial": 1,
+    "central_pool": 1
+  },
+  "unmodeled_work_packages": [
+    "B01 foundation and site works",
+    "B06 public safety/testing/approvals",
+    "B02–B05 additional systems/assemblies not enumerated here"
+  ],
+  "actual_site_confirmed": false,
+  "actual_boq_total_thb": null,
+  "physical_floor_count": null
+}
