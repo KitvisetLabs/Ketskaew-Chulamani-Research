@@ -1,0 +1,67 @@
+{
+  "id": "KC-CF-R26",
+  "status": "actual_regional_station_climate_reference_not_site",
+  "source": {
+    "creator": "Thai Meteorological Department, 30 Year Period Climatological Data Working Group",
+    "url": "https://ubonmet.tmd.go.th/files/MetInfo/climate_normal.pdf#page=38",
+    "version": "Climatological Data for the Period 1991–2020, printed p.32 MAHASARAKHAM; introduction rainfall definition",
+    "rights": "Thai national agency factual values cited only; no table, full series or charts copied",
+    "accessed": "2026-12-29",
+    "point": "Station index 48382 formerly Kosum Phisai; station latitude16°14'N longitude103°04'E elevation153m; daily rainfall observation 0700 to next 0700 local standard time; Sunshine Duration NO OBSERVATION."
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Check changing conditions and unknown values; interpretation, not technical proof"
+  },
+  "station": {
+    "id": 48382,
+    "name": "MAHASARAKHAM (formerly Kosum Phisai)",
+    "period": "1991-2020",
+    "lat": "16 14 N",
+    "lon": "103 04 E",
+    "elevation_m": 153,
+    "monthly_mean_rain_mm": {
+      "Jan": 7,
+      "Aug": 249.1,
+      "Sep": 264.4,
+      "Dec": 3
+    },
+    "annual_mean_rain_mm": 1315.7,
+    "reported_daily_maximum_mm": 183.7,
+    "sunshine_hours": null,
+    "sunshine_status": "NO OBSERVATION"
+  },
+  "derived": {
+    "aug_sep_total_mm": 513.5,
+    "aug_sep_share_of_annual_mean": 0.39028653948468495,
+    "dec_jan_sum_mm": 10
+  },
+  "actual": {
+    "site": null,
+    "site_station_distance": null,
+    "site_rainfall": null,
+    "site_solar": null,
+    "site_design_storm": null,
+    "site_wind": null,
+    "drainage_design": null,
+    "water_yield": null
+  },
+  "inputs": [
+    "C01",
+    "C04",
+    "C05",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C21"
+  ],
+  "limits": "Selected station normals not complete time series, daily maximum not IDF or return-period design storm, site exact parcel unknown. Sunshine not observed; do not use zero or cloudiness as solar energy. Monthly normals cannot establish hourly coincidence/weather extremes or actual water capture. Na Pho AWG site distinct.",
+  "next": "Confirm actual Na Phu parcel independently, station suitability/distance and terrain, local authorized rainfall/solar/wind time series and extreme IDF with qualified civil/structural/environmental review; no station/site transfer, drainage or build approval."
+}

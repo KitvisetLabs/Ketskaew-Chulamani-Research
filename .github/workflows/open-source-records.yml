@@ -127,3 +127,7 @@ jobs:
         run: |
           python scripts/analyze_acoustic_decay_review.py
           python -m unittest discover -s scripts -p 'test_acoustic_decay_review.py' -v
+      - name: Verify regional TMD station arithmetic without site transfer
+        run: |
+          python scripts/analyze_station_climate_reference.py
+          python -m unittest discover -s scripts -p 'test_station_climate_reference.py' -v
