@@ -1,0 +1,26 @@
+{
+  "source": "UP Civil Engineering Project 2025 abstract and §4.2",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "published",
+      "total": 2249653,
+      "production": 1447000,
+      "excluded": 802653,
+      "expect": [
+        802653,
+        true
+      ]
+    },
+    {
+      "id": "toy_mismatch",
+      "total": 2249653,
+      "production": 1447000,
+      "excluded": 800000,
+      "expect": [
+        802653,
+        false
+      ]
+    }
+  ]
+}
