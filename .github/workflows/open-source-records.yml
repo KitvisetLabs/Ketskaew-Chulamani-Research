@@ -267,3 +267,7 @@ jobs:
         run: |
           python scripts/analyze_kc_awg_accepted_delivery_boundary.py
           python -m unittest discover -s scripts -p 'test_kc_awg_accepted_delivery_boundary.py' -v
+      - name: Check subsurface quality energy stage boundary
+        run: |
+          python scripts/analyze_subsurface_quality_energy_stage_boundary.py
+          python -m unittest discover -s scripts -p 'test_subsurface_quality_energy_stage_boundary.py' -v
