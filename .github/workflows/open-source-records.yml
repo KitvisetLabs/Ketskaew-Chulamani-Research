@@ -395,3 +395,7 @@ jobs:
         run: |
           python scripts/analyze_kc_fog_first_flush_volume_rights_scope.py
           python -m unittest discover -s scripts -p 'test_kc_fog_first_flush_volume_rights_scope.py' -v
+      - name: Check peace freedom of belief access scope
+        run: |
+          python scripts/analyze_peace_freedom_of_belief_access_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_freedom_of_belief_access_scope.py' -v

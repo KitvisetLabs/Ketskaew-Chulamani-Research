@@ -1,0 +1,72 @@
+{
+  "source": "https://www.ohchr.org/sites/default/files/ccpr.pdf#page=10",
+  "actual_effect": null,
+  "cases": [
+    {
+      "id": "free participation",
+      "belief": true,
+      "criticism": true,
+      "refusal": true,
+      "equal_access": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "belief required",
+      "belief": false,
+      "criticism": true,
+      "refusal": true,
+      "equal_access": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "critic excluded",
+      "belief": true,
+      "criticism": false,
+      "refusal": true,
+      "equal_access": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "refusal punished",
+      "belief": true,
+      "criticism": true,
+      "refusal": false,
+      "equal_access": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unknown access",
+      "belief": true,
+      "criticism": true,
+      "refusal": true,
+      "equal_access": null,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unclear beliefs",
+      "belief": null,
+      "criticism": true,
+      "refusal": true,
+      "equal_access": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    }
+  ]
+}
