@@ -239,3 +239,7 @@ jobs:
         run: |
           python scripts/analyze_dgr_catalog_coverage_gate.py
           python -m unittest discover -s scripts -p 'test_dgr_catalog_coverage_gate.py' -v
+      - name: Check dgr quality selection gate
+        run: |
+          python scripts/analyze_dgr_quality_selection_gate.py
+          python -m unittest discover -s scripts -p 'test_dgr_quality_selection_gate.py' -v
