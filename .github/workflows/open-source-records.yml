@@ -399,3 +399,7 @@ jobs:
         run: |
           python scripts/analyze_peace_freedom_of_belief_access_scope.py
           python -m unittest discover -s scripts -p 'test_peace_freedom_of_belief_access_scope.py' -v
+      - name: Check kc film finite room inventory scope
+        run: |
+          python scripts/analyze_kc_film_finite_room_inventory_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_film_finite_room_inventory_scope.py' -v
