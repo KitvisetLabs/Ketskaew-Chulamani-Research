@@ -1,0 +1,82 @@
+{
+  "actual_shared": null,
+  "cases": [
+    {
+      "id": "equal",
+      "x": 30,
+      "y": 30,
+      "eligible": true,
+      "expect": {
+        "state": "review_only",
+        "unmet_l": 10,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "extreme",
+      "x": 0,
+      "y": 60,
+      "eligible": true,
+      "expect": {
+        "state": "review_only",
+        "unmet_l": 35,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "other extreme",
+      "x": 60,
+      "y": 0,
+      "eligible": true,
+      "expect": {
+        "state": "review_only",
+        "unmet_l": 35,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "duplicate",
+      "x": 60,
+      "y": 60,
+      "eligible": true,
+      "expect": {
+        "state": "hold",
+        "unmet_l": null,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "not commissioned",
+      "x": 30,
+      "y": 30,
+      "eligible": false,
+      "expect": {
+        "state": "hold",
+        "unmet_l": 70,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "unknown",
+      "x": 30,
+      "y": 30,
+      "eligible": null,
+      "expect": {
+        "state": "hold",
+        "unmet_l": 70,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "middle unequal",
+      "x": 25,
+      "y": 35,
+      "eligible": true,
+      "expect": {
+        "state": "review_only",
+        "unmet_l": 10,
+        "actual_supply": null
+      }
+    }
+  ]
+}
