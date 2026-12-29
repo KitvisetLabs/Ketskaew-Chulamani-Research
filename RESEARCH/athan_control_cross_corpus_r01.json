@@ -1,0 +1,134 @@
+{
+  "id": "KC-PEACE-ATHAN-X01",
+  "classification": "owner symbolic equations, domain audit only, no real-world person metrics",
+  "sources": [
+    {
+      "creator": "KitvisetLabs creator corpus",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1c3e206abc5d7836815985366c5b81ebe188899c/datasets/drive-import/records/methods/LM-028-event-equation.jsonl#L1-L2",
+      "locator": "LM-028 pp1–2",
+      "rights": "original source-specific, extracted index not relicensed"
+    },
+    {
+      "creator": "KitvisetLabs creator corpus",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1c3e206abc5d7836815985366c5b81ebe188899c/datasets/drive-import/records/methods/LM-029-sacred-ceiling-equation.jsonl#L3-L5",
+      "locator": "LM-029 pp3–5; context pp2,6,8",
+      "rights": "original source-specific, extracted index not relicensed"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d0e182165296465970324fc46b164f3e18c55429/BOOKS/BOOK-02/OUTLINE.md",
+      "locator": "themes 6–10,15–18",
+      "rights": "Apache-2.0 rights-cleared original only"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d0e182165296465970324fc46b164f3e18c55429/BOOKS/BOOK-04/OUTLINE.md",
+      "locator": "theme range16–20",
+      "rights": "Apache-2.0 originals"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d0e182165296465970324fc46b164f3e18c55429/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "rights": "Apache-2.0 originals"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d0e182165296465970324fc46b164f3e18c55429/RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_BRIDGE.md",
+      "locator": "LKL-011/012",
+      "rights": "Apache-2.0 originals, underlying separate"
+    }
+  ],
+  "accessed": "2026-12-29",
+  "notation": {
+    "a": "owner symbolic self-assertion",
+    "b": "political/governance power",
+    "c": "economic purchasing power",
+    "d": "asserted miraculous power, unverified",
+    "e": "b+c+d",
+    "f": "-g*e",
+    "g": "owner symbolic misleading information",
+    "P": "|a*e|",
+    "X": "|a*f/e|=|a*g| only e nonzero",
+    "n": "context-specific coefficient",
+    "S": "St+Pv=n/(P*X) only denominator nonzero"
+  },
+  "domain": "a,b,c,d,e,f nonzero; g>=1; n not established; rational arithmetic examples only",
+  "cases": [
+    [
+      "valid",
+      [
+        2,
+        1,
+        2,
+        3,
+        1,
+        24
+      ],
+      [
+        "6",
+        "-6",
+        "12",
+        "2",
+        "1"
+      ]
+    ],
+    [
+      "sign-change",
+      [
+        -2,
+        -1,
+        -2,
+        -3,
+        1,
+        24
+      ],
+      [
+        "-6",
+        "6",
+        "12",
+        "2",
+        "1"
+      ]
+    ],
+    [
+      "cancel-e",
+      [
+        1,
+        1,
+        2,
+        -3,
+        1,
+        1
+      ],
+      null
+    ],
+    [
+      "zero-a",
+      [
+        0,
+        1,
+        2,
+        3,
+        1,
+        1
+      ],
+      null
+    ],
+    [
+      "below-g",
+      [
+        1,
+        1,
+        2,
+        3,
+        0,
+        1
+      ],
+      null
+    ]
+  ],
+  "actual_person_metrics": null,
+  "actual_supernatural_power": null,
+  "actual_KC_effect": null,
+  "actual_n": null
+}

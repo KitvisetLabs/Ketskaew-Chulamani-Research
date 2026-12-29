@@ -183,3 +183,7 @@ jobs:
         run: |
           python scripts/analyze_wetland_catalog_missingness_review.py
           python -m unittest discover -s scripts -p 'test_wetland_catalog_missingness_review.py' -v
+      - name: Check symbolic Athan Control model domain without actual efficacy claim
+        run: |
+          python scripts/analyze_athan_control_symbolic_domain.py
+          python -m unittest discover -s scripts -p 'test_athan_control_symbolic_domain.py' -v
