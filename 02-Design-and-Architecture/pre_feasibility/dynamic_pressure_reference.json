@@ -1,0 +1,81 @@
+{
+  "id": "KC-CF-R16",
+  "status": "basic physics sensitivity reference, not structural wind analysis",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "creator": "NASA Glenn Research Center",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/dynamic-pressure/",
+      "version": "Beginner's Guide dynamic pressure, accessed 2026-12-29",
+      "rights": "US government educational reference; no text/graphics copied, cite public equation q=rho*u^2/2 only",
+      "point": "Dynamic pressure term and density/velocity relation; not a building design code."
+    },
+    {
+      "creator": "Thailand Department of Public Works and Town & Country Planning",
+      "url": "https://townsquare.dpt.go.th/arch-backoffice/search-plan",
+      "version": "Official plan catalog guidance accessed 2026-12-29",
+      "rights": "Thai agency reference only, no design files copied",
+      "point": "Even catalog plans require actual site arrangement, soil/foundation and applicable local legal review; no catalog plan adopted."
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/61f64d9951d824e055c4ec2f4e65a7dd9319155c/02-Design-and-Architecture/pre_feasibility/construction_sheet.json",
+      "version": "61f64d9951d824e055c4ec2f4e65a7dd9319155c",
+      "rights": "Apache-2.0 authorized originals, external rights separate",
+      "accessed": "2026-12-29",
+      "point": "C04/C06/C08/C09/C10/C11 geometry/site/structural design inputs unavailable."
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Conditions—including wind speed, density and actual exposure—need evidence. Doctrine is not mechanics or safety proof."
+  },
+  "scenario": {
+    "label": "Fictional constant-density fluid examples, NOT KC wind speeds, design pressures, code load, force, hazard map or safety threshold.",
+    "cases": [
+      {
+        "speed_m_s": 5,
+        "density_kg_m3": 1.2,
+        "expected_q_pa": "15.0"
+      },
+      {
+        "speed_m_s": 10,
+        "density_kg_m3": 1.2,
+        "expected_q_pa": "60.0"
+      },
+      {
+        "speed_m_s": null,
+        "density_kg_m3": 1.2,
+        "expected_q_pa": null
+      }
+    ]
+  },
+  "actual": {
+    "site": null,
+    "terrain_exposure": null,
+    "site_design_wind": null,
+    "air_density": null,
+    "reviewed_geometry": null,
+    "pressure_coefficients": null,
+    "load_cases": null,
+    "foundation": null,
+    "governing_standards": null,
+    "design_approval": null
+  },
+  "required": [
+    "Site-specific competent wind hazard/design action and adopted standards review",
+    "Actual height, geometry and topography/terrain exposure, prevailing wind and structural survey",
+    "Qualified pressure/load and structural response analysis, envelope checks and load combination review",
+    "Site geotechnical/foundation assessment, public safety/inspection and permits"
+  ]
+}

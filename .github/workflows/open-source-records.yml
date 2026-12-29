@@ -87,3 +87,7 @@ jobs:
         run: |
           python scripts/analyze_thermal_expansion_reference.py
           python -m unittest discover -s scripts -p 'test_thermal_expansion_reference.py' -v
+      - name: Check dynamic-pressure reference and null design inputs
+        run: |
+          python scripts/analyze_dynamic_pressure_reference.py
+          python -m unittest discover -s scripts -p 'test_dynamic_pressure_reference.py' -v
