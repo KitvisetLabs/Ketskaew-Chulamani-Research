@@ -1,0 +1,115 @@
+{
+  "id": "KC-CF-R05",
+  "status": "manufacturer_reference_coupon_comparison_not_design",
+  "date": "2026-12-29",
+  "requirement": "KC-REQ-003; C09; B03",
+  "project_source": {
+    "creator": "KitvisetLabs",
+    "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/61f64d9951d824e055c4ec2f4e65a7dd9319155c/02-Design-and-Architecture/pre_feasibility/construction_sheet.json",
+    "version": "61f64d9951d824e055c4ec2f4e65a7dd9319155c",
+    "rights": "Apache-2.0 for authorized original material; third-party terms separate",
+    "accessed": "2026-12-29"
+  },
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "application": "Conditional dependence as interpretive lens for identifying evidence dependencies; not materials engineering proof."
+  },
+  "materials": [
+    {
+      "id": "GLASS-REF",
+      "name": "Generic glass reference at nominal 6 mm (not selected product)",
+      "reference_mm": 6,
+      "reference_mass": 15,
+      "unit": "kg/m2",
+      "creator": "Pilkington (NSG Group)",
+      "url": "https://www.pilkington.com/en/gbl/knowledge-hub-selection/architectural-and-technical-glass-knowledge-hub/glassary",
+      "version": "Gl@ssary, Weight entry; living page retrieved 2026-12-29",
+      "rights": "Vendor reference only; no open license asserted; factual value and original interpretation, no copied table",
+      "interpretation": "Approximate generic glass areal mass; not laminated assembly, safety rating, required thickness or proposed stupa."
+    },
+    {
+      "id": "PC-REF",
+      "name": "PALSUN CS flat polycarbonate manufacturer nominal reference",
+      "reference_mm": 6,
+      "reference_mass": 1.47,
+      "unit": "lb/ft2",
+      "creator": "Palram Industries Ltd",
+      "url": "https://www.palram.com/in/product/palsun-cs-polycarbonate-flat-sheets/",
+      "version": "Manufacturer dimensions table, 6 mm row; living page retrieved 2026-12-29",
+      "rights": "Vendor reference only, all vendor rights remain; factual value and original interpretation, no copied table",
+      "interpretation": "Coil stock reference only; no architectural suitability, fire or local approvals inferred."
+    }
+  ],
+  "conversion": {
+    "creator": "NIST",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors",
+    "version": "SP 811 Appendix B, retrieved 2026-12-29",
+    "rights": "US federal reference; no upstream software or table copied",
+    "point": "SI unit conversion; international foot",
+    "lb_to_kg": "0.45359237",
+    "ft_to_m": "0.3048"
+  },
+  "additional_product_reference": {
+    "creator": "Palram Industries Ltd",
+    "url": "https://www.palram.com/product/palsun/",
+    "version": "International PALSUN product page retrieved 2026-12-29",
+    "rights": "All rights reserved; reference only",
+    "point": "Product families and optional UV layers vary; exact grade and product selection must be verified independently"
+  },
+  "required_evidence": [
+    {
+      "domain": "Optics",
+      "requirement": "Light transmission/haze/color vs owner-confirmed visual criteria and glazing assembly",
+      "actual_evidence": null
+    },
+    {
+      "domain": "Structural",
+      "requirement": "Reviewed span, geometry, pressure, impact, connections, support and breakage behavior",
+      "actual_evidence": null
+    },
+    {
+      "domain": "Fire",
+      "requirement": "Assembly-specific flame/smoke/fire and locally applicable competent approval",
+      "actual_evidence": null
+    },
+    {
+      "domain": "Weathering",
+      "requirement": "UV/humidity/temperature/chemical and cleaning exposure + maintenance access",
+      "actual_evidence": null
+    },
+    {
+      "domain": "Constructability",
+      "requirement": "Reviewed manufacturing tolerances, fastening, safe installation and replacement",
+      "actual_evidence": null
+    },
+    {
+      "domain": "Cost/LCA",
+      "requirement": "Actual takeoff, quotes, transport, embodied impacts and replacement/service life",
+      "actual_evidence": null
+    },
+    {
+      "domain": "Water",
+      "requirement": "Compatibility with condensate/water display systems and isolation/quality review",
+      "actual_evidence": null
+    }
+  ],
+  "actual_assembly_mass_kg": null,
+  "actual_selected_material": null,
+  "actual_design_thickness_mm": null,
+  "actual_boq": null,
+  "expected_display_mass_kg_m2": {
+    "glass": "15",
+    "pc": "7.18"
+  },
+  "not_a_design": true
+}
