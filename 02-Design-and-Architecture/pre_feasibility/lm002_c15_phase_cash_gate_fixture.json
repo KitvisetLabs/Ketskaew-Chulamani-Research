@@ -1,0 +1,153 @@
+{
+  "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/61c7fe591246971cfa57317142f4bd464a6899a2/datasets/drive-import/records/finance/LM-002-chulamani-financial-plan.jsonl#L214-L216",
+  "status": "illustrative_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "source_example",
+      "cfads": [
+        3000000
+      ],
+      "debt": [
+        2300000
+      ],
+      "site": true,
+      "safety": true,
+      "peace": true,
+      "signed": true,
+      "expect": [
+        "review_only",
+        "30/23",
+        "30/23"
+      ]
+    },
+    {
+      "id": "lumpy_period",
+      "cfads": [
+        100000,
+        2900000
+      ],
+      "debt": [
+        1000000,
+        1300000
+      ],
+      "site": true,
+      "safety": true,
+      "peace": true,
+      "signed": true,
+      "expect": [
+        "hold",
+        "30/23",
+        "1/10"
+      ]
+    },
+    {
+      "id": "site_unknown",
+      "cfads": [
+        3000000
+      ],
+      "debt": [
+        2300000
+      ],
+      "site": null,
+      "safety": true,
+      "peace": true,
+      "signed": true,
+      "expect": [
+        "hold",
+        "30/23",
+        "30/23"
+      ]
+    },
+    {
+      "id": "safety_fail",
+      "cfads": [
+        3000000
+      ],
+      "debt": [
+        2300000
+      ],
+      "site": true,
+      "safety": false,
+      "peace": true,
+      "signed": true,
+      "expect": [
+        "stop",
+        "30/23",
+        "30/23"
+      ]
+    },
+    {
+      "id": "peace_missing",
+      "cfads": [
+        3000000
+      ],
+      "debt": [
+        2300000
+      ],
+      "site": true,
+      "safety": true,
+      "peace": null,
+      "signed": true,
+      "expect": [
+        "hold",
+        "30/23",
+        "30/23"
+      ]
+    },
+    {
+      "id": "uncommitted",
+      "cfads": [
+        3000000
+      ],
+      "debt": [
+        2300000
+      ],
+      "site": true,
+      "safety": true,
+      "peace": true,
+      "signed": false,
+      "expect": [
+        "hold",
+        "30/23",
+        "30/23"
+      ]
+    },
+    {
+      "id": "zero_debt",
+      "cfads": [
+        3000000
+      ],
+      "debt": [
+        0
+      ],
+      "site": true,
+      "safety": true,
+      "peace": true,
+      "signed": true,
+      "expect": [
+        "hold",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "zero_debt_safety_failed",
+      "cfads": [
+        3000000
+      ],
+      "debt": [
+        0
+      ],
+      "site": true,
+      "safety": false,
+      "peace": true,
+      "signed": true,
+      "expect": [
+        "stop",
+        null,
+        null
+      ]
+    }
+  ]
+}
