@@ -339,3 +339,7 @@ jobs:
         run: |
           python scripts/analyze_kc_thai_awg_prototype_installation_scope.py
           python -m unittest discover -s scripts -p 'test_kc_thai_awg_prototype_installation_scope.py' -v
+      - name: Check peace social class outcome coverage
+        run: |
+          python scripts/analyze_peace_social_class_outcome_coverage.py
+          python -m unittest discover -s scripts -p 'test_peace_social_class_outcome_coverage.py' -v
