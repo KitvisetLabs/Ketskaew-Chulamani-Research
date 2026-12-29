@@ -111,3 +111,7 @@ jobs:
         run: |
           python scripts/analyze_epd_version_review.py
           python -m unittest discover -s scripts -p 'test_epd_version_review.py' -v
+      - name: Check abstract schedule dependency delays and missing duration
+        run: |
+          python scripts/analyze_schedule_dependency_review.py
+          python -m unittest discover -s scripts -p 'test_schedule_dependency_review.py' -v
