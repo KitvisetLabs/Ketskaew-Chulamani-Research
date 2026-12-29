@@ -1,0 +1,51 @@
+{
+  "source": "Quattrochi et al 2025 DOI10.1371/journal.pmed.1004524",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "published_pattern",
+      "access": true,
+      "governance": true,
+      "quality": null,
+      "health": null,
+      "voluntary": true,
+      "expect": "access_only"
+    },
+    {
+      "id": "hypothetical_quality_health",
+      "access": true,
+      "governance": true,
+      "quality": true,
+      "health": true,
+      "voluntary": true,
+      "expect": "comparative_only"
+    },
+    {
+      "id": "forced",
+      "access": true,
+      "governance": true,
+      "quality": true,
+      "health": true,
+      "voluntary": false,
+      "expect": "stop"
+    },
+    {
+      "id": "quality_unknown",
+      "access": true,
+      "governance": true,
+      "quality": null,
+      "health": true,
+      "voluntary": true,
+      "expect": "access_only"
+    },
+    {
+      "id": "unknown_rights",
+      "access": true,
+      "governance": true,
+      "quality": true,
+      "health": true,
+      "voluntary": null,
+      "expect": "hold"
+    }
+  ]
+}
