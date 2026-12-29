@@ -1,0 +1,52 @@
+{
+  "source": "https://data.go.th/dataset/gcl",
+  "status": "synthetic_controls",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "private_registry",
+      "inventory": true,
+      "site": false,
+      "review": false,
+      "authority": false,
+      "quality": false,
+      "expect": "hold"
+    },
+    {
+      "id": "province_map",
+      "inventory": true,
+      "site": false,
+      "review": false,
+      "authority": false,
+      "quality": null,
+      "expect": "hold"
+    },
+    {
+      "id": "site_but_no_authority",
+      "inventory": true,
+      "site": true,
+      "review": true,
+      "authority": false,
+      "quality": true,
+      "expect": "hold"
+    },
+    {
+      "id": "missing_quality",
+      "inventory": true,
+      "site": true,
+      "review": true,
+      "authority": true,
+      "quality": null,
+      "expect": "hold"
+    },
+    {
+      "id": "synthetic_all_markers",
+      "inventory": true,
+      "site": true,
+      "review": true,
+      "authority": true,
+      "quality": true,
+      "expect": "review_candidate"
+    }
+  ]
+}

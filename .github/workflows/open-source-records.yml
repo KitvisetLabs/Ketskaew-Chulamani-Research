@@ -243,3 +243,7 @@ jobs:
         run: |
           python scripts/analyze_dgr_quality_selection_gate.py
           python -m unittest discover -s scripts -p 'test_dgr_quality_selection_gate.py' -v
+      - name: Check dgr private map scope review
+        run: |
+          python scripts/analyze_dgr_private_map_scope_review.py
+          python -m unittest discover -s scripts -p 'test_dgr_private_map_scope_review.py' -v
