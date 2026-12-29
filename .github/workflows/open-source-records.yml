@@ -79,3 +79,7 @@ jobs:
         run: |
           python scripts/analyze_mof_evidence_reference.py
           python -m unittest discover -s scripts -p 'test_mof_evidence_reference.py' -v
+      - name: Check independent water-power availability negative controls
+        run: |
+          python scripts/analyze_joint_water_power.py
+          python -m unittest discover -s scripts -p 'test_joint_water_power.py' -v
