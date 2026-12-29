@@ -40,3 +40,7 @@
 KC01 ศึกษาทฤษฎีและคัมภีร์อย่างเป็นกลาง; KC02 ออกแบบพื้นที่ที่เข้าถึงได้ ไม่บังคับศรัทธา; KC03 สำรวจ ออกแบบและวิศวกรรมตามผู้เชี่ยวชาญ/ใบอนุญาต; KC04 ดำเนินงานปลอดภัยและโปร่งใส; KC05A/B/C น้ำ/ทรัพยากร/พลังงานไม่เบียดเบียนชุมชน; KC06 ทดสอบแยกข้อเสนอ/หลักฐานและรายงานค่าล้มเหลว; KC07 ศึกษาธรรมาภิบาล/แรงจูงใจ/สันติภาพเทียบทางเลือก; KC08 บูรณาการผลโดยให้สันติภาพเป็นจุดตัดสินใจก่อนการออกแบบทางเทคนิค. การก่อสร้างสถานที่จริงเป็นส่วนจำเป็นของวิสัยทัศน์เจ้าของโครงการ แต่ไม่ใช่เหตุรับประกันสันติภาพ. สถานที่ แปลงที่ดิน แบบก่อสร้าง สมรรถนะ ต้นทุน การเงิน สิทธิและอนุญาตยังต้องตรวจสอบ.
 
 **ผลส่งมอบรอบนี้:** การจัดโครงสร้างทฤษฎีพร้อมแยก H1–H5 และคำถามตรวจสอบ 3 กลุ่ม; ยังไม่มีผลทดลอง ไม่มีการติดต่อหรือจัดการศึกษา/ก่อสร้าง. รอบต่อไปเริ่มจากวิจัยสันติภาพเปรียบเทียบและนิยามตัวชี้วัดที่ปลอดภัยพร้อมแผน negative controls แล้วเชื่อมทุกสายทางกายภาพด้วยหลักฐาน ไม่วินิจฉัยความเชื่อว่าเป็นผลจริง.
+
+### Evidence-only aggregate C30 controls
+
+See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r41--lm-002-c30-measurable-non-harm-and-voluntary-peace-gates). LM-002 C30 pp437–447 supports distinct measurable wellbeing, reporting and non-exploitation gates; no actual outcomes or spiritual effects. Stop coercion/severe harm/misclaims even if reported benefits are high. Compare voluntary non-KC peaceful alternatives; retain actual construction readiness gates.

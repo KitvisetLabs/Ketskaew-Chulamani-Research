@@ -191,3 +191,7 @@ jobs:
         run: |
           python scripts/analyze_lm002_c28_readiness_crosswalk.py
           python -m unittest discover -s scripts -p 'test_lm002_c28_readiness_crosswalk.py' -v
+      - name: Check lm002 c30 peace measurement
+        run: |
+          python scripts/analyze_lm002_c30_peace_measurement.py
+          python -m unittest discover -s scripts -p 'test_lm002_c30_peace_measurement.py' -v
