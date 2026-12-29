@@ -67,3 +67,7 @@ jobs:
         run: |
           python scripts/analyze_measurement_rule.py
           python -m unittest discover -s scripts -p 'test_measurement_rule.py' -v
+      - name: Check accessibility research screen and missing-route control
+        run: |
+          python scripts/analyze_access_evidence_screen.py
+          python -m unittest discover -s scripts -p 'test_access_evidence_screen.py' -v
