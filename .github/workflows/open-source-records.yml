@@ -163,3 +163,7 @@ jobs:
         run: |
           python scripts/analyze_na_phu_water_action_review.py
           python -m unittest discover -s scripts -p 'test_na_phu_water_action_review.py' -v
+      - name: Check na phu lighting lifecycle review
+        run: |
+          python scripts/analyze_na_phu_lighting_lifecycle_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_lighting_lifecycle_review.py' -v
