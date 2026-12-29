@@ -175,3 +175,7 @@ jobs:
         run: |
           python scripts/analyze_na_phu_community_forest_review.py
           python -m unittest discover -s scripts -p 'test_na_phu_community_forest_review.py' -v
+      - name: Check na phu wetland catalog review
+        run: |
+          python scripts/analyze_na_phu_wetland_catalog_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_wetland_catalog_review.py' -v

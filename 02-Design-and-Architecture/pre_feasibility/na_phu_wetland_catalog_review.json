@@ -1,0 +1,69 @@
+{
+  "id": "KC-CF-R38",
+  "classification": "actual 2023-24 LDD local-significance wetland inventory points; not site polygons",
+  "source": {
+    "creator": "Land Development Department, Wetland Management Planning Group",
+    "report": "02/05/2567 (2024)",
+    "url": "https://orgweb.ldd.go.th/sources/img/part_document/FILES_13244_690d9daab3686.pdf",
+    "pages": "printed 1-2,4-31 table4-1;4-49+ table4-3",
+    "survey_period": "Oct 2023–Sep 2024",
+    "rights": "rights retained; selected factual codes/names only",
+    "accessed": "2026-12-29"
+  },
+  "na_phu_records": [
+    [
+      "NE07110001",
+      "ลำพังชู"
+    ],
+    [
+      "NE07110008",
+      "ลำห้วยเพี้ยแก้ว"
+    ],
+    [
+      "NE07110011",
+      "สระน้ำ รพช."
+    ],
+    [
+      "NE07110013",
+      "หนองบัวชุม"
+    ],
+    [
+      "NE07110015",
+      "สระหนองสว่าง"
+    ],
+    [
+      "NE07110016",
+      "สระน้ำหัวโคก"
+    ],
+    [
+      "NE07110017",
+      "หนองบอน"
+    ]
+  ],
+  "same_name_other_district": {
+    "code": "NE07070046",
+    "name": "ลำพังชู",
+    "district": "Na Chueak",
+    "subdistrict": "Po Phan"
+  },
+  "separate_nong_yai": {
+    "code": "NE07110050",
+    "name": "หนองใหญ่",
+    "district": "Yang Si Surat",
+    "subdistrict": "Ban Ku"
+  },
+  "basin_ref": {
+    "creator": "Mun Basin Committee / ONWR Region 3",
+    "report": "Mun flood prevention and resolution plan, 2566 (2023), chapter 2 p2-29",
+    "url": "https://division.dwr.go.th/wad/images/BookPDF/Plan-flood/05-flood-Mun.pdf#page=50",
+    "basin_code": "0519",
+    "name": "Lam Phang Chu",
+    "rights": "rights retained",
+    "summary": "regional report describes favorable river drainage/no identified overbank problem; not parcel flood assessment"
+  },
+  "actual_KC_parcel": null,
+  "actual_KC_water_supply": null,
+  "actual_KC_flood_hazard": null,
+  "actual_wetland_boundary": null,
+  "actual_KC_permissions": null
+}
