@@ -1,0 +1,49 @@
+{
+  "actual": null,
+  "source_total": 626008,
+  "population": 18180,
+  "cases": [
+    {
+      "id": "published_no_reuse_meter",
+      "mains": 580493,
+      "natural": 45515,
+      "pop": 18180,
+      "reuse": null,
+      "meter": false,
+      "expect": {
+        "total": 626008,
+        "per_person": 34.43,
+        "daily_l": 94.34,
+        "reuse": null
+      }
+    },
+    {
+      "id": "synthetic_claim_no_meter",
+      "mains": 580493,
+      "natural": 45515,
+      "pop": 18180,
+      "reuse": 45000,
+      "meter": false,
+      "expect": {
+        "total": 626008,
+        "per_person": 34.43,
+        "daily_l": 94.34,
+        "reuse": null
+      }
+    },
+    {
+      "id": "synthetic_metered",
+      "mains": 100,
+      "natural": 20,
+      "pop": 10,
+      "reuse": 8,
+      "meter": true,
+      "expect": {
+        "total": 120,
+        "per_person": 12,
+        "daily_l": 32.88,
+        "reuse": 8
+      }
+    }
+  ]
+}

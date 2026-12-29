@@ -519,3 +519,7 @@ jobs:
         run: |
           python scripts/analyze_peace_economic_psychosocial_independent_domains.py
           python -m unittest discover -s scripts -p 'test_peace_economic_psychosocial_independent_domains.py' -v
+      - name: Check kc ruts water reuse meter boundary
+        run: |
+          python scripts/analyze_kc_ruts_water_reuse_meter_boundary.py
+          python -m unittest discover -s scripts -p 'test_kc_ruts_water_reuse_meter_boundary.py' -v
