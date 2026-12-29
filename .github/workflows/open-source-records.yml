@@ -371,3 +371,7 @@ jobs:
         run: |
           python scripts/analyze_kc_pattani_condensate_competing_use.py
           python -m unittest discover -s scripts -p 'test_kc_pattani_condensate_competing_use.py' -v
+      - name: Check peace community behavioral spillover scope
+        run: |
+          python scripts/analyze_peace_community_behavioral_spillover_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_community_behavioral_spillover_scope.py' -v

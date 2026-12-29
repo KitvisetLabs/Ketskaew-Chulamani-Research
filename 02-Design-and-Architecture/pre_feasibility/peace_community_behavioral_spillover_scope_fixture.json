@@ -1,0 +1,72 @@
+{
+  "source": "https://doi.org/10.1073/pnas.2304882120",
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "attitudes only",
+      "perception": true,
+      "behavior": null,
+      "coverage": null,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "behavior not spillover",
+      "perception": true,
+      "behavior": true,
+      "coverage": false,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "rights refusal",
+      "perception": true,
+      "behavior": true,
+      "coverage": true,
+      "rights": false,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unknown safety",
+      "perception": null,
+      "behavior": true,
+      "coverage": true,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unknown followup",
+      "perception": true,
+      "behavior": true,
+      "coverage": null,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "hypothetical complete",
+      "perception": true,
+      "behavior": true,
+      "coverage": true,
+      "rights": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    }
+  ]
+}
