@@ -1,0 +1,41 @@
+{
+  "source": "Ungwang et al 2026 primary Table2",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "published_p",
+      "raw": 0.041,
+      "adjusted": 0.166,
+      "voluntary": true,
+      "expect": "not_robust"
+    },
+    {
+      "id": "hypothetical_robust",
+      "raw": 0.01,
+      "adjusted": 0.04,
+      "voluntary": true,
+      "expect": "comparative_only"
+    },
+    {
+      "id": "unknown_adjusted",
+      "raw": 0.01,
+      "adjusted": null,
+      "voluntary": true,
+      "expect": "hold"
+    },
+    {
+      "id": "forced_listening",
+      "raw": 0.01,
+      "adjusted": 0.04,
+      "voluntary": false,
+      "expect": "stop"
+    },
+    {
+      "id": "unknown_consent",
+      "raw": 0.01,
+      "adjusted": 0.04,
+      "voluntary": null,
+      "expect": "hold"
+    }
+  ]
+}

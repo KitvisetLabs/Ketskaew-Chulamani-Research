@@ -96,3 +96,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R95](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r95--independent-gobifo-evidence-physical-improvements-are-not-durable-institutional-change) separates short-run physical benefits from independent longer-term institutional and voluntary outcomes using an independent Sierra Leone randomized study; construction is integral to owner vision, not proof or exclusive peace mechanism.
 
 [KC-CF-R97](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r97--revise-gobifo-inference-after-11-year-follow-up) updates R95 with the later same-program 2016 survey reported in 2023; modest institutional effect is not durable universal peace, construction or metaphysical efficacy.
+
+[KC-CF-R99](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r99--independent-one-off-peace-narrative-multiple-test-adverse-evidence) independently contrasts immediate single-exposure null/multiplicity with R97 long-term distinct program. Neither establishes KC efficacy or justifies compulsory participation.
