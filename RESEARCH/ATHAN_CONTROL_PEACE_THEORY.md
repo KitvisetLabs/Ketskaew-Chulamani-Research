@@ -112,3 +112,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R112](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r112--independent-virtual-contact-study-with-behavioral-gains-and-mixed-adverse-opinion-findings) adds independent positive and contradictory outcome evidence; do not use person ranking, surveillance, coercion or suppressed complaint reporting as peace metric.
 
 [KC-CF-R114](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r114--new-independent-zimbabwe-pilot-reduced-fear-versus-adverse-cohesion-outcomes) adds contemporary pilot positive fear and adverse cohesion findings; noncoercion and independent adverse outcomes remain gates, no proof of durable peace or spiritual mechanism.
+
+[KC-CF-R116](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r116--independent-ethiopia-social-protection-study-inclusion-and-rights-distinct-from-peace) adds independent horizontal-cohesion social protection evidence, not an actual KC financial or construction decision; distinguish recipient/nonrecipient rights, no proof of peace efficacy.

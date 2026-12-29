@@ -1,0 +1,41 @@
+{
+  "source": "Nigus et al World Development2026 DOI10.1016/j.worlddev.2025.107249",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "both_positive",
+      "recipient": true,
+      "nonrecipient": true,
+      "voluntary": true,
+      "expect": "compare_only"
+    },
+    {
+      "id": "excluded_unknown",
+      "recipient": true,
+      "nonrecipient": null,
+      "voluntary": true,
+      "expect": "hold"
+    },
+    {
+      "id": "excluded_adverse",
+      "recipient": true,
+      "nonrecipient": false,
+      "voluntary": true,
+      "expect": "adverse"
+    },
+    {
+      "id": "coerced",
+      "recipient": true,
+      "nonrecipient": true,
+      "voluntary": false,
+      "expect": "stop"
+    },
+    {
+      "id": "unknown_rights",
+      "recipient": true,
+      "nonrecipient": true,
+      "voluntary": null,
+      "expect": "hold"
+    }
+  ]
+}
