@@ -195,3 +195,7 @@ jobs:
         run: |
           python scripts/analyze_lm002_c30_peace_measurement.py
           python -m unittest discover -s scripts -p 'test_lm002_c30_peace_measurement.py' -v
+      - name: Check sdg1633 dispute access denominator
+        run: |
+          python scripts/analyze_sdg1633_dispute_access_denominator.py
+          python -m unittest discover -s scripts -p 'test_sdg1633_dispute_access_denominator.py' -v

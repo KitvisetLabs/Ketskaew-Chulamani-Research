@@ -44,3 +44,7 @@ KC01 ศึกษาทฤษฎีและคัมภีร์อย่าง
 ### Evidence-only aggregate C30 controls
 
 See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r41--lm-002-c30-measurable-non-harm-and-voluntary-peace-gates). LM-002 C30 pp437–447 supports distinct measurable wellbeing, reporting and non-exploitation gates; no actual outcomes or spiritual effects. Stop coercion/severe harm/misclaims even if reported benefits are high. Compare voluntary non-KC peaceful alternatives; retain actual construction readiness gates.
+
+### Independent peace comparator: dispute access
+
+[KC-CF-R42](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r42--peace-first-dispute-access-comparator-voluntary-exclusion-and-missingness) distinguishes voluntary nonuse from lack of access. A site-independent, ethical, noncoercive comparator is necessary; actual KC measures remain unknown, access is not successful resolution or spiritual causation.
