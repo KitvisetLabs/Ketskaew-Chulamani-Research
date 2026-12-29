@@ -1,0 +1,72 @@
+{
+  "source": "https://doi.org/10.1093/qje/qjab009",
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "violent decline only",
+      "violence": true,
+      "social": null,
+      "followup": null,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "social and violence",
+      "violence": true,
+      "social": true,
+      "followup": null,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "adverse safeguard",
+      "violence": true,
+      "social": true,
+      "followup": true,
+      "rights": false,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "no violence endpoint",
+      "violence": null,
+      "social": true,
+      "followup": true,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unknown equity",
+      "violence": true,
+      "social": null,
+      "followup": true,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "hypothetical complete",
+      "violence": true,
+      "social": true,
+      "followup": true,
+      "rights": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    }
+  ]
+}
