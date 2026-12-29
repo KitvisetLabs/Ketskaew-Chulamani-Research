@@ -1,0 +1,80 @@
+{
+  "sources": [
+    "https://www.who.int/publications/i/item/9789240067691",
+    "https://www.who.int/europe/activities/implementing-water-safety-plans-in-the-european-region/implementing-water-safety-plans-in-the-european-region"
+  ],
+  "actual": {
+    "system": null,
+    "source_sample": null,
+    "operational_monitor": null,
+    "verification": null
+  },
+  "cases": [
+    {
+      "id": "source only",
+      "source": true,
+      "operation": false,
+      "verification": false,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "potability": false
+      }
+    },
+    {
+      "id": "endpoint only",
+      "source": false,
+      "operation": false,
+      "verification": true,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "potability": false
+      }
+    },
+    {
+      "id": "operational only",
+      "source": true,
+      "operation": true,
+      "verification": false,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "potability": false
+      }
+    },
+    {
+      "id": "unknown independent",
+      "source": true,
+      "operation": true,
+      "verification": null,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "potability": false
+      }
+    },
+    {
+      "id": "known hazard",
+      "source": true,
+      "operation": true,
+      "verification": true,
+      "safety": false,
+      "expect": {
+        "state": "stop",
+        "potability": false
+      }
+    },
+    {
+      "id": "hypothetical evidence",
+      "source": true,
+      "operation": true,
+      "verification": true,
+      "safety": true,
+      "expect": {
+        "state": "review_only",
+        "potability": false
+      }
+    }
+  ]
+}

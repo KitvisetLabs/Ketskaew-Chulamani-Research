@@ -323,3 +323,7 @@ jobs:
         run: |
           python scripts/analyze_kc_shared_public_water_nonduplication.py
           python -m unittest discover -s scripts -p 'test_kc_shared_public_water_nonduplication.py' -v
+      - name: Check kc water chain operational verification
+        run: |
+          python scripts/analyze_kc_water_chain_operational_verification.py
+          python -m unittest discover -s scripts -p 'test_kc_water_chain_operational_verification.py' -v
