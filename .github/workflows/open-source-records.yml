@@ -135,3 +135,7 @@ jobs:
         run: |
           python scripts/analyze_station_pan_reference.py
           python -m unittest discover -s scripts -p 'test_station_pan_reference.py' -v
+      - name: Check Na Phu source area totals without parcel inference
+        run: |
+          python scripts/analyze_na_phu_land_use_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_land_use_review.py' -v
