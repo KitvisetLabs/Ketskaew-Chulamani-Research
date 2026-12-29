@@ -1,0 +1,74 @@
+{
+  "actual_kc_supply": null,
+  "reported_prototype_ml": 119.2,
+  "target_ml": 20000,
+  "satun_reported_installations": 2,
+  "cases": [
+    {
+      "id": "target",
+      "stage": "target",
+      "ml": 20000,
+      "operation": false,
+      "quality": false,
+      "expect": {
+        "state": "hold",
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "prototype yield",
+      "stage": "prototype",
+      "ml": 119.2,
+      "operation": false,
+      "quality": false,
+      "expect": {
+        "state": "hold",
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "satun installation",
+      "stage": "installation",
+      "ml": null,
+      "operation": true,
+      "quality": false,
+      "expect": {
+        "state": "hold",
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "quality unresolved",
+      "stage": "delivery",
+      "ml": 100,
+      "operation": true,
+      "quality": null,
+      "expect": {
+        "state": "hold",
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "hypothetical qualified",
+      "stage": "delivery",
+      "ml": 100,
+      "operation": true,
+      "quality": true,
+      "expect": {
+        "state": "review_only",
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "unsafe delivery",
+      "stage": "delivery",
+      "ml": 100,
+      "operation": true,
+      "quality": false,
+      "expect": {
+        "state": "hold",
+        "actual_kc_supply": null
+      }
+    }
+  ]
+}

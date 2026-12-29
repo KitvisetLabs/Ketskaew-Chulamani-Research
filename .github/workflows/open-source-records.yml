@@ -335,3 +335,7 @@ jobs:
         run: |
           python scripts/analyze_peace_reconciliation_wellbeing_boundary.py
           python -m unittest discover -s scripts -p 'test_peace_reconciliation_wellbeing_boundary.py' -v
+      - name: Check kc thai awg prototype installation scope
+        run: |
+          python scripts/analyze_kc_thai_awg_prototype_installation_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_thai_awg_prototype_installation_scope.py' -v
