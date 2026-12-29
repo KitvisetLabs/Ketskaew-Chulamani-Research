@@ -1,0 +1,103 @@
+{
+  "id": "KC-CF-R40",
+  "classification": "LM002 author plan crosswalk, all physical data actual unknown",
+  "source": {
+    "creator": "Kanutsanan Pongpanna",
+    "title": "KETKAEW CHULAMANI Financial plan v2.0 Expanded Operating Edition, Thai, 4 Sep 2026",
+    "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1c3e206abc5d7836815985366c5b81ebe188899c/datasets/drive-import/records/finance/LM-002-chulamani-financial-plan.jsonl#L407-L412",
+    "locator": "C28 pp407–412; p6 sequence; C03 p41 planning gates",
+    "original_sha256": "33a63a1571b37f283b47242951c7332241c1dfe4f74505214a63e0b06fc08eba",
+    "rights": "source-specific terms retained; extracted index not blanket Apache-2.0",
+    "accessed": "2026-12-29"
+  },
+  "corpus_manifest": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1c3e206abc5d7836815985366c5b81ebe188899c/datasets/drive-import/manifest.json",
+  "fields": [
+    [
+      "technology_readiness_level",
+      "KC06",
+      null
+    ],
+    [
+      "physics_basis",
+      "KC02/KC03/KC06",
+      null
+    ],
+    [
+      "energy_balance",
+      "KC04/KC05A/KC05C",
+      null
+    ],
+    [
+      "mass_budget",
+      "KC04/KC05A/KC05B/KC05C",
+      null
+    ],
+    [
+      "safety_case",
+      "KC02/KC03/KC06",
+      null
+    ],
+    [
+      "site_constraint",
+      "KC02/KC03/KC05B",
+      null
+    ],
+    [
+      "capex_class",
+      "KC03/KC07",
+      null
+    ],
+    [
+      "public_value_metric",
+      "KC01/KC07/KC08",
+      null
+    ]
+  ],
+  "required_peace_review": "prior P007, Athan Control hypothesis unverified, no coercion",
+  "synthetic_cases": [
+    [
+      "complete",
+      true,
+      true,
+      true,
+      true,
+      "review-candidate"
+    ],
+    [
+      "no-peace",
+      false,
+      true,
+      true,
+      true,
+      "hold"
+    ],
+    [
+      "unknown-site",
+      true,
+      null,
+      true,
+      true,
+      "hold"
+    ],
+    [
+      "failed-safety",
+      true,
+      true,
+      false,
+      true,
+      "stop"
+    ],
+    [
+      "no-qualified-review",
+      true,
+      true,
+      true,
+      false,
+      "hold"
+    ]
+  ],
+  "actual_approver": null,
+  "actual_KC_parcel": null,
+  "actual_KC_construction_permission": null,
+  "actual_KC_capex": null
+}

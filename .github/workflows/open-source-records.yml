@@ -187,3 +187,7 @@ jobs:
         run: |
           python scripts/analyze_athan_control_symbolic_domain.py
           python -m unittest discover -s scripts -p 'test_athan_control_symbolic_domain.py' -v
+      - name: Check LM002 C28 source readiness and peace priority
+        run: |
+          python scripts/analyze_lm002_c28_readiness_crosswalk.py
+          python -m unittest discover -s scripts -p 'test_lm002_c28_readiness_crosswalk.py' -v
