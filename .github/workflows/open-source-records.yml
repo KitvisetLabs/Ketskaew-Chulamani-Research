@@ -543,3 +543,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ait_year_population_and_peace_endpoints.py
           python -m unittest discover -s scripts -p 'test_kc_ait_year_population_and_peace_endpoints.py' -v
+      - name: Check kc ait outlet and peace acknowledgment
+        run: |
+          python scripts/analyze_kc_ait_outlet_and_peace_acknowledgment.py
+          python -m unittest discover -s scripts -p 'test_kc_ait_outlet_and_peace_acknowledgment.py' -v
