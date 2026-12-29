@@ -1,0 +1,122 @@
+{
+  "id": "KC-CF-R23",
+  "status": "synthetic_rain_rate_aggregation_no_site_data",
+  "sources": [
+    {
+      "creator": "NASA Global Precipitation Measurement mission IMERG team",
+      "url": "https://gpm.nasa.gov/sites/default/files/2023-07/IMERG_TechnicalDocumentation_final_230713.pdf#page=24",
+      "version": "IMERG V07 technical documentation, 2023-07-13, p.24 (PDF page)",
+      "rights": "US agency factual reference; no datasets, tables, figures or source text copied",
+      "accessed": "2026-12-29",
+      "point": "Half-hour UTC field precipitation in mm/hr; 0.1 degree fields in V07 documentation"
+    },
+    {
+      "creator": "NASA GPM mission",
+      "url": "https://gpm.nasa.gov/resources/faq/how-intensity-precipitation-distributed-within-given-data-value-imerg",
+      "version": "IMERG precipitation intensity FAQ, accessed 2026-12-29",
+      "rights": "Agency source factual unit/method, no copied text",
+      "accessed": "2026-12-29",
+      "point": "Half-hour snapshots treated as period representative estimate; finer regridding can damp peaks/spread events"
+    },
+    {
+      "creator": "NASA GPM mission",
+      "url": "https://gpm.nasa.gov/data/directory",
+      "version": "Live data directory, V07/V07B",
+      "rights": "Agency source link, no data downloaded",
+      "accessed": "2026-12-29",
+      "point": "Different GIS accumulation/rate files and scale factors; do not apply this fixture to raw integer GIS arrays"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation license unverified; reference and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Conditional categories and evidence gaps, not technical proof"
+  },
+  "inputs": [
+    "C01",
+    "C04",
+    "C05",
+    "C11",
+    "C12",
+    "C13",
+    "C15",
+    "C20"
+  ],
+  "actual": {
+    "site": null,
+    "grid_cell": null,
+    "rain_series": null,
+    "extreme_rates": null,
+    "flood_context": null,
+    "runoff_coefficient": null,
+    "drainage_design": null,
+    "capacity": null
+  },
+  "cases": [
+    {
+      "id": "concentrated",
+      "rates": [
+        20,
+        0,
+        10,
+        0
+      ],
+      "unit": "mm/h",
+      "expected": [
+        15,
+        20
+      ]
+    },
+    {
+      "id": "uniform",
+      "rates": [
+        7.5,
+        7.5,
+        7.5,
+        7.5
+      ],
+      "unit": "mm/h",
+      "expected": [
+        15,
+        7.5
+      ]
+    },
+    {
+      "id": "missing",
+      "rates": [
+        20,
+        null,
+        10,
+        0
+      ],
+      "unit": "mm/h",
+      "expected": null
+    },
+    {
+      "id": "accumulation-not-rate",
+      "rates": [
+        20,
+        0,
+        10,
+        0
+      ],
+      "unit": "mm",
+      "expected": null
+    },
+    {
+      "id": "incomplete-time",
+      "rates": [
+        20,
+        0,
+        10
+      ],
+      "unit": "mm/h",
+      "expected": null
+    }
+  ],
+  "limits": "Four synthetic contiguous half-hour decoded rate values only, not raw data, spatial downscaling, true sub-half-hour observations or design storm. Equal accumulations do not imply equal peak; missing data not dry. Grid-cell rate cannot define parcel, river flood, topography, local drainage or regulatory clearance.",
+  "next": "Site confirmed, actual selected dataset version/run/variable/scaling/quality/UTC alignment and local station/IDF evidence, authorized hydrogeological and drainage design review with authority; no transfer from AWG Na Pho."
+}

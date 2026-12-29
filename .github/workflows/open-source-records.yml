@@ -115,3 +115,7 @@ jobs:
         run: |
           python scripts/analyze_schedule_dependency_review.py
           python -m unittest discover -s scripts -p 'test_schedule_dependency_review.py' -v
+      - name: Check synthetic half-hour precipitation aggregation and peak distinction
+        run: |
+          python scripts/analyze_rain_rate_review.py
+          python -m unittest discover -s scripts -p 'test_rain_rate_review.py' -v
