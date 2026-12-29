@@ -1,0 +1,67 @@
+{
+  "source": "Matuska et al 2020 autumn prototype; synthetic daily ordering not measured",
+  "actual_site": null,
+  "actual_quality": null,
+  "cases": [
+    {
+      "id": "dry_first",
+      "daily": [
+        50,
+        50,
+        100,
+        120
+      ],
+      "opening": 0,
+      "expect": {
+        "gross": 320,
+        "shortage": 60,
+        "closing": 60
+      }
+    },
+    {
+      "id": "wet_first",
+      "daily": [
+        120,
+        100,
+        50,
+        50
+      ],
+      "opening": 0,
+      "expect": {
+        "gross": 320,
+        "shortage": 0,
+        "closing": 0
+      }
+    },
+    {
+      "id": "interleaved",
+      "daily": [
+        50,
+        120,
+        50,
+        100
+      ],
+      "opening": 0,
+      "expect": {
+        "gross": 320,
+        "shortage": 30,
+        "closing": 30
+      }
+    },
+    {
+      "id": "toy_opening",
+      "daily": [
+        50,
+        50,
+        100,
+        120
+      ],
+      "opening": 60,
+      "expect": {
+        "gross": 320,
+        "shortage": 0,
+        "closing": 60
+      }
+    }
+  ]
+}
