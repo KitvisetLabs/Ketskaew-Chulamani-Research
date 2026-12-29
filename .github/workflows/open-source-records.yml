@@ -387,3 +387,7 @@ jobs:
         run: |
           python scripts/analyze_kc_rmut_companion_concrete_age_scope.py
           python -m unittest discover -s scripts -p 'test_kc_rmut_companion_concrete_age_scope.py' -v
+      - name: Check peace restorative nonpunitive refusal
+        run: |
+          python scripts/analyze_peace_restorative_nonpunitive_refusal.py
+          python -m unittest discover -s scripts -p 'test_peace_restorative_nonpunitive_refusal.py' -v
