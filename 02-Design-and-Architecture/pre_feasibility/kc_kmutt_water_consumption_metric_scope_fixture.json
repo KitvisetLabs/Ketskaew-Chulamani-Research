@@ -1,0 +1,36 @@
+{
+  "source": "KMUTT official campus water consumption/collection pages",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "reported",
+      "baseline": 23.04,
+      "current": 19.18,
+      "pipe": 19.55,
+      "expect": [
+        16.75,
+        2.8
+      ]
+    },
+    {
+      "id": "unknown_pipe",
+      "baseline": 23.04,
+      "current": 19.18,
+      "pipe": null,
+      "expect": [
+        16.75,
+        null
+      ]
+    },
+    {
+      "id": "matched_toy",
+      "baseline": 100,
+      "current": 80,
+      "pipe": 20,
+      "expect": [
+        20,
+        0
+      ]
+    }
+  ]
+}

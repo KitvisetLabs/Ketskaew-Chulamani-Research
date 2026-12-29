@@ -479,3 +479,7 @@ jobs:
         run: |
           python scripts/analyze_peace_virtual_contact_mixed_outcomes_scope.py
           python -m unittest discover -s scripts -p 'test_peace_virtual_contact_mixed_outcomes_scope.py' -v
+      - name: Check kc kmutt water consumption metric scope
+        run: |
+          python scripts/analyze_kc_kmutt_water_consumption_metric_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_kmutt_water_consumption_metric_scope.py' -v
