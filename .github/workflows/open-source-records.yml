@@ -151,3 +151,7 @@ jobs:
         run: |
           python scripts/analyze_local_plan_target_review.py
           python -m unittest discover -s scripts -p 'test_local_plan_target_review.py' -v
+      - name: Check nong yai dual season review
+        run: |
+          python scripts/analyze_nong_yai_dual_season_review.py
+          python -m unittest discover -s scripts -p 'test_nong_yai_dual_season_review.py' -v

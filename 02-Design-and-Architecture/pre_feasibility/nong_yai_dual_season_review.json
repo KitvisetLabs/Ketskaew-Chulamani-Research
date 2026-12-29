@@ -1,0 +1,81 @@
+{
+  "id": "KC-CF-R32",
+  "classification": "actual municipal report + synthetic dimensionless burden illustration",
+  "source": {
+    "creator": "Na Phu Subdistrict Administrative Organization",
+    "date": "2026-11-27",
+    "url": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/925-390",
+    "license": "All rights reserved; facts paraphrased",
+    "accessed": "2026-12-29",
+    "reported_places": "Nong Yai, Na Phu Yang Si Surat Maha Sarakham",
+    "reported_moo": [
+      1,
+      4,
+      11,
+      14,
+      16
+    ],
+    "reported_dry": "shallow reservoir, inadequate domestic/agricultural supply",
+    "reported_wet": "drainage obstruction",
+    "not_measured": [
+      "reservoir capacity",
+      "flow",
+      "drainage capacity",
+      "water rights",
+      "KC parcel access"
+    ]
+  },
+  "reference_plan": "R31 plan proposal only: 200000 m3 excavation target, not capacity",
+  "cases": [
+    [
+      "dry-only",
+      100,
+      120,
+      100,
+      80,
+      0,
+      20
+    ],
+    [
+      "wet-only",
+      100,
+      80,
+      100,
+      120,
+      20,
+      0
+    ],
+    [
+      "both",
+      100,
+      120,
+      100,
+      120,
+      0,
+      0
+    ],
+    [
+      "neither",
+      100,
+      80,
+      100,
+      80,
+      20,
+      20
+    ],
+    [
+      "unknown-wet",
+      100,
+      120,
+      100,
+      null,
+      null,
+      null
+    ]
+  ],
+  "units": "synthetic dimensionless normalized indices, unrelated to actual flow or capacity",
+  "actual_KC_parcel": null,
+  "actual_KC_withdrawal": null,
+  "actual_KC_drainage": null,
+  "actual_KC_approval": null
+}
