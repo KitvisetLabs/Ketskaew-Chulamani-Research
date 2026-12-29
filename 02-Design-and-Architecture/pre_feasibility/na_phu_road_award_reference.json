@@ -1,0 +1,26 @@
+{
+  "id": "KC-CF-R33",
+  "classification": "historical source award only; no actual construction quantities verified",
+  "source": {
+    "creator": "Na Phu SAO, Yang Si Surat, Maha Sarakham",
+    "publication": "2023-01-19 (19 Jan 2566)",
+    "url": "https://www.tambolnaphu.go.th/index.php/announcement-of-bid-winners/112-f1",
+    "pdf": "https://www.tambolnaphu.go.th/attachments/article/112/f1.pdf#page=1",
+    "document": "e-bidding no. 1/2566 dated 19 Dec 2565 cited within notice",
+    "accessed": "2026-12-29",
+    "rights": "All rights reserved; factual values manually read and paraphrased"
+  },
+  "named_route": "Ban Na Phu Moo 1 to Nong Kung subdistrict boundary",
+  "width_m": "5",
+  "length_m": "3000",
+  "thickness_m": "0.15",
+  "minimum_area_m2": "15000",
+  "shoulder_width_each_m": "0.50",
+  "award_total_thb": "7730000",
+  "includes": "aggregate award includes lateritic shoulders, VAT/other taxes, transport, registration and other expenses",
+  "actual_KC_route": null,
+  "actual_as_built": null,
+  "actual_payment": null,
+  "actual_KC_cost": null,
+  "actual_KC_access": null
+}

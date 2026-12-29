@@ -155,3 +155,7 @@ jobs:
         run: |
           python scripts/analyze_nong_yai_dual_season_review.py
           python -m unittest discover -s scripts -p 'test_nong_yai_dual_season_review.py' -v
+      - name: Check na phu road award reference
+        run: |
+          python scripts/analyze_na_phu_road_award_reference.py
+          python -m unittest discover -s scripts -p 'test_na_phu_road_award_reference.py' -v
