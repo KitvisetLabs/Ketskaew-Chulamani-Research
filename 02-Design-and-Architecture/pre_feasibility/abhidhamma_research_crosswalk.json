@@ -1,0 +1,345 @@
+{
+  "id": "KC-CF-R04-ABHIDHAMMA-INTEGRATION",
+  "date": "2026-12-29",
+  "status": "ethical_and_research_dependency_crosswalk_only",
+  "sources": [
+    {
+      "id": "ABH-DS-TRIAD",
+      "creator": "Theravāda Abhidhamma canon; Bhikkhu Sujato (translator)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds1.1.html",
+      "locator": "Dhammasaṅgaṇī 1.1.1 Kusalattika; 1.1.17–18 arising/past triads",
+      "version": "2014 translation, SuttaCentral 2016 archived snapshot; Pāli World Tipiṭaka Edition 2005",
+      "license": "English explicitly CC0; Pali edition linked as reference, edition-specific rights separate; no copied passage",
+      "accessed": "2026-12-29",
+      "paraphrase": "Doctrinal classification of skilful, unskilful and undesignated phenomena; distinct temporal categories. The latter are not modern unknown data labels."
+    },
+    {
+      "id": "ABH-DS-ROOTS",
+      "creator": "Theravāda Abhidhamma canon; Caroline A. F. Rhys Davids (translator); Wisdom Library digitization; Bhikkhu Sujato editing for SuttaCentral",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds2.3.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds2.3.1.html",
+      "locator": "Dhammasaṅgaṇī 2.3.1.1 Kusalattika",
+      "version": "Royal Asiatic Society London 1900, SuttaCentral 2016 archived adaptation; Pāli World Tipiṭaka Edition 2005",
+      "license": "English explicitly public domain; Pali edition linked as reference only; no copied passage",
+      "accessed": "2026-12-29",
+      "paraphrase": "The text describes alobha, adosa, amoha and their opposing roots in a doctrinal taxonomy. Project design may ask about exploitative incentives, hostility and confusion without diagnosing inner states."
+    },
+    {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    }
+  ],
+  "project_sources": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "license": "Apache-2.0 authorized originals; external rights separate",
+      "accessed": "2026-12-29"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "license": "Apache-2.0 authorized originals; external rights separate",
+      "accessed": "2026-12-29",
+      "point": "P-007 moral peace thesis, not proof"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/61f64d9951d824e055c4ec2f4e65a7dd9319155c/02-Design-and-Architecture/pre_feasibility/construction_sheet.json",
+      "version": "61f64d9951d824e055c4ec2f4e65a7dd9319155c",
+      "license": "Apache-2.0 authorized originals; external rights separate",
+      "accessed": "2026-12-29",
+      "point": "C01–22 null real inputs and original source attribution"
+    }
+  ],
+  "lanes": [
+    {
+      "lane_id": "KC-01",
+      "parent_lane_id": "KC-01",
+      "canon_source": {
+        "id": "ABH-DS-TRIAD",
+        "creator": "Theravāda Abhidhamma canon; Bhikkhu Sujato (translator)",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds1.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds1.1.html",
+        "locator": "Dhammasaṅgaṇī 1.1.1 Kusalattika; 1.1.17–18 arising/past triads",
+        "version": "2014 translation, SuttaCentral 2016 archived snapshot; Pāli World Tipiṭaka Edition 2005",
+        "license": "English explicitly CC0; Pali edition linked as reference, edition-specific rights separate; no copied passage",
+        "accessed": "2026-12-29",
+        "paraphrase": "Doctrinal classification of skilful, unskilful and undesignated phenomena; distinct temporal categories. The latter are not modern unknown data labels."
+      },
+      "question": "What owner concept, canonical passage, translation and comparative cosmology are distinct?",
+      "ethical_or_dependency_use": "Preserve Tāvatiṃsa and human-world representation distinction; voluntary belief",
+      "proposed_observable_test": "Source/translation review, canon terminology and owner confirmation",
+      "technical_gate_not_replaced": "KC-REQ-001 and P-007 corpus. No physical proof from description.",
+      "empirical_result": null,
+      "gate_approved": false
+    },
+    {
+      "lane_id": "KC-02",
+      "parent_lane_id": "KC-02",
+      "canon_source": {
+        "id": "ABH-PT-COND",
+        "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+        "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+        "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+        "accessed": "2026-12-29",
+        "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+      },
+      "question": "Which design inputs must exist before seven pillars, stupas and finial can be dimensioned?",
+      "ethical_or_dependency_use": "Respect canonical symbolic forms while prioritizing structural safety/accessibility",
+      "proposed_observable_test": "C04–C11 independent survey and concept review, alternative material comparison",
+      "technical_gate_not_replaced": "Licensed site/design basis and owner-approved dimensions first. No design loads from scripture.",
+      "empirical_result": null,
+      "gate_approved": false
+    },
+    {
+      "lane_id": "KC-03",
+      "parent_lane_id": "KC-03",
+      "canon_source": {
+        "id": "ABH-DS-ROOTS",
+        "creator": "Theravāda Abhidhamma canon; Caroline A. F. Rhys Davids (translator); Wisdom Library digitization; Bhikkhu Sujato editing for SuttaCentral",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds2.3.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds2.3.1.html",
+        "locator": "Dhammasaṅgaṇī 2.3.1.1 Kusalattika",
+        "version": "Royal Asiatic Society London 1900, SuttaCentral 2016 archived adaptation; Pāli World Tipiṭaka Edition 2005",
+        "license": "English explicitly public domain; Pali edition linked as reference only; no copied passage",
+        "accessed": "2026-12-29",
+        "paraphrase": "The text describes alobha, adosa, amoha and their opposing roots in a doctrinal taxonomy. Project design may ask about exploitative incentives, hostility and confusion without diagnosing inner states."
+      },
+      "question": "Can procurement and worker safeguards avoid exploitative incentives?",
+      "ethical_or_dependency_use": "Transparent BOQ, quotes, worker safety, no forced belief or participation",
+      "proposed_observable_test": "C17–C20 trace quantities to reviewed drawings, compare lifecycle costs and inspect work-risk controls",
+      "technical_gate_not_replaced": "M6 qualified method/temporary works/site approvals; no build authorization.",
+      "empirical_result": null,
+      "gate_approved": false
+    },
+    {
+      "lane_id": "KC-04",
+      "parent_lane_id": "KC-04",
+      "canon_source": {
+        "id": "ABH-PT-COND",
+        "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+        "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+        "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+        "accessed": "2026-12-29",
+        "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+      },
+      "question": "What measurable process dependencies determine water feature operation?",
+      "ethical_or_dependency_use": "Separate fresh makeup from gross loop circulation and protect public health",
+      "proposed_observable_test": "C12–C16 measured flow, storage, evaporation/quality and energy balance; compare with meter uncertainty",
+      "technical_gate_not_replaced": "No claim of physically perpetual fresh water; design, bench and commissioning gates remain.",
+      "empirical_result": null,
+      "gate_approved": false
+    },
+    {
+      "lane_id": "KC-05A",
+      "parent_lane_id": "KC-05",
+      "canon_source": {
+        "id": "ABH-PT-COND",
+        "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+        "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+        "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+        "accessed": "2026-12-29",
+        "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+      },
+      "question": "What climate and material inputs determine AWH usable yield?",
+      "ethical_or_dependency_use": "Avoid claiming production from symbolic architecture; disclose quality and energy",
+      "proposed_observable_test": "Compare RH/temperature/irradiance and sorbent/condenser measured yield and lab quality",
+      "technical_gate_not_replaced": "KC actual site still unknown; no assumed 1000 L/day or AWG site transfer.",
+      "empirical_result": null,
+      "gate_approved": false
+    },
+    {
+      "lane_id": "KC-05B",
+      "parent_lane_id": "KC-05",
+      "canon_source": {
+        "id": "ABH-PT-COND",
+        "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+        "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+        "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+        "accessed": "2026-12-29",
+        "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+      },
+      "question": "How do hydrogeology and input-water quality constrain recharge?",
+      "ethical_or_dependency_use": "No assumed cross-site underground connectivity; safeguard livelihoods and groundwater quality",
+      "proposed_observable_test": "M2 layers and source/well observations; authorized hydrogeology and independent pilot assessment",
+      "technical_gate_not_replaced": "No 1 km wells or arbitrary spacing/radius approved; no work without actual permits and technical review.",
+      "empirical_result": null,
+      "gate_approved": false
+    },
+    {
+      "lane_id": "KC-05C",
+      "parent_lane_id": "KC-05",
+      "canon_source": {
+        "id": "ABH-DS-ROOTS",
+        "creator": "Theravāda Abhidhamma canon; Caroline A. F. Rhys Davids (translator); Wisdom Library digitization; Bhikkhu Sujato editing for SuttaCentral",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds2.3.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds2.3.1.html",
+        "locator": "Dhammasaṅgaṇī 2.3.1.1 Kusalattika",
+        "version": "Royal Asiatic Society London 1900, SuttaCentral 2016 archived adaptation; Pāli World Tipiṭaka Edition 2005",
+        "license": "English explicitly public domain; Pali edition linked as reference only; no copied passage",
+        "accessed": "2026-12-29",
+        "paraphrase": "The text describes alobha, adosa, amoha and their opposing roots in a doctrinal taxonomy. Project design may ask about exploitative incentives, hostility and confusion without diagnosing inner states."
+      },
+      "question": "Can biomass sourcing remain economically fair and environmentally viable?",
+      "ethical_or_dependency_use": "Transparent feedstock price/terms and competing community uses; disclose conversion uncertainties",
+      "proposed_observable_test": "Seasonal dry mass, moisture and supply-cost records, independent TEA/LCA/quality checks",
+      "technical_gate_not_replaced": "No fuel or graphene claims without actual characterization; no plant procurement.",
+      "empirical_result": null,
+      "gate_approved": false
+    },
+    {
+      "lane_id": "KC-06",
+      "parent_lane_id": "KC-06",
+      "canon_source": {
+        "id": "ABH-DS-TRIAD",
+        "creator": "Theravāda Abhidhamma canon; Bhikkhu Sujato (translator)",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds1.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds1.1.html",
+        "locator": "Dhammasaṅgaṇī 1.1.1 Kusalattika; 1.1.17–18 arising/past triads",
+        "version": "2014 translation, SuttaCentral 2016 archived snapshot; Pāli World Tipiṭaka Edition 2005",
+        "license": "English explicitly CC0; Pali edition linked as reference, edition-specific rights separate; no copied passage",
+        "accessed": "2026-12-29",
+        "paraphrase": "Doctrinal classification of skilful, unskilful and undesignated phenomena; distinct temporal categories. The latter are not modern unknown data labels."
+      },
+      "question": "How can observations, negative results and hypotheses remain distinct?",
+      "ethical_or_dependency_use": "Voluntary consent and qualified safety review; no clinical or supernatural causal claims",
+      "proposed_observable_test": "Preregister endpoints/calibration/control/uncertainty; audit measured vs simulated result labels",
+      "technical_gate_not_replaced": "Bench/field tests require competent consent and safety; no causal peace proof.",
+      "empirical_result": null,
+      "gate_approved": false
+    },
+    {
+      "lane_id": "KC-07",
+      "parent_lane_id": "KC-07",
+      "canon_source": {
+        "id": "ABH-DS-ROOTS",
+        "creator": "Theravāda Abhidhamma canon; Caroline A. F. Rhys Davids (translator); Wisdom Library digitization; Bhikkhu Sujato editing for SuttaCentral",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds2.3.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds2.3.1.html",
+        "locator": "Dhammasaṅgaṇī 2.3.1.1 Kusalattika",
+        "version": "Royal Asiatic Society London 1900, SuttaCentral 2016 archived adaptation; Pāli World Tipiṭaka Edition 2005",
+        "license": "English explicitly public domain; Pali edition linked as reference only; no copied passage",
+        "accessed": "2026-12-29",
+        "paraphrase": "The text describes alobha, adosa, amoha and their opposing roots in a doctrinal taxonomy. Project design may ask about exploitative incentives, hostility and confusion without diagnosing inner states."
+      },
+      "question": "Can wealth and power contribute to public benefit without coercion or unequal access?",
+      "ethical_or_dependency_use": "P-007 purpose, transparent investor terms, fair voluntary access and grievance response",
+      "proposed_observable_test": "Compare synthetic facility access opportunity shortfall, then validated privacy-safe community indicators and TEA/LCA",
+      "technical_gate_not_replaced": "No individual karma, belief or motive inference; no investment or operating outcome yet.",
+      "empirical_result": null,
+      "gate_approved": false
+    },
+    {
+      "lane_id": "KC-08",
+      "parent_lane_id": "KC-08",
+      "canon_source": {
+        "id": "ABH-PT-COND",
+        "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+        "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+        "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+        "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+        "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+        "accessed": "2026-12-29",
+        "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+      },
+      "question": "Which requirement/experiment dependencies prevent premature construction and opening?",
+      "ethical_or_dependency_use": "Independent review, source provenance, evidence separation and dissent",
+      "proposed_observable_test": "Check completeness of all 8 lanes and 05 sublanes; gate acceptance requires actual qualified evidence",
+      "technical_gate_not_replaced": "R01–R03 M1/M2 gap, M3–M8 remain open; no physical or supernatural inference from canon.",
+      "empirical_result": null,
+      "gate_approved": false
+    }
+  ],
+  "synthetic_access": {
+    "label": "Abstract facility access opportunity example only; not actual occupancy, design, users, water allocation, or causal peace result. Cohorts A/B arbitrary non-sensitive labels; no religious category or real residents.",
+    "units": "requested/allocated opportunity slots during one arbitrary interval",
+    "scenarios": [
+      {
+        "id": "equal_counts",
+        "groups": [
+          {
+            "id": "A",
+            "demand": 60,
+            "allocated": 30
+          },
+          {
+            "id": "B",
+            "demand": 20,
+            "allocated": 30
+          }
+        ],
+        "available": 60,
+        "expected": "invalid_exceeds_demand"
+      },
+      {
+        "id": "capacity_equal_split",
+        "groups": [
+          {
+            "id": "A",
+            "demand": 80,
+            "allocated": 20
+          },
+          {
+            "id": "B",
+            "demand": 40,
+            "allocated": 20
+          }
+        ],
+        "available": 40,
+        "expected": {
+          "used": 40,
+          "unmet": 80,
+          "max_shortfall_rate_minus_min": "25.0"
+        }
+      },
+      {
+        "id": "capacity_proportional",
+        "groups": [
+          {
+            "id": "A",
+            "demand": 80,
+            "allocated": 26
+          },
+          {
+            "id": "B",
+            "demand": 40,
+            "allocated": 14
+          }
+        ],
+        "available": 40,
+        "expected": {
+          "used": 40,
+          "unmet": 80,
+          "max_shortfall_rate_minus_min": "2.5"
+        }
+      }
+    ]
+  },
+  "actual_site_confirmed": false,
+  "actual_design_capacity": null,
+  "actual_peace_effect": null
+}

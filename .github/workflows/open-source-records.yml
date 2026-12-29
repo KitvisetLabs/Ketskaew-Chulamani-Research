@@ -39,3 +39,7 @@ jobs:
         run: |
           python scripts/validate_evidence_request_plan.py
           python -m unittest discover -s scripts -p 'test_evidence_request_plan.py' -v
+      - name: Check Abhidhamma research crosswalk and synthetic access arithmetic
+        run: |
+          python scripts/analyze_abhidhamma_crosswalk.py
+          python -m unittest discover -s scripts -p 'test_abhidhamma_crosswalk.py' -v
