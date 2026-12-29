@@ -403,3 +403,7 @@ jobs:
         run: |
           python scripts/analyze_kc_film_finite_room_inventory_scope.py
           python -m unittest discover -s scripts -p 'test_kc_film_finite_room_inventory_scope.py' -v
+      - name: Check peace collective cooperation condition scope
+        run: |
+          python scripts/analyze_peace_collective_cooperation_condition_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_collective_cooperation_condition_scope.py' -v

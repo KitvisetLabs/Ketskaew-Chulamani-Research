@@ -1,0 +1,61 @@
+{
+  "source": "https://doi.org/10.1257/aer.99.2.287",
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "cooperation all",
+      "cooperation": true,
+      "coverage": true,
+      "wellbeing": true,
+      "rights": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "limited coverage",
+      "cooperation": true,
+      "coverage": false,
+      "wellbeing": true,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "material unknown",
+      "cooperation": true,
+      "coverage": true,
+      "wellbeing": null,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "coercion",
+      "cooperation": true,
+      "coverage": true,
+      "wellbeing": true,
+      "rights": false,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unknown cooperation",
+      "cooperation": null,
+      "coverage": true,
+      "wellbeing": true,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    }
+  ]
+}
