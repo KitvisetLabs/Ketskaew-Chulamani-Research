@@ -63,3 +63,7 @@ jobs:
         run: |
           python scripts/analyze_concept_object_register.py
           python -m unittest discover -s scripts -p 'test_concept_object_register.py' -v
+      - name: Check synthetic quantity measurement rule and missing areas
+        run: |
+          python scripts/analyze_measurement_rule.py
+          python -m unittest discover -s scripts -p 'test_measurement_rule.py' -v

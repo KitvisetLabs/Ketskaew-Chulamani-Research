@@ -1,0 +1,118 @@
+{
+  "id": "KC-CF-R10",
+  "status": "quantity takeoff measurement-rule preflight, no actual dimensions or BOQ",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/0d3efefcb8329289716be70c0c95110a258f63d7/02-Design-and-Architecture/pre_feasibility/concept_object_register.json",
+      "version": "0d3efefcb8329289716be70c0c95110a258f63d7",
+      "license": "Apache-2.0 authorized originals; third-party rights separate",
+      "accessed": "2026-12-29",
+      "point": "R09 object IDs and actual geometry/takeoff still null"
+    },
+    {
+      "creator": "buildingSMART International",
+      "url": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcQuantityArea.htm",
+      "version": "IFC4.3.2.0 release, accessed 2026-12-29",
+      "license": "Copyrighted technical documentation; linked and independent paraphrase only, no schema or source code copied",
+      "accessed": "2026-12-29",
+      "point": "Area quantity requires a method of measurement and geometry; opening deductions depend on agreed measurement rules"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Dependency reasoning and review of assumptions, including false cases; no doctrine as material or geometry evidence"
+  },
+  "purpose": "Proposed recording format for future reviewed envelope takeoff B03; final measurement method, curvature, tolerances, drawing revisions, assemblies and actual site require qualified review",
+  "actual": {
+    "site_scope": null,
+    "reviewed_drawing_ref": null,
+    "measurement_rule_agreement": null,
+    "material_specification": null,
+    "gross_areas_m2": null,
+    "openings_m2": null,
+    "net_areas_m2": null,
+    "procurement_allowance": null,
+    "unit_rates_thb": null
+  },
+  "quantity_steps": [
+    {
+      "field": "gross_area_m2",
+      "source": "reviewed geometry and measurement convention",
+      "scope": "one distinct assembly/group; avoid gross duplicates"
+    },
+    {
+      "field": "opening_deduction_m2",
+      "source": "reviewed dimensioned openings and agreed deduction convention",
+      "scope": "do not automatically deduct every opening; fixture only"
+    },
+    {
+      "field": "net_area_m2",
+      "source": "gross minus agreed deductions",
+      "scope": "not structural area or actual procurement quantity"
+    },
+    {
+      "field": "adjustment_fraction",
+      "source": "reviewed fabrication/measurement allowance by material/installer",
+      "scope": "uncertain, no assumed project allowance"
+    },
+    {
+      "field": "illustrative_adjusted_area_m2",
+      "source": "net times factor in fixture arithmetic",
+      "scope": "not order quantity, waste evidence, or estimate"
+    }
+  ],
+  "cases": [
+    {
+      "id": "T1",
+      "quantity": "1",
+      "gross_per_m2": "3",
+      "deduction_per_m2": "0.5",
+      "allowance": "0",
+      "expected": {
+        "gross": "3.00",
+        "net": "2.50",
+        "adjusted": "2.50"
+      }
+    },
+    {
+      "id": "T2",
+      "quantity": "2",
+      "gross_per_m2": "4",
+      "deduction_per_m2": "1",
+      "allowance": "0.10",
+      "expected": {
+        "gross": "8.00",
+        "net": "6.00",
+        "adjusted": "6.60"
+      }
+    },
+    {
+      "id": "T3",
+      "quantity": "1",
+      "gross_per_m2": null,
+      "deduction_per_m2": "0",
+      "allowance": "0",
+      "expected": null
+    },
+    {
+      "id": "T4",
+      "quantity": "1",
+      "gross_per_m2": "1",
+      "deduction_per_m2": "2",
+      "allowance": "0",
+      "expected": "invalid"
+    }
+  ]
+}
