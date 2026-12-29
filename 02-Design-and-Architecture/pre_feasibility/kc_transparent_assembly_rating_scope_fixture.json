@@ -1,0 +1,82 @@
+{
+  "sources": [
+    "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_windows.pdf#page=14",
+    "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+  ],
+  "actual": {
+    "system": null,
+    "geometry": null,
+    "whole_u": null,
+    "whole_shgc": null,
+    "whole_vt": null,
+    "approval": null
+  },
+  "cases": [
+    {
+      "id": "glass only",
+      "rights": true,
+      "whole": false,
+      "matched": true,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "design_approved": false
+      }
+    },
+    {
+      "id": "matched whole",
+      "rights": true,
+      "whole": true,
+      "matched": true,
+      "safety": true,
+      "expect": {
+        "state": "review_only",
+        "design_approved": false
+      }
+    },
+    {
+      "id": "scope unknown",
+      "rights": true,
+      "whole": true,
+      "matched": null,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "design_approved": false
+      }
+    },
+    {
+      "id": "assembly not matched",
+      "rights": true,
+      "whole": true,
+      "matched": false,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "design_approved": false
+      }
+    },
+    {
+      "id": "safety unknown",
+      "rights": true,
+      "whole": true,
+      "matched": true,
+      "safety": null,
+      "expect": {
+        "state": "hold",
+        "design_approved": false
+      }
+    },
+    {
+      "id": "rights fail",
+      "rights": false,
+      "whole": true,
+      "matched": true,
+      "safety": true,
+      "expect": {
+        "state": "stop",
+        "design_approved": false
+      }
+    }
+  ]
+}
