@@ -223,3 +223,7 @@ jobs:
         run: |
           python scripts/analyze_public_space_area_overlap_review.py
           python -m unittest discover -s scripts -p 'test_public_space_area_overlap_review.py' -v
+      - name: Check yangsi water asset count audit
+        run: |
+          python scripts/analyze_yangsi_water_asset_count_audit.py
+          python -m unittest discover -s scripts -p 'test_yangsi_water_asset_count_audit.py' -v
