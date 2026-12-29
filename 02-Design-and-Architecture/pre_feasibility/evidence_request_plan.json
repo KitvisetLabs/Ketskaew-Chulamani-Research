@@ -1,0 +1,286 @@
+{
+  "id": "KC-CF-R03",
+  "status": "unassigned_evidence_request_template_not_external_outreach",
+  "sources": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/61f64d9951d824e055c4ec2f4e65a7dd9319155c/02-Design-and-Architecture/pre_feasibility/construction_sheet.json",
+      "version": "61f64d9951d824e055c4ec2f4e65a7dd9319155c",
+      "rights_note": "Apache-2.0 authorized originals; third-party rights separate",
+      "accessed": "2026-12-29",
+      "point": "C01–22 evidence requirements and per-input sources"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/datasets/m2-site-baseline/indicator_dictionary.json",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "rights_note": "Apache-2.0 original metadata; original sources carry own rights",
+      "accessed": "2026-12-29",
+      "point": "14 site indicators and source-specific references/limits"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "rights_note": "Apache-2.0 authorized originals",
+      "accessed": "2026-12-29",
+      "point": "M1–M8 and peace gate"
+    }
+  ],
+  "requests": [
+    {
+      "id": "C01",
+      "proposed_evidence_provider_role": "Owner and qualified surveyor",
+      "requested_deliverable": "Confirm study extent, parcel and coordinate datum privately; publish only approved extent",
+      "earliest_screening_gate": "M2",
+      "indicator_ids": [
+        "site_latitude",
+        "site_longitude"
+      ],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C02",
+      "proposed_evidence_provider_role": "Owner, land professional",
+      "requested_deliverable": "Title/boundary evidence and permitted use; redact personal details",
+      "earliest_screening_gate": "M2",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C03",
+      "proposed_evidence_provider_role": "Planning authority / licensed consultant",
+      "requested_deliverable": "Written site screening against applicable plan and later signed approval separately",
+      "earliest_screening_gate": "M2",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C04",
+      "proposed_evidence_provider_role": "Surveyor / climate and drainage researcher",
+      "requested_deliverable": "Survey datum, elevations, access, flood and time-aligned weather series",
+      "earliest_screening_gate": "M2",
+      "indicator_ids": [
+        "air_temp_2m",
+        "relative_humidity_2m",
+        "precipitation_hr",
+        "solar_downward"
+      ],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C05",
+      "proposed_evidence_provider_role": "Geotechnical/hydrogeology specialist",
+      "requested_deliverable": "Survey/test report with sampling depth and datum, seasonal water context",
+      "earliest_screening_gate": "M2",
+      "indicator_ids": [
+        "groundwater_depth",
+        "groundwater_conductivity",
+        "recharge_rate"
+      ],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C06",
+      "proposed_evidence_provider_role": "Owner / architect",
+      "requested_deliverable": "Approved functional brief with units and drawings version; no dimension inferred",
+      "earliest_screening_gate": "M1",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C07",
+      "proposed_evidence_provider_role": "Owner, architect, community adviser",
+      "requested_deliverable": "Occupancy/use/access brief with qualitative stakeholder pathway",
+      "earliest_screening_gate": "M1",
+      "indicator_ids": [
+        "safe_water_access",
+        "service_satisfaction",
+        "inclusive_decision_making"
+      ],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C08",
+      "proposed_evidence_provider_role": "Structural engineer",
+      "requested_deliverable": "Concept alternatives and reviewed design basis, later final signed design",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C09",
+      "proposed_evidence_provider_role": "Architect / materials engineer",
+      "requested_deliverable": "Material alternatives, testing evidence, fire/durability/access review",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C10",
+      "proposed_evidence_provider_role": "Architect / engineers",
+      "requested_deliverable": "Globe/condenser interface, access and maintenance criteria",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C11",
+      "proposed_evidence_provider_role": "Structural/geotechnical engineers",
+      "requested_deliverable": "Site design actions and applicable adopted provisions",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C12",
+      "proposed_evidence_provider_role": "Water systems engineer",
+      "requested_deliverable": "Operating-hours and circulation flow criteria distinct from makeup",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C13",
+      "proposed_evidence_provider_role": "Water systems engineer",
+      "requested_deliverable": "Separated loss estimates and measurement method",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C14",
+      "proposed_evidence_provider_role": "AWH researcher / water quality laboratory",
+      "requested_deliverable": "Versioned local climate and measured yield/quality before claims",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C15",
+      "proposed_evidence_provider_role": "Hydrology and water systems specialists",
+      "requested_deliverable": "Supply rights/quality, storage and demand ledger; no recharge assumption",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [
+        "water_demand_daily"
+      ],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C16",
+      "proposed_evidence_provider_role": "Energy engineer",
+      "requested_deliverable": "Load, solar and backup envelope; actual measured or scenario labeled",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C17",
+      "proposed_evidence_provider_role": "Construction and safety professionals",
+      "requested_deliverable": "Reviewed construction plan, temporary works and inspection plan, later qualified approval",
+      "earliest_screening_gate": "M6",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C18",
+      "proposed_evidence_provider_role": "Quantity surveyor",
+      "requested_deliverable": "Dimensioned drawing revision and takeoff with units; no invented BOQ",
+      "earliest_screening_gate": "M6",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C19",
+      "proposed_evidence_provider_role": "Cost/funding reviewer",
+      "requested_deliverable": "Dated quotes, currency/tax/scope and lifecycle basis; no investment commitment",
+      "earliest_screening_gate": "M3",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C20",
+      "proposed_evidence_provider_role": "Architect / safety and authorities",
+      "requested_deliverable": "Qualified fire/access and approval review; no permits assumed",
+      "earliest_screening_gate": "M6",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C21",
+      "proposed_evidence_provider_role": "Operations/commissioning specialists",
+      "requested_deliverable": "Document acceptance, inspection and maintenance responsibilities",
+      "earliest_screening_gate": "M7",
+      "indicator_ids": [],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    },
+    {
+      "id": "C22",
+      "proposed_evidence_provider_role": "Resource/economy research team",
+      "requested_deliverable": "Feedstock/demand/service indicators with seasonal and public scope",
+      "earliest_screening_gate": "M2",
+      "indicator_ids": [
+        "feedstock_supply"
+      ],
+      "actual_received": false,
+      "actual_document_ref": null,
+      "public_release_reviewed": false
+    }
+  ],
+  "mandatory_metadata": [
+    "creator",
+    "document_title",
+    "version_or_date",
+    "source_ref",
+    "scope_extent",
+    "time_period",
+    "units_or_na",
+    "method",
+    "limitations",
+    "rights",
+    "reviewer_role"
+  ],
+  "peace_gate": "P-007: community participation, voluntary equitable access, transparent governance and grievance channels are required review outcomes; no causal claim"
+}
