@@ -419,3 +419,7 @@ jobs:
         run: |
           python scripts/analyze_peace_gobifo_longitudinal_revision.py
           python -m unittest discover -s scripts -p 'test_peace_gobifo_longitudinal_revision.py' -v
+      - name: Check kc dew joint quality scope
+        run: |
+          python scripts/analyze_kc_dew_event_joint_quality_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_dew_event_joint_quality_scope.py' -v
