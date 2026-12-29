@@ -535,3 +535,7 @@ jobs:
         run: |
           python scripts/analyze_peace_museum_emotion_equivalence.py
           python -m unittest discover -s scripts -p 'test_peace_museum_emotion_equivalence.py' -v
+      - name: Check kc ait backup capacity and peace context
+        run: |
+          python scripts/analyze_kc_ait_backup_capacity_and_peace_context.py
+          python -m unittest discover -s scripts -p 'test_kc_ait_backup_capacity_and_peace_context.py' -v

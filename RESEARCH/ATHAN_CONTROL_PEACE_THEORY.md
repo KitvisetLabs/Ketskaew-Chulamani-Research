@@ -124,3 +124,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R124](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r124--empathy-gains-coexist-with-weaker-self-reported-conflict-skills) independent 2026 Lebanon contact/empathy trial: behavior gains, adverse competence and parental integration remain distinct; no universal or KC-specific efficacy and no coercion.
 
 [KC-CF-R126](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r126--place-based-emotional-engagement-does-not-establish-peace) place-based museum comparison: emotion, approval, equivalent-small attitudes and rights remain distinct, no KC efficacy.
+
+[KC-CF-R127](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r127--facility-backup-inventory-and-distinct-place-based-peace-context) Chile positive attitude evidence contrasts Belfast null, different outcomes/context; no KC or spiritual evidence and no coerced participation.
