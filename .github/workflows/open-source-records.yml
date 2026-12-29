@@ -235,3 +235,7 @@ jobs:
         run: |
           python scripts/analyze_kc_awg_inventory_comparison_gate.py
           python -m unittest discover -s scripts -p 'test_kc_awg_inventory_comparison_gate.py' -v
+      - name: Check dgr catalog coverage gate
+        run: |
+          python scripts/analyze_dgr_catalog_coverage_gate.py
+          python -m unittest discover -s scripts -p 'test_dgr_catalog_coverage_gate.py' -v

@@ -1,0 +1,39 @@
+{
+  "source": "https://data.go.th/dataset/dgr",
+  "status": "actual_catalog_metadata_and_synthetic_control",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "public_only_vs_mixed",
+      "dataset": "dgr",
+      "local_records": null,
+      "coverage": "public_fresh_operational",
+      "target": "all_assets",
+      "expect": "hold"
+    },
+    {
+      "id": "observatory_vs_supply",
+      "dataset": "tgms",
+      "local_records": null,
+      "coverage": "monitoring_active",
+      "target": "supply_wells",
+      "expect": "hold"
+    },
+    {
+      "id": "template_zero",
+      "dataset": "dgr",
+      "local_records": null,
+      "coverage": "public_fresh_operational",
+      "target": "public_fresh_operational",
+      "expect": "hold"
+    },
+    {
+      "id": "synthetic_matching",
+      "dataset": "synthetic",
+      "local_records": 2,
+      "coverage": "synthetic_type",
+      "target": "synthetic_type",
+      "expect": "reconciliation_candidate"
+    }
+  ]
+}
