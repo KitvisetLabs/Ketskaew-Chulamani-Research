@@ -1,0 +1,48 @@
+{
+  "source": "Sieverding et al 2026 DOI10.1371/journal.pone.0336198",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "pilot",
+      "randomized": 206,
+      "followup": 177,
+      "attended": 70,
+      "inferred_arm": 92,
+      "voluntary": true,
+      "expect": [
+        29,
+        85.92,
+        76.09,
+        "comparative_only"
+      ]
+    },
+    {
+      "id": "forced",
+      "randomized": 206,
+      "followup": 177,
+      "attended": 70,
+      "inferred_arm": 92,
+      "voluntary": false,
+      "expect": [
+        29,
+        85.92,
+        76.09,
+        "stop"
+      ]
+    },
+    {
+      "id": "unknown",
+      "randomized": 206,
+      "followup": 177,
+      "attended": 70,
+      "inferred_arm": 92,
+      "voluntary": null,
+      "expect": [
+        29,
+        85.92,
+        76.09,
+        "hold"
+      ]
+    }
+  ]
+}

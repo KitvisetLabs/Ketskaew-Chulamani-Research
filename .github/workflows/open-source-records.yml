@@ -455,3 +455,7 @@ jobs:
         run: |
           python scripts/analyze_kc_edge_water_individual_joint_scope.py
           python -m unittest discover -s scripts -p 'test_kc_edge_water_individual_joint_scope.py' -v
+      - name: Check peace community center pilot scope
+        run: |
+          python scripts/analyze_peace_community_center_pilot_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_community_center_pilot_scope.py' -v

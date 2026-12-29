@@ -104,3 +104,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R103](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r103--independent-wash-long-run-infrastructure-water-quality-and-health-endpoints) adds real material/institutional improvements but nonmatching household quality and health outcomes, explicit rights stop and no KC peace/health efficacy.
 
 [KC-CF-R105](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r105--same-wash-trial-early-and-late-access-estimates-overlap-not-independent-replication) adds early/late same-trial comparison; governance and reported access are not health or peace outcomes, and consent remains independent.
+
+[KC-CF-R107](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r107--independent-physical-community-center-intervention-participation-and-outcome-scope) adds distinct real community center pilot, invitation/attendance/survey coverage and positive belonging versus null trust; voluntary rights remain non-negotiable, no site or spiritual efficacy.
