@@ -131,3 +131,7 @@ jobs:
         run: |
           python scripts/analyze_station_climate_reference.py
           python -m unittest discover -s scripts -p 'test_station_climate_reference.py' -v
+      - name: Check regional pan rainfall arithmetic without site water-budget claim
+        run: |
+          python scripts/analyze_station_pan_reference.py
+          python -m unittest discover -s scripts -p 'test_station_pan_reference.py' -v

@@ -1,0 +1,74 @@
+{
+  "id": "KC-CF-R27",
+  "status": "actual_regional_pan_evaporation_reference_not_water_balance",
+  "sources": [
+    {
+      "creator": "Thai Meteorological Department, 30 Year Period Climatological Data Working Group",
+      "url": "https://ubonmet.tmd.go.th/files/MetInfo/climate_normal.pdf#page=38",
+      "version": "1991–2020 Climatological Data, printed p.32 station MAHASARAKHAM 48382 and preface p.ii Class A pan measurement",
+      "rights": "agency source factual selected numbers only; no full table/series reproduced",
+      "accessed": "2026-12-29"
+    },
+    {
+      "creator": "R.G. Allen, L.S. Pereira, D. Raes, M. Smith, FAO",
+      "url": "https://www.fao.org/4/x0490e/x0490e08.htm",
+      "version": "FAO Irrigation and Drainage Paper 56 (1998), chapter 4 pan evaporation method",
+      "rights": "FAO copyright; factual explanation only; no coefficients/table/code reproduced",
+      "accessed": "2026-12-29",
+      "point": "pan measures climate influences; reference crop ET differs and pan coefficients depend on local siting and environment"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Separate conditions and missing evidence; not technical proof"
+  },
+  "station_id": 48382,
+  "prior_source_fixture": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/8ac24c242f834d04a8a726c0191840f167cedbcd/02-Design-and-Architecture/pre_feasibility/station_climate_reference.json",
+  "comparisons": [
+    {
+      "period": "Annual",
+      "rain_mm": 1315.7,
+      "pan_mm": 1637.5,
+      "expected_difference_mm": -321.8
+    },
+    {
+      "period": "Apr",
+      "rain_mm": 93.4,
+      "pan_mm": 175.6,
+      "expected_difference_mm": -82.2
+    },
+    {
+      "period": "Aug+Sep",
+      "rain_mm": 513.5,
+      "pan_mm": 240.2,
+      "expected_difference_mm": 273.3
+    }
+  ],
+  "actual": {
+    "site": null,
+    "actual_pool_surface": null,
+    "pool_evaporation": null,
+    "actual_water_loss": null,
+    "recirculation": null,
+    "makeup": null,
+    "awc_supply": null,
+    "site_water_balance": null
+  },
+  "inputs": [
+    "C01",
+    "C04",
+    "C09",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C21"
+  ],
+  "limits": "Difference of regional climatological depth summaries only, not co-observed event balance, pool evaporation, AWH yield, crop ET, runoff/storage, sizing, site water debt or availability. TMD Class A pan in open terrain differs from architectural water feature/spray. No crop coefficients transferred, no sunlight fill and no site conflation.",
+  "next": "Owner-confirmed actual Na Phu site and qualified local water-feature geometry/spray/operation, time-paired meteorological source records and evaporation measurements with treatment loss, runoff/makeup/quality and independent engineer review; AWG Na Pho separate."
+}
