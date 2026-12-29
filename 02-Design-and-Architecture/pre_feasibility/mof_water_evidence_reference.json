@@ -1,0 +1,83 @@
+{
+  "id": "KC-CF-R13",
+  "status": "published experimental reference values only, physical KC yield unknown",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "creator": "Farhad Fathieh, Markus J. Kalmutzki, Eugene A. Kapustin, Peter J. Waller, Jingjing Yang, Omar M. Yaghi",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5993474/",
+      "doi": "10.1126/sciadv.aat3198",
+      "version": "Science Advances 4 (2018), eaat3198, study results; accessed 2026-12-29",
+      "rights": "Article CC BY-NC (noncommercial); link and factual published values only, no copied prose, tables, data file, figures or adapted article; this repository's Apache license does not extend to article",
+      "point": "MOF-801 0.550 kg, up to 78 g laboratory and 55 g Arizona water per day/night cycle, field natural cooling and sunlight at RH 5–40%"
+    },
+    {
+      "creator": "Nikita Hanikel, Mathieu S. Prévot, Farhad Fathieh, Eugene A. Kapustin, Hao Lyu, Haoze Wang, Nicolas J. Diercks, T. Grant Glover, Omar M. Yaghi",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acscentsci.9b00745",
+      "doi": "10.1021/acscentsci.9b00745",
+      "version": "ACS Central Science 5 (2019) 1699–1706, abstract and author disclosures; accessed 2026-12-29",
+      "rights": "ACS AuthorChoice noncommercial article terms; cite factual values only, no article text, tables, figures or adaptations redistributed",
+      "point": "MOF-303 multi-cycle device: 1.3 L/kg/day indoors RH32%, 27°C; 0.7 L/kg/day Mojave, conditions as extreme as RH10%, 27°C; different operating energy/cycle boundary; disclosed commercial ties Yaghi/Kapustin"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/2d716df86b184c86c95a0eae54fff6f06fe85cce/docs/AW_M03D_IRRIGATION_RESERVE_2026-12-29.md",
+      "version": "2d716df86b184c86c95a0eae54fff6f06fe85cce",
+      "rights": "Apache-2.0 authorized originals, external rights separate",
+      "accessed": "2026-12-29",
+      "point": "Distinct newly usable water vs capacity and timing; do not transfer site or demand"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Conditional context changes measured result; doctrine is not chemical or engineering proof"
+  },
+  "mof801": {
+    "sorbent_mass_kg": "0.550",
+    "laboratory_water_g": "78",
+    "arizona_water_g": "55",
+    "field_rh_percent_min": 5,
+    "field_rh_percent_max": 40,
+    "unit": "grams per day-night cycle",
+    "expected_lab_g_kg_cycle": "141.8",
+    "expected_field_g_kg_cycle": "100.0",
+    "expected_field_to_lab_percent": "70.5"
+  },
+  "mof303": {
+    "indoor_l_kg_day": "1.3",
+    "indoor_rh_percent": 32,
+    "field_l_kg_day": "0.7",
+    "field_rh_as_low_as_pct": 10,
+    "temperature_c": 27,
+    "unit": "liters per kg MOF per day",
+    "scope": "Rapid cycling device, different design and energy boundary; do not convert to same-site output or rank raw materials from these values"
+  },
+  "actual": {
+    "kc_supply_l_day": null,
+    "usable_after_treatment_l_day": null,
+    "kc_site_climate": null,
+    "selected_material": null,
+    "energy_metering": null,
+    "actual_sorbent_mass_kg": null,
+    "actual_cycling": null,
+    "water_quality": null
+  },
+  "required": [
+    "Approved Na Phu site scope separate from Na Pho AW context",
+    "Time aligned RH/temperature, airflow/solar conditions",
+    "Actual chosen sorbent safety, supplier and full rights",
+    "Sorption/desorption cycle, heat recovery, losses, measured fresh output, energy",
+    "Independent water quality and usable net makeup, no gross recirculation counted",
+    "Qualified engineering, environmental and approved validation before actual design/procurement"
+  ]
+}
