@@ -1,0 +1,65 @@
+{
+  "actual_kc_supply": null,
+  "cases": [
+    {
+      "id": "observed KMUTT",
+      "ml": 14.4,
+      "h": 24,
+      "comparable": true,
+      "expect": {
+        "conditional_daily_ml": 14.4,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "source KMUTNB",
+      "ml": 119.2,
+      "h": null,
+      "comparable": false,
+      "expect": {
+        "conditional_daily_ml": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "hypothetical eight hours",
+      "ml": 119.2,
+      "h": 8,
+      "comparable": true,
+      "expect": {
+        "conditional_daily_ml": 357.6,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "hypothetical 24 hours",
+      "ml": 119.2,
+      "h": 24,
+      "comparable": true,
+      "expect": {
+        "conditional_daily_ml": 119.2,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "zero hours",
+      "ml": 119.2,
+      "h": 0,
+      "comparable": true,
+      "expect": {
+        "conditional_daily_ml": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "unknown paired regime",
+      "ml": 119.2,
+      "h": 8,
+      "comparable": null,
+      "expect": {
+        "conditional_daily_ml": null,
+        "actual_kc_supply": null
+      }
+    }
+  ]
+}
