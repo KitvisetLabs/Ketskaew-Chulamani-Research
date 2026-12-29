@@ -1,0 +1,42 @@
+{
+  "source": "Kia et al 2026 primary §4.7",
+  "actual_KC_site": null,
+  "cases": [
+    {
+      "id": "larger_gross",
+      "gross_a": 19,
+      "area_a": 95.1,
+      "gross_b": 16,
+      "area_b": 64.1,
+      "quality": true,
+      "expect": "gross_up_density_down"
+    },
+    {
+      "id": "same_density",
+      "gross_a": 24,
+      "area_a": 96,
+      "gross_b": 16,
+      "area_b": 64,
+      "quality": true,
+      "expect": "other"
+    },
+    {
+      "id": "unknown_quality",
+      "gross_a": 19,
+      "area_a": 95.1,
+      "gross_b": 16,
+      "area_b": 64.1,
+      "quality": null,
+      "expect": "hold"
+    },
+    {
+      "id": "reject",
+      "gross_a": 19,
+      "area_a": 95.1,
+      "gross_b": 16,
+      "area_b": 64.1,
+      "quality": false,
+      "expect": "hold"
+    }
+  ]
+}
