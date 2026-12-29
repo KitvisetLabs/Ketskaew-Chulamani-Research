@@ -1,0 +1,30 @@
+{
+  "source": "Walailak University 2025 and 2026 institutional reports, source-conditioned arithmetic",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "published",
+      "annual": 129821,
+      "daily": 960.37,
+      "days": 365,
+      "expect": [
+        270.31,
+        729.88,
+        2.7,
+        76
+      ]
+    },
+    {
+      "id": "same_scope_toy",
+      "annual": 129821,
+      "daily": 355.67397260273975,
+      "days": 365,
+      "expect": [
+        270.31,
+        270.31,
+        1,
+        76
+      ]
+    }
+  ]
+}

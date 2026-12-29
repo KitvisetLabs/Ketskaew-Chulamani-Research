@@ -459,3 +459,7 @@ jobs:
         run: |
           python scripts/analyze_peace_community_center_pilot_scope.py
           python -m unittest discover -s scripts -p 'test_peace_community_center_pilot_scope.py' -v
+      - name: Check kc walailak reported reuse denominator conflict
+        run: |
+          python scripts/analyze_kc_walailak_reported_reuse_denominator_conflict.py
+          python -m unittest discover -s scripts -p 'test_kc_walailak_reported_reuse_denominator_conflict.py' -v
