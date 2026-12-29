@@ -451,3 +451,7 @@ jobs:
         run: |
           python scripts/analyze_kc_wash_longitudinal_same_trial_scope.py
           python -m unittest discover -s scripts -p 'test_kc_wash_longitudinal_same_trial_scope.py' -v
+      - name: Check kc edge water individual joint scope
+        run: |
+          python scripts/analyze_kc_edge_water_individual_joint_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_edge_water_individual_joint_scope.py' -v

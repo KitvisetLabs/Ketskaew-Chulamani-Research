@@ -1,0 +1,45 @@
+{
+  "source": "Chinda et al 2026 Table4 and Table8",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "published",
+      "parts": [
+        23.61,
+        21.71,
+        12.23,
+        8.71
+      ],
+      "joint": 60.1,
+      "expect": [
+        66.26,
+        6.16
+      ]
+    },
+    {
+      "id": "unknown_combined",
+      "parts": [
+        23.61,
+        21.71,
+        12.23,
+        8.71
+      ],
+      "joint": null,
+      "expect": [
+        66.26,
+        null
+      ]
+    },
+    {
+      "id": "condensate_only",
+      "parts": [
+        0.16
+      ],
+      "joint": null,
+      "expect": [
+        0.16,
+        null
+      ]
+    }
+  ]
+}
