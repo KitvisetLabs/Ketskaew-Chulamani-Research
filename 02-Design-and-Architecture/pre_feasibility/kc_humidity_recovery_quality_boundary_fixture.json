@@ -1,0 +1,96 @@
+{
+  "source": "https://doi.org/10.1002/advs.76145",
+  "actual": {
+    "rate": null,
+    "accepted_fraction": null,
+    "building": null,
+    "humidity": null,
+    "energy": null
+  },
+  "cases": [
+    {
+      "id": "gross-only",
+      "rate": 1.1,
+      "days": 30,
+      "accepted": null,
+      "chain": true,
+      "same_scope": false,
+      "expect": {
+        "gross_kg_m2": 33,
+        "qualified_kg_m2": null,
+        "state": "hold",
+        "actual": null
+      }
+    },
+    {
+      "id": "qualified half",
+      "rate": 1.1,
+      "days": 30,
+      "accepted": 0.5,
+      "chain": true,
+      "same_scope": true,
+      "expect": {
+        "gross_kg_m2": 33,
+        "qualified_kg_m2": 16.5,
+        "state": "review_only",
+        "actual": null
+      }
+    },
+    {
+      "id": "qualified none",
+      "rate": 1.1,
+      "days": 30,
+      "accepted": 0,
+      "chain": true,
+      "same_scope": true,
+      "expect": {
+        "gross_kg_m2": 33,
+        "qualified_kg_m2": 0,
+        "state": "review_only",
+        "actual": null
+      }
+    },
+    {
+      "id": "year hypothetical",
+      "rate": 1.1,
+      "days": 365,
+      "accepted": 1,
+      "chain": true,
+      "same_scope": true,
+      "expect": {
+        "gross_kg_m2": 401.5,
+        "qualified_kg_m2": 401.5,
+        "state": "review_only",
+        "actual": null
+      }
+    },
+    {
+      "id": "unknown chain",
+      "rate": 1.1,
+      "days": 30,
+      "accepted": 1,
+      "chain": null,
+      "same_scope": true,
+      "expect": {
+        "gross_kg_m2": 33,
+        "qualified_kg_m2": null,
+        "state": "hold",
+        "actual": null
+      }
+    },
+    {
+      "id": "unsafe",
+      "rate": 1.1,
+      "days": 30,
+      "accepted": 1,
+      "chain": false,
+      "same_scope": true,
+      "expect": {
+        "gross_kg_m2": 33,
+        "qualified_kg_m2": null,
+        "state": "stop",
+        "actual": null
+      }
+    }
+  ]
+}

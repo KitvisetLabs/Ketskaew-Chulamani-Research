@@ -327,3 +327,7 @@ jobs:
         run: |
           python scripts/analyze_kc_water_chain_operational_verification.py
           python -m unittest discover -s scripts -p 'test_kc_water_chain_operational_verification.py' -v
+      - name: Check kc humidity recovery quality boundary
+        run: |
+          python scripts/analyze_kc_humidity_recovery_quality_boundary.py
+          python -m unittest discover -s scripts -p 'test_kc_humidity_recovery_quality_boundary.py' -v
