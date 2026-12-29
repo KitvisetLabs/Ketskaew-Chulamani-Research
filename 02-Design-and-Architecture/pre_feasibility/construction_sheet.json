@@ -1,0 +1,965 @@
+{
+  "id": "KC-CF-R01",
+  "version": "0.1.0",
+  "date": "2026-12-29",
+  "source_commit": "37e538e49c98311352248033b781d75cb5cc104b",
+  "primary_objective": "research toward real-world construction alongside mandatory P-007 peace purpose",
+  "status": "pre_feasibility_template_no_design_or_construction_approval",
+  "site": {
+    "proposal_area": "Na Phu, Yang Si Surat, Maha Sarakham, Thailand",
+    "exact_site_confirmed": false,
+    "actual_coordinates": null,
+    "actual_parcel": null,
+    "not_same_as": "AWG initial research context Na Pho, Buri Ram; do not import as KC site",
+    "sources": [
+      {
+        "creator": "KitvisetLabs",
+        "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+        "version": "37e538e49c98311352248033b781d75cb5cc104b",
+        "accessed": "2026-12-29",
+        "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+        "point": "Na Phu proposed region; exact parcel unknown"
+      },
+      {
+        "creator": "KitvisetLabs",
+        "url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/8bc1152b44d673d6f268c3001c4f3cfdb743f583/README.md",
+        "version": "8bc1152b44d673d6f268c3001c4f3cfdb743f583",
+        "accessed": "2026-12-29",
+        "rights_note": "Apache-2.0 root LICENSE at same commit for authorized project originals; third-party rights remain separate",
+        "point": "distinct AWG design context Na Pho/Buri Ram"
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "KC-REQ-001",
+      "description": "Tavatimsa celestial temple, not wat; human-world representation distinct",
+      "status": "owner_confirmed_concept",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        }
+      ]
+    },
+    {
+      "id": "KC-REQ-002",
+      "description": "Eiffel-like form, seven pillars and seven inverted-bell subsidiary stupas",
+      "status": "owner_confirmed_concept",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        }
+      ]
+    },
+    {
+      "id": "KC-REQ-003",
+      "description": "Transparent stupas arranged around central stupa",
+      "status": "owner_confirmed_concept",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        }
+      ]
+    },
+    {
+      "id": "KC-REQ-004",
+      "description": "Black world-map globe finial",
+      "status": "owner_confirmed_concept",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        }
+      ]
+    },
+    {
+      "id": "KC-REQ-005",
+      "description": "Continuous sacred-water display to central pool",
+      "status": "owner_confirmed_desired_effect",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        }
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "C01",
+      "name": "Exact site parcel + coordinates",
+      "domain": "site",
+      "unit": "identifier",
+      "lanes": "KC-02/KC-07",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "Na Phu proposed region; exact parcel unknown"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/datasets/m2-site-baseline/README.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "14 indicator metadata and missingness"
+        },
+        {
+          "creator": "Department of Lands, Thailand",
+          "url": "https://www.dol.go.th/cco-bangpakong/press-release/news-1797480136/",
+          "version": "LandsMaps public guidance accessed 2026-12-29",
+          "accessed": "2026-12-29",
+          "rights_note": "Reference only, no parcel or personal data copied; official survey/title verification still required",
+          "point": "preliminary map search is not legal boundary confirmation"
+        }
+      ],
+      "next_evidence_required": "Owner-approved public-appropriate scope; no map centroid or unrelated site substituted."
+    },
+    {
+      "id": "C02",
+      "name": "Legal land tenure/title/boundary + owner participation",
+      "domain": "site",
+      "unit": "document",
+      "lanes": "KC-02/KC-07",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "Na Phu proposed region; exact parcel unknown"
+        },
+        {
+          "creator": "Department of Lands, Thailand",
+          "url": "https://www.dol.go.th/cco-bangpakong/press-release/news-1797480136/",
+          "version": "LandsMaps public guidance accessed 2026-12-29",
+          "accessed": "2026-12-29",
+          "rights_note": "Reference only, no parcel or personal data copied; official survey/title verification still required",
+          "point": "preliminary map search is not legal boundary confirmation"
+        }
+      ],
+      "next_evidence_required": "Official title and survey/rights review; map-only no proof."
+    },
+    {
+      "id": "C03",
+      "name": "Planning land-use screening & approvals",
+      "domain": "site",
+      "unit": "document",
+      "lanes": "KC-02/KC-03/KC-07",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "Na Phu proposed region; exact parcel unknown"
+        },
+        {
+          "creator": "Department of Public Works and Town & Country Planning, Thailand",
+          "url": "https://townsquare.dpt.go.th/lup",
+          "version": "live screening portal accessed 2026-12-29",
+          "accessed": "2026-12-29",
+          "rights_note": "Page copyright reserved; reference only, no material copied; obtain qualified review/actual official clearance",
+          "point": "land-use screening only"
+        }
+      ],
+      "next_evidence_required": "Confirm current authorized land use and competent approvals; portal is only screening."
+    },
+    {
+      "id": "C04",
+      "name": "Topography, access, drainage/flood, utilities",
+      "domain": "site",
+      "unit": "survey",
+      "lanes": "KC-02/KC-04",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "Na Phu proposed region; exact parcel unknown"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/datasets/m2-site-baseline/README.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "14 indicator metadata and missingness"
+        }
+      ],
+      "next_evidence_required": "Survey with datum, seasonal risk and actual service boundaries."
+    },
+    {
+      "id": "C05",
+      "name": "Geotechnical/site foundation data",
+      "domain": "site",
+      "unit": "survey",
+      "lanes": "KC-02/KC-03",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/MANAGED_AQUIFER_RECHARGE.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "site hydrogeology and recharge not demonstrated"
+        }
+      ],
+      "next_evidence_required": "Licensed competent review; no foundation design from assumed soil."
+    },
+    {
+      "id": "C06",
+      "name": "Building dimensions/height/footprint",
+      "domain": "design",
+      "unit": "m",
+      "lanes": "KC-02",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        }
+      ],
+      "next_evidence_required": "Owner-confirmed design brief; preserve seven pillars and canonical forms."
+    },
+    {
+      "id": "C07",
+      "name": "Occupancy and intended room/use program",
+      "domain": "design",
+      "unit": "persons",
+      "lanes": "KC-02/KC-07",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "P-007 highest peace purpose, not causal proof"
+        }
+      ],
+      "next_evidence_required": "Define accessible and voluntary use with public participation."
+    },
+    {
+      "id": "C08",
+      "name": "Pillar geometry/section/material and connection strategy",
+      "domain": "design",
+      "unit": "design_package",
+      "lanes": "KC-02/KC-03",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        }
+      ],
+      "next_evidence_required": "Engineer-reviewed load paths and design basis; no dimensions invented."
+    },
+    {
+      "id": "C09",
+      "name": "Transparent stupa material properties, durability and mounting",
+      "domain": "design",
+      "unit": "design_package",
+      "lanes": "KC-02/KC-03",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        }
+      ],
+      "next_evidence_required": "Compare structural/fire/weathering and maintenance evidence."
+    },
+    {
+      "id": "C10",
+      "name": "Black globe finial mass, support and condenser/maintenance needs",
+      "domain": "design",
+      "unit": "design_package",
+      "lanes": "KC-02/KC-04",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/ATMOSPHERIC_WATER_HARVESTING.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "night sorption/day regeneration/condenser/buffer; production vs display separation"
+        }
+      ],
+      "next_evidence_required": "Separate symbolic geometry and engineered heat rejection; access/inspection requirements."
+    },
+    {
+      "id": "C11",
+      "name": "Wind, seismic and other design actions / load combinations",
+      "domain": "design",
+      "unit": "design_package",
+      "lanes": "KC-02/KC-03",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        }
+      ],
+      "next_evidence_required": "Site-specific qualified structural review and adopted standards before sizing."
+    },
+    {
+      "id": "C12",
+      "name": "Internal recirculating display flow and operation time",
+      "domain": "operations",
+      "unit": "L/min; min/day",
+      "lanes": "KC-04",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/ATMOSPHERIC_WATER_HARVESTING.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "night sorption/day regeneration/condenser/buffer; production vs display separation"
+        }
+      ],
+      "next_evidence_required": "Measure or set design criterion; flow is not freshwater production."
+    },
+    {
+      "id": "C13",
+      "name": "Evaporation, leakage and bleed/discharge",
+      "domain": "operations",
+      "unit": "L/day",
+      "lanes": "KC-04/KC-05A",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/ATMOSPHERIC_WATER_HARVESTING.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "night sorption/day regeneration/condenser/buffer; production vs display separation"
+        }
+      ],
+      "next_evidence_required": "Separate actual losses by mechanism; no placeholder zero."
+    },
+    {
+      "id": "C14",
+      "name": "Usable AWH makeup water after treatment/loss",
+      "domain": "operations",
+      "unit": "L/day",
+      "lanes": "KC-04/KC-05A",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/ATMOSPHERIC_WATER_HARVESTING.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "night sorption/day regeneration/condenser/buffer; production vs display separation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/datasets/m2-site-baseline/README.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "14 indicator metadata and missingness"
+        }
+      ],
+      "next_evidence_required": "Measured site-specific yield with quality evidence; no target 1,000 L/day assumed."
+    },
+    {
+      "id": "C15",
+      "name": "Reservoir/required makeup and permitted other inputs",
+      "domain": "operations",
+      "unit": "L/day; L",
+      "lanes": "KC-04/KC-05A/KC-05B",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/ATMOSPHERIC_WATER_HARVESTING.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "night sorption/day regeneration/condenser/buffer; production vs display separation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/MANAGED_AQUIFER_RECHARGE.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "site hydrogeology and recharge not demonstrated"
+        }
+      ],
+      "next_evidence_required": "Water budget, storage change, recovery, quality and legal source; no automatic groundwater link."
+    },
+    {
+      "id": "C16",
+      "name": "Solar and electricity/thermal budget with safety and backup",
+      "domain": "operations",
+      "unit": "kWh/day; MJ/day",
+      "lanes": "KC-04/KC-05A",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/ATMOSPHERIC_WATER_HARVESTING.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "night sorption/day regeneration/condenser/buffer; production vs display separation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/datasets/m2-site-baseline/README.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "14 indicator metadata and missingness"
+        }
+      ],
+      "next_evidence_required": "Full measured or clearly labelled scenario energy demand."
+    },
+    {
+      "id": "C17",
+      "name": "Construction sequence, equipment, temporary works and QA/QC",
+      "domain": "construction",
+      "unit": "method_package",
+      "lanes": "KC-03/KC-06",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        }
+      ],
+      "next_evidence_required": "Only after approved design and qualified review; safe lifting/working-at-height and inspection."
+    },
+    {
+      "id": "C18",
+      "name": "Bill of materials and quantity schedule",
+      "domain": "construction",
+      "unit": "quantity_schedule",
+      "lanes": "KC-03/KC-07",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/INVESTMENT_AND_GOVERNANCE_MODEL.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "designer, investor and governance roles; not investment terms"
+        }
+      ],
+      "next_evidence_required": "Derived from dimensioned reviewed design; separate provisional quantities."
+    },
+    {
+      "id": "C19",
+      "name": "Capital cost, maintenance and funding roles",
+      "domain": "construction",
+      "unit": "THB",
+      "lanes": "KC-03/KC-07",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/INVESTMENT_AND_GOVERNANCE_MODEL.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "designer, investor and governance roles; not investment terms"
+        }
+      ],
+      "next_evidence_required": "Versioned quotes and assumptions, lifecycle cost and transparent risk; no investment guarantee."
+    },
+    {
+      "id": "C20",
+      "name": "Fire, accessibility, emergency and public safety/permits",
+      "domain": "construction",
+      "unit": "review_record",
+      "lanes": "KC-02/KC-03/KC-06",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "Na Phu proposed region; exact parcel unknown"
+        },
+        {
+          "creator": "Department of Public Works and Town & Country Planning, Thailand",
+          "url": "https://townsquare.dpt.go.th/lup",
+          "version": "live screening portal accessed 2026-12-29",
+          "accessed": "2026-12-29",
+          "rights_note": "Page copyright reserved; reference only, no material copied; obtain qualified review/actual official clearance",
+          "point": "land-use screening only"
+        }
+      ],
+      "next_evidence_required": "Competent authority and licensed review; no permit claimed."
+    },
+    {
+      "id": "C21",
+      "name": "Installation, inspection, commissioning and operating readiness",
+      "domain": "construction",
+      "unit": "test_plan",
+      "lanes": "KC-04/KC-06/KC-08",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        }
+      ],
+      "next_evidence_required": "Phased verified acceptance and maintenance owner before real opening."
+    },
+    {
+      "id": "C22",
+      "name": "Feedstock, water/resource/service baseline",
+      "domain": "site",
+      "unit": "evidence_register",
+      "lanes": "KC-05/KC-07",
+      "actual_status": "unknown",
+      "actual_value": null,
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/BIOMASS_BIOREFINERY.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "feedstock testing and economics"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "Na Phu proposed region; exact parcel unknown"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/datasets/m2-site-baseline/README.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "14 indicator metadata and missingness"
+        }
+      ],
+      "next_evidence_required": "Cross-lane source data and uncertainty required; no city development assumed."
+    }
+  ],
+  "lanes": [
+    {
+      "id": "KC-01",
+      "name": "Origin/canon and peace purpose",
+      "evidence_status": "baseline_concept_only",
+      "next": "Verify owner-approved original forms, terms and ethical P-007; comparative scripture separate from empirical results.",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "P-007 highest peace purpose, not causal proof"
+        }
+      ]
+    },
+    {
+      "id": "KC-02",
+      "name": "Design and architecture",
+      "evidence_status": "requirements_captured_design_open",
+      "next": "Owner-confirmed dimensions/use brief then design alternatives, site/structural feasibility and reviewed drawings.",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "owner-confirmed concept/requirements; not physical fact or design approval"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        }
+      ]
+    },
+    {
+      "id": "KC-03",
+      "name": "Construction methods and safety",
+      "evidence_status": "not_started",
+      "next": "Method sequence, temporary works, BOM/quantities/cost, risk and qualified approval after drawing/site gates.",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        }
+      ]
+    },
+    {
+      "id": "KC-04",
+      "name": "Integrated operations",
+      "evidence_status": "conceptual",
+      "next": "Process interfaces and water-energy balances; keep recirculation and fresh makeup separate; operation/maintenance requirements.",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/ATMOSPHERIC_WATER_HARVESTING.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "night sorption/day regeneration/condenser/buffer; production vs display separation"
+        }
+      ]
+    },
+    {
+      "id": "KC-05",
+      "name": "Technology (AWH, MAR, biomass)",
+      "evidence_status": "literature_only",
+      "next": "AWH literature and bounded comparisons, separate geohydrology/MAR and Pangola feedstock/biorefinery data; no site production measured.",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/ATMOSPHERIC_WATER_HARVESTING.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "night sorption/day regeneration/condenser/buffer; production vs display separation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/MANAGED_AQUIFER_RECHARGE.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "site hydrogeology and recharge not demonstrated"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/BIOMASS_BIOREFINERY.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "feedstock testing and economics"
+        }
+      ]
+    },
+    {
+      "id": "KC-06",
+      "name": "Experiments and validation",
+      "evidence_status": "protocol_only",
+      "next": "Preregister acceptance criteria and independent design/test review; actual bench/field/commissioning only after safety authorization.",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/RESEARCH_STATUS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "evidence stage M1 substantially captured/M2 incomplete"
+        }
+      ]
+    },
+    {
+      "id": "KC-07",
+      "name": "Economy/environment/city",
+      "evidence_status": "framework_drafted",
+      "next": "Cost and resource/rights/market/TEA/LCA/community analysis grounded in actual evidence, separate local economy and benefits.",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "Na Phu proposed region; exact parcel unknown"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/INVESTMENT_AND_GOVERNANCE_MODEL.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "designer, investor and governance roles; not investment terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "P-007 highest peace purpose, not causal proof"
+        }
+      ]
+    },
+    {
+      "id": "KC-08",
+      "name": "Integration and independent review",
+      "evidence_status": "ongoing",
+      "next": "Tie design requirement IDs, interface inputs/outputs, risks, evidence and gate status; report negative outcomes and handoff.",
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/MASTER_RESEARCH_PLAN.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "KC01–08/gates"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/RESEARCH_STATUS.md",
+          "version": "37e538e49c98311352248033b781d75cb5cc104b",
+          "accessed": "2026-12-29",
+          "rights_note": "Original project material Apache-2.0 where rights holder authorized; third-party rights remain separate",
+          "point": "evidence stage M1 substantially captured/M2 incomplete"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "SYN-01",
+      "label": "Illustrative recirculation with shortage; not measured",
+      "status": "synthetic_not_site",
+      "flow_l_min": 10,
+      "operating_min_day": 480,
+      "evap_l_day": 100,
+      "leak_l_day": 20,
+      "bleed_l_day": 15,
+      "storage_increase_l_day": 0,
+      "usable_awh_l_day": 50,
+      "other_approved_supply_l_day": 0,
+      "expected": {
+        "gross_recirculation_l_day": 4800,
+        "makeup_requirement_l_day": 135,
+        "supply_l_day": 50,
+        "shortfall_l_day": 85,
+        "surplus_l_day": 0
+      }
+    },
+    {
+      "id": "SYN-02",
+      "label": "Illustrative reserve fill with surplus; not measured",
+      "status": "synthetic_not_site",
+      "flow_l_min": 5,
+      "operating_min_day": 720,
+      "evap_l_day": 80,
+      "leak_l_day": 10,
+      "bleed_l_day": 10,
+      "storage_increase_l_day": 20,
+      "usable_awh_l_day": 150,
+      "other_approved_supply_l_day": 0,
+      "expected": {
+        "gross_recirculation_l_day": 3600,
+        "makeup_requirement_l_day": 120,
+        "supply_l_day": 150,
+        "shortfall_l_day": 0,
+        "surplus_l_day": 30
+      }
+    }
+  ],
+  "actual_water_balance": null
+}
