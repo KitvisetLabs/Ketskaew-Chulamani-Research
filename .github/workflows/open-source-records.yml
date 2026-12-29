@@ -83,3 +83,7 @@ jobs:
         run: |
           python scripts/analyze_joint_water_power.py
           python -m unittest discover -s scripts -p 'test_joint_water_power.py' -v
+      - name: Validate envelope thermal coefficient reference units
+        run: |
+          python scripts/analyze_thermal_expansion_reference.py
+          python -m unittest discover -s scripts -p 'test_thermal_expansion_reference.py' -v
