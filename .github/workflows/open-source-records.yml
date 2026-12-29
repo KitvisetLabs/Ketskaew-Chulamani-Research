@@ -299,3 +299,7 @@ jobs:
         run: |
           python scripts/analyze_peace_media_context_counterexample.py
           python -m unittest discover -s scripts -p 'test_peace_media_context_counterexample.py' -v
+      - name: Check kc awg joint acceptance dependency
+        run: |
+          python scripts/analyze_kc_awg_joint_acceptance_dependency.py
+          python -m unittest discover -s scripts -p 'test_kc_awg_joint_acceptance_dependency.py' -v
