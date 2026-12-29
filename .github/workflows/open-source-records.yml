@@ -143,3 +143,7 @@ jobs:
         run: |
           python scripts/analyze_na_phu_resource_review.py
           python -m unittest discover -s scripts -p 'test_na_phu_resource_review.py' -v
+      - name: Verify independent Na Phu source area discrepancy without plot inference
+        run: |
+          python scripts/analyze_na_phu_boundary_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_boundary_review.py' -v

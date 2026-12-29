@@ -1,0 +1,70 @@
+{
+  "id": "KC-CF-R30",
+  "status": "actual_official_source_boundary_discrepancy_no_plot_inference",
+  "sources": [
+    {
+      "creator": "องค์การบริหารส่วนตำบลนาภู อำเภอยางสีสุราช จังหวัดมหาสารคาม",
+      "url": "https://www.tambolnaphu.go.th/index.php/basic-data/basic-information-general-condition/19-first-page/basic-data/basic-information-general-condition",
+      "version": "ข้อมูลพื้นฐานสภาพทั่วไป, updated 4 Apr 2565 (2022)",
+      "rights": "Local-government site all rights reserved; isolated facts cited only, no page reproduction",
+      "accessed": "2026-12-29",
+      "point": "reported area 34 km²; 17 villages; western neighbor Ban Du, Na Pho, Buri Ram not same site."
+    },
+    {
+      "creator": "กรมพัฒนาที่ดิน / Maha Sarakham Station Region 5",
+      "url": "https://service.ldd.go.th/lpd/node_modules/img/Landusedistrict/2567/r05_mkm_10.pdf",
+      "version": "report 050/2566 Sep 2023 printed p.6-5 and §3.2",
+      "rights": "agency rights retained; selected factual values only",
+      "accessed": "2026-12-29",
+      "point": "GIS reported total 18,118 rai; preliminary/nonlegal area scope"
+    },
+    {
+      "creator": "Thailand National Statistical Office",
+      "url": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025/52/",
+      "version": "Statistical Yearbook Thailand 2025 p.52 units",
+      "rights": "NSO source rights retained; measurement definition only",
+      "accessed": "2026-12-29",
+      "point": "1 km²=625 rai"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Check conditions and counterexample; not empirical proof"
+  },
+  "reported": {
+    "sao_area_km2": 34,
+    "sao_villages": 17,
+    "ldd_area_rai": 18118,
+    "rai_per_km2": 625
+  },
+  "derived": {
+    "ldd_area_km2": 28.9888,
+    "absolute_area_difference_km2": 5.011199999999999,
+    "relative_difference_against_sao": 0.1473882352941176
+  },
+  "actual": {
+    "parcel": null,
+    "official_boundary_verified": null,
+    "current_boundary_geometry": null,
+    "surveyed_area": null,
+    "ownership": null,
+    "land_use_permission": null,
+    "water_yield": null,
+    "construction_approval": null
+  },
+  "inputs": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C18",
+    "C20",
+    "C21"
+  ],
+  "limits": "Different official historical sources; denominator and GIS boundary versions may differ and discrepancy cannot be resolved from aggregate labels. No accusation, no claim of boundary change; effective legal parcel/coordinates/survey unknown. Do not use area or source historic village counts for plot/site/funding rights. Na Phu Mahasarakham adjacent to but distinct from Ban Du/Na Pho Buri Ram AWG context."
+}
