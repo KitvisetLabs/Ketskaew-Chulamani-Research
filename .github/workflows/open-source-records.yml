@@ -227,3 +227,7 @@ jobs:
         run: |
           python scripts/analyze_yangsi_water_asset_count_audit.py
           python -m unittest discover -s scripts -p 'test_yangsi_water_asset_count_audit.py' -v
+      - name: Check yangsi rice data reconciliation
+        run: |
+          python scripts/analyze_yangsi_rice_data_reconciliation.py
+          python -m unittest discover -s scripts -p 'test_yangsi_rice_data_reconciliation.py' -v
