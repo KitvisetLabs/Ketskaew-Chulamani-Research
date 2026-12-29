@@ -367,3 +367,7 @@ jobs:
         run: |
           python scripts/analyze_peace_school_safety_outcome_temporal_scope.py
           python -m unittest discover -s scripts -p 'test_peace_school_safety_outcome_temporal_scope.py' -v
+      - name: Check kc pattani condensate competing use
+        run: |
+          python scripts/analyze_kc_pattani_condensate_competing_use.py
+          python -m unittest discover -s scripts -p 'test_kc_pattani_condensate_competing_use.py' -v
