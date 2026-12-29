@@ -263,3 +263,7 @@ jobs:
         run: |
           python scripts/analyze_kc_awg_withdrawal_timing_boundary.py
           python -m unittest discover -s scripts -p 'test_kc_awg_withdrawal_timing_boundary.py' -v
+      - name: Check kc awg accepted delivery boundary
+        run: |
+          python scripts/analyze_kc_awg_accepted_delivery_boundary.py
+          python -m unittest discover -s scripts -p 'test_kc_awg_accepted_delivery_boundary.py' -v

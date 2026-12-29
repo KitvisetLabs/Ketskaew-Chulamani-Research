@@ -1,0 +1,67 @@
+{
+  "source": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/99a63bf4d012c79e135f3c51d97f3bc070de16f6/docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "weekly_accept_unknown",
+      "timing": "five_day_week_end",
+      "fraction": null,
+      "paid": null,
+      "expect": [
+        2900,
+        800,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "daily_accept_unknown",
+      "timing": "five_day_operating_draw",
+      "fraction": null,
+      "paid": null,
+      "expect": [
+        3220,
+        800,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "weekly_hypothetical",
+      "timing": "five_day_week_end",
+      "fraction": "3/4",
+      "paid": 1200,
+      "expect": [
+        2900,
+        800,
+        "600",
+        "2"
+      ]
+    },
+    {
+      "id": "daily_hypothetical",
+      "timing": "five_day_operating_draw",
+      "fraction": "3/4",
+      "paid": 1200,
+      "expect": [
+        3220,
+        800,
+        "600",
+        "2"
+      ]
+    },
+    {
+      "id": "zero_usable",
+      "timing": "five_day_operating_draw",
+      "fraction": "0",
+      "paid": 1200,
+      "expect": [
+        3220,
+        800,
+        "0",
+        null
+      ]
+    }
+  ]
+}
