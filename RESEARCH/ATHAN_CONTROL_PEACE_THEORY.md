@@ -110,3 +110,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R109](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r109--community-center-pilot-verify-completer-denominator-and-attrition-no-coerced-attendance) corrects R107's inferred denominator: observed attendance among all assigned 73/104 vs completers 70/92; nonattendance and refusal protected, positive belonging distinct from null trust and no durable evidence.
 
 [KC-CF-R112](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r112--independent-virtual-contact-study-with-behavioral-gains-and-mixed-adverse-opinion-findings) adds independent positive and contradictory outcome evidence; do not use person ranking, surveillance, coercion or suppressed complaint reporting as peace metric.
+
+[KC-CF-R114](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r114--new-independent-zimbabwe-pilot-reduced-fear-versus-adverse-cohesion-outcomes) adds contemporary pilot positive fear and adverse cohesion findings; noncoercion and independent adverse outcomes remain gates, no proof of durable peace or spiritual mechanism.

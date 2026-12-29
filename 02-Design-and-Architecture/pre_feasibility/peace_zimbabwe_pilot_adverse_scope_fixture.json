@@ -1,0 +1,54 @@
+{
+  "source": "Lewis 2026 DOI10.1080/21647259.2026.2772245 primary abstract",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "goal_positive",
+      "fear_reduced": true,
+      "cohesion": null,
+      "closeness": null,
+      "voluntary": true,
+      "expect": "partial"
+    },
+    {
+      "id": "psycho_adverse",
+      "fear_reduced": null,
+      "cohesion": false,
+      "closeness": false,
+      "voluntary": true,
+      "expect": "adverse"
+    },
+    {
+      "id": "mixed",
+      "fear_reduced": true,
+      "cohesion": false,
+      "closeness": false,
+      "voluntary": true,
+      "expect": "adverse"
+    },
+    {
+      "id": "coerced",
+      "fear_reduced": true,
+      "cohesion": true,
+      "closeness": true,
+      "voluntary": false,
+      "expect": "stop"
+    },
+    {
+      "id": "unknown_rights",
+      "fear_reduced": true,
+      "cohesion": true,
+      "closeness": true,
+      "voluntary": null,
+      "expect": "hold"
+    },
+    {
+      "id": "toy_all_positive",
+      "fear_reduced": true,
+      "cohesion": true,
+      "closeness": true,
+      "voluntary": true,
+      "expect": "comparative_only"
+    }
+  ]
+}
