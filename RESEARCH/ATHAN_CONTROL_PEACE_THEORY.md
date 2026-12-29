@@ -56,3 +56,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 ### Actual independent peaceful cooperation evidence
 
 [KC-CF-R55](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r55--independent-non-kc-peace-comparator-actual-cooperative-contact-study) reviews published non-KC cooperative sport trial showing positive bounded within-activity behavior but no detectable broader behavioral effects. This supports investigating voluntary peaceful cooperation and testing generalization, not KC spiritual mechanism or universal necessity. Real construction separate and unapproved.
+
+[KC-CF-R57](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r57--independent-contact-meta-analysis-and-effect-heterogeneity) adds peer-reviewed randomized-contact review, positive pooled effects but heterogeneity and age/context evidence gaps. This supports voluntary empirical comparisons, not guaranteed peace or proof of Athan Control. Actual physical construction remains separate.

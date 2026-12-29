@@ -255,3 +255,7 @@ jobs:
         run: |
           python scripts/analyze_mexico_condensate_storage_boundary.py
           python -m unittest discover -s scripts -p 'test_mexico_condensate_storage_boundary.py' -v
+      - name: Check contact meta scope review
+        run: |
+          python scripts/analyze_contact_meta_scope_review.py
+          python -m unittest discover -s scripts -p 'test_contact_meta_scope_review.py' -v
