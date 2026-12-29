@@ -355,3 +355,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ridge_dew_area_quality_boundary.py
           python -m unittest discover -s scripts -p 'test_kc_ridge_dew_area_quality_boundary.py' -v
+      - name: Check peace network spillover temporal boundary
+        run: |
+          python scripts/analyze_peace_network_spillover_temporal_boundary.py
+          python -m unittest discover -s scripts -p 'test_peace_network_spillover_temporal_boundary.py' -v
