@@ -1,0 +1,40 @@
+{
+  "source": "https://doi.org/10.1080/19439342.2026.2712305",
+  "status": "published_aggregate_model_and_arithmetic",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "main2023",
+      "observed": "3.50",
+      "counterfactual": "19.71",
+      "expect": [
+        "-16.21",
+        "82.24"
+      ]
+    },
+    {
+      "id": "drop2021",
+      "observed": "3.50",
+      "counterfactual": "9.91",
+      "expect": [
+        "-6.41",
+        "64.68"
+      ]
+    },
+    {
+      "id": "main2022",
+      "observed": "11.00",
+      "counterfactual": "12.71",
+      "expect": [
+        "-1.71",
+        "13.45"
+      ]
+    },
+    {
+      "id": "unknown_comparator",
+      "observed": "3.50",
+      "counterfactual": null,
+      "expect": null
+    }
+  ]
+}

@@ -287,3 +287,7 @@ jobs:
         run: |
           python scripts/analyze_kc_awg_differential_future_acceptance.py
           python -m unittest discover -s scripts -p 'test_kc_awg_differential_future_acceptance.py' -v
+      - name: Check guatemala peace synthetic control scope
+        run: |
+          python scripts/analyze_guatemala_peace_synthetic_control_scope.py
+          python -m unittest discover -s scripts -p 'test_guatemala_peace_synthetic_control_scope.py' -v
