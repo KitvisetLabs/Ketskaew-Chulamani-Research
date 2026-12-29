@@ -111,3 +111,7 @@ Repository นี้เป็นแหล่งข้อมูลหลักส
 - การส่ง contribution เพื่อรวมในโครงการให้เป็นไปตาม Apache-2.0 เว้นแต่ผู้ส่งจะระบุเป็นลายลักษณ์อักษรเป็นอย่างอื่นหรือมีข้อตกลงแยก
 
 ก่อนเริ่มงานให้ศึกษา README, RESEARCH_OBJECTIVES, MASTER_RESEARCH_PLAN, RESEARCH_STATUS และคู่มือ CONTRIBUTING_RESEARCH ตามลำดับ
+
+## Research continuation / การส่งต่องาน
+
+- [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.

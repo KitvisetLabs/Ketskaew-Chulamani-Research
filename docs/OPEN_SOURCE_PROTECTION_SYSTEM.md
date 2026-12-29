@@ -39,7 +39,7 @@ For every imported or vendored component, record component name, version, source
 For original project contributions, retain pull requests, commit history, contributor identity as voluntarily supplied, and applicable contribution terms. Never infer authorship from an AI detector.
 
 ## 5. Automated repository guard
-The referenced compliance workflow is intended to run deterministic local checks for core policy, license-history, and provenance records. Confirm its actual path and deployment before relying on it. It is not a legal opinion, a complete license scanner, an AI-user detector, or proof of misconduct.
+The workflow in .github/workflows/open-source-records.yml runs deterministic local checks for core policy, current license, historical migration, and provenance records. Check the run for the specific commit before relying on its result. It is not a legal opinion, a complete license scanner, an AI-user detector, or proof of misconduct.
 
 ## 6. Incident workflow
 1. Receive reports privately where personal or security-sensitive data is involved.

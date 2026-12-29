@@ -21,3 +21,6 @@ The repository's THIRD_PARTY_NOTICES.md and PROVENANCE.yml are templates and hav
 - Official text: https://www.apache.org/licenses/LICENSE-2.0
 - SPDX identifier: Apache-2.0
 - OSI approval and canonical text are published by the Apache Software Foundation.
+
+## Historical status
+The superseded MITNC-1.1 use-restricted custom terms were not OSI-approved Open Source. This is historical, not a restriction on the current Apache-2.0 grant; preserve earlier valid grants and third-party rights.
