@@ -1,0 +1,61 @@
+{
+  "source": "https://doi.org/10.4209/aaqr.2016.12.0528",
+  "actual_qualified": null,
+  "cases": [
+    {
+      "id": "first pass volume95",
+      "passing": 95,
+      "matched": true,
+      "rights": true,
+      "expect": {
+        "conditional_screened_volume": 95,
+        "actual_qualified": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "first pass volume1",
+      "passing": 1,
+      "matched": true,
+      "rights": true,
+      "expect": {
+        "conditional_screened_volume": 1,
+        "actual_qualified": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "unknown matching",
+      "passing": 95,
+      "matched": null,
+      "rights": true,
+      "expect": {
+        "conditional_screened_volume": null,
+        "actual_qualified": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "rights refusal",
+      "passing": 95,
+      "matched": true,
+      "rights": false,
+      "expect": {
+        "conditional_screened_volume": null,
+        "actual_qualified": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "invalid volume",
+      "passing": 101,
+      "matched": true,
+      "rights": true,
+      "expect": {
+        "conditional_screened_volume": null,
+        "actual_qualified": null,
+        "actual_kc_supply": null
+      }
+    }
+  ]
+}

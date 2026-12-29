@@ -391,3 +391,7 @@ jobs:
         run: |
           python scripts/analyze_peace_restorative_nonpunitive_refusal.py
           python -m unittest discover -s scripts -p 'test_peace_restorative_nonpunitive_refusal.py' -v
+      - name: Check kc fog first flush volume rights scope
+        run: |
+          python scripts/analyze_kc_fog_first_flush_volume_rights_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_fog_first_flush_volume_rights_scope.py' -v
