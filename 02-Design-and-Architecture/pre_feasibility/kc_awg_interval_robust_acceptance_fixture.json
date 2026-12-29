@@ -1,0 +1,124 @@
+{
+  "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/CROSS_PROJECT_INTEGRATION_R07.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "straddling",
+      "daily": [
+        "0.5",
+        "0.6"
+      ],
+      "weekly": [
+        "0.6",
+        "0.6"
+      ],
+      "rights": true,
+      "safety": true,
+      "expect": [
+        "-130",
+        "192",
+        "indeterminate"
+      ]
+    },
+    {
+      "id": "daily_positive",
+      "daily": [
+        "0.6",
+        "0.7"
+      ],
+      "weekly": [
+        "0.5",
+        "0.6"
+      ],
+      "rights": true,
+      "safety": true,
+      "expect": [
+        "192",
+        "804",
+        "conditional_daily"
+      ]
+    },
+    {
+      "id": "weekly_positive",
+      "daily": [
+        "0.4",
+        "0.5"
+      ],
+      "weekly": [
+        "0.6",
+        "0.7"
+      ],
+      "rights": true,
+      "safety": true,
+      "expect": [
+        "-742",
+        "-130",
+        "conditional_weekly"
+      ]
+    },
+    {
+      "id": "missing_rights",
+      "daily": [
+        "0.6",
+        "0.7"
+      ],
+      "weekly": [
+        "0.5",
+        "0.6"
+      ],
+      "rights": null,
+      "safety": true,
+      "expect": [
+        null,
+        null,
+        "hold"
+      ]
+    },
+    {
+      "id": "rights_fail",
+      "daily": [
+        "0.6",
+        "0.7"
+      ],
+      "weekly": [
+        "0.5",
+        "0.6"
+      ],
+      "rights": false,
+      "safety": true,
+      "expect": [
+        null,
+        null,
+        "stop"
+      ]
+    },
+    {
+      "id": "safety_fail",
+      "daily": null,
+      "weekly": null,
+      "rights": true,
+      "safety": false,
+      "expect": [
+        null,
+        null,
+        "stop"
+      ]
+    },
+    {
+      "id": "unknown_fraction",
+      "daily": null,
+      "weekly": [
+        "0.5",
+        "0.6"
+      ],
+      "rights": true,
+      "safety": true,
+      "expect": [
+        null,
+        null,
+        "hold"
+      ]
+    }
+  ]
+}
