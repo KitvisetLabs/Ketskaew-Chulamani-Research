@@ -1,0 +1,61 @@
+{
+  "source": "Chinda et al 2026 DOI10.3390/buildings16204086; scenarios independently modeled",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "existing",
+      "energy": 4.91,
+      "water": 7.04,
+      "carbon": 19.28,
+      "expect": [
+        15.09,
+        12.96,
+        0.72
+      ]
+    },
+    {
+      "id": "energy_only",
+      "energy": 22.73,
+      "water": 7.04,
+      "carbon": 19.28,
+      "expect": [
+        0,
+        12.96,
+        0.72
+      ]
+    },
+    {
+      "id": "water_only",
+      "energy": 4.91,
+      "water": 25.58,
+      "carbon": 19.28,
+      "expect": [
+        15.09,
+        0,
+        0.72
+      ]
+    },
+    {
+      "id": "three_separate_illustration",
+      "energy": 22.73,
+      "water": 23.32,
+      "carbon": 20.2,
+      "expect": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "unknown_carbon",
+      "energy": 22.73,
+      "water": 25.58,
+      "carbon": null,
+      "expect": [
+        0,
+        0,
+        null
+      ]
+    }
+  ]
+}

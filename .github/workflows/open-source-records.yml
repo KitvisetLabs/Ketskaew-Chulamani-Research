@@ -443,3 +443,7 @@ jobs:
         run: |
           python scripts/analyze_kc_wash_source_household_health_scope.py
           python -m unittest discover -s scripts -p 'test_kc_wash_source_household_health_scope.py' -v
+      - name: Check kc bangkok edge category gap
+        run: |
+          python scripts/analyze_kc_bangkok_edge_category_gap.py
+          python -m unittest discover -s scripts -p 'test_kc_bangkok_edge_category_gap.py' -v
