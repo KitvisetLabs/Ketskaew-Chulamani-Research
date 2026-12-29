@@ -1,0 +1,82 @@
+{
+  "actual": {
+    "supply": null,
+    "eligibility": null,
+    "quality": null,
+    "parcel": null
+  },
+  "cases": [
+    {
+      "id": "proposal",
+      "public_l": 60,
+      "commissioned": false,
+      "eligible": true,
+      "quality": true,
+      "expect": {
+        "awg_l": 25,
+        "unmet_l": 35,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "unknown eligibility",
+      "public_l": 60,
+      "commissioned": true,
+      "eligible": null,
+      "quality": true,
+      "expect": {
+        "awg_l": 25,
+        "unmet_l": 35,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "eligible 35",
+      "public_l": 35,
+      "commissioned": true,
+      "eligible": true,
+      "quality": true,
+      "expect": {
+        "awg_l": 25,
+        "unmet_l": 0,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "eligible 60",
+      "public_l": 60,
+      "commissioned": true,
+      "eligible": true,
+      "quality": true,
+      "expect": {
+        "awg_l": 0,
+        "unmet_l": 0,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "quality unknown",
+      "public_l": 60,
+      "commissioned": true,
+      "eligible": true,
+      "quality": null,
+      "expect": {
+        "awg_l": 25,
+        "unmet_l": 35,
+        "actual_supply": null
+      }
+    },
+    {
+      "id": "zero",
+      "public_l": 0,
+      "commissioned": true,
+      "eligible": true,
+      "quality": true,
+      "expect": {
+        "awg_l": 25,
+        "unmet_l": 35,
+        "actual_supply": null
+      }
+    }
+  ]
+}

@@ -311,3 +311,7 @@ jobs:
         run: |
           python scripts/analyze_kc_transparent_assembly_rating_scope.py
           python -m unittest discover -s scripts -p 'test_kc_transparent_assembly_rating_scope.py' -v
+      - name: Check kc na phu nong chum residual gate
+        run: |
+          python scripts/analyze_kc_na_phu_nong_chum_residual_gate.py
+          python -m unittest discover -s scripts -p 'test_kc_na_phu_nong_chum_residual_gate.py' -v
