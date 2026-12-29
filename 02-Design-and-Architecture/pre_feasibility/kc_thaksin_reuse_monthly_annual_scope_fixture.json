@@ -1,0 +1,36 @@
+{
+  "source": "Thaksin University primary SDG6 reports",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "printed",
+      "monthly": 220000,
+      "months": 12,
+      "total": 357624,
+      "expect": [
+        2640000,
+        7.38
+      ]
+    },
+    {
+      "id": "unknown_period",
+      "monthly": 220000,
+      "months": null,
+      "total": 357624,
+      "expect": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "unknown_campus_total",
+      "monthly": 220000,
+      "months": 12,
+      "total": null,
+      "expect": [
+        2640000,
+        null
+      ]
+    }
+  ]
+}
