@@ -18,3 +18,7 @@ Acceptance: schema checks required units, source and evidence-class labels; publ
 ## Handoff acceptance
 
 A new contributor can start from the README, locate the inputs at a known commit, reproduce the governance check, identify the open research task and its expected outputs, and distinguish verified evidence from plans and hypotheses. Update the relevant README/roadmap/status/manifest and link the next dated artifact when advancing the task. No new research experiment or complete provenance audit is claimed by this maintenance handoff.
+
+## Follow-up result — KC-M2-R01 (2026-12-29)
+
+[Completed evidence dictionary and gap register](../datasets/m2-site-baseline/README.md): 14/14 definitions with explicit missing values; local validator and 7 regression cases passed. No site measurements or governance effect asserted. KC-M2-R02 remains open; confirm scope and source data before populating values.

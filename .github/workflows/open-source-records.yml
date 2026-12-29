@@ -22,3 +22,8 @@ jobs:
           python-version: "3.x"
       - name: Run repository record checks
         run: python scripts/open_source_guard.py
+      - name: Validate project dataset and M2 evidence-register metadata
+        run: |
+          python scripts/validate_dataset.py
+          python scripts/validate_m2_site_baseline.py
+          python -m unittest discover -s scripts -p 'test_m2_site_baseline.py' -v

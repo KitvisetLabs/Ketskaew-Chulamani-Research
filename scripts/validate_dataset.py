@@ -17,6 +17,7 @@ STATUSES = {
     "owner_confirmed", "belief_framework", "hypothesis_unverified",
     "proposal", "literature_summary", "research_policy", "unknown",
     "empirically_observed", "independently_verified", "retracted",
+    "owner_directed_research_principle",  # Declared in datasets/dataset.schema.json; not empirical evidence.
 }
 ERRORS = []
 SEEN = set()

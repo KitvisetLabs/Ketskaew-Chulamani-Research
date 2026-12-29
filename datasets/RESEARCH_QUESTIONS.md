@@ -97,3 +97,7 @@ Study the owner's proposal that harmful intent (thought, speech or action) rebou
 **Register:** [RESEARCH/PRINCIPLES_REGISTER.md](../RESEARCH/PRINCIPLES_REGISTER.md)
 
 Maintain a canonical, versioned register of all owner-confirmed principles and owner-proposed belief frameworks. Preserve attribution and original meaning; distinguish spiritual commitments, metaphysical hypotheses, scriptural teachings, empirical observations and verified conclusions. Ensure every new principle receives a stable ID, dataset record, provenance, limitations and links from README. How can future human and AI researchers extend the knowledge base without conflating belief claims with evidence or overwriting earlier versions?
+
+## M2 baseline research status — 2026-12-29
+
+[KC-M2-R01](m2-site-baseline/README.md) delivered a validated field dictionary, 14 explicit missing-value entries and official-source lookup metadata. KC-M2-R02 remains OPEN: verify scope, acquire a versioned historical climate series and establish location/time-specific provenance. Do not infer resource availability or benefits from missing rows.

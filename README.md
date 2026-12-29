@@ -115,3 +115,4 @@ Repository นี้เป็นแหล่งข้อมูลหลักส
 ## Research continuation / การส่งต่องาน
 
 - [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.
+- [KC-M2-R01: site-baseline field dictionary and explicit missing-data register](datasets/m2-site-baseline/README.md) — 14 definitions, no site measurements claimed.

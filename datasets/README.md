@@ -1,9 +1,9 @@
 # Ketskaew Chulamani Research Dataset
 
 **Dataset ID:** KC-RD-001  
-**Version:** 0.1.0  
+**Version:** 0.7.0  
 **Language:** Thai (source language), English metadata  
-**Status:** Initial structured knowledge release; not a validated scientific dataset.
+**Status:** Structured project knowledge (28 records); not a validated scientific dataset. See manifest for version and scope.
 
 ## Purpose
 This directory organizes the project's owner-defined concepts, spiritual/cultural framework, research hypotheses, engineering proposals, literature outline, investment model, and research status into machine-readable records so independent researchers and external AI systems can discover, interpret, cite, challenge, and extend the work.
@@ -34,4 +34,8 @@ Run `python scripts/validate_dataset.py` from the repository root. This checks J
 Start with [README](../README.md), [Research Objectives](../RESEARCH_OBJECTIVES.md), [Master Research Plan](../MASTER_RESEARCH_PLAN.md), [Research Status](../RESEARCH_STATUS.md), [Concept Requirements](../docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md), and [Research Contribution Guide](../CONTRIBUTING_RESEARCH.md).
 
 ## License warning
-The repository root [LICENSE](../LICENSE) is a custom restricted license (MITNC-1.1), not the standard MIT License and not an OSI-approved Open Source license. It contains an express exclusion affecting Anthropic/Claude entities and users. Public visibility does not grant every external AI system permission to ingest or use the material. Any external system must review the actual license and third-party rights before use. This dataset documentation does not override or broaden the root license.
+The repository root [LICENSE](../LICENSE) is Apache-2.0 for original materials that the relevant rights holder is authorized to license. Historical MITNC-1.1 is documented in the [migration record](../LICENSE-MIGRATION-PROPOSAL.md), not a current restriction or provider exclusion. Third-party material retains source-specific rights and the inventory remains incomplete. Review each asset before reuse; this documentation does not broaden the root license.
+
+## Supplementary research dataset
+
+[KC-M2 site baseline dictionary v0.1.0](m2-site-baseline/README.md) is a separately versioned linked evidence register; it does not change the 28-record KC-RD-001 source release or assert measured site data.

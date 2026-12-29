@@ -1,0 +1,420 @@
+{
+  "dictionary_id": "KC-M2-BASELINE-0.1",
+  "version": "0.1.0",
+  "release_date": "2026-12-29",
+  "project_dataset_id": "KC-RD-001",
+  "project_dataset_version": "0.7.0",
+  "source_commit": "2050bee551848ed23525765bb7e79af42fed1ba1",
+  "scope": "Proposed Na Phu/Yang Si Surat study area; exact parcel and measured values unconfirmed",
+  "status": "evidence_field_dictionary_not_measured_baseline",
+  "indicators": [
+    {
+      "indicator_id": "site_latitude",
+      "label_en": "Latitude",
+      "label_th": "ละติจูด",
+      "domain": "site",
+      "unit": "degree",
+      "expected_granularity": "site point",
+      "range": "[-90,90]",
+      "project_record_ids": [
+        "KC-ECON-002"
+      ],
+      "source_candidates": [
+        {
+          "creator": "KitvisetLabs",
+          "direct_url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/2050bee551848ed23525765bb7e79af42fed1ba1/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+          "document_version_or_date": "Pinned project commit 2050bee551848ed23525765bb7e79af42fed1ba1",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Project-owned portions Apache-2.0; third-party source rights remain separate.",
+          "field_mapping": "Proposed Na Phu area only; no confirmed parcel coordinates"
+        }
+      ],
+      "interpretation_limit": "No exact site revealed/confirmed; approximate district centroid is not a parcel."
+    },
+    {
+      "indicator_id": "site_longitude",
+      "label_en": "Longitude",
+      "label_th": "ลองจิจูด",
+      "domain": "site",
+      "unit": "degree",
+      "expected_granularity": "site point",
+      "range": "[-180,180]",
+      "project_record_ids": [
+        "KC-ECON-002"
+      ],
+      "source_candidates": [
+        {
+          "creator": "KitvisetLabs",
+          "direct_url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/2050bee551848ed23525765bb7e79af42fed1ba1/docs/NEW_CITY_AND_LOCAL_ECONOMY_MASTERPLAN.md",
+          "document_version_or_date": "Pinned project commit 2050bee551848ed23525765bb7e79af42fed1ba1",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Project-owned portions Apache-2.0; third-party source rights remain separate.",
+          "field_mapping": "Proposed location; exact longitude absent"
+        }
+      ],
+      "interpretation_limit": "Keep restricted parcel data out of public repo when appropriate."
+    },
+    {
+      "indicator_id": "air_temp_2m",
+      "label_en": "Near-surface air temperature",
+      "label_th": "อุณหภูมิอากาศ",
+      "domain": "climate",
+      "unit": "degC",
+      "expected_granularity": "hourly UTC, grid or station",
+      "range": "finite",
+      "project_record_ids": [
+        "KC-WATER-001"
+      ],
+      "source_candidates": [
+        {
+          "creator": "NASA Langley Research Center POWER Project",
+          "direct_url": "https://power.larc.nasa.gov/docs/services/api/temporal/hourly/",
+          "document_version_or_date": "Hourly API documentation, accessed 2026-12-29; actual service version to be recorded from response",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; no data obtained. Follow https://power.larc.nasa.gov/docs/referencing/ and record actual service/version/date and terms before reuse.",
+          "field_mapping": "T2M temperature at 2m"
+        },
+        {
+          "creator": "NASA Langley Research Center POWER Project",
+          "direct_url": "https://power.larc.nasa.gov/parameters/",
+          "document_version_or_date": "Parameter Dictionary, accessed 2026-12-29; actual product version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; confirm exact parameter and units at retrieval.",
+          "field_mapping": "T2M temperature at 2m"
+        },
+        {
+          "creator": "Thai Meteorological Department",
+          "direct_url": "https://tmd.go.th/service/tmdData",
+          "document_version_or_date": "Service terms page accessed 2026-12-29; station record/version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; historical observations may incur fees and redistribution terms; no order or purchase authorized.",
+          "field_mapping": "Station air temperature"
+        }
+      ],
+      "interpretation_limit": "Grid average is not a site measurement; record grid, station distance and time standard."
+    },
+    {
+      "indicator_id": "relative_humidity_2m",
+      "label_en": "Relative humidity",
+      "label_th": "ความชื้นสัมพัทธ์",
+      "domain": "climate",
+      "unit": "percent",
+      "expected_granularity": "hourly UTC, grid or station",
+      "range": "[0,100]",
+      "project_record_ids": [
+        "KC-WATER-001"
+      ],
+      "source_candidates": [
+        {
+          "creator": "NASA Langley Research Center POWER Project",
+          "direct_url": "https://power.larc.nasa.gov/docs/services/api/temporal/hourly/",
+          "document_version_or_date": "Hourly API documentation, accessed 2026-12-29; actual service version to be recorded from response",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; no data obtained. Follow https://power.larc.nasa.gov/docs/referencing/ and record actual service/version/date and terms before reuse.",
+          "field_mapping": "RH2M candidate; confirm units and availability"
+        },
+        {
+          "creator": "NASA Langley Research Center POWER Project",
+          "direct_url": "https://power.larc.nasa.gov/parameters/",
+          "document_version_or_date": "Parameter Dictionary, accessed 2026-12-29; actual product version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; confirm exact parameter and units at retrieval.",
+          "field_mapping": "RH2M candidate; confirm units and availability"
+        },
+        {
+          "creator": "Thai Meteorological Department",
+          "direct_url": "https://tmd.go.th/service/tmdData",
+          "document_version_or_date": "Service terms page accessed 2026-12-29; station record/version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; historical observations may incur fees and redistribution terms; no order or purchase authorized.",
+          "field_mapping": "Station relative humidity"
+        }
+      ],
+      "interpretation_limit": "Humidity and temperature must align in time and source; no water yield implied."
+    },
+    {
+      "indicator_id": "precipitation_hr",
+      "label_en": "Hourly precipitation rate",
+      "label_th": "อัตราฝนรายชั่วโมง",
+      "domain": "climate",
+      "unit": "mm/hour",
+      "expected_granularity": "hourly UTC",
+      "range": "nonnegative",
+      "project_record_ids": [
+        "KC-WATER-001",
+        "KC-WATER-002"
+      ],
+      "source_candidates": [
+        {
+          "creator": "NASA Langley Research Center POWER Project",
+          "direct_url": "https://power.larc.nasa.gov/docs/services/api/temporal/hourly/",
+          "document_version_or_date": "Hourly API documentation, accessed 2026-12-29; actual service version to be recorded from response",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; no data obtained. Follow https://power.larc.nasa.gov/docs/referencing/ and record actual service/version/date and terms before reuse.",
+          "field_mapping": "Hourly precipitation; verify exact parameter and units at retrieval"
+        },
+        {
+          "creator": "NASA Langley Research Center POWER Project",
+          "direct_url": "https://power.larc.nasa.gov/parameters/",
+          "document_version_or_date": "Parameter Dictionary, accessed 2026-12-29; actual product version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; confirm exact parameter and units at retrieval.",
+          "field_mapping": "Hourly precipitation; verify exact parameter and units at retrieval"
+        },
+        {
+          "creator": "Thai Meteorological Department",
+          "direct_url": "https://tmd.go.th/service/tmdData",
+          "document_version_or_date": "Service terms page accessed 2026-12-29; station record/version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; historical observations may incur fees and redistribution terms; no order or purchase authorized.",
+          "field_mapping": "Station rainfall; convert accumulation intervals explicitly"
+        }
+      ],
+      "interpretation_limit": "Do not confuse rate and accumulated depth; preserve interval."
+    },
+    {
+      "indicator_id": "solar_downward",
+      "label_en": "Surface downward solar irradiance",
+      "label_th": "รังสีดวงอาทิตย์ลงสู่พื้น",
+      "domain": "climate",
+      "unit": "W/m2",
+      "expected_granularity": "hourly UTC",
+      "range": "nonnegative",
+      "project_record_ids": [
+        "KC-WATER-001"
+      ],
+      "source_candidates": [
+        {
+          "creator": "NASA Langley Research Center POWER Project",
+          "direct_url": "https://power.larc.nasa.gov/docs/services/api/temporal/hourly/",
+          "document_version_or_date": "Hourly API documentation, accessed 2026-12-29; actual service version to be recorded from response",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; no data obtained. Follow https://power.larc.nasa.gov/docs/referencing/ and record actual service/version/date and terms before reuse.",
+          "field_mapping": "Candidate all-sky surface downward shortwave irradiance; confirm hourly code and units"
+        },
+        {
+          "creator": "NASA Langley Research Center POWER Project",
+          "direct_url": "https://power.larc.nasa.gov/parameters/",
+          "document_version_or_date": "Parameter Dictionary, accessed 2026-12-29; actual product version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; confirm exact parameter and units at retrieval.",
+          "field_mapping": "Candidate all-sky surface downward shortwave irradiance; confirm hourly code and units"
+        }
+      ],
+      "interpretation_limit": "If returned energy per area over one hour, convert explicitly and retain raw units; grid average not site availability."
+    },
+    {
+      "indicator_id": "groundwater_depth",
+      "label_en": "Groundwater depth below measuring point",
+      "label_th": "ระดับความลึกน้ำบาดาล",
+      "domain": "hydrology",
+      "unit": "m",
+      "expected_granularity": "well observation with datum and date",
+      "range": "finite",
+      "project_record_ids": [
+        "KC-WATER-002"
+      ],
+      "source_candidates": [
+        {
+          "creator": "Department of Groundwater Resources, Thailand",
+          "direct_url": "https://www.dgr.go.th/th/th/public-service/329",
+          "document_version_or_date": "DGR data catalog page accessed 2026-12-29; specific product/version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; verify data rights and remove private well/owner details before redistribution.",
+          "field_mapping": "Well depth/water-level observations"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "direct_url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/2050bee551848ed23525765bb7e79af42fed1ba1/docs/MANAGED_AQUIFER_RECHARGE.md",
+          "document_version_or_date": "Pinned project commit 2050bee551848ed23525765bb7e79af42fed1ba1",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Project-owned portions Apache-2.0; third-party source rights remain separate.",
+          "field_mapping": "Site survey and datum requirements"
+        }
+      ],
+      "interpretation_limit": "Datum, well screen, pumping state, season and location matter; depth not yield."
+    },
+    {
+      "indicator_id": "groundwater_conductivity",
+      "label_en": "Groundwater electrical conductivity",
+      "label_th": "ค่าการนำไฟฟ้าน้ำบาดาล",
+      "domain": "hydrology",
+      "unit": "uS/cm",
+      "expected_granularity": "sample; laboratory method and temperature",
+      "range": "nonnegative",
+      "project_record_ids": [
+        "KC-WATER-002"
+      ],
+      "source_candidates": [
+        {
+          "creator": "Department of Groundwater Resources, Thailand",
+          "direct_url": "https://www.dgr.go.th/th/th/public-service/329",
+          "document_version_or_date": "DGR data catalog page accessed 2026-12-29; specific product/version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; verify data rights and remove private well/owner details before redistribution.",
+          "field_mapping": "Groundwater quality data; determine EC availability"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "direct_url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/2050bee551848ed23525765bb7e79af42fed1ba1/docs/MANAGED_AQUIFER_RECHARGE.md",
+          "document_version_or_date": "Pinned project commit 2050bee551848ed23525765bb7e79af42fed1ba1",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Project-owned portions Apache-2.0; third-party source rights remain separate.",
+          "field_mapping": "Water quality and site testing requirements"
+        }
+      ],
+      "interpretation_limit": "EC alone cannot establish potability; use approved laboratory tests and qualified review."
+    },
+    {
+      "indicator_id": "recharge_rate",
+      "label_en": "Site recharge rate estimate",
+      "label_th": "อัตราการเติมน้ำใต้ดิน",
+      "domain": "hydrology",
+      "unit": "mm/year",
+      "expected_granularity": "site model, dated scenario",
+      "range": "nonnegative",
+      "project_record_ids": [
+        "KC-WATER-002"
+      ],
+      "source_candidates": [
+        {
+          "creator": "Department of Groundwater Resources, Thailand",
+          "direct_url": "https://www.dgr.go.th/th/th/public-service/329",
+          "document_version_or_date": "DGR data catalog page accessed 2026-12-29; specific product/version pending",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Reference only; verify data rights and remove private well/owner details before redistribution.",
+          "field_mapping": "Hydrogeological data"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "direct_url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/2050bee551848ed23525765bb7e79af42fed1ba1/docs/MANAGED_AQUIFER_RECHARGE.md",
+          "document_version_or_date": "Pinned project commit 2050bee551848ed23525765bb7e79af42fed1ba1",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Project-owned portions Apache-2.0; third-party source rights remain separate.",
+          "field_mapping": "Water balance and site characterization"
+        }
+      ],
+      "interpretation_limit": "Requires calibrated hydrology model/field evidence; no 60–100 km connection presumed."
+    },
+    {
+      "indicator_id": "water_demand_daily",
+      "label_en": "Total water demand",
+      "label_th": "ความต้องการน้ำรายวัน",
+      "domain": "service",
+      "unit": "L/day",
+      "expected_granularity": "project scenario or metered day",
+      "range": "nonnegative",
+      "project_record_ids": [
+        "KC-PEACE-001",
+        "KC-ECON-002",
+        "KC-WATER-001"
+      ],
+      "source_candidates": [
+        {
+          "creator": "KitvisetLabs",
+          "direct_url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/2050bee551848ed23525765bb7e79af42fed1ba1/MASTER_RESEARCH_PLAN.md",
+          "document_version_or_date": "Pinned project commit 2050bee551848ed23525765bb7e79af42fed1ba1",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Project-owned portions Apache-2.0; third-party source rights remain separate.",
+          "field_mapping": "Water demand and site baseline are dependencies"
+        }
+      ],
+      "interpretation_limit": "Separate drinking, irrigation, sanitation and process use; scenario not actual demand."
+    },
+    {
+      "indicator_id": "safe_water_access",
+      "label_en": "Safe drinking-water access proxy",
+      "label_th": "สัดส่วนเข้าถึงน้ำดื่มปลอดภัย",
+      "domain": "service",
+      "unit": "percent",
+      "expected_granularity": "defined population, period and sampling design",
+      "range": "[0,100]",
+      "project_record_ids": [
+        "KC-PEACE-FOUNDATION-001"
+      ],
+      "source_candidates": [
+        {
+          "creator": "WHO and UNICEF / UN Statistics Division",
+          "direct_url": "https://unstats.un.org/sdgs/metadata/files/Metadata-06-01-01.pdf",
+          "document_version_or_date": "2024-09-27",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Methodology reference only; no UN data or questionnaire copied; inspect rights before redistribution.",
+          "field_mapping": "SDG 6.1.1 safely managed drinking water service concept"
+        }
+      ],
+      "interpretation_limit": "Local adaptation, not official SDG estimate. Need accessibility, availability and safety criteria plus sampling denominator."
+    },
+    {
+      "indicator_id": "service_satisfaction",
+      "label_en": "Public service satisfaction proxy",
+      "label_th": "ความพึงพอใจต่อบริการสาธารณะ",
+      "domain": "governance",
+      "unit": "percent",
+      "expected_granularity": "consented aggregate survey, defined service and period",
+      "range": "[0,100]",
+      "project_record_ids": [
+        "KC-PEACE-FOUNDATION-001",
+        "KC-PEACE-WHY-CHULAMANI-001"
+      ],
+      "source_candidates": [
+        {
+          "creator": "UNDP Oslo Governance Centre / UN Statistics Division",
+          "direct_url": "https://unstats.un.org/sdgs/metadata/files/Metadata-16-06-02.pdf",
+          "document_version_or_date": "2023-03-31",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Methodology reference only; no UN data or questionnaire copied; inspect rights before redistribution.",
+          "field_mapping": "SDG 16.6.2 experience-based public service satisfaction concept"
+        }
+      ],
+      "interpretation_limit": "Local adaptation, not national SDG estimate; satisfaction is not a causal proof of peace."
+    },
+    {
+      "indicator_id": "inclusive_decision_making",
+      "label_en": "Inclusive and responsive decision-making proxy",
+      "label_th": "การมีส่วนร่วมในการตัดสินใจ",
+      "domain": "governance",
+      "unit": "percent",
+      "expected_granularity": "consented aggregate survey, population and period",
+      "range": "[0,100]",
+      "project_record_ids": [
+        "KC-PEACE-FOUNDATION-001",
+        "KC-PEACE-WHY-CHULAMANI-001"
+      ],
+      "source_candidates": [
+        {
+          "creator": "UNDP Oslo Governance Centre / UN Statistics Division",
+          "direct_url": "https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-02.pdf",
+          "document_version_or_date": "2023-03-31",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Methodology reference only; no UN data or questionnaire copied; inspect rights before redistribution.",
+          "field_mapping": "SDG 16.7.2 perception of public decision-making inclusion/responsiveness"
+        }
+      ],
+      "interpretation_limit": "Local adaptation, voluntary sampling; small-cell suppress and preserve right to dissent; not official SDG estimate."
+    },
+    {
+      "indicator_id": "feedstock_supply",
+      "label_en": "Potential verified dry feedstock availability",
+      "label_th": "ชีวมวลแห้งที่ตรวจสอบได้",
+      "domain": "resource",
+      "unit": "kg_dry/month",
+      "expected_granularity": "defined sourcing area and month",
+      "range": "nonnegative",
+      "project_record_ids": [
+        "KC-BIO-001",
+        "KC-ECON-004"
+      ],
+      "source_candidates": [
+        {
+          "creator": "KitvisetLabs",
+          "direct_url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/2050bee551848ed23525765bb7e79af42fed1ba1/docs/BIOMASS_BIOREFINERY.md",
+          "document_version_or_date": "Pinned project commit 2050bee551848ed23525765bb7e79af42fed1ba1",
+          "accessed_at": "2026-12-29",
+          "rights_note": "Project-owned portions Apache-2.0; third-party source rights remain separate.",
+          "field_mapping": "Feedstock quantities, characterization, sustainability and economics"
+        }
+      ],
+      "interpretation_limit": "Avoid double-counting material already used for feed or contracted elsewhere."
+    }
+  ]
+}
