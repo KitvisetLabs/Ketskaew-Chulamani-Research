@@ -55,3 +55,7 @@ jobs:
         run: |
           python scripts/analyze_daily_reserve.py
           python -m unittest discover -s scripts -p 'test_daily_reserve.py' -v
+      - name: Check cross-repo AWG makeup timing fixture
+        run: |
+          python scripts/analyze_awg_makeup_timing.py
+          python -m unittest discover -s scripts -p 'test_awg_makeup_timing.py' -v
