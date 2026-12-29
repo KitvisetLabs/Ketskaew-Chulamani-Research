@@ -203,3 +203,7 @@ jobs:
         run: |
           python scripts/analyze_lm002_c10_twin_observation_review.py
           python -m unittest discover -s scripts -p 'test_lm002_c10_twin_observation_review.py' -v
+      - name: Check sdg1672 inclusive response review
+        run: |
+          python scripts/analyze_sdg1672_inclusive_response_review.py
+          python -m unittest discover -s scripts -p 'test_sdg1672_inclusive_response_review.py' -v

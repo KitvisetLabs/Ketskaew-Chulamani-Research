@@ -48,3 +48,7 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 ### Independent peace comparator: dispute access
 
 [KC-CF-R42](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r42--peace-first-dispute-access-comparator-voluntary-exclusion-and-missingness) distinguishes voluntary nonuse from lack of access. A site-independent, ethical, noncoercive comparator is necessary; actual KC measures remain unknown, access is not successful resolution or spiritual causation.
+
+### Independent peace comparator: inclusive decisions
+
+[KC-CF-R44](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r44--independent-inclusive-decision-making-comparator-and-missing-responses) preserves two distinct perceived responsiveness/inclusion questions and unknown/refusal counts. Source-published illustration reproduced, not local results or spiritual efficacy. Real site and independent ethics remain prerequisites.
