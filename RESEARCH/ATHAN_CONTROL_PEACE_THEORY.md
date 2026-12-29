@@ -120,3 +120,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R120](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r120--independent-madagascar-qualitative-evidence-reported-service-gains-cannot-excuse-rights-harm) adds qualitative institutional service rights harm even with reported gains; claim verification, peace or physical building must never license coercion, no actual finance/health intervention or efficacy.
 
 [KC-CF-R122](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r122--independent-ethiopia-trial-economic-versus-mental-wellbeing-endpoints-over-time) retains distinct randomized economic, mental wellbeing and adverse time-use endpoints, explicit source display discrepancy. No economic benefit proves noncoercive peace or spiritual efficacy.
+
+[KC-CF-R124](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r124--empathy-gains-coexist-with-weaker-self-reported-conflict-skills) independent 2026 Lebanon contact/empathy trial: behavior gains, adverse competence and parental integration remain distinct; no universal or KC-specific efficacy and no coercion.
