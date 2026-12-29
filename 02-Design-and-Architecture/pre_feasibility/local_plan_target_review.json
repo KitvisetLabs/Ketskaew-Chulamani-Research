@@ -1,0 +1,79 @@
+{
+  "id": "KC-CF-R31",
+  "status": "actual_published_local_plan_targets_not_implemented_work",
+  "sources": [
+    {
+      "creator": "องค์การบริหารส่วนตำบลนาภู อำเภอยางสีสุราช จังหวัดมหาสารคาม",
+      "url": "https://www.tambolnaphu.go.th/index.php/agency-information/strategic-plan-or-agency-development-plan/918-lb-4",
+      "pdf": "https://www.tambolnaphu.go.th/attachments/article/918/lb-4.pdf",
+      "version": "แผนพัฒนาท้องถิ่น (พ.ศ.2566–2570) เพิ่มเติมครั้งที่ 1/2570, published 20 Nov 2569 (2026), printed p.9 PDF p.13, row 3",
+      "rights": "Local-government rights retained; isolated facts manually read from public scanned page, not PDF/table redistributed",
+      "accessed": "2026-12-29",
+      "point": "planned large surface water supply system Ban Na Phu Moo1, year2570 budget field 5,500,000 THB, objective clean sufficient water; plan target not outcome"
+    },
+    {
+      "creator": "องค์การบริหารส่วนตำบลนาภู อำเภอยางสีสุราช จังหวัดมหาสารคาม",
+      "url": "https://www.tambolnaphu.go.th/index.php/agency-information/strategic-plan-or-agency-development-plan/969-lb-5",
+      "pdf": "https://www.tambolnaphu.go.th/attachments/article/969/lb-5.pdf",
+      "version": "แผนพัฒนาท้องถิ่น (พ.ศ.2571–2575) เพิ่มเติมครั้งที่ 1/2571, published 14 Dec 2569 (2026), printed p.7 PDF p.11 row 1; summary printed p.5 PDF p.9",
+      "rights": "Local-government rights retained; isolated facts manually read from scanned pages, no document/image/table copied",
+      "accessed": "2026-12-29",
+      "point": "Nong Yai dredging/landscape improvement target rectangle width200m length500m mean depth2m, volume of excavation material 200,000m³; planned budget field 15,000,000 THB appears in each year column; summary 5yr water row also 15m, no cumulative inference"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; reference and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Keep relations distinct and revisit evidence; not technical proof"
+  },
+  "reported": {
+    "surface_water_project": {
+      "year_be": 2570,
+      "planned_budget_thb": 5500000,
+      "location": "Ban Na Phu Moo1"
+    },
+    "nong_yai_plan": {
+      "period_be": [
+        2571,
+        2575
+      ],
+      "width_m": 200,
+      "length_m": 500,
+      "average_depth_m": 2,
+      "reported_excavated_material_m3": 200000,
+      "displayed_budget_field_thb": 15000000
+    }
+  },
+  "actual": {
+    "site": null,
+    "connection_to_KC": null,
+    "procurement": null,
+    "budget_appropriated": null,
+    "budget_spent": null,
+    "work_completion": null,
+    "storage_water_volume": null,
+    "potable_quality": null,
+    "water_access_rights": null,
+    "water_delivery": null,
+    "actual_KC_cost": null,
+    "construction_approval": null
+  },
+  "inputs": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C17",
+    "C19",
+    "C20",
+    "C21"
+  ],
+  "limits": "Documentary planned public projects, not current works, funding entitlement, completed facilities, procurement, engineering quantities/estimate for KC or government partnership. Basic rectangular excavation arithmetic matches stated target but not actual usable water capacity/quality, hydrology or engineering geometry. Repeated multiyear fields unresolved, do not sum or represent money available. No field action or outreach; actual KC parcel and AWG context separate."
+}
