@@ -123,3 +123,7 @@ jobs:
         run: |
           python scripts/analyze_concrete_sample_review.py
           python -m unittest discover -s scripts -p 'test_concrete_sample_review.py' -v
+      - name: Check sampled acoustic decay counterexample and missing data
+        run: |
+          python scripts/analyze_acoustic_decay_review.py
+          python -m unittest discover -s scripts -p 'test_acoustic_decay_review.py' -v

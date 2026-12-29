@@ -1,0 +1,80 @@
+{
+  "id": "KC-CF-R25",
+  "status": "historical_empirical_acoustic_reference_and_synthetic_control",
+  "source": {
+    "creator": "V. L. Chrisler, US National Bureau of Standards",
+    "url": "https://nvlpubs.nist.gov/nistpubs/jres/13/jresv13n2p169_A2b.pdf#page=2",
+    "version": "Research Paper RP700, Journal of Research NBS 13, Aug 1934, pp.169–187, esp.171–172",
+    "rights": "US federal historical research reference; factual findings only, no plots/table/text copied",
+    "accessed": "2026-12-29",
+    "point": "Chamber approx 25×30×20 ft; 72 ft² low absorption sample had approximately logarithmic decay; equivalent area of high absorber did not under initial conditions; after rotating vanes enabled diffuse distribution approximate logarithmic decay observed. The study warns assumptions and distribution matter, not universal coefficient transfer."
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Conditions and independent negative controls, not technical evidence"
+  },
+  "inputs": [
+    "C06",
+    "C07",
+    "C09",
+    "C12",
+    "C16",
+    "C18",
+    "C20",
+    "C21"
+  ],
+  "actual": {
+    "site": null,
+    "room_volume": null,
+    "occupancy": null,
+    "acoustic_material": null,
+    "reverberation_time": null,
+    "background_noise": null,
+    "speech_intelligibility": null,
+    "approval": null
+  },
+  "cases": [
+    {
+      "id": "equal_changes",
+      "db": [
+        0,
+        -10,
+        -20
+      ],
+      "expected": "constant_sampled_drop"
+    },
+    {
+      "id": "unequal_changes_same_endpoints",
+      "db": [
+        0,
+        -5,
+        -20
+      ],
+      "expected": "unequal_sampled_drop"
+    },
+    {
+      "id": "missing",
+      "db": [
+        0,
+        null,
+        -20
+      ],
+      "expected": null
+    },
+    {
+      "id": "rise",
+      "db": [
+        0,
+        3,
+        -20
+      ],
+      "expected": "unequal_sampled_drop"
+    }
+  ],
+  "limits": "Original invented relative level values at three equal-spaced abstract instants, not calibrated measurement, RT60, speech intelligibility, acoustic design, material grade, water noise or treatment recommendation. Historical chamber observations not modern standard or KC performance. Sample endpoints alone fail to detect shape. P007 accessible dialogue/research purpose independent of building performance.",
+  "next": "Owner-reviewed dialogue/public-space functional brief, confirmed geometry, occupancy/accessibility needs, real ambient and fountain equipment sound data, material/fire/safety review and qualified acoustician/architect measurements/modeling for actual site; all KC01–08 continue"
+}
