@@ -1,0 +1,41 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "reported",
+      "n": 156,
+      "emotion": 128,
+      "recommend": 140,
+      "obstruct": 23,
+      "equivalent_small": 16,
+      "total": 22,
+      "rights": null,
+      "expect": {
+        "emotional_pct": 82.05,
+        "recommend_pct": 89.74,
+        "obstruct_pct": 14.74,
+        "small_equiv_pct": 72.73,
+        "rights": "unknown",
+        "peace": null
+      }
+    },
+    {
+      "id": "synthetic_consent_failure",
+      "n": 156,
+      "emotion": 128,
+      "recommend": 140,
+      "obstruct": 23,
+      "equivalent_small": 22,
+      "total": 22,
+      "rights": false,
+      "expect": {
+        "emotional_pct": 82.05,
+        "recommend_pct": 89.74,
+        "obstruct_pct": 14.74,
+        "small_equiv_pct": 100,
+        "rights": "hold",
+        "peace": null
+      }
+    }
+  ]
+}
