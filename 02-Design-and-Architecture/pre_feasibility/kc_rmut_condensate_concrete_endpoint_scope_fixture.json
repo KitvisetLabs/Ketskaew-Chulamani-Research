@@ -1,0 +1,54 @@
+{
+  "source": "https://research.rmutsb.ac.th/fullpaper/2555/25552391441127.pdf#page=3",
+  "actual_approval": null,
+  "cases": [
+    {
+      "id": "mean",
+      "c": 291,
+      "t": 295,
+      "ci": 108,
+      "cf": 232,
+      "ti": 95,
+      "tf": 224,
+      "expect": {
+        "strength_percent": 1.37457,
+        "initial_difference_min": -13,
+        "final_difference_min": -8,
+        "interval_difference_min": 5,
+        "actual_approval": null
+      }
+    },
+    {
+      "id": "missing setting",
+      "c": 291,
+      "t": 295,
+      "ci": null,
+      "cf": null,
+      "ti": null,
+      "tf": null,
+      "expect": {
+        "strength_percent": 1.37457,
+        "initial_difference_min": null,
+        "final_difference_min": null,
+        "interval_difference_min": null,
+        "actual_approval": null
+      }
+    },
+    {
+      "id": "missing strength",
+      "c": null,
+      "t": null,
+      "ci": 108,
+      "cf": 232,
+      "ti": 95,
+      "tf": 224,
+      "expect": {
+        "strength_percent": null,
+        "initial_difference_min": -13,
+        "final_difference_min": -8,
+        "interval_difference_min": 5,
+        "actual_approval": null
+      }
+    }
+  ]
+}

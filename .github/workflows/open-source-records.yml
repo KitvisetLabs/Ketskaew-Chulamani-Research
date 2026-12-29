@@ -375,3 +375,7 @@ jobs:
         run: |
           python scripts/analyze_peace_community_behavioral_spillover_scope.py
           python -m unittest discover -s scripts -p 'test_peace_community_behavioral_spillover_scope.py' -v
+      - name: Check kc rmut condensate concrete endpoint scope
+        run: |
+          python scripts/analyze_kc_rmut_condensate_concrete_endpoint_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_rmut_condensate_concrete_endpoint_scope.py' -v
