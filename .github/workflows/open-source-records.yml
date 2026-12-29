@@ -215,3 +215,7 @@ jobs:
         run: |
           python scripts/analyze_na_phu_plan_stage_trace.py
           python -m unittest discover -s scripts -p 'test_na_phu_plan_stage_trace.py' -v
+      - name: Check public space network access review
+        run: |
+          python scripts/analyze_public_space_network_access_review.py
+          python -m unittest discover -s scripts -p 'test_public_space_network_access_review.py' -v
