@@ -231,3 +231,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R177](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r177-cross-year-rating-evidence-is-not-transferable-by-station-code) retains physical water pre-feasibility as separate from voluntary peace outcomes.
 
 [KC-CF-R178](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r178-station-roster-frequency-is-not-actual-peak-coverage) distinguishes sample coverage from actual physical evidence; peace remains voluntary and unproven.
+
+[KC-CF-R179](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r179-historical-zero-flow-datum-is-not-river-bed-or-site-water) protects distinct physical measurement scope and voluntary peace outcomes.
