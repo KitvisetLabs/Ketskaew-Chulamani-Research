@@ -1,0 +1,70 @@
+{
+  "hii_source": "https://tiwrm.hii.or.th/web/attachments/25basins/05-moon.pdf#page=172",
+  "rid_source": "https://rid-project.rid.go.th/sums/med",
+  "rid_index_raw": [
+    0,
+    10307.43,
+    9160.45,
+    0,
+    0,
+    2535,
+    2535
+  ],
+  "hii_row": 74,
+  "hii_project_area_rai": 10000,
+  "hii_completion_be": 2535,
+  "hii_capacity": null,
+  "rid_index_row": 13,
+  "rid_live_row_verified": false,
+  "prior_work_row": 161,
+  "cases": [
+    {
+      "id": "historical_gate_inventory",
+      "kind": "gate_inventory",
+      "raw": null,
+      "asof": 2555,
+      "expect": {
+        "registry_record": true,
+        "completion_report": false,
+        "nominal_capacity_million_m3": null,
+        "current_storage": null,
+        "linked_asset_id": null,
+        "site_water": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "rid_index_capacity_unverified",
+      "kind": "gate_inventory",
+      "raw": null,
+      "asof": null,
+      "expect": {
+        "registry_record": true,
+        "completion_report": false,
+        "nominal_capacity_million_m3": null,
+        "current_storage": null,
+        "linked_asset_id": null,
+        "site_water": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "2021_storage_work",
+      "kind": "storage_work",
+      "raw": 0.1,
+      "asof": 2564,
+      "expect": {
+        "registry_record": false,
+        "completion_report": true,
+        "nominal_capacity_million_m3": 0.1,
+        "current_storage": null,
+        "linked_asset_id": null,
+        "site_water": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}
