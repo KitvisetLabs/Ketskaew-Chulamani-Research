@@ -707,3 +707,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_surface_water_inventory.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_surface_water_inventory.py' -v
+      - name: Check kc ban du rice land use scope
+        run: |
+          python scripts/analyze_kc_ban_du_rice_land_use_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rice_land_use_scope.py' -v
