@@ -134,3 +134,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R130](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r130--quality-sample-pairing-and-distinct-participation-outcomes) independent digital participation intent differs from behavioral/prejudice outcomes; no KC efficacy.
 
 [KC-CF-R131](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r131--modeled-daylight-threshold-and-interpersonal-trust-limits) individual interaction partner trust differs from collective bias/stated trust; no KC efficacy.
+
+[KC-CF-R132](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r132--lighting-model-tradeoff-and-longitudinal-peace-sample-limits) youth longitudinal co-growth observed without control; selected sample and rights remain independent, no KC efficacy.
