@@ -1,0 +1,32 @@
+{
+  "record_id": "KC-M2-OWNER-SITE-20261230",
+  "date": "2026-12-30",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": "owner_directed_public_designation",
+  "site_name_th": "สวนสาระธรรมวาสนาบารมี",
+  "role": "owner_designated_first_terrestrial_construction_research_site",
+  "map_url": "https://maps.app.goo.gl/uof8z2L8Yu5VcW9c8",
+  "map_label_verified": {
+    "date": "2026-12-30",
+    "http_status": 200,
+    "label": "สวนสาระธรรมวาสนาบารมี ศรัทธาสตาร์ทอัพ (เทวสถานพระศรีอริยเมตไตรย)",
+    "locality": "ตำบลบ้านดู่ อำเภอนาโพธิ์ จังหวัดบุรีรัมย์ 31230",
+    "place_identifier": "0x31185d23288c4989:0x5949b38bf2cf9f66"
+  },
+  "latitude": null,
+  "longitude": null,
+  "parcel_id": null,
+  "parcel_boundaries": null,
+  "land_rights": null,
+  "site_survey": null,
+  "build_permission": null,
+  "approved_design": null,
+  "measured_m2_indicators": 0,
+  "total_m2_indicators": 14,
+  "peace_priority": "P-007",
+  "supernatural_or_peace_efficacy": null,
+  "previous_study_context": "Na Phu / Yang Si Surat / Maha Sarakham (historical, not first designated site)",
+  "awg_site_identity": null,
+  "actual_construction_authorized": false,
+  "reference": "datasets/m2-site-baseline/OWNER_DESIGNATED_FIRST_SITE_2026-12-30.md"
+}

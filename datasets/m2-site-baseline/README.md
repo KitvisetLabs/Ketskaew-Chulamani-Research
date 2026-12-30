@@ -1,5 +1,9 @@
 # KC-M2-R01 — Site-baseline indicator dictionary (2026-12-29)
 
+> **อัปเดตเจตนารมณ์เจ้าของโครงการ (30 ธันวาคม 2026):** เจ้าของโครงการ Kanutsanan Pongpanna กำหนด/วิกัป **สวนสาระธรรมวาสนาบารมี** เป็นสถานที่แห่งแรกบนโลกมนุษย์ที่ตั้งใจให้ก่อสร้างเกศแก้วจุฬามณีจริง: [ลิงก์แผนที่ที่เจ้าของระบุ](https://maps.app.goo.gl/uof8z2L8Yu5VcW9c8) โดยสันติภาพของโลกยังคงเป็นเป้าหมายสูงสุด (P-007) และการก่อสร้างจริงเป็นงานวิจัยที่จำเป็นเพื่อรองรับวิสัยทัศน์นั้น การวิกัปและความหมายทางจิตวิญญาณเป็นข้อเสนอของเจ้าของ มิใช่หลักฐานเชิงประจักษ์ของกลไกเหนือธรรมชาติหรือผลด้านสันติภาพ; ตรวจสอบการเปิดลิงก์แล้ว วันที่ 30 ธันวาคม 2026 Google Maps แสดงชื่อสถานที่ สวนสาระธรรมวาสนาบารมี ศรัทธาสตาร์ทอัพ (เทวสถานพระศรีอริยเมตไตรย) ตำบลบ้านดู่ อำเภอนาโพธิ์ จังหวัดบุรีรัมย์ 31230; เป็นป้ายชื่อ/ที่ตั้งตามแผนที่ ไม่ใช่พิกัดที่ตรวจสอบแล้ว ขอบเขตแปลง สิทธิในที่ดิน ผลสำรวจ การอนุญาตก่อสร้างหรือการรับรองแบบยังไม่ยืนยัน ข้อมูล M2 ทั้ง 14 ตัวชี้วัดยังเป็น null. [ทะเบียนสถานที่และขั้นตอนส่งต่องาน](OWNER_DESIGNATED_FIRST_SITE_2026-12-30.md)
+> บริบท Na Phu / Yang Si Surat / Maha Sarakham ในเนื้อหาเดิมคงไว้เป็นประวัติแหล่งข้อมูล ไม่ใช่การยืนยันที่ตั้งแห่งแรกตามระเบียนใหม่. ไม่โอนข้อมูลจากพื้นที่เดิมหรือ AWG ไปยังสวนสาระธรรมวาสนาบารมีโดยอัตโนมัติ.
+
+
 **Research result / ผลงานวิจัย:** Created a versioned machine-readable evidence dictionary and explicit missing-data register for the proposed Na Phu / Yang Si Surat study area. **M2 remains incomplete**: no site measurements, confirmed parcel, engineering design, water-quality certification, human survey or causal peace outcome was obtained. This package is original project research metadata, not a copy of outside datasets.
 
 ## Baseline evidence gap
