@@ -269,3 +269,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R196](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r196-historical-drought-response-and-commissioned-water-are-different-evidence) historical raw transfer response distinct from commissioned safe supply; no rights, consent or actual peace efficacy.
 
 [KC-CF-R197](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r197-historic-reported-capacity-and-rectangular-proxies-diverge) historical named water capacity and geometric discrepancies separate from actual stock, lawful equitable access and peace efficacy.
+
+[KC-CF-R198](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r198-historical-water-plan-rows-are-not-delivered-systems) separates planned budget placements, network lengths and roster from actual commissioning and voluntary equitable access; no site permission or peace efficacy.

@@ -1,0 +1,134 @@
+{
+  "source": "https://www.naphomuni.go.th/public/list_upload/backend/list_3290/files_9539_1.pdf#page=81",
+  "roster": [
+    "municipal",
+    "Khamin groundwater",
+    "Nong Wa Noi groundwater",
+    "Nong Ko surface"
+  ],
+  "row2_title_target": "surface water",
+  "row2_kpi": "groundwater",
+  "cases": [
+    {
+      "id": "all_rows",
+      "items": [
+        {
+          "id": 1,
+          "name": "Hua Khua village groundwater upgrade",
+          "budgets": [
+            2610000
+          ],
+          "meters": null
+        },
+        {
+          "id": 2,
+          "name": "Ban Khamin groundwater to surface-water conversion",
+          "budgets": [
+            2500000
+          ],
+          "meters": null
+        },
+        {
+          "id": 3,
+          "name": "Na Pho Hua Khua to Nong Muang extension",
+          "budgets": [
+            600000
+          ],
+          "meters": 1156
+        },
+        {
+          "id": 4,
+          "name": "Nong Waeng to Nong Fai Mai extension",
+          "budgets": [
+            800000,
+            800000
+          ],
+          "meters": 1900
+        }
+      ],
+      "expect": {
+        "distinct_rows": 4,
+        "budget_cells": 5,
+        "plan_budget_cell_sum": 7310000,
+        "named_length_sum": 3056,
+        "duplicated_length_proxy": 4956,
+        "actual_spend": null,
+        "actual_built_length": null,
+        "owner_site_supply": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "repeat_row_only",
+      "items": [
+        {
+          "id": 4,
+          "name": "Nong Waeng to Nong Fai Mai extension",
+          "budgets": [
+            800000,
+            800000
+          ],
+          "meters": 1900
+        }
+      ],
+      "expect": {
+        "distinct_rows": 1,
+        "budget_cells": 2,
+        "plan_budget_cell_sum": 1600000,
+        "named_length_sum": 1900,
+        "duplicated_length_proxy": 3800,
+        "actual_spend": null,
+        "actual_built_length": null,
+        "owner_site_supply": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "non_length_rows",
+      "items": [
+        {
+          "id": 1,
+          "name": "Hua Khua village groundwater upgrade",
+          "budgets": [
+            2610000
+          ],
+          "meters": null
+        },
+        {
+          "id": 2,
+          "name": "Ban Khamin groundwater to surface-water conversion",
+          "budgets": [
+            2500000
+          ],
+          "meters": null
+        }
+      ],
+      "expect": {
+        "distinct_rows": 2,
+        "budget_cells": 2,
+        "plan_budget_cell_sum": 5110000,
+        "named_length_sum": 0,
+        "duplicated_length_proxy": 0,
+        "actual_spend": null,
+        "actual_built_length": null,
+        "owner_site_supply": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "empty",
+      "items": [],
+      "expect": {
+        "distinct_rows": 0,
+        "budget_cells": 0,
+        "plan_budget_cell_sum": 0,
+        "named_length_sum": 0,
+        "duplicated_length_proxy": 0,
+        "actual_spend": null,
+        "actual_built_length": null,
+        "owner_site_supply": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}
