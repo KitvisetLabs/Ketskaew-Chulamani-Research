@@ -201,3 +201,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R162](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r162-ban-du-public-works-records-are-not-verified-site-service): road procurement/transfer index is not verified route, water service or voluntary access; no KC efficacy.
 
 [KC-CF-R163](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r163-ban-du-basin-project-area-and-administrative-area-cannot-be-merged): historical project acreage vs administrative area, not actual water or site service; owner POI not surveyed parcel, peace efficacy separate.
+
+[KC-CF-R164](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r164-regional-river-and-consultation-records-are-not-parcel-supply-or-consent) records regional drought governance and public consultation without inferring KC consent, parcel conditions, actual water access or causal peace; voluntary rights independent.
