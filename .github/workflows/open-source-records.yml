@@ -615,3 +615,7 @@ jobs:
         run: |
           python scripts/analyze_kc_air_change_context_and_peace_adverse.py
           python -m unittest discover -s scripts -p 'test_kc_air_change_context_and_peace_adverse.py' -v
+      - name: Check kc lab classifications and peace prediction
+        run: |
+          python scripts/analyze_kc_lab_classifications_and_peace_prediction.py
+          python -m unittest discover -s scripts -p 'test_kc_lab_classifications_and_peace_prediction.py' -v

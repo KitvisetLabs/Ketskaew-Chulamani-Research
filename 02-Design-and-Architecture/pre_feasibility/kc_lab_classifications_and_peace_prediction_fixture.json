@@ -1,0 +1,73 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "room_classification",
+      "kind": "physical",
+      "suitable": 2,
+      "insufficient": 4,
+      "unsuitable": 11,
+      "total": 17,
+      "expect": {
+        "reconciles": true,
+        "non_suitable_pct": 88.24,
+        "infection_rate": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "pooled",
+      "kind": "peace",
+      "ci": [
+        0.163,
+        0.485
+      ],
+      "pi": [
+        -0.77,
+        1.418
+      ],
+      "expect": {
+        "positive_mean_interval": true,
+        "prediction_spans_zero": true,
+        "guaranteed_benefit": false,
+        "kc_efficacy": false
+      }
+    },
+    {
+      "id": "experimental_subset",
+      "kind": "peace",
+      "ci": [
+        0.065,
+        0.44
+      ],
+      "pi": [
+        -0.857,
+        1.362
+      ],
+      "expect": {
+        "positive_mean_interval": true,
+        "prediction_spans_zero": true,
+        "guaranteed_benefit": false,
+        "kc_efficacy": false
+      }
+    },
+    {
+      "id": "outlier_sensitivity",
+      "kind": "peace",
+      "ci": [
+        0.087,
+        0.379
+      ],
+      "pi": [
+        -0.449,
+        0.915
+      ],
+      "expect": {
+        "positive_mean_interval": true,
+        "prediction_spans_zero": true,
+        "guaranteed_benefit": false,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}

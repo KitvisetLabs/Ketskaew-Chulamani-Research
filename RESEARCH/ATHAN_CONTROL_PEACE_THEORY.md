@@ -164,3 +164,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R145](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r145-airflow-unit-conflict-and-longitudinal-peace-scope) separates within-person and between-person nonrandomized longitudinal evidence, power caveats, voluntary consent and no KC efficacy. Airflow dimensional conflict independently held for professional review.
 
 [KC-CF-R146](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r146-air-change-context-and-adverse-peace-evidence) adds 2026 independent randomized evidence that well-intended moral cues can have adverse reported outcomes. Do not deploy or target, preserve consent and lawful accountability; no supernatural efficacy. Facility context separate.
+
+[KC-CF-R147](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r147-facility-classification-and-peace-prediction-uncertainty) records meta-analysis confidence versus prediction intervals; positive mean association does not eliminate context-level adverse/null effects. Rights and harm safeguards independent; no KC efficacy. Physical laboratory classification remains separate.
