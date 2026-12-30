@@ -599,3 +599,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ventilation_time_and_peace_fusion_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ventilation_time_and_peace_fusion_scope.py' -v
+      - name: Check kc iaq scope and peace attendance
+        run: |
+          python scripts/analyze_kc_iaq_scope_and_peace_attendance.py
+          python -m unittest discover -s scripts -p 'test_kc_iaq_scope_and_peace_attendance.py' -v
