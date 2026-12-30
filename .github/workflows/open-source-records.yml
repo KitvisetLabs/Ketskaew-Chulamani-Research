@@ -563,3 +563,7 @@ jobs:
         run: |
           python scripts/analyze_kc_existing_daylight_validation_and_peace_durability.py
           python -m unittest discover -s scripts -p 'test_kc_existing_daylight_validation_and_peace_durability.py' -v
+      - name: Check kc thai glare response and peace game scope
+        run: |
+          python scripts/analyze_kc_thai_glare_response_and_peace_game_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_thai_glare_response_and_peace_game_scope.py' -v

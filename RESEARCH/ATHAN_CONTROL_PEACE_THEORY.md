@@ -138,3 +138,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R132](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r132--lighting-model-tradeoff-and-longitudinal-peace-sample-limits) youth longitudinal co-growth observed without control; selected sample and rights remain independent, no KC efficacy.
 
 [KC-CF-R133](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r133--measured-validation-error-and-durable-outcome-scope) one-month within-group improvements distinct from between-condition effects; behavior and voluntary rights remain independent.
+
+[KC-CF-R134](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r134--occupant-glare-observations-and-digital-peace-attitude-limitations) game pre/post attitudes without control cannot establish causal peace; voluntary participation independent.

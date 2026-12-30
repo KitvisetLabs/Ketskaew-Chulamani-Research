@@ -1,0 +1,67 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "published",
+      "comfort": [
+        456,
+        701,
+        331
+      ],
+      "glare": [
+        972,
+        516
+      ],
+      "overlap": 313,
+      "game_n": [
+        61,
+        69,
+        42
+      ],
+      "control": false,
+      "rights": null,
+      "expect": {
+        "n": 1488,
+        "counts_match": true,
+        "glare_absent_pct": 65.32,
+        "glare_present_pct": 34.68,
+        "overlap_pct": 21.03,
+        "game_total": 172,
+        "actual_glare": null,
+        "causal_peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "synthetic_rights_failure",
+      "comfort": [
+        456,
+        701,
+        331
+      ],
+      "glare": [
+        972,
+        516
+      ],
+      "overlap": 313,
+      "game_n": [
+        61,
+        69,
+        42
+      ],
+      "control": false,
+      "rights": false,
+      "expect": {
+        "n": 1488,
+        "counts_match": true,
+        "glare_absent_pct": 65.32,
+        "glare_present_pct": 34.68,
+        "overlap_pct": 21.03,
+        "game_total": 172,
+        "actual_glare": null,
+        "causal_peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}
