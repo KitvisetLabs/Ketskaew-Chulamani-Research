@@ -217,3 +217,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R170](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r170-agricultural-suitability-remaining-area-is-not-construction-land) records crop-specific district context, not available land or consent, with independent non-displacement and rights gates.
 
 [KC-CF-R171](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r171-cross-crop-suitability-residuals-cannot-be-summed-as-unique-land) preserves crop overlap uncertainty and independent non-displacement/voluntary rights, no actual construction land or peace efficacy.
+
+[KC-CF-R172](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r172-provincial-land-use-and-rice-suitability-use-different-denominators) records distinct regional source classes without inferring parcel availability, displacement rights or peace effects.
