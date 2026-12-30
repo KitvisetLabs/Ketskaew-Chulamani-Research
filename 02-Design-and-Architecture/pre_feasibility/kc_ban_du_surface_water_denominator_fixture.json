@@ -1,0 +1,122 @@
+{
+  "source_urls": [
+    "https://global-surface-water.appspot.com/download",
+    "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_Metadata?hl=en",
+    "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_MonthlyHistory"
+  ],
+  "actual_site_pixel": null,
+  "cases": [
+    {
+      "id": "valid-vs-total",
+      "d": 3,
+      "v": 4,
+      "t": 12,
+      "mask": false,
+      "expect": {
+        "valid_fraction": "3/4",
+        "all_scene_fraction": "3/12",
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "no-valid",
+      "d": 0,
+      "v": 0,
+      "t": 12,
+      "mask": false,
+      "expect": {
+        "valid_fraction": null,
+        "all_scene_fraction": null,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "masked",
+      "d": null,
+      "v": null,
+      "t": null,
+      "mask": true,
+      "expect": {
+        "valid_fraction": null,
+        "all_scene_fraction": null,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "inconsistent",
+      "d": 5,
+      "v": 4,
+      "t": 12,
+      "mask": false,
+      "expect": {
+        "valid_fraction": null,
+        "all_scene_fraction": null,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "zero-total",
+      "d": 0,
+      "v": 0,
+      "t": 0,
+      "mask": false,
+      "expect": {
+        "valid_fraction": null,
+        "all_scene_fraction": null,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "one-valid",
+      "d": 1,
+      "v": 1,
+      "t": 12,
+      "mask": false,
+      "expect": {
+        "valid_fraction": "1/1",
+        "all_scene_fraction": "1/12",
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-no-detection",
+      "d": 0,
+      "v": 4,
+      "t": 12,
+      "mask": false,
+      "expect": {
+        "valid_fraction": "0/4",
+        "all_scene_fraction": "0/12",
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}
