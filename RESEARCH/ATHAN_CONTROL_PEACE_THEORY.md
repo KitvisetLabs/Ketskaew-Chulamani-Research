@@ -184,3 +184,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R155](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r155-material-chamber-denominator-and-separate-peace-horizon): limited 2–3 month reported cohesion evidence, no indefinite or KC effect; independent material chamber scope.
 
 [KC-CF-R156](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r156-aggregate-aldehyde-ratio-and-separate-peace-game-behavior): independent adverse game outcome, not durable peace; construction ratios remain separate.
+
+[KC-CF-R157](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r157-formaldehyde-baseline-reconstruction-and-peace-perception-asymmetry): distinct respondent perspectives remain separate; no KC effect; construction evidence separately scoped.

@@ -1,0 +1,46 @@
+{
+  "site": null,
+  "peace_efficacy": null,
+  "cases": [
+    {
+      "id": "monthly",
+      "drop": 0.267,
+      "pct": 61.82,
+      "expect": {
+        "baseline": 0.432,
+        "residual": 0.165,
+        "actual": null
+      }
+    },
+    {
+      "id": "daily",
+      "drop": 0.132,
+      "pct": 33.89,
+      "expect": {
+        "baseline": 0.389,
+        "residual": 0.257,
+        "actual": null
+      }
+    },
+    {
+      "id": "continuous",
+      "drop": 0.101,
+      "pct": 35.11,
+      "expect": {
+        "baseline": 0.288,
+        "residual": 0.187,
+        "actual": null
+      }
+    },
+    {
+      "id": "missing",
+      "drop": 0.101,
+      "pct": null,
+      "expect": {
+        "baseline": null,
+        "residual": null,
+        "actual": null
+      }
+    }
+  ]
+}
