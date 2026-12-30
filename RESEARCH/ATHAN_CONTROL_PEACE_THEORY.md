@@ -289,3 +289,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R206](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r206-official-info-capacity-and-stock-fields-are-separate) official inventory metadata distinguishes capacity/current stock/year/transfer and actual site entitlement and peace outcomes; no actual local record established.
 
 [KC-CF-R207](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r207-public-info-export-lacks-stock-semantics-and-asset-identity) separates public export metadata from actual site water entitlement, peace and construction feasibility.
+
+[KC-CF-R208](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r208-dated-rid-reserve-pump-inspection-is-not-delivered-supply) separates historic reserve supply preparation from equitable access, actual site and peace.

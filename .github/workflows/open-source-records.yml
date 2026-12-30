@@ -859,3 +859,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_dla_public_export_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_dla_public_export_scope.py' -v
+      - name: Check kc na pho rid 2021 reserve pump scope
+        run: |
+          python scripts/analyze_kc_na_pho_rid_2021_reserve_pump_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_rid_2021_reserve_pump_scope.py' -v
