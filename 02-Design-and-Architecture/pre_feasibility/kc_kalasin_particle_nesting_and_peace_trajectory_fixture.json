@@ -1,0 +1,56 @@
+{
+  "site": null,
+  "peace_efficacy": null,
+  "cases": [
+    {
+      "id": "neighborhood",
+      "fine": 4.222,
+      "coarse": 4,
+      "expect": {
+        "difference": 0.222,
+        "nominal_nested": false,
+        "actual": null
+      }
+    },
+    {
+      "id": "motorcycle",
+      "fine": 3.444,
+      "coarse": 3.111,
+      "expect": {
+        "difference": 0.333,
+        "nominal_nested": false,
+        "actual": null
+      }
+    },
+    {
+      "id": "road",
+      "fine": 4.778,
+      "coarse": 4.778,
+      "expect": {
+        "difference": 0,
+        "nominal_nested": true,
+        "actual": null
+      }
+    },
+    {
+      "id": "industry",
+      "fine": 5.778,
+      "coarse": 6,
+      "expect": {
+        "difference": -0.222,
+        "nominal_nested": true,
+        "actual": null
+      }
+    },
+    {
+      "id": "kc_unknown",
+      "fine": null,
+      "coarse": null,
+      "expect": {
+        "difference": null,
+        "nominal_nested": null,
+        "actual": null
+      }
+    }
+  ]
+}
