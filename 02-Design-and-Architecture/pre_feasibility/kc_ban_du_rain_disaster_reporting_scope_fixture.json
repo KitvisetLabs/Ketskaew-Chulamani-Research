@@ -1,0 +1,50 @@
+{
+  "schema": "administrative scope only; cumulative list excerpt targeted province only",
+  "source": "https://backofficeminisite.disaster.go.th/apiv1/apps/minisite_directing/194/content/8728/download?filename=2b6a1d360326583e2b95118913845eb5.pdf#page=1",
+  "cases": [
+    {
+      "id": "DDPM-610-2567-Buriram",
+      "target": "Buriram",
+      "cumulative_provinces": [
+        "Buriram"
+      ],
+      "current_provinces": [
+        "Suphan Buri",
+        "Ayutthaya",
+        "Nakhon Pathom"
+      ],
+      "expect": {
+        "cumulative_listed": true,
+        "current_listed": false,
+        "current_list_count": 3,
+        "actual_site_flood": null,
+        "district_flood": null,
+        "actual_site_rain": null,
+        "site_permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-listed-current",
+      "target": "Suphan Buri",
+      "cumulative_provinces": [
+        "Suphan Buri"
+      ],
+      "current_provinces": [
+        "Suphan Buri",
+        "Ayutthaya",
+        "Nakhon Pathom"
+      ],
+      "expect": {
+        "cumulative_listed": true,
+        "current_listed": true,
+        "current_list_count": 3,
+        "actual_site_flood": null,
+        "district_flood": null,
+        "actual_site_rain": null,
+        "site_permission": null,
+        "peace_effect": null
+      }
+    }
+  ]
+}
