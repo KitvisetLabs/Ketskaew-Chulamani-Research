@@ -639,3 +639,7 @@ jobs:
         run: |
           python scripts/analyze_kc_campus_ratio_and_peace_reciprocity.py
           python -m unittest discover -s scripts -p 'test_kc_campus_ratio_and_peace_reciprocity.py' -v
+      - name: Check kc short campaign ratio and peace context
+        run: |
+          python scripts/analyze_kc_short_campaign_ratio_and_peace_context.py
+          python -m unittest discover -s scripts -p 'test_kc_short_campaign_ratio_and_peace_context.py' -v
