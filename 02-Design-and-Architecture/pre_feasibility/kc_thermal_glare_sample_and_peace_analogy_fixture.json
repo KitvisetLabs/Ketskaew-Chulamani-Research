@@ -1,0 +1,72 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "published",
+      "building_counts": [
+        73,
+        67,
+        62,
+        128,
+        163,
+        178,
+        137
+      ],
+      "class_a": 202,
+      "class_b": 606,
+      "studies": [
+        178,
+        440,
+        473,
+        408
+      ],
+      "treatment": 4.86,
+      "control": 4.38,
+      "rights": null,
+      "expect": {
+        "samples": 808,
+        "classes_match": true,
+        "class_a_pct": 25,
+        "class_b_pct": 75,
+        "studies_total": 1499,
+        "malleability_diff": 0.48,
+        "actual_glare": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "synthetic_missing_building",
+      "building_counts": [
+        73,
+        67,
+        62,
+        128,
+        163,
+        178
+      ],
+      "class_a": 202,
+      "class_b": 606,
+      "studies": [
+        178,
+        440,
+        473,
+        408
+      ],
+      "treatment": 4.86,
+      "control": 4.38,
+      "rights": false,
+      "expect": {
+        "samples": 671,
+        "classes_match": false,
+        "class_a_pct": null,
+        "class_b_pct": null,
+        "studies_total": 1499,
+        "malleability_diff": 0.48,
+        "actual_glare": null,
+        "peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}

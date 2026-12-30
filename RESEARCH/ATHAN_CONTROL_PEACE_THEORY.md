@@ -140,3 +140,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R133](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r133--measured-validation-error-and-durable-outcome-scope) one-month within-group improvements distinct from between-condition effects; behavior and voluntary rights remain independent.
 
 [KC-CF-R134](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r134--occupant-glare-observations-and-digital-peace-attitude-limitations) game pre/post attitudes without control cannot establish causal peace; voluntary participation independent.
+
+[KC-CF-R135](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r135--thermalglare-sample-imbalance-and-comparative-peace-limits) historical peace-learning effects on beliefs distinct from hope and policy support; no KC efficacy or coercion.
