@@ -215,3 +215,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R169](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r169-listed-surface-water-tile-is-not-observed-parcel-coverage) preserves voluntary access and actual safety independently of listed satellite data and peace theory.
 
 [KC-CF-R170](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r170-agricultural-suitability-remaining-area-is-not-construction-land) records crop-specific district context, not available land or consent, with independent non-displacement and rights gates.
+
+[KC-CF-R171](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r171-cross-crop-suitability-residuals-cannot-be-summed-as-unique-land) preserves crop overlap uncertainty and independent non-displacement/voluntary rights, no actual construction land or peace efficacy.
