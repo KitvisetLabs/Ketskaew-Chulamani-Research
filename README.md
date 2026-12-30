@@ -120,3 +120,6 @@ Repository นี้เป็นแหล่งข้อมูลหลักส
 
 - [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.
 - [KC-M2-R01: site-baseline field dictionary and explicit missing-data register](datasets/m2-site-baseline/README.md) — 14 definitions, no site measurements claimed.
+
+## Cross-disciplinary research direction (2026-12-30)
+- [Owner-directed research, primary sources, open AI watch and handoff](RESEARCH/CROSS_DISCIPLINARY_DIRECTIONS_2026-12-30.md) — parallel research agenda; evidence categories and qualified review remain independent.
