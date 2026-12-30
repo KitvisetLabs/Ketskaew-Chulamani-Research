@@ -703,3 +703,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_surface_water_denominator.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_surface_water_denominator.py' -v
+      - name: Check kc ban du surface water inventory
+        run: |
+          python scripts/analyze_kc_ban_du_surface_water_inventory.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_surface_water_inventory.py' -v

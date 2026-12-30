@@ -211,3 +211,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R167](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r167-surface-model-resolution-is-not-ground-drainage-evidence) keeps safe physical access and actual construction pre-feasibility distinct from peace hypothesis and voluntary consent.
 
 [KC-CF-R168](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r168-historical-surface-water-observation-denominators-and-version-scope) documents satellite denominator and version caveats, independent of actual peace efficacy, rights or site access.
+
+[KC-CF-R169](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r169-listed-surface-water-tile-is-not-observed-parcel-coverage) preserves voluntary access and actual safety independently of listed satellite data and peace theory.
