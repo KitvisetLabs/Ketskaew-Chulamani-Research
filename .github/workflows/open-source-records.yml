@@ -695,3 +695,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_flood_coverage_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_flood_coverage_scope.py' -v
+      - name: Check kc ban du terrain resolution scope
+        run: |
+          python scripts/analyze_kc_ban_du_terrain_resolution_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_terrain_resolution_scope.py' -v

@@ -207,3 +207,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R165](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r165-historical-closed-wells-are-not-available-water-or-verified-site-coordinates) adds historical water vulnerability evidence without treating closed infrastructure as usable supply, or local needs as consent or causal peace.
 
 [KC-CF-R166](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r166-point-route-and-parcel-coverage-are-not-equivalent-flood-evidence) preserves voluntary safe access as independent from satellite detection or metaphysical peace claims; actual point, route and parcel hazard remain unknown.
+
+[KC-CF-R167](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r167-surface-model-resolution-is-not-ground-drainage-evidence) keeps safe physical access and actual construction pre-feasibility distinct from peace hypothesis and voluntary consent.
