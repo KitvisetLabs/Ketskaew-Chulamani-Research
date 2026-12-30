@@ -245,3 +245,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R184](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r184-matched-historical-year-labels-show-reversal-not-site-representativeness) confirms historic comparative scope without physical or peace-effect inference.
 
 [KC-CF-R185](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r185-historical-na-pho-station-code-is-not-membership-in-a-basin-model) separates historical station metadata from site water and peace outcomes.
+
+[KC-CF-R186](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r186-basin-aggregate-monthly-series-differs-from-station-data) extends physical evidence scope separately from peace outcomes.
