@@ -1,0 +1,73 @@
+{
+  "source": "https://www.hydro-1.net/Data/Admin/book/file/E266-2564.pdf#page=20",
+  "source_as_of_be": "2564-02-28",
+  "issuer": "Royal Irrigation Department Planning Division",
+  "row": 161,
+  "reported_irrigation_area_rai": null,
+  "reported_disbursement_pct": 53.86,
+  "cases": [
+    {
+      "id": "published_row",
+      "allocation": 4817300,
+      "disbursed": 2594600,
+      "capacity": 100000,
+      "area": 200,
+      "households": 210,
+      "progress": 100,
+      "expect": {
+        "disbursement_pct": 53.86,
+        "allocation_minus_disbursement_thb": 2222700,
+        "reported_capacity_m3": 100000,
+        "reported_benefit_area_rai": 200,
+        "reported_benefit_households": 210,
+        "reported_complete": true,
+        "actual_water_stock": null,
+        "owner_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "toy_same_completion_full_disbursement",
+      "allocation": 4817300,
+      "disbursed": 4817300,
+      "capacity": 100000,
+      "area": 200,
+      "households": 210,
+      "progress": 100,
+      "expect": {
+        "disbursement_pct": 100,
+        "allocation_minus_disbursement_thb": 0,
+        "reported_capacity_m3": 100000,
+        "reported_benefit_area_rai": 200,
+        "reported_benefit_households": 210,
+        "reported_complete": true,
+        "actual_water_stock": null,
+        "owner_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "toy_same_disbursement_partial_completion",
+      "allocation": 4817300,
+      "disbursed": 2594600,
+      "capacity": 100000,
+      "area": 200,
+      "households": 210,
+      "progress": 80,
+      "expect": {
+        "disbursement_pct": 53.86,
+        "allocation_minus_disbursement_thb": 2222700,
+        "reported_capacity_m3": 100000,
+        "reported_benefit_area_rai": 200,
+        "reported_benefit_households": 210,
+        "reported_complete": false,
+        "actual_water_stock": null,
+        "owner_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}

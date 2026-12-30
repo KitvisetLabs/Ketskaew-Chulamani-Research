@@ -827,3 +827,7 @@ jobs:
         run: |
           python scripts/analyze_kc_na_pho_historical_intended_service_boundaries.py
           python -m unittest discover -s scripts -p 'test_kc_na_pho_historical_intended_service_boundaries.py' -v
+      - name: Check kc ban du rid lam phang chu completed report scope
+        run: |
+          python scripts/analyze_kc_ban_du_rid_lam_phang_chu_completed_report_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rid_lam_phang_chu_completed_report_scope.py' -v
