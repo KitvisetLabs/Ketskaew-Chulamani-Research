@@ -803,3 +803,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_rain_disaster_reporting_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_rain_disaster_reporting_scope.py' -v
+      - name: Check kc ban du neighbor banku water inventory scope
+        run: |
+          python scripts/analyze_kc_ban_du_neighbor_banku_water_inventory_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_neighbor_banku_water_inventory_scope.py' -v

@@ -261,3 +261,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R192](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r192-third-bulletin-confirms-shared-window-not-added-rain-observations) adds a historical physical source, separate from peace, no construction approval.
 
 [KC-CF-R193](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r193-reported-rainfall-and-administrative-disaster-inventory-have-different-scope) distinguishes reporting omission from site proof, separate from peace.
+
+[KC-CF-R194](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r194-neighboring-ban-ku-plan-lists-assets-but-not-usable-supply) adds adjacent local planning evidence, distinct from physical site and voluntary peace.
