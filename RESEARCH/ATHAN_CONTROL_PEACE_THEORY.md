@@ -243,3 +243,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R183](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r183-provincial-rainfall-snapshot-versus-unobserved-na-pho-station) keeps physical water source scope separate from voluntary peace and actual facility evidence.
 
 [KC-CF-R184](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r184-matched-historical-year-labels-show-reversal-not-site-representativeness) confirms historic comparative scope without physical or peace-effect inference.
+
+[KC-CF-R185](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r185-historical-na-pho-station-code-is-not-membership-in-a-basin-model) separates historical station metadata from site water and peace outcomes.
