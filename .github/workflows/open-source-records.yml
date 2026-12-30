@@ -735,3 +735,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_station_measurement_type_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_station_measurement_type_scope.py' -v
+      - name: Check kc ban du rating curve cross year scope
+        run: |
+          python scripts/analyze_kc_ban_du_rating_curve_cross_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rating_curve_cross_year_scope.py' -v

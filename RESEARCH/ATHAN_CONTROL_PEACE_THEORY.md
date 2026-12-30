@@ -227,3 +227,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R175](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r175-station-identity-correction-quarantines-m112-from-lam-phang-chu-evidence) corrects historical station identity evidence without changing peace hypothesis or site water/rights/consent gates.
 
 [KC-CF-R176](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r176-station-level-monitoring-does-not-establish-current-discharge) distinguishes water observation type and closure evidence from actual supply or peace outcomes, preserving independent rights.
+
+[KC-CF-R177](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r177-cross-year-rating-evidence-is-not-transferable-by-station-code) retains physical water pre-feasibility as separate from voluntary peace outcomes.
