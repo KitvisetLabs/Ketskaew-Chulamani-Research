@@ -855,3 +855,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_dla_info_transfer_metadata_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_dla_info_transfer_metadata_scope.py' -v
+      - name: Check kc ban du dla public export scope
+        run: |
+          python scripts/analyze_kc_ban_du_dla_public_export_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_dla_public_export_scope.py' -v
