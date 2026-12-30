@@ -1,0 +1,93 @@
+{
+  "sources": [
+    "https://www.opsmoac.go.th/buriram-strategic-files-422791791887#page=54",
+    "https://www4.fisheries.go.th/local/file_document/20200514152746_1_file.pdf#page=14",
+    "https://bb.go.th/web/budget/province/province_bud64/PDF/plan/bis61rchang2001_02310000.pdf#page=185"
+  ],
+  "cases": [
+    {
+      "id": "moac_2563",
+      "irrigation": 9255,
+      "service": null,
+      "footprint": null,
+      "budget": null,
+      "location": "Na Pho district",
+      "expect": {
+        "reported_irrigation_rai": 9255,
+        "reported_agricultural_service_rai": null,
+        "reported_storage_area_rai": null,
+        "unmatched_area_difference_rai": null,
+        "planned_repair_thb": null,
+        "location_conflict": false,
+        "current_water_stock": null,
+        "actual_spend": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "dof_2561_62",
+      "irrigation": null,
+      "service": 10000,
+      "footprint": 49,
+      "budget": null,
+      "location": "conflict",
+      "expect": {
+        "reported_irrigation_rai": null,
+        "reported_agricultural_service_rai": 10000,
+        "reported_storage_area_rai": 49,
+        "unmatched_area_difference_rai": null,
+        "planned_repair_thb": null,
+        "location_conflict": true,
+        "current_water_stock": null,
+        "actual_spend": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "comparison_not_same_metric",
+      "irrigation": 9255,
+      "service": 10000,
+      "footprint": 49,
+      "budget": null,
+      "location": "conflict",
+      "expect": {
+        "reported_irrigation_rai": 9255,
+        "reported_agricultural_service_rai": 10000,
+        "reported_storage_area_rai": 49,
+        "unmatched_area_difference_rai": 745,
+        "planned_repair_thb": null,
+        "location_conflict": true,
+        "current_water_stock": null,
+        "actual_spend": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "budget_2564",
+      "irrigation": null,
+      "service": null,
+      "footprint": null,
+      "budget": 2000000,
+      "location": "Ban Du",
+      "expect": {
+        "reported_irrigation_rai": null,
+        "reported_agricultural_service_rai": null,
+        "reported_storage_area_rai": null,
+        "unmatched_area_difference_rai": null,
+        "planned_repair_thb": 2000000,
+        "location_conflict": false,
+        "current_water_stock": null,
+        "actual_spend": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}
