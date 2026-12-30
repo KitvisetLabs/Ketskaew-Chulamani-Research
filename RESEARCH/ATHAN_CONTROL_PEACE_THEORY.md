@@ -170,3 +170,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R148](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r148-particulate-season-context-and-peace-outcome-scope) separates reported mob-violence reduction from null overall crime and security perception, retains lawful accountability and no private punishment or spiritual efficacy. Physical seasonal air-quality evidence remains independent.
 
 [KC-CF-R149](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r149-tracer-decay-range-and-peace-mediation-outcome-scope) records randomized mediation report with specific self-reported incident difference, trust null, separate survey units and independent rights/lawful accountability gates. No actual KC outcome or private punishment. Physical tracer evidence separate.
+
+[KC-CF-R150](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r150-same-program-follow-up-and-clean-air-measurement-scope) links R149's same-community trial follow-up, maintenance and distinct outcome contrasts, not independent replication or KC efficacy; rights and independent review persist. Physical clean-air modes separate.
