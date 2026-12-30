@@ -779,3 +779,7 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_uganda_workplace_contact_scope.py
           python -m unittest discover -s scripts -p 'test_kc_peace_uganda_workplace_contact_scope.py' -v
+      - name: Check kc peace uganda outcome equality scope
+        run: |
+          python scripts/analyze_kc_peace_uganda_outcome_equality_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_uganda_outcome_equality_scope.py' -v
