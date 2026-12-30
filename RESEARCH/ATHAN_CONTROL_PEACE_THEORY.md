@@ -182,3 +182,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R154](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r154-construction-phase-sampling-and-separate-peace-follow-up): vocational contact follow-up differs by context, no causal durability; independent physical phases and sampling.
 
 [KC-CF-R155](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r155-material-chamber-denominator-and-separate-peace-horizon): limited 2–3 month reported cohesion evidence, no indefinite or KC effect; independent material chamber scope.
+
+[KC-CF-R156](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r156-aggregate-aldehyde-ratio-and-separate-peace-game-behavior): independent adverse game outcome, not durable peace; construction ratios remain separate.

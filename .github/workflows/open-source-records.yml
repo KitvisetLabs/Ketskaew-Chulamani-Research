@@ -651,3 +651,7 @@ jobs:
         run: |
           python scripts/analyze_kc_material_chamber_and_peace_window.py
           python -m unittest discover -s scripts -p 'test_kc_material_chamber_and_peace_window.py' -v
+      - name: Check kc aldehyde ratio and peace game
+        run: |
+          python scripts/analyze_kc_aldehyde_ratio_and_peace_game.py
+          python -m unittest discover -s scripts -p 'test_kc_aldehyde_ratio_and_peace_game.py' -v
