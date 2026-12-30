@@ -579,3 +579,7 @@ jobs:
         run: |
           python scripts/analyze_kc_lifecycle_cost_and_peace_followup.py
           python -m unittest discover -s scripts -p 'test_kc_lifecycle_cost_and_peace_followup.py' -v
+      - name: Check kc lighting end use and peace donation scope
+        run: |
+          python scripts/analyze_kc_lighting_end_use_and_peace_donation_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_lighting_end_use_and_peace_donation_scope.py' -v

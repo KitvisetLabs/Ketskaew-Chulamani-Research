@@ -1,0 +1,47 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "illustrative_share",
+      "lighting_share": 0.2,
+      "low": 0.1,
+      "high": 0.9,
+      "rights": null,
+      "expect": {
+        "conditional_low_pct": 2,
+        "conditional_high_pct": 18,
+        "actual_total": null,
+        "causal_peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "unknown_share",
+      "lighting_share": null,
+      "low": 0.1,
+      "high": 0.9,
+      "rights": null,
+      "expect": {
+        "conditional_low_pct": null,
+        "conditional_high_pct": null,
+        "actual_total": null,
+        "causal_peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "rights_stop",
+      "lighting_share": 0.2,
+      "low": 0.1,
+      "high": 0.9,
+      "rights": false,
+      "expect": {
+        "conditional_low_pct": 2,
+        "conditional_high_pct": 18,
+        "actual_total": null,
+        "causal_peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}
