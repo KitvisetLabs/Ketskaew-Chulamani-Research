@@ -843,3 +843,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_gate_independent_area_budget_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_gate_independent_area_budget_scope.py' -v
+      - name: Check kc ban du hii small project registry scope
+        run: |
+          python scripts/analyze_kc_ban_du_hii_small_project_registry_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_hii_small_project_registry_scope.py' -v

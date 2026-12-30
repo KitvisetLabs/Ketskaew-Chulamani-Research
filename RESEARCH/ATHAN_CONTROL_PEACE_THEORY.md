@@ -281,3 +281,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R202](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r202-gate-inventory-and-flood-storage-works-have-distinct-scope) distinct historical gate and flood-storage project scopes, no actual water entitlement or peace efficacy.
 
 [KC-CF-R203](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r203-independent-records-disagree-on-gate-area-and-place-labels) historical area definitions and repair plan not actual stock, service or site rights; voluntary peace outcomes separate.
+
+[KC-CF-R204](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r204-same-subdistrict-small-water-projects-are-distinct-reporting-records) small/medium historic records separate from actual water supply and voluntary peace outcomes.

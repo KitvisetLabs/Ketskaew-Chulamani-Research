@@ -1,0 +1,154 @@
+{
+  "source": "https://tiwrm.hii.or.th/web/attachments/25basins/05-moon.pdf#page=202",
+  "medium_source": "https://tiwrm.hii.or.th/web/attachments/25basins/05-moon.pdf#page=172",
+  "egp_status": "temporary_shutdown_notice",
+  "egp_resume_ict": "2570-01-04 06:01",
+  "cases": [
+    {
+      "id": "two_small_records",
+      "items": [
+        {
+          "id": 892,
+          "name": "ฝายลำพังชู",
+          "place": "บ้านดู่",
+          "type": "I",
+          "capacity": null,
+          "area": 2000,
+          "year": 2542,
+          "agency": "ทน.",
+          "raw_utm": [
+            "286-715",
+            "1736-692"
+          ]
+        },
+        {
+          "id": 893,
+          "name": "อ่างพญานาค",
+          "place": "บ้านดู่",
+          "type": "SI",
+          "capacity": 70000,
+          "area": 60,
+          "year": 2527,
+          "agency": "ชป.",
+          "raw_utm": [
+            "284-000",
+            "1737-400"
+          ]
+        }
+      ],
+      "expect": {
+        "named_rows": 2,
+        "known_capacity_rows": 1,
+        "known_capacity_partial_sum": 70000,
+        "missing_capacity_rows": 1,
+        "actual_assets": null,
+        "current_stock": null,
+        "owner_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "three_historical_records",
+      "items": [
+        {
+          "id": 892,
+          "name": "ฝายลำพังชู",
+          "place": "บ้านดู่",
+          "type": "I",
+          "capacity": null,
+          "area": 2000,
+          "year": 2542,
+          "agency": "ทน.",
+          "raw_utm": [
+            "286-715",
+            "1736-692"
+          ]
+        },
+        {
+          "id": 893,
+          "name": "อ่างพญานาค",
+          "place": "บ้านดู่",
+          "type": "SI",
+          "capacity": 70000,
+          "area": 60,
+          "year": 2527,
+          "agency": "ชป.",
+          "raw_utm": [
+            "284-000",
+            "1737-400"
+          ]
+        },
+        {
+          "id": 74,
+          "name": "ประตูระบายน้ำลำพังชู",
+          "place": "บ้านดู่",
+          "type": "medium_gate",
+          "capacity": null,
+          "area": 10000,
+          "year": 2535,
+          "agency": "ชป.",
+          "raw_utm": [
+            "284-249",
+            "1740-928"
+          ]
+        }
+      ],
+      "expect": {
+        "named_rows": 3,
+        "known_capacity_rows": 1,
+        "known_capacity_partial_sum": 70000,
+        "missing_capacity_rows": 2,
+        "actual_assets": null,
+        "current_stock": null,
+        "owner_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "only_missing_capacity",
+      "items": [
+        {
+          "id": 892,
+          "name": "ฝายลำพังชู",
+          "place": "บ้านดู่",
+          "type": "I",
+          "capacity": null,
+          "area": 2000,
+          "year": 2542,
+          "agency": "ทน.",
+          "raw_utm": [
+            "286-715",
+            "1736-692"
+          ]
+        },
+        {
+          "id": 74,
+          "name": "ประตูระบายน้ำลำพังชู",
+          "place": "บ้านดู่",
+          "type": "medium_gate",
+          "capacity": null,
+          "area": 10000,
+          "year": 2535,
+          "agency": "ชป.",
+          "raw_utm": [
+            "284-249",
+            "1740-928"
+          ]
+        }
+      ],
+      "expect": {
+        "named_rows": 2,
+        "known_capacity_rows": 0,
+        "known_capacity_partial_sum": 0,
+        "missing_capacity_rows": 2,
+        "actual_assets": null,
+        "current_stock": null,
+        "owner_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}
