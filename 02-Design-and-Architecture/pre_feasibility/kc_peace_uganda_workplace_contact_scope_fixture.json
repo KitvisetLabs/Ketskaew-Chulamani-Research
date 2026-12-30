@@ -1,0 +1,23 @@
+{
+  "schema": "preliminary primary reported counts",
+  "source": "https://poverty-action.org/sites/default/files/2025-01/Contact%20in%20the%20workplace%20and%20social%20cohesion.pdf",
+  "cases": [
+    {
+      "id": "Uganda-preliminary-2024",
+      "skills_passed": 537,
+      "no_match": 126,
+      "attrition": 24,
+      "refugee_reported": 377,
+      "local_firm_worker_records": 273,
+      "expect": {
+        "simple_flow_residual": 10,
+        "pooled_records": 650,
+        "local_record_share": "21/50",
+        "actual_person_panel": null,
+        "actual_kc_effect": null,
+        "durable_peace": null,
+        "actual_site_water": null
+      }
+    }
+  ]
+}
