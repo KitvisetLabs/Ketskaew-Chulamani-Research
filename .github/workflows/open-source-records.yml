@@ -559,3 +559,7 @@ jobs:
         run: |
           python scripts/analyze_kc_circadian_model_and_peace_attrition.py
           python -m unittest discover -s scripts -p 'test_kc_circadian_model_and_peace_attrition.py' -v
+      - name: Check kc existing daylight validation and peace durability
+        run: |
+          python scripts/analyze_kc_existing_daylight_validation_and_peace_durability.py
+          python -m unittest discover -s scripts -p 'test_kc_existing_daylight_validation_and_peace_durability.py' -v

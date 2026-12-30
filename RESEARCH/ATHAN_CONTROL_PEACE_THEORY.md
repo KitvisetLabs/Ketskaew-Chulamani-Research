@@ -136,3 +136,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R131](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r131--modeled-daylight-threshold-and-interpersonal-trust-limits) individual interaction partner trust differs from collective bias/stated trust; no KC efficacy.
 
 [KC-CF-R132](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r132--lighting-model-tradeoff-and-longitudinal-peace-sample-limits) youth longitudinal co-growth observed without control; selected sample and rights remain independent, no KC efficacy.
+
+[KC-CF-R133](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r133--measured-validation-error-and-durable-outcome-scope) one-month within-group improvements distinct from between-condition effects; behavior and voluntary rights remain independent.
