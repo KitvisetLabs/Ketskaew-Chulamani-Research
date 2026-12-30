@@ -807,3 +807,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_neighbor_banku_water_inventory_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_neighbor_banku_water_inventory_scope.py' -v
+      - name: Check kc na pho water procurement stage scope
+        run: |
+          python scripts/analyze_kc_na_pho_water_procurement_stage_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_water_procurement_stage_scope.py' -v
