@@ -144,3 +144,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R135](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r135--thermalglare-sample-imbalance-and-comparative-peace-limits) historical peace-learning effects on beliefs distinct from hope and policy support; no KC efficacy or coercion.
 
 [KC-CF-R136](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r136--modeled-annual-energy-denominator-and-distinct-behavioral-outcomes) independent documentary study shows distinct attitude, interest and investment outcomes; rights voluntary, no KC efficacy.
+
+[KC-CF-R137](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r137--discounted-cost-versus-nominal-payback-and-peace-follow-up) longitudinal estimate and differential attrition distinct from direct decay test or actual peace outcome.

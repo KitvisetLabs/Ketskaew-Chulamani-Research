@@ -575,3 +575,7 @@ jobs:
         run: |
           python scripts/analyze_kc_dynamic_window_denominator_and_peace_behavior.py
           python -m unittest discover -s scripts -p 'test_kc_dynamic_window_denominator_and_peace_behavior.py' -v
+      - name: Check kc lifecycle cost and peace followup
+        run: |
+          python scripts/analyze_kc_lifecycle_cost_and_peace_followup.py
+          python -m unittest discover -s scripts -p 'test_kc_lifecycle_cost_and_peace_followup.py' -v
