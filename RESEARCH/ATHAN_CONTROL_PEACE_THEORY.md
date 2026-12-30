@@ -142,3 +142,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R134](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r134--occupant-glare-observations-and-digital-peace-attitude-limitations) game pre/post attitudes without control cannot establish causal peace; voluntary participation independent.
 
 [KC-CF-R135](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r135--thermalglare-sample-imbalance-and-comparative-peace-limits) historical peace-learning effects on beliefs distinct from hope and policy support; no KC efficacy or coercion.
+
+[KC-CF-R136](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r136--modeled-annual-energy-denominator-and-distinct-behavioral-outcomes) independent documentary study shows distinct attitude, interest and investment outcomes; rights voluntary, no KC efficacy.

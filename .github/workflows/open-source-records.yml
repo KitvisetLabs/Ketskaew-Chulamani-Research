@@ -571,3 +571,7 @@ jobs:
         run: |
           python scripts/analyze_kc_thermal_glare_sample_and_peace_analogy.py
           python -m unittest discover -s scripts -p 'test_kc_thermal_glare_sample_and_peace_analogy.py' -v
+      - name: Check kc dynamic window denominator and peace behavior
+        run: |
+          python scripts/analyze_kc_dynamic_window_denominator_and_peace_behavior.py
+          python -m unittest discover -s scripts -p 'test_kc_dynamic_window_denominator_and_peace_behavior.py' -v

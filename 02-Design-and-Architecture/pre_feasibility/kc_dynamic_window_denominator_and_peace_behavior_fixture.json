@@ -1,0 +1,43 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "published",
+      "eui_base": 203.5,
+      "eui_new": 200.21,
+      "area": 32.75,
+      "cooling_baseline": 14495.02,
+      "cooling_new": 14128.58,
+      "rights": null,
+      "expect": {
+        "eui_delta": 3.29,
+        "eui_pct": 1.62,
+        "annual_room_kwh": 107.75,
+        "monthly_cooling_delta": 366.44,
+        "conditional_ratio": 40.81,
+        "actual_energy": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "synthetic_rights_failure",
+      "eui_base": 203.5,
+      "eui_new": 200.21,
+      "area": 32.75,
+      "cooling_baseline": 14495.02,
+      "cooling_new": 14128.58,
+      "rights": false,
+      "expect": {
+        "eui_delta": 3.29,
+        "eui_pct": 1.62,
+        "annual_room_kwh": 107.75,
+        "monthly_cooling_delta": 366.44,
+        "conditional_ratio": 40.81,
+        "actual_energy": null,
+        "peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}
