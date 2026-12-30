@@ -251,3 +251,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R187](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r187-workplace-contact-changes-measures-differently-and-panel-is-not-uniform) independent comparator with mixed outcomes and panel scope, no KC efficacy or construction claim.
 
 [KC-CF-R188](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r188-subgroup-significance-contrast-is-not-tested-difference) adds direct equality tests and missing outcome denominators, not additional unique cohort.
+
+[KC-CF-R189](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r189-reported-conciliatory-feelings-are-not-durable-peace-or-verified-social-fact) independent comparator; no compelled apologies or invented consensus.

@@ -783,3 +783,7 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_uganda_outcome_equality_scope.py
           python -m unittest discover -s scripts -p 'test_kc_peace_uganda_outcome_equality_scope.py' -v
+      - name: Check kc peace kosovo apology reported outcome scope
+        run: |
+          python scripts/analyze_kc_peace_kosovo_apology_reported_outcome_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_kosovo_apology_reported_outcome_scope.py' -v

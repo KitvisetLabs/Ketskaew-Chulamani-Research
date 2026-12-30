@@ -1,0 +1,44 @@
+{
+  "schema": "source reported immediate attitudes and arithmetic check",
+  "source": "https://doi.org/10.1002/ejsp.3116",
+  "cases": [
+    {
+      "id": "Kosovo-E2-contact",
+      "normative_mean": "5.56",
+      "institution_mean": "3.37",
+      "control_mean": "3.47",
+      "f": "33.94",
+      "df1": 2,
+      "df2": 250,
+      "printed_eta": "0.11",
+      "expect": {
+        "normative_minus_institution": "2.19",
+        "normative_minus_control": "2.09",
+        "conditional_eta_squared_3dp": "0.214",
+        "printed_eta_squared": "0.11",
+        "actual_kc_effect": null,
+        "durable_peace": null,
+        "site_permission": null
+      }
+    },
+    {
+      "id": "Kosovo-E2-peace-feeling",
+      "normative_mean": "5.25",
+      "institution_mean": "3.24",
+      "control_mean": "3.29",
+      "f": "27.27",
+      "df1": 2,
+      "df2": 250,
+      "printed_eta": "0.17",
+      "expect": {
+        "normative_minus_institution": "2.01",
+        "normative_minus_control": "1.96",
+        "conditional_eta_squared_3dp": "0.179",
+        "printed_eta_squared": "0.17",
+        "actual_kc_effect": null,
+        "durable_peace": null,
+        "site_permission": null
+      }
+    }
+  ]
+}
