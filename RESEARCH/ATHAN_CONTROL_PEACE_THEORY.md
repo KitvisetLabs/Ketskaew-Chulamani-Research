@@ -150,3 +150,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R138](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r138--lighting-only-modeled-savings-and-distinct-durable-behavior) independent workshop donation effects and attitude uncertainty, differential attrition and voluntary rights remain separate.
 
 [KC-CF-R139](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r139-façade-orientation-and-peace-contact-scope) adds an independent one-month cooperative-contact comparator: overall null, subgroup interaction and sample-size limits; no targeting, proof of KC efficacy or waiver of rights. Construction energy scope remains independent.
+
+[KC-CF-R140](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r140-pv-time-balance-and-peace-participation-scope) adds a bundled randomized community peace comparator with donation null and observational direct-participation contrast. Perceived security, actual safety and voluntary contact are separate outcomes; no KC mechanism or rights waiver. Construction PV timing is separate.

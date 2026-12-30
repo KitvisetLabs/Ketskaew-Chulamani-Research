@@ -1,0 +1,70 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "annual_scope",
+      "kind": "energy",
+      "generation": 214.51,
+      "direct": 141.41,
+      "combined": 188.54,
+      "reported": 71.6,
+      "expect": {
+        "direct_net": 73.1,
+        "combined_net": 25.97,
+        "reported_matches": false,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "time_bin_deficit",
+      "kind": "time",
+      "annual_generation": 214.51,
+      "annual_load": 188.54,
+      "bin_net": -9.2,
+      "expect": {
+        "annual_positive": true,
+        "bin_deficit": true,
+        "storage_size": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "peace_exploratory_resurvey",
+      "kind": "peace",
+      "direct": 74,
+      "nonparticipant": 121,
+      "control": 92,
+      "total": 287,
+      "expect": {
+        "cohort_reconciles": true,
+        "direct_pct": 25.78,
+        "causal_participation": false,
+        "efficacy": false
+      }
+    },
+    {
+      "id": "rounded_table_5_surplus",
+      "kind": "table",
+      "bins": [
+        -9.2,
+        4.6,
+        14.3,
+        19.7,
+        21.5,
+        20,
+        15.1,
+        7.8,
+        -3.4,
+        -18.9
+      ],
+      "reported": 71.6,
+      "expect": {
+        "sum": 71.5,
+        "rounding_compatible": true,
+        "scope_reconciled": false,
+        "approved": false
+      }
+    }
+  ]
+}
