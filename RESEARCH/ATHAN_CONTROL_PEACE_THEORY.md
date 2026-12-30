@@ -223,3 +223,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R173](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r173-regional-erosion-classes-and-method-changes-are-not-parcel-risk) documents modeled regional erosion separately from actual site and voluntary peace/rights.
 
 [KC-CF-R174](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r174-historical-runoff-station-seasonal-denominators-are-not-site-supply) keeps regional runoff seasonal uncertainty, lawful access and non-displacement independent of peace hypothesis or actual construction.
+
+[KC-CF-R175](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r175-station-identity-correction-quarantines-m112-from-lam-phang-chu-evidence) corrects historical station identity evidence without changing peace hypothesis or site water/rights/consent gates.

@@ -727,3 +727,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_historical_runoff_station_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_historical_runoff_station_scope.py' -v
+      - name: Check kc ban du runoff station identity revision
+        run: |
+          python scripts/analyze_kc_ban_du_runoff_station_identity_revision.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_runoff_station_identity_revision.py' -v

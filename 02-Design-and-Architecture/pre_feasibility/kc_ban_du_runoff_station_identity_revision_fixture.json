@@ -1,0 +1,79 @@
+{
+  "source_urls": [
+    "https://tiwrm.hii.or.th/web/attachments/25basins/05-moon.pdf#page=31",
+    "https://water.rid.go.th/hyd/download/book2012/assets/downloads/page0007.pdf#page=1",
+    "https://water.rid.go.th/hydrology/Commandyear2559.pdf#page=14",
+    "https://water.rid.go.th/hyd/download/List_Station.pdf#page=5",
+    "https://water.rid.go.th/hyd/download/DA2022.pdf#page=25"
+  ],
+  "cases": [
+    {
+      "id": "M.92",
+      "oldarea": 109400,
+      "newarea": 108904,
+      "stream_match": true,
+      "name_match": true,
+      "expect": {
+        "delta_hundredth_km2": -496,
+        "stream_match": true,
+        "name_match": true,
+        "scope_clear": false,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "M.107",
+      "oldarea": 111000,
+      "newarea": 110965,
+      "stream_match": true,
+      "name_match": true,
+      "expect": {
+        "delta_hundredth_km2": -35,
+        "stream_match": true,
+        "name_match": true,
+        "scope_clear": false,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "M.108",
+      "oldarea": 115600,
+      "newarea": 119085,
+      "stream_match": true,
+      "name_match": false,
+      "expect": {
+        "delta_hundredth_km2": 3485,
+        "stream_match": true,
+        "name_match": false,
+        "scope_clear": false,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "M.112",
+      "oldarea": 115600,
+      "newarea": 122695,
+      "stream_match": false,
+      "name_match": true,
+      "expect": {
+        "delta_hundredth_km2": 7095,
+        "stream_match": false,
+        "name_match": true,
+        "scope_clear": false,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}
