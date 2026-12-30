@@ -1,0 +1,57 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "source_model_nonmatched",
+      "kind": "building",
+      "volume_a": 25,
+      "volume_b": 25,
+      "months_a": [
+        1,
+        2
+      ],
+      "months_b": [
+        4,
+        5
+      ],
+      "expect": {
+        "same_volume": true,
+        "matched_months": false,
+        "design_effect": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "toy_matched_requires_more_evidence",
+      "kind": "building",
+      "volume_a": 25,
+      "volume_b": 25,
+      "months_a": [
+        1,
+        2
+      ],
+      "months_b": [
+        1,
+        2
+      ],
+      "expect": {
+        "same_volume": true,
+        "matched_months": true,
+        "design_effect": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "long_term_fusion",
+      "kind": "peace",
+      "rct": 138,
+      "cross_section": 645,
+      "expect": {
+        "survey_rct_ratio": 4.67,
+        "additional_randomized": false,
+        "no_unobserved_difference_verified": false,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}

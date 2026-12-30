@@ -595,3 +595,7 @@ jobs:
         run: |
           python scripts/analyze_kc_seasonal_glazing_and_peace_duration.py
           python -m unittest discover -s scripts -p 'test_kc_seasonal_glazing_and_peace_duration.py' -v
+      - name: Check kc ventilation time and peace fusion scope
+        run: |
+          python scripts/analyze_kc_ventilation_time_and_peace_fusion_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ventilation_time_and_peace_fusion_scope.py' -v
