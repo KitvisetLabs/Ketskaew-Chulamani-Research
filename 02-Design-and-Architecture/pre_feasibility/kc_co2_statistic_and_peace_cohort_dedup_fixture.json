@@ -1,0 +1,48 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "bilingual_statistic_disagreement",
+      "kind": "building",
+      "high": 5314,
+      "comparator": 459.5,
+      "thai": "maximum",
+      "english": "average",
+      "expect": {
+        "arithmetic_gap": 4854.5,
+        "statistic_match": false,
+        "relative_reduction": null,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "toy_matched_statistic_not_matched_design",
+      "kind": "building",
+      "high": 5314,
+      "comparator": 459.5,
+      "thai": "maximum",
+      "english": "maximum",
+      "expect": {
+        "arithmetic_gap": 4854.5,
+        "statistic_match": true,
+        "relative_reduction": null,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "linked_trial_publications",
+      "kind": "peace",
+      "n1": 983,
+      "n2": 983,
+      "linked": true,
+      "expect": {
+        "naive_sum": 1966,
+        "independent_randomized_count": null,
+        "linked_trial_families": 1,
+        "efficacy": false
+      }
+    }
+  ]
+}

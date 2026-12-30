@@ -603,3 +603,7 @@ jobs:
         run: |
           python scripts/analyze_kc_iaq_scope_and_peace_attendance.py
           python -m unittest discover -s scripts -p 'test_kc_iaq_scope_and_peace_attendance.py' -v
+      - name: Check kc co2 statistic and peace cohort dedup
+        run: |
+          python scripts/analyze_kc_co2_statistic_and_peace_cohort_dedup.py
+          python -m unittest discover -s scripts -p 'test_kc_co2_statistic_and_peace_cohort_dedup.py' -v
