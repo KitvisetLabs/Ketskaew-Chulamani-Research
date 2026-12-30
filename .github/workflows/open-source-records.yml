@@ -547,3 +547,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ait_outlet_and_peace_acknowledgment.py
           python -m unittest discover -s scripts -p 'test_kc_ait_outlet_and_peace_acknowledgment.py' -v
+      - name: Check kc ait quality pairs and digital peace
+        run: |
+          python scripts/analyze_kc_ait_quality_pairs_and_digital_peace.py
+          python -m unittest discover -s scripts -p 'test_kc_ait_quality_pairs_and_digital_peace.py' -v

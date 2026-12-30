@@ -130,3 +130,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R128](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r128--year-bound-water-population-and-separate-peace-outcomes) general political attitudes and specific prejudice remain distinct, no KC efficacy or compulsory participation.
 
 [KC-CF-R129](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r129--outlet-volume-versus-delivered-reuse-and-acknowledgment-versus-action) acknowledgment gains distinct from collective action; voluntary rights independent, no KC or spiritual efficacy.
+
+[KC-CF-R130](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r130--quality-sample-pairing-and-distinct-participation-outcomes) independent digital participation intent differs from behavioral/prejudice outcomes; no KC efficacy.
