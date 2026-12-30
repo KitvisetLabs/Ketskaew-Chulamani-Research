@@ -1,0 +1,95 @@
+{
+  "sources": [
+    "https://water.rid.go.th/hydrology/downloads/document/water_year2558.pdf#page=75",
+    "https://water.rid.go.th/hydrology/Commandyear2559.pdf#page=14",
+    "https://water.rid.go.th/hydrology/Commandyear2559.pdf#page=30",
+    "https://water.rid.go.th/hydrology/Commandyear2559.pdf#page=50",
+    "https://water.rid.go.th/hyd/download/DA2022.pdf#page=24"
+  ],
+  "cases": [
+    {
+      "id": "discharge-closure",
+      "match": true,
+      "kind": "closure",
+      "value": false,
+      "expect": {
+        "synthetic_discharge_record": false,
+        "actual_current_station_discharge": null,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "level-listed",
+      "match": true,
+      "kind": "stage",
+      "value": false,
+      "expect": {
+        "synthetic_discharge_record": false,
+        "actual_current_station_discharge": null,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "cross-section-listed",
+      "match": true,
+      "kind": "section",
+      "value": false,
+      "expect": {
+        "synthetic_discharge_record": false,
+        "actual_current_station_discharge": null,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "registry-area",
+      "match": true,
+      "kind": "metadata",
+      "value": false,
+      "expect": {
+        "synthetic_discharge_record": false,
+        "actual_current_station_discharge": null,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-dated-discharge",
+      "match": true,
+      "kind": "discharge",
+      "value": true,
+      "expect": {
+        "synthetic_discharge_record": true,
+        "actual_current_station_discharge": null,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "wrong-code",
+      "match": false,
+      "kind": "discharge",
+      "value": true,
+      "expect": {
+        "synthetic_discharge_record": false,
+        "actual_current_station_discharge": null,
+        "actual_site_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}
