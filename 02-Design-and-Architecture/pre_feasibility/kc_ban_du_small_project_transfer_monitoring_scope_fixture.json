@@ -1,0 +1,85 @@
+{
+  "official_source": "https://www.dla.go.th/download/upload/document/type2/2567/5/31348_1_1714535537275.pdf?notDownload=Y#page=9",
+  "archived_candidate": "https://fa2.naxapi.com/pitloklocal.org/dnm_file/project/35935737_center.pdf#page=146",
+  "candidate_row": 33,
+  "actual_transfer_task": null,
+  "candidate_raw_en": [
+    15.7019,
+    102.9844
+  ],
+  "candidate_lat_long": null,
+  "cases": [
+    {
+      "id": "candidate_listing_only",
+      "named": true,
+      "accept": false,
+      "om": false,
+      "quality": false,
+      "expect": {
+        "named_record": true,
+        "documentary_transfer_match": false,
+        "maintenance_record": false,
+        "quality_record": false,
+        "all_document_classes": false,
+        "current_operator": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "toy_handover_not_operation",
+      "named": true,
+      "accept": true,
+      "om": false,
+      "quality": false,
+      "expect": {
+        "named_record": true,
+        "documentary_transfer_match": true,
+        "maintenance_record": false,
+        "quality_record": false,
+        "all_document_classes": false,
+        "current_operator": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "toy_maintenance_only",
+      "named": true,
+      "accept": false,
+      "om": true,
+      "quality": false,
+      "expect": {
+        "named_record": true,
+        "documentary_transfer_match": false,
+        "maintenance_record": true,
+        "quality_record": false,
+        "all_document_classes": false,
+        "current_operator": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "toy_all_document_classes",
+      "named": true,
+      "accept": true,
+      "om": true,
+      "quality": true,
+      "expect": {
+        "named_record": true,
+        "documentary_transfer_match": true,
+        "maintenance_record": true,
+        "quality_record": true,
+        "all_document_classes": true,
+        "current_operator": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}

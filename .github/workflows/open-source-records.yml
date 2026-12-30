@@ -847,3 +847,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_hii_small_project_registry_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_hii_small_project_registry_scope.py' -v
+      - name: Check kc ban du small project transfer monitoring scope
+        run: |
+          python scripts/analyze_kc_ban_du_small_project_transfer_monitoring_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_small_project_transfer_monitoring_scope.py' -v
