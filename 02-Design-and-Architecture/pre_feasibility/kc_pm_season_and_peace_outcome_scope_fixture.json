@@ -1,0 +1,41 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "seasonal_pm",
+      "kind": "pm",
+      "a": 53.1,
+      "b": 25.6,
+      "expect": {
+        "difference": 27.5,
+        "ratio": 2.07,
+        "causal_effect": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "activity_pm",
+      "kind": "pm",
+      "a": 43.2,
+      "b": 32.71,
+      "expect": {
+        "difference": 10.49,
+        "ratio": 1.32,
+        "causal_effect": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "peace_specific_outcome",
+      "kind": "peace",
+      "chapter_relative_decline": 39,
+      "journal_approx": 40,
+      "expect": {
+        "report_difference_pp": 1,
+        "overall_crime_change": null,
+        "absolute_incidents": null,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}
