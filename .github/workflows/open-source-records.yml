@@ -751,3 +751,7 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_perspective_giving_pool_scope.py
           python -m unittest discover -s scripts -p 'test_kc_peace_perspective_giving_pool_scope.py' -v
+      - name: Check kc peace perspective giving randomized subset scope
+        run: |
+          python scripts/analyze_kc_peace_perspective_giving_randomized_subset_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_perspective_giving_randomized_subset_scope.py' -v

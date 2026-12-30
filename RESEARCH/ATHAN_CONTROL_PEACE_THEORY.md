@@ -235,3 +235,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R179](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r179-historical-zero-flow-datum-is-not-river-bed-or-site-water) protects distinct physical measurement scope and voluntary peace outcomes.
 
 [KC-CF-R180](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r180-independent-perspective-giving-outcome-is-not-a-universal-peace-effect) independent voluntary peace comparator, reported attitude versus actual durable peace and physical site scope.
+
+[KC-CF-R181](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r181-randomized-subset-is-174-rather-than-invited-or-attended-pool) adds primary-method excerpt and keeps voluntary outcomes separate from construction.
