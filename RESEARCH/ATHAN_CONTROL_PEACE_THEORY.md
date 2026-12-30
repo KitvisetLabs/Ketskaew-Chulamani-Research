@@ -132,3 +132,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R129](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r129--outlet-volume-versus-delivered-reuse-and-acknowledgment-versus-action) acknowledgment gains distinct from collective action; voluntary rights independent, no KC or spiritual efficacy.
 
 [KC-CF-R130](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r130--quality-sample-pairing-and-distinct-participation-outcomes) independent digital participation intent differs from behavioral/prejudice outcomes; no KC efficacy.
+
+[KC-CF-R131](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r131--modeled-daylight-threshold-and-interpersonal-trust-limits) individual interaction partner trust differs from collective bias/stated trust; no KC efficacy.

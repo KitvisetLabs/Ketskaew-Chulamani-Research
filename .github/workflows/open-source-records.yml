@@ -551,3 +551,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ait_quality_pairs_and_digital_peace.py
           python -m unittest discover -s scripts -p 'test_kc_ait_quality_pairs_and_digital_peace.py' -v
+      - name: Check kc daylight grid and partner trust
+        run: |
+          python scripts/analyze_kc_daylight_grid_and_partner_trust.py
+          python -m unittest discover -s scripts -p 'test_kc_daylight_grid_and_partner_trust.py' -v
