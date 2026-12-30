@@ -13,8 +13,8 @@
     "locality": "ตำบลบ้านดู่ อำเภอนาโพธิ์ จังหวัดบุรีรัมย์ 31230",
     "place_identifier": "0x31185d23288c4989:0x5949b38bf2cf9f66"
   },
-  "latitude": null,
-  "longitude": null,
+  "latitude": 15.6882795,
+  "longitude": 102.9898702,
   "parcel_id": null,
   "parcel_boundaries": null,
   "land_rights": null,
@@ -28,5 +28,21 @@
   "previous_study_context": "Na Phu / Yang Si Surat / Maha Sarakham (historical, not first designated site)",
   "awg_site_identity": null,
   "actual_construction_authorized": false,
-  "reference": "datasets/m2-site-baseline/OWNER_DESIGNATED_FIRST_SITE_2026-12-30.md"
+  "reference": "datasets/m2-site-baseline/OWNER_DESIGNATED_FIRST_SITE_2026-12-30.md",
+  "map_pin_verified": {
+    "date": "2026-12-30",
+    "source": "Google Maps public selected POI, matching place identifier",
+    "coordinate_reference_system": "WGS84 (EPSG:4326)",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "plus_code": "MXQQ+8W บ้านดู่ นาโพธิ์ บุรีรัมย์",
+    "place_identifier": "0x31185d23288c4989:0x5949b38bf2cf9f66",
+    "coordinate_url": "https://www.google.com/maps?q=15.6882795,102.9898702",
+    "selected_place_url_fragment": "!3d15.6882795!4d102.9898702",
+    "scope": "point of interest; not surveyed or cadastral"
+  },
+  "coordinate_basis": "verified public map POI only; not site survey or parcel",
+  "survey_latitude": null,
+  "survey_longitude": null,
+  "historical_snapshot": "752409301e968a8a37036604aa8022522427ba7b (prior map label only, coordinates null)"
 }
