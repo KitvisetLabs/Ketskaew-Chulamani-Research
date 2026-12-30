@@ -257,3 +257,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R190](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r190-latest-zimbabwe-pilot-reports-mixed-rather-than-universal-improvement) retains independent negative and positive reported outcomes; no intervention replication or KC effect claim.
 
 [KC-CF-R191](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r191-direct-district-rainfall-event-is-not-site-design-intensity) records independent physical historical evidence, no causal peace or construction authorization.
+
+[KC-CF-R192](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r192-third-bulletin-confirms-shared-window-not-added-rain-observations) adds a historical physical source, separate from peace, no construction approval.

@@ -795,3 +795,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_na_pho_reported_rain_event_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_na_pho_reported_rain_event_scope.py' -v
+      - name: Check kc ban du na pho rain event window intersection
+        run: |
+          python scripts/analyze_kc_ban_du_na_pho_rain_event_window_intersection.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_na_pho_rain_event_window_intersection.py' -v

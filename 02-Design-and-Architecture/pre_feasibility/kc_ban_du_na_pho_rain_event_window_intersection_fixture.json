@@ -1,0 +1,52 @@
+{
+  "schema": "three overlapping historical bulletins, one reported key",
+  "sources": [
+    "https://tmd.go.th/media/agro/7dayforecast2566/7day2567/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3_130_67.pdf#page=3",
+    "https://www.tmd.go.th/climate/summaryweekly/281020241100",
+    "https://tmd.go.th/media/agro/7dayforecast2566/7day2567/agronews_131_67.pdf#page=3"
+  ],
+  "cases": [
+    {
+      "id": "three-TMD-overlapping-reports",
+      "reports": [
+        {
+          "window_start": 18,
+          "window_end": 24,
+          "day": 23,
+          "district": "Na Pho",
+          "mm": "186.0"
+        },
+        {
+          "window_start": 21,
+          "window_end": 27,
+          "day": 23,
+          "district": "Na Pho",
+          "mm": "186.0"
+        },
+        {
+          "window_start": 23,
+          "window_end": 29,
+          "day": 23,
+          "district": "Na Pho",
+          "mm": "186.0"
+        }
+      ],
+      "expect": {
+        "intersection_days": 2,
+        "intersection": [
+          23,
+          24
+        ],
+        "report_count": 3,
+        "event_keys": 1,
+        "naive_sum": "558.0",
+        "event_depth": "186.0",
+        "actual_station_id": null,
+        "actual_site_rain": null,
+        "actual_site_flood": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    }
+  ]
+}
