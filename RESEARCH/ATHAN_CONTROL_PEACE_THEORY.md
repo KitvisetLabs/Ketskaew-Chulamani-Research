@@ -160,3 +160,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R143](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r143-indoor-air-evidence-and-peace-participation-denominators) separates invitation, any attendance, unknown completion, attitude null and adverse behavioral comparator. No coerced or demographic targeting or KC efficacy. Indoor environmental observations independent of peace claims.
 
 [KC-CF-R144](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r144-co2-statistic-conflict-and-peace-cohort-deduplication) records two linked DIY trial publications as one trial family, distinct outcomes and self-report limits, without pooling, targeting, efficacy or rights waiver. The physical bilingual measurement conflict is a separate evidence hold.
+
+[KC-CF-R145](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r145-airflow-unit-conflict-and-longitudinal-peace-scope) separates within-person and between-person nonrandomized longitudinal evidence, power caveats, voluntary consent and no KC efficacy. Airflow dimensional conflict independently held for professional review.

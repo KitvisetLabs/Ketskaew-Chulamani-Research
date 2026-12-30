@@ -607,3 +607,7 @@ jobs:
         run: |
           python scripts/analyze_kc_co2_statistic_and_peace_cohort_dedup.py
           python -m unittest discover -s scripts -p 'test_kc_co2_statistic_and_peace_cohort_dedup.py' -v
+      - name: Check kc airflow unit and peace longitudinal scope
+        run: |
+          python scripts/analyze_kc_airflow_unit_and_peace_longitudinal_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_airflow_unit_and_peace_longitudinal_scope.py' -v

@@ -1,0 +1,35 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "incompatible_flow_units",
+      "kind": "building",
+      "seconds": 300,
+      "hours": 300,
+      "english_dimension": "velocity",
+      "body_dimension": "volume_flow",
+      "expect": {
+        "same_number": true,
+        "time_unit_factor": 3600,
+        "dimension_match": false,
+        "verified_capacity": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "longitudinal_scope",
+      "kind": "peace",
+      "belfast": 231,
+      "bradford": 159,
+      "belfast_sim": 440,
+      "bradford_sim": 600,
+      "expect": {
+        "belfast_sample_pct": 52.5,
+        "bradford_sample_pct": 26.5,
+        "randomized": false,
+        "causal_claim": false,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}
