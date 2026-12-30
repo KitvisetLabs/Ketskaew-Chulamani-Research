@@ -239,3 +239,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R181](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r181-randomized-subset-is-174-rather-than-invited-or-attended-pool) adds primary-method excerpt and keeps voluntary outcomes separate from construction.
 
 [KC-CF-R182](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r182-more-interventions-need-not-improve-dialogue-quality) adds adverse outcome and likely shared-cohort caveat; attitude, participation and discourse quality remain distinct.
+
+[KC-CF-R183](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r183-provincial-rainfall-snapshot-versus-unobserved-na-pho-station) keeps physical water source scope separate from voluntary peace and actual facility evidence.

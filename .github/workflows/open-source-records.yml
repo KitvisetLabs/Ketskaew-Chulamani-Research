@@ -759,3 +759,7 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_discourse_quality_shared_cohort.py
           python -m unittest discover -s scripts -p 'test_kc_peace_discourse_quality_shared_cohort.py' -v
+      - name: Check kc ban du tmd rainfall station period scope
+        run: |
+          python scripts/analyze_kc_ban_du_tmd_rainfall_station_period_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_tmd_rainfall_station_period_scope.py' -v
