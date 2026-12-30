@@ -1,0 +1,50 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "decay_ranges",
+      "kind": "physical",
+      "co2": [
+        25,
+        86
+      ],
+      "pm": [
+        14,
+        66
+      ],
+      "expect": {
+        "overlap": [
+          25,
+          66
+        ],
+        "co2_rate": [
+          0.7,
+          2.4
+        ],
+        "pm_apparent_rate": [
+          0.91,
+          4.29
+        ],
+        "equal_or_paired": false,
+        "actual_site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "mediation_scope",
+      "kind": "peace",
+      "treatment_sites": 44,
+      "comparison_sites": 44,
+      "treatment_pct": 29,
+      "comparison_pct": 55,
+      "expect": {
+        "sites": 88,
+        "difference_pp": -26,
+        "relative_pct": -47.27,
+        "actual_incident_count": null,
+        "trust_improvement_verified": false,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}

@@ -623,3 +623,7 @@ jobs:
         run: |
           python scripts/analyze_kc_pm_season_and_peace_outcome_scope.py
           python -m unittest discover -s scripts -p 'test_kc_pm_season_and_peace_outcome_scope.py' -v
+      - name: Check kc decay range and peace mediation scope
+        run: |
+          python scripts/analyze_kc_decay_range_and_peace_mediation_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_decay_range_and_peace_mediation_scope.py' -v
