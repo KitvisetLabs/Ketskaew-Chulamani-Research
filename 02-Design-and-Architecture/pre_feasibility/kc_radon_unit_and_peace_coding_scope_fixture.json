@@ -1,0 +1,39 @@
+{
+  "actual_site": null,
+  "peace_efficacy": null,
+  "cases": [
+    {
+      "id": "printed_units",
+      "min": 4.2,
+      "max": 55.07,
+      "mean": 0.01547,
+      "expect": {
+        "inside": false,
+        "min_over_mean": 271.49,
+        "site": null
+      }
+    },
+    {
+      "id": "conditional_same_milli",
+      "min": 0.0042,
+      "max": 0.05507,
+      "mean": 0.01547,
+      "expect": {
+        "inside": true,
+        "min_over_mean": 0.27,
+        "site": null
+      }
+    },
+    {
+      "id": "unknown_site",
+      "min": null,
+      "max": null,
+      "mean": null,
+      "expect": {
+        "inside": null,
+        "min_over_mean": null,
+        "site": null
+      }
+    }
+  ]
+}
