@@ -631,3 +631,7 @@ jobs:
         run: |
           python scripts/analyze_kc_clean_air_and_peace_followup_scope.py
           python -m unittest discover -s scripts -p 'test_kc_clean_air_and_peace_followup_scope.py' -v
+      - name: Check kc haze ratio and peace trust scope
+        run: |
+          python scripts/analyze_kc_haze_ratio_and_peace_trust_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_haze_ratio_and_peace_trust_scope.py' -v
