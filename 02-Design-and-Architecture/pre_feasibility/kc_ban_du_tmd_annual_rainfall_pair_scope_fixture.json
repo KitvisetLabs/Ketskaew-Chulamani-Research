@@ -1,0 +1,47 @@
+{
+  "schema": "historical year-labelled comparison only",
+  "source": "https://ubonmet.tmd.go.th/files/MetInfo/rain-year.pdf#page=1",
+  "cases": [
+    {
+      "id": "TMD-annual-2554-2564",
+      "satuek": [
+        "1544.1",
+        "1200.8",
+        "1294.7",
+        "1206.2",
+        "1032.8",
+        "1361.7",
+        "1873.8",
+        "847.2",
+        "1261.7",
+        "1261.2",
+        "1215.4"
+      ],
+      "nangrong": [
+        "1302.1",
+        "1277.4",
+        "1288.1",
+        "1330.5",
+        "1187.4",
+        "1299.2",
+        "1253.1",
+        "773.5",
+        "829.3",
+        "1602.3",
+        "1564.2"
+      ],
+      "expect": {
+        "pairs": 11,
+        "satuek_higher": 6,
+        "nangrong_higher": 5,
+        "min_gap_mm": "-348.8",
+        "max_gap_mm": "620.7",
+        "last_gap_mm": "-348.8",
+        "actual_station_code_match": null,
+        "actual_na_pho_rain": null,
+        "actual_site_water": null,
+        "peace_effect": null
+      }
+    }
+  ]
+}

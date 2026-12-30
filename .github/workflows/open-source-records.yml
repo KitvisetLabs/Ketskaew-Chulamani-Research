@@ -763,3 +763,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_tmd_rainfall_station_period_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_tmd_rainfall_station_period_scope.py' -v
+      - name: Check kc ban du tmd annual rainfall pair scope
+        run: |
+          python scripts/analyze_kc_ban_du_tmd_annual_rainfall_pair_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_tmd_annual_rainfall_pair_scope.py' -v

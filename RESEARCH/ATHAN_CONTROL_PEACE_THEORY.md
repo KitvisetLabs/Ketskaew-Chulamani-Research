@@ -241,3 +241,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R182](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r182-more-interventions-need-not-improve-dialogue-quality) adds adverse outcome and likely shared-cohort caveat; attitude, participation and discourse quality remain distinct.
 
 [KC-CF-R183](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r183-provincial-rainfall-snapshot-versus-unobserved-na-pho-station) keeps physical water source scope separate from voluntary peace and actual facility evidence.
+
+[KC-CF-R184](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r184-matched-historical-year-labels-show-reversal-not-site-representativeness) confirms historic comparative scope without physical or peace-effect inference.
