@@ -1,0 +1,49 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "unpaired_maxima",
+      "kind": "physical",
+      "indoor_max": 20.8,
+      "outdoor_max": 44.3,
+      "expect": {
+        "arithmetic_ratio": 0.47,
+        "paired_ratio": null,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "site_ratio_context",
+      "kind": "site",
+      "sar": 1.79,
+      "library": [
+        0.06,
+        0.29
+      ],
+      "expect": {
+        "sar_above_one": true,
+        "library_below_one": true,
+        "absolute_exposure": null,
+        "infiltration_verified": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "cooperation_scope",
+      "kind": "peace",
+      "sample_a": 180,
+      "sample_b": 180,
+      "unconditional_positive": true,
+      "conditional_significant": false,
+      "discussion_significant": false,
+      "expect": {
+        "sample": 360,
+        "unconditional_reported": true,
+        "reciprocity_verified": false,
+        "discussion_effect_verified": false,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}

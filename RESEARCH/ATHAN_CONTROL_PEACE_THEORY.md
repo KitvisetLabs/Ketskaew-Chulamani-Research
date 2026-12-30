@@ -174,3 +174,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R150](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r150-same-program-follow-up-and-clean-air-measurement-scope) links R149's same-community trial follow-up, maintenance and distinct outcome contrasts, not independent replication or KC efficacy; rights and independent review persist. Physical clean-air modes separate.
 
 [KC-CF-R151](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r151-haze-ratio-versus-absolute-and-peace-trust-scope) separates positive reported trust, nonsignificant actual game behavior and increased perceived discrimination; no suppression, forced participation or claimed KC efficacy. Physical haze absolute and relative evidence distinct.
+
+[KC-CF-R152](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r152-campus-ratio-scope-and-cooperation-reciprocity-evidence) distinguishes unconditional allocation outcomes from reciprocity/trust nulls and observational discussion depth. No operational persuasion or coercion, no KC efficacy. Campus exposure evidence remains independent.
