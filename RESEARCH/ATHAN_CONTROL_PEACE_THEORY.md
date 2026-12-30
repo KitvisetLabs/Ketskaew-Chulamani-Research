@@ -285,3 +285,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R204](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r204-same-subdistrict-small-water-projects-are-distinct-reporting-records) small/medium historic records separate from actual water supply and voluntary peace outcomes.
 
 [KC-CF-R205](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r205-transfer-inventory-is-not-handover-or-operation) independent monitoring framework and archival candidate record do not establish actual operator, access or peace efficacy.
+
+[KC-CF-R206](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r206-official-info-capacity-and-stock-fields-are-separate) official inventory metadata distinguishes capacity/current stock/year/transfer and actual site entitlement and peace outcomes; no actual local record established.

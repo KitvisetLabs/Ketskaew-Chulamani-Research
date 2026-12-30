@@ -1,0 +1,91 @@
+{
+  "source": "https://www.dla.go.th/download/upload/document/type2/2022/10/28263_2_1666765471409.pdf?notDownload=Y#page=30",
+  "historical_hii_capacity_m3": 70000,
+  "actual_info_entry": null,
+  "cases": [
+    {
+      "id": "historical_capacity_only",
+      "cap": 70000,
+      "year": null,
+      "document": null,
+      "stock": null,
+      "stockyear": null,
+      "status": null,
+      "expect": {
+        "reported_capacity": 70000,
+        "reported_stock": null,
+        "known_transfer_year": false,
+        "handover_document_present": false,
+        "stock_period_present": false,
+        "reported_usable": null,
+        "actual_operator": null,
+        "actual_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "toy_transfer_doc_without_current_stock",
+      "cap": 70000,
+      "year": 2565,
+      "document": true,
+      "stock": null,
+      "stockyear": null,
+      "status": null,
+      "expect": {
+        "reported_capacity": 70000,
+        "reported_stock": null,
+        "known_transfer_year": true,
+        "handover_document_present": true,
+        "stock_period_present": false,
+        "reported_usable": null,
+        "actual_operator": null,
+        "actual_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "toy_dated_zero_stock",
+      "cap": 70000,
+      "year": 2565,
+      "document": true,
+      "stock": 0,
+      "stockyear": 2569,
+      "status": false,
+      "expect": {
+        "reported_capacity": 70000,
+        "reported_stock": 0,
+        "known_transfer_year": true,
+        "handover_document_present": true,
+        "stock_period_present": true,
+        "reported_usable": false,
+        "actual_operator": null,
+        "actual_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "toy_stock_with_no_period",
+      "cap": 70000,
+      "year": null,
+      "document": false,
+      "stock": 50000,
+      "stockyear": null,
+      "status": true,
+      "expect": {
+        "reported_capacity": 70000,
+        "reported_stock": 50000,
+        "known_transfer_year": false,
+        "handover_document_present": false,
+        "stock_period_present": false,
+        "reported_usable": true,
+        "actual_operator": null,
+        "actual_site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}
