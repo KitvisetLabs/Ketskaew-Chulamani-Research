@@ -1,0 +1,70 @@
+{
+  "actual_site": null,
+  "peace_efficacy": null,
+  "cases": [
+    {
+      "id": "final_source",
+      "voluntary": true,
+      "travel": true,
+      "capacity": true,
+      "expect": {
+        "eligible_pct": 69.35,
+        "confirmed_pct": 56.91,
+        "baseline_pct": 98.06,
+        "endline_pct": 87.62,
+        "complete_attendance_pct": 76.09,
+        "conditional_attendance_pct": 70.19,
+        "status": "comparative_only",
+        "actual": null
+      }
+    },
+    {
+      "id": "synthetic_refusal",
+      "voluntary": false,
+      "travel": true,
+      "capacity": true,
+      "expect": {
+        "eligible_pct": 69.35,
+        "confirmed_pct": 56.91,
+        "baseline_pct": 98.06,
+        "endline_pct": 87.62,
+        "complete_attendance_pct": 76.09,
+        "conditional_attendance_pct": 70.19,
+        "status": "stop",
+        "actual": null
+      }
+    },
+    {
+      "id": "synthetic_travel_unknown",
+      "voluntary": true,
+      "travel": null,
+      "capacity": true,
+      "expect": {
+        "eligible_pct": 69.35,
+        "confirmed_pct": 56.91,
+        "baseline_pct": 98.06,
+        "endline_pct": 87.62,
+        "complete_attendance_pct": 76.09,
+        "conditional_attendance_pct": 70.19,
+        "status": "hold",
+        "actual": null
+      }
+    },
+    {
+      "id": "synthetic_room_unknown",
+      "voluntary": true,
+      "travel": true,
+      "capacity": null,
+      "expect": {
+        "eligible_pct": 69.35,
+        "confirmed_pct": 56.91,
+        "baseline_pct": 98.06,
+        "endline_pct": 87.62,
+        "complete_attendance_pct": 76.09,
+        "conditional_attendance_pct": 70.19,
+        "status": "hold",
+        "actual": null
+      }
+    }
+  ]
+}

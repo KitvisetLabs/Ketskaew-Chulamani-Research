@@ -190,3 +190,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R158](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r158-provisional-local-particle-nesting-and-separate-peace-trajectories): nonmonotonic outcomes, no randomized comparison or KC efficacy; separate local provisional building-air evidence.
 
 [KC-CF-R159](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r159-regional-material-measurement-units-and-separate-peace-coding-denominator): coding-unit scope and unconfirmed mediation; physical evidence separately evaluated.
+
+[KC-CF-R160](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r160-final-community-center-denominator-correction-and-access-boundary): correct prior complete-survey denominator and distinguish access/consent from efficacy or physical capacity.
