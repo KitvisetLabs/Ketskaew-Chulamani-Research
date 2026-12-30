@@ -1,0 +1,45 @@
+{
+  "actual_site": null,
+  "canonical_pin": "57d176913b382a9fa50d06de4a116fc28c793e18",
+  "cases": [
+    {
+      "id": "observed_distinct_scope",
+      "project": 10000,
+      "district": 9467,
+      "scope_matched": false,
+      "capacity": null,
+      "expect": {
+        "arithmetic_difference": 533,
+        "matched_difference": null,
+        "storage": null,
+        "actual": null
+      }
+    },
+    {
+      "id": "synthetic_equal_values",
+      "project": 9467,
+      "district": 9467,
+      "scope_matched": false,
+      "capacity": null,
+      "expect": {
+        "arithmetic_difference": 0,
+        "matched_difference": null,
+        "storage": null,
+        "actual": null
+      }
+    },
+    {
+      "id": "synthetic_matched_area",
+      "project": 10000,
+      "district": 9467,
+      "scope_matched": true,
+      "capacity": null,
+      "expect": {
+        "arithmetic_difference": 533,
+        "matched_difference": 533,
+        "storage": null,
+        "actual": null
+      }
+    }
+  ]
+}

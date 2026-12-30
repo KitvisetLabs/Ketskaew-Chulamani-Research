@@ -199,3 +199,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R161](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r161-first-designated-site-and-historical-ban-du-irrigation-context): actual owner designation and historical administrative irrigation layer, not peace effect or water/access entitlement.
 
 [KC-CF-R162](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r162-ban-du-public-works-records-are-not-verified-site-service): road procurement/transfer index is not verified route, water service or voluntary access; no KC efficacy.
+
+[KC-CF-R163](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r163-ban-du-basin-project-area-and-administrative-area-cannot-be-merged): historical project acreage vs administrative area, not actual water or site service; owner POI not surveyed parcel, peace efficacy separate.
