@@ -253,3 +253,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R188](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r188-subgroup-significance-contrast-is-not-tested-difference) adds direct equality tests and missing outcome denominators, not additional unique cohort.
 
 [KC-CF-R189](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r189-reported-conciliatory-feelings-are-not-durable-peace-or-verified-social-fact) independent comparator; no compelled apologies or invented consensus.
+
+[KC-CF-R190](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r190-latest-zimbabwe-pilot-reports-mixed-rather-than-universal-improvement) retains independent negative and positive reported outcomes; no intervention replication or KC effect claim.

@@ -1,0 +1,39 @@
+{
+  "schema": "abstract-only reported outcome directions",
+  "source": "https://doi.org/10.1080/21647259.2026.2772245",
+  "cases": [
+    {
+      "id": "Zimbabwe-pilot-abstract",
+      "directions": [
+        "less-fear",
+        "more-closeness-tolerance",
+        "lower-cohesion-closeness"
+      ],
+      "expect": {
+        "mixed_direction": true,
+        "outcomes_reported": 3,
+        "effect_size": null,
+        "sample_size": null,
+        "causal_kc_effect": null,
+        "durable_peace": null,
+        "site_permission": null
+      }
+    },
+    {
+      "id": "toy-uniform-direction-not-efficacy",
+      "directions": [
+        "favorable",
+        "favorable"
+      ],
+      "expect": {
+        "mixed_direction": false,
+        "outcomes_reported": 2,
+        "effect_size": null,
+        "sample_size": null,
+        "causal_kc_effect": null,
+        "durable_peace": null,
+        "site_permission": null
+      }
+    }
+  ]
+}
