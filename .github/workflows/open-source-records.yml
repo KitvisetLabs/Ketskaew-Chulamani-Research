@@ -583,3 +583,7 @@ jobs:
         run: |
           python scripts/analyze_kc_lighting_end_use_and_peace_donation_scope.py
           python -m unittest discover -s scripts -p 'test_kc_lighting_end_use_and_peace_donation_scope.py' -v
+      - name: Check kc north shading and peace contact scope
+        run: |
+          python scripts/analyze_kc_north_shading_and_peace_contact_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_north_shading_and_peace_contact_scope.py' -v

@@ -1,0 +1,45 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "conditional_combined_energy",
+      "kind": "energy",
+      "share": 0.6,
+      "lo": 40,
+      "hi": 50,
+      "expect": {
+        "total_low": 24,
+        "total_high": 30,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "missing_end_use_share",
+      "kind": "energy",
+      "share": null,
+      "lo": 40,
+      "hi": 50,
+      "expect": {
+        "total_low": null,
+        "total_high": null,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "peace_sample_and_interaction",
+      "kind": "peace",
+      "sample": 117,
+      "planned": 174,
+      "no_prior": -12.95,
+      "difference": 13.28,
+      "expect": {
+        "sample_pct": 67.24,
+        "prior_point": 0.33,
+        "prior_p": null,
+        "efficacy": false
+      }
+    }
+  ]
+}
