@@ -823,3 +823,7 @@ jobs:
         run: |
           python scripts/analyze_kc_na_pho_historical_water_plan_repeated_budget_scope.py
           python -m unittest discover -s scripts -p 'test_kc_na_pho_historical_water_plan_repeated_budget_scope.py' -v
+      - name: Check kc na pho historical intended service boundaries
+        run: |
+          python scripts/analyze_kc_na_pho_historical_intended_service_boundaries.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_historical_intended_service_boundaries.py' -v

@@ -1,0 +1,114 @@
+{
+  "source": "https://www.naphomuni.go.th/public/list_upload/backend/list_3290/files_9539_1.pdf#page=82",
+  "cases": [
+    {
+      "id": "both_rows",
+      "items": [
+        {
+          "id": 5,
+          "scope": "inside/outside municipality intended",
+          "lengths": [
+            700,
+            1500,
+            null,
+            null
+          ],
+          "budget": [
+            500000,
+            500000
+          ]
+        },
+        {
+          "id": 6,
+          "scope": "old slaughterhouse to Khok Wua village5 Na Pho",
+          "lengths": [
+            800
+          ],
+          "budget": [
+            400000,
+            400000
+          ]
+        }
+      ],
+      "expect": {
+        "row_count": 2,
+        "named_or_open_segments": 5,
+        "known_lengths_m": 3000,
+        "missing_length_scopes": 2,
+        "budget_cell_sum": 1800000,
+        "actual_connection": null,
+        "site_water": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "inside_outside_row",
+      "items": [
+        {
+          "id": 5,
+          "scope": "inside/outside municipality intended",
+          "lengths": [
+            700,
+            1500,
+            null,
+            null
+          ],
+          "budget": [
+            500000,
+            500000
+          ]
+        }
+      ],
+      "expect": {
+        "row_count": 1,
+        "named_or_open_segments": 4,
+        "known_lengths_m": 2200,
+        "missing_length_scopes": 2,
+        "budget_cell_sum": 1000000,
+        "actual_connection": null,
+        "site_water": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "row6_only",
+      "items": [
+        {
+          "id": 6,
+          "scope": "old slaughterhouse to Khok Wua village5 Na Pho",
+          "lengths": [
+            800
+          ],
+          "budget": [
+            400000,
+            400000
+          ]
+        }
+      ],
+      "expect": {
+        "row_count": 1,
+        "named_or_open_segments": 1,
+        "known_lengths_m": 800,
+        "missing_length_scopes": 0,
+        "budget_cell_sum": 800000,
+        "actual_connection": null,
+        "site_water": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "empty",
+      "items": [],
+      "expect": {
+        "row_count": 0,
+        "named_or_open_segments": 0,
+        "known_lengths_m": 0,
+        "missing_length_scopes": 0,
+        "budget_cell_sum": 0,
+        "actual_connection": null,
+        "site_water": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}
