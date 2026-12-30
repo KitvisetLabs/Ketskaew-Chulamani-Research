@@ -1,0 +1,163 @@
+{
+  "source_rows": [
+    {
+      "date": "2564-02-15",
+      "row": 161,
+      "label": "แก้มลิงหน้านปากร.ลำพังชู",
+      "unit": "คป.บุรีรัมย์",
+      "area": "บ้านดู่/นาโพธิ์/บุรีรัมย์",
+      "allocation": 4817300,
+      "disbursed": 2594600,
+      "capacity": 100000,
+      "benefit_rai": 200,
+      "households": 210,
+      "progress": 100,
+      "pct": 53.86,
+      "source": "https://www.hydro-1.net/Data/Admin/book/file/E200-2564.pdf#page=20"
+    },
+    {
+      "date": "2564-02-28",
+      "row": 161,
+      "label": "แก้มลิงหน้านปตร.ลำพังชู",
+      "unit": "สป.บุรีรัมย์",
+      "area": "บ้านดู่/นาโพธิ์/บุรีรัมย์",
+      "allocation": 4817300,
+      "disbursed": 2594600,
+      "capacity": 100000,
+      "benefit_rai": 200,
+      "households": 210,
+      "progress": 100,
+      "pct": 53.86,
+      "source": "https://www.hydro-1.net/Data/Admin/book/file/E266-2564.pdf#page=20"
+    }
+  ],
+  "report_gap_days": 13,
+  "cases": [
+    {
+      "id": "matching_scope_snapshots",
+      "items": [
+        {
+          "date": "2564-02-15",
+          "row": 161,
+          "label": "แก้มลิงหน้านปากร.ลำพังชู",
+          "unit": "คป.บุรีรัมย์",
+          "area": "บ้านดู่/นาโพธิ์/บุรีรัมย์",
+          "allocation": 4817300,
+          "disbursed": 2594600,
+          "capacity": 100000,
+          "benefit_rai": 200,
+          "households": 210,
+          "progress": 100,
+          "pct": 53.86,
+          "source": "https://www.hydro-1.net/Data/Admin/book/file/E200-2564.pdf#page=20"
+        },
+        {
+          "date": "2564-02-28",
+          "row": 161,
+          "label": "แก้มลิงหน้านปตร.ลำพังชู",
+          "unit": "สป.บุรีรัมย์",
+          "area": "บ้านดู่/นาโพธิ์/บุรีรัมย์",
+          "allocation": 4817300,
+          "disbursed": 2594600,
+          "capacity": 100000,
+          "benefit_rai": 200,
+          "households": 210,
+          "progress": 100,
+          "pct": 53.86,
+          "source": "https://www.hydro-1.net/Data/Admin/book/file/E266-2564.pdf#page=20"
+        }
+      ],
+      "expect": {
+        "snapshots": 2,
+        "candidate_match_groups": 1,
+        "naive_capacity_sum": 200000,
+        "naive_household_sum": 420,
+        "candidate_deduplicated_capacity_proxy": 100000,
+        "actual_distinct_assets": null,
+        "actual_stock": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "different_row_counterexample",
+      "items": [
+        {
+          "date": "2564-02-15",
+          "row": 161,
+          "label": "แก้มลิงหน้านปากร.ลำพังชู",
+          "unit": "คป.บุรีรัมย์",
+          "area": "บ้านดู่/นาโพธิ์/บุรีรัมย์",
+          "allocation": 4817300,
+          "disbursed": 2594600,
+          "capacity": 100000,
+          "benefit_rai": 200,
+          "households": 210,
+          "progress": 100,
+          "pct": 53.86,
+          "source": "https://www.hydro-1.net/Data/Admin/book/file/E200-2564.pdf#page=20"
+        },
+        {
+          "date": "2564-02-28",
+          "row": 162,
+          "label": "แก้มลิงหน้านปตร.ลำพังชู",
+          "unit": "สป.บุรีรัมย์",
+          "area": "บ้านดู่/นาโพธิ์/บุรีรัมย์",
+          "allocation": 4817300,
+          "disbursed": 2594600,
+          "capacity": 100000,
+          "benefit_rai": 200,
+          "households": 210,
+          "progress": 100,
+          "pct": 53.86,
+          "source": "https://www.hydro-1.net/Data/Admin/book/file/E266-2564.pdf#page=20"
+        }
+      ],
+      "expect": {
+        "snapshots": 2,
+        "candidate_match_groups": 2,
+        "naive_capacity_sum": 200000,
+        "naive_household_sum": 420,
+        "candidate_deduplicated_capacity_proxy": 200000,
+        "actual_distinct_assets": null,
+        "actual_stock": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "single_snapshot",
+      "items": [
+        {
+          "date": "2564-02-15",
+          "row": 161,
+          "label": "แก้มลิงหน้านปากร.ลำพังชู",
+          "unit": "คป.บุรีรัมย์",
+          "area": "บ้านดู่/นาโพธิ์/บุรีรัมย์",
+          "allocation": 4817300,
+          "disbursed": 2594600,
+          "capacity": 100000,
+          "benefit_rai": 200,
+          "households": 210,
+          "progress": 100,
+          "pct": 53.86,
+          "source": "https://www.hydro-1.net/Data/Admin/book/file/E200-2564.pdf#page=20"
+        }
+      ],
+      "expect": {
+        "snapshots": 1,
+        "candidate_match_groups": 1,
+        "naive_capacity_sum": 100000,
+        "naive_household_sum": 210,
+        "candidate_deduplicated_capacity_proxy": 100000,
+        "actual_distinct_assets": null,
+        "actual_stock": null,
+        "site_supply": null,
+        "rights": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}

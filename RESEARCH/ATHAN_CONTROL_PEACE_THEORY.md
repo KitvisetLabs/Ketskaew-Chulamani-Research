@@ -275,3 +275,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R199](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r199-intended-outside-municipal-network-extension-is-not-site-entitlement) distinguishes planned inside/outside service from actual connection and rights, no peace efficacy.
 
 [KC-CF-R200](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r200-ban-du-completed-flood-storage-report-is-not-operational-supply) historical same-subdistrict flood-storage completion, distinct from present water rights, quality, equitable service and actual peace efficacy.
+
+[KC-CF-R201](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r201-repeated-rid-report-snapshots-are-not-independent-assets) two historical reports likely one reporting item, not additive actual supply, asset rights or peace efficacy.

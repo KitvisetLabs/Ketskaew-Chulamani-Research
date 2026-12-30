@@ -831,3 +831,7 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_rid_lam_phang_chu_completed_report_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_rid_lam_phang_chu_completed_report_scope.py' -v
+      - name: Check kc ban du rid cross date completion scope
+        run: |
+          python scripts/analyze_kc_ban_du_rid_cross_date_completion_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rid_cross_date_completion_scope.py' -v
