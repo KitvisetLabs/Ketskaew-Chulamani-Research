@@ -197,3 +197,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R160](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r160-final-community-center-denominator-correction-and-access-boundary): correct prior complete-survey denominator and distinguish access/consent from efficacy or physical capacity.
 
 [KC-CF-R161](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r161-first-designated-site-and-historical-ban-du-irrigation-context): actual owner designation and historical administrative irrigation layer, not peace effect or water/access entitlement.
+
+[KC-CF-R162](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r162-ban-du-public-works-records-are-not-verified-site-service): road procurement/transfer index is not verified route, water service or voluntary access; no KC efficacy.

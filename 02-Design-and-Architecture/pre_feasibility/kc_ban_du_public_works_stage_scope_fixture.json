@@ -1,0 +1,53 @@
+{
+  "actual_site": null,
+  "cases": [
+    {
+      "id": "observed_different_ids",
+      "tender": "115-036",
+      "winner": "115-002",
+      "completion": null,
+      "voluntary_access": null,
+      "expect": {
+        "match": false,
+        "record_status": "different_records",
+        "site_access": null
+      }
+    },
+    {
+      "id": "synthetic_same_id",
+      "tender": "115-036",
+      "winner": "115-036",
+      "completion": null,
+      "voluntary_access": null,
+      "expect": {
+        "match": true,
+        "record_status": "hold_completion",
+        "site_access": null
+      }
+    },
+    {
+      "id": "synthetic_completed_unchecked_access",
+      "tender": "115-036",
+      "winner": "115-036",
+      "completion": true,
+      "voluntary_access": null,
+      "expect": {
+        "match": true,
+        "record_status": "hold_access",
+        "site_access": null
+      }
+    },
+    {
+      "id": "synthetic_refused",
+      "tender": "115-036",
+      "winner": "115-036",
+      "completion": true,
+      "voluntary_access": false,
+      "expect": {
+        "match": true,
+        "record_status": "stop",
+        "site_access": null
+      }
+    }
+  ]
+}
