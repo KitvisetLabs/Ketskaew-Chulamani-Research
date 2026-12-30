@@ -1,0 +1,12 @@
+"""Original offline evidence fixture; no operational claim."""
+import json
+from pathlib import Path
+def evaluate(r):
+    return dict(synthetic_observation=r["detection"] if r["geometry"] is True and r["coverage"]=="covered" else None,actual_hazard=None,actual_safe_access=None,actual_parcel_rights=None,peace_effect=None,hold=True)
+def cases():
+    return json.loads((Path(__file__).resolve().parents[1] / "02-Design-and-Architecture/pre_feasibility/kc_ban_du_flood_coverage_scope_fixture.json").read_text(encoding="utf-8"))["cases"]
+if __name__=="__main__":
+    for row in cases():
+        result=evaluate(row)
+        assert result==row["expect"], (row["id"],result)
+        print(row["id"],result)

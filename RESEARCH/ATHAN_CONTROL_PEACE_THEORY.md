@@ -205,3 +205,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R164](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r164-regional-river-and-consultation-records-are-not-parcel-supply-or-consent) records regional drought governance and public consultation without inferring KC consent, parcel conditions, actual water access or causal peace; voluntary rights independent.
 
 [KC-CF-R165](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r165-historical-closed-wells-are-not-available-water-or-verified-site-coordinates) adds historical water vulnerability evidence without treating closed infrastructure as usable supply, or local needs as consent or causal peace.
+
+[KC-CF-R166](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r166-point-route-and-parcel-coverage-are-not-equivalent-flood-evidence) preserves voluntary safe access as independent from satellite detection or metaphysical peace claims; actual point, route and parcel hazard remain unknown.
