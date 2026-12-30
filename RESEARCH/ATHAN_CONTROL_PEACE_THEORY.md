@@ -178,3 +178,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R152](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r152-campus-ratio-scope-and-cooperation-reciprocity-evidence) distinguishes unconditional allocation outcomes from reciprocity/trust nulls and observational discussion depth. No operational persuasion or coercion, no KC efficacy. Campus exposure evidence remains independent.
 
 [KC-CF-R153](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r153-short-campaign-ratios-and-peace-contact-context): Rwanda context reversal, no durability or KC efficacy; construction evidence separately scoped.
+
+[KC-CF-R154](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r154-construction-phase-sampling-and-separate-peace-follow-up): vocational contact follow-up differs by context, no causal durability; independent physical phases and sampling.

@@ -643,3 +643,7 @@ jobs:
         run: |
           python scripts/analyze_kc_short_campaign_ratio_and_peace_context.py
           python -m unittest discover -s scripts -p 'test_kc_short_campaign_ratio_and_peace_context.py' -v
+      - name: Check kc building age sampling and peace followup
+        run: |
+          python scripts/analyze_kc_building_age_sampling_and_peace_followup.py
+          python -m unittest discover -s scripts -p 'test_kc_building_age_sampling_and_peace_followup.py' -v
