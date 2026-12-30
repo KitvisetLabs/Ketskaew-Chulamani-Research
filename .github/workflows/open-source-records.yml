@@ -815,3 +815,7 @@ jobs:
         run: |
           python scripts/analyze_kc_na_pho_historic_raw_transfer_scope.py
           python -m unittest discover -s scripts -p 'test_kc_na_pho_historic_raw_transfer_scope.py' -v
+      - name: Check kc na pho historical named storage arithmetic
+        run: |
+          python scripts/analyze_kc_na_pho_historical_named_storage_arithmetic.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_historical_named_storage_arithmetic.py' -v

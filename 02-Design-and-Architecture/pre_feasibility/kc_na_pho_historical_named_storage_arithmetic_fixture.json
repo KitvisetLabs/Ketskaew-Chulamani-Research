@@ -1,0 +1,170 @@
+{
+  "source": "https://www.naphomuni.go.th/public/list_upload/backend/list_3290/files_9539_1.pdf#page=9",
+  "plan_be": [
+    2561,
+    2565
+  ],
+  "all_named_sources": 12,
+  "capacity_rows": 7,
+  "missing_capacity_count": 5,
+  "water_supply_systems": 4,
+  "cases": [
+    {
+      "id": "reported_subset",
+      "items": [
+        {
+          "id": 1,
+          "name": "Nong Thanon Klang",
+          "d": [
+            120,
+            248,
+            3
+          ],
+          "reported": 89280
+        },
+        {
+          "id": 2,
+          "name": "Nong Fai Mai",
+          "d": [
+            175,
+            250,
+            4
+          ],
+          "reported": 175000
+        },
+        {
+          "id": 5,
+          "name": "Nong Tao",
+          "d": [
+            115,
+            180,
+            4
+          ],
+          "reported": 74268
+        },
+        {
+          "id": 7,
+          "name": "Khlong Chok",
+          "d": [
+            12,
+            2800,
+            3
+          ],
+          "reported": 67200
+        },
+        {
+          "id": 10,
+          "name": "Nong Waeng",
+          "d": [
+            205,
+            360,
+            3
+          ],
+          "reported": 221446
+        },
+        {
+          "id": 11,
+          "name": "Nong Paen",
+          "d": [
+            98,
+            249,
+            3
+          ],
+          "reported": 67176
+        },
+        {
+          "id": 12,
+          "name": "Khlong Lung Phra",
+          "d": [
+            6,
+            1400,
+            3
+          ],
+          "reported": 18900
+        }
+      ],
+      "expect": {
+        "reported_rows": 7,
+        "reported_sum_m3": 713270,
+        "rectangular_sum_m3": 767686,
+        "residuals": [
+          0,
+          0,
+          8532,
+          33600,
+          -46,
+          6030,
+          6300
+        ],
+        "actual_storage": null,
+        "available_site_supply": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "nong_waeng",
+      "items": [
+        {
+          "id": 10,
+          "name": "Nong Waeng",
+          "d": [
+            205,
+            360,
+            3
+          ],
+          "reported": 221446
+        }
+      ],
+      "expect": {
+        "reported_rows": 1,
+        "reported_sum_m3": 221446,
+        "rectangular_sum_m3": 221400,
+        "residuals": [
+          -46
+        ],
+        "actual_storage": null,
+        "available_site_supply": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "nong_fai_mai",
+      "items": [
+        {
+          "id": 2,
+          "name": "Nong Fai Mai",
+          "d": [
+            175,
+            250,
+            4
+          ],
+          "reported": 175000
+        }
+      ],
+      "expect": {
+        "reported_rows": 1,
+        "reported_sum_m3": 175000,
+        "rectangular_sum_m3": 175000,
+        "residuals": [
+          0
+        ],
+        "actual_storage": null,
+        "available_site_supply": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "empty",
+      "items": [],
+      "expect": {
+        "reported_rows": 0,
+        "reported_sum_m3": 0,
+        "rectangular_sum_m3": 0,
+        "residuals": [],
+        "actual_storage": null,
+        "available_site_supply": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}
