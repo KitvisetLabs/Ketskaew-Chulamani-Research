@@ -1,0 +1,59 @@
+{
+  "source": "https://www.naphomuni.go.th/UserFiles/File/forthnightly%20news%202019/forthnightly_naphomuni_1stAugust.pdf#page=16",
+  "source_period_be": 2562,
+  "source_page": 16,
+  "cases": [
+    {
+      "id": "2019_raw_transfer_report",
+      "kind": "raw_water",
+      "stage": "implementation_activity",
+      "area": "Na Pho municipality",
+      "expect": {
+        "historical_raw_transfer_report": true,
+        "commissioned_capacity": null,
+        "delivered_potable_volume": null,
+        "owner_site_available": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "2026_contract_listing",
+      "kind": "raw_water",
+      "stage": "contract_listing",
+      "area": "Na Pho municipality",
+      "expect": {
+        "historical_raw_transfer_report": false,
+        "commissioned_capacity": null,
+        "delivered_potable_volume": null,
+        "owner_site_available": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "different_area",
+      "kind": "raw_water",
+      "stage": "implementation_activity",
+      "area": "Ban Du owner parcel",
+      "expect": {
+        "historical_raw_transfer_report": false,
+        "commissioned_capacity": null,
+        "delivered_potable_volume": null,
+        "owner_site_available": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "treated_water_claim",
+      "kind": "potable_water",
+      "stage": "implementation_activity",
+      "area": "Na Pho municipality",
+      "expect": {
+        "historical_raw_transfer_report": false,
+        "commissioned_capacity": null,
+        "delivered_potable_volume": null,
+        "owner_site_available": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}

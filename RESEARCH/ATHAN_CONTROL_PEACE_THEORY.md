@@ -265,3 +265,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R194](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r194-neighboring-ban-ku-plan-lists-assets-but-not-usable-supply) adds adjacent local planning evidence, distinct from physical site and voluntary peace.
 
 [KC-CF-R195](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r195-local-water-works-procurement-is-not-operational-acceptance) separates local water project posting stages from actual commissioned supply and equitable voluntary access; no actual site rights or peace efficacy.
+
+[KC-CF-R196](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r196-historical-drought-response-and-commissioned-water-are-different-evidence) historical raw transfer response distinct from commissioned safe supply; no rights, consent or actual peace efficacy.
