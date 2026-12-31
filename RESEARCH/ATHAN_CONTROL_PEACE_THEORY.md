@@ -453,3 +453,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R288: [fictional missing support count bounds](../02-Design-and-Architecture/pre_feasibility/kc_temporal_missing_support_count_bounds_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R289: [fictional missing count policy intersection](../02-Design-and-Architecture/pre_feasibility/kc_temporal_missing_count_policy_intersection_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R290: [fictional candidate multiplicity scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_candidate_multiplicity_scope_fixture.json); no actual engineering or peace efficacy.
