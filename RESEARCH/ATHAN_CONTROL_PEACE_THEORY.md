@@ -325,3 +325,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R224](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r224-หลักฐานรับรองบริการสุขภาพในบ้านดู่ไม่ใช่การเข้าถึงจริงที่พื้นที่โครงการ) การรับรองมาตรฐานบริการไม่ใช่ผลเข้าถึงจริงหรือสันติภาพ.
 
 [KC-CF-R225](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r225-จำนวนกลุ่มเป้าหมายกิจกรรมสุขภาวะไม่ใช่ผู้เข้าร่วมจริง) เป้าหมายกิจกรรมไม่ใช่การเข้าถึงจริงหรือผลสันติภาพ.
+
+[KC-CF-R226](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r226-ตัวหารของทะเบียนสุขภาพไม่ใช่ความครอบคลุมจริง) ตัวเลขทะเบียนไม่ใช่ผลการเข้าถึงหรือสันติภาพจริง.
