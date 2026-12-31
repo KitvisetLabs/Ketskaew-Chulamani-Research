@@ -397,3 +397,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R260: [historic shoulder role scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_shoulder_role_history_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R261: [fictional temporal opportunity equity](../02-Design-and-Architecture/pre_feasibility/kc_temporal_access_window_equity_fixture.json); not actual attendance, route or peace efficacy.
+
+- KC-CF-R262: [fictional weighted temporal access equity](../02-Design-and-Architecture/pre_feasibility/kc_temporal_weighted_access_equity_fixture.json); no actual demand or peace efficacy.

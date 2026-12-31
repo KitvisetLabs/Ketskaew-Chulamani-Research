@@ -1,0 +1,176 @@
+{
+  "scope": "Fictional unequal time slot weights, no actual users or site mobility",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only, Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "repository": "https://dspace.library.uu.nl/bitstream/handle/1874/438321/1-s2.0-S0264275124002427-main.pdf?sequence=1#page=4",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; citation only, no equation reproduction or original raw data reuse; indexed section and abstract in R261"
+  },
+  "groups": {
+    "G1": {
+      "1": 1,
+      "2": 3
+    },
+    "G2": {
+      "3": 2,
+      "4": 4
+    }
+  },
+  "scenarios": [
+    {
+      "id": "early",
+      "open": [
+        1,
+        2
+      ],
+      "unknown_open": [],
+      "unknown_route": [],
+      "closed_route": []
+    },
+    {
+      "id": "late",
+      "open": [
+        3,
+        4
+      ],
+      "unknown_open": [],
+      "unknown_route": [],
+      "closed_route": []
+    },
+    {
+      "id": "split",
+      "open": [
+        2,
+        3
+      ],
+      "unknown_open": [],
+      "unknown_route": [],
+      "closed_route": []
+    },
+    {
+      "id": "split-route-unknown",
+      "open": [
+        2,
+        3
+      ],
+      "unknown_open": [],
+      "unknown_route": [
+        3
+      ],
+      "closed_route": []
+    },
+    {
+      "id": "split-opening-unknown",
+      "open": [
+        2
+      ],
+      "unknown_open": [
+        3
+      ],
+      "unknown_route": [],
+      "closed_route": []
+    },
+    {
+      "id": "opening-unknown-route-closed",
+      "open": [
+        2
+      ],
+      "unknown_open": [
+        3
+      ],
+      "unknown_route": [],
+      "closed_route": [
+        3
+      ]
+    }
+  ],
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null,
+  "expected": [
+    {
+      "group": [
+        "1",
+        "0"
+      ],
+      "pooled": "2/5",
+      "bounds": [
+        "2/5",
+        "2/5"
+      ],
+      "unweighted": "1/2"
+    },
+    {
+      "group": [
+        "0",
+        "1"
+      ],
+      "pooled": "3/5",
+      "bounds": [
+        "3/5",
+        "3/5"
+      ],
+      "unweighted": "1/2"
+    },
+    {
+      "group": [
+        "3/4",
+        "1/3"
+      ],
+      "pooled": "1/2",
+      "bounds": [
+        "1/2",
+        "1/2"
+      ],
+      "unweighted": "1/2"
+    },
+    {
+      "group": [
+        "3/4",
+        null
+      ],
+      "pooled": null,
+      "bounds": [
+        "3/10",
+        "1/2"
+      ],
+      "unweighted": null
+    },
+    {
+      "group": [
+        "3/4",
+        null
+      ],
+      "pooled": null,
+      "bounds": [
+        "3/10",
+        "1/2"
+      ],
+      "unweighted": null
+    },
+    {
+      "group": [
+        "3/4",
+        "0"
+      ],
+      "pooled": "3/10",
+      "bounds": [
+        "3/10",
+        "3/10"
+      ],
+      "unweighted": "1/4"
+    }
+  ]
+}
