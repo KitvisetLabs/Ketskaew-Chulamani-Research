@@ -1,0 +1,75 @@
+{
+  "scope": "Fictional joint group bounds from stipulated global and one group pair overlap",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only, Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; citation and fictional analysis only, no equation/raw reuse"
+  },
+  "slots": 6,
+  "groups": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6
+    ]
+  ],
+  "marginals": [
+    4,
+    3,
+    2
+  ],
+  "pairwise": [
+    2,
+    1,
+    1
+  ],
+  "expected": {
+    "global_count": 720,
+    "group1_route_opening": {
+      "0": {
+        "0,0": 72,
+        "0,1": 72
+      },
+      "1": {
+        "0,0": 216,
+        "0,1": 108,
+        "1,0": 108
+      },
+      "2": {
+        "0,0": 72,
+        "1,0": 72
+      }
+    },
+    "group1_pair1_joint_bounds": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "actual": null
+  },
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}

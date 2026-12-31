@@ -409,3 +409,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R266: [fictional pairwise joint identification](../02-Design-and-Architecture/pre_feasibility/kc_temporal_pairwise_joint_identification_fixture.json); no actual mobility or peace efficacy.
 
 - KC-CF-R267: [fictional group overlap identification](../02-Design-and-Architecture/pre_feasibility/kc_temporal_group_overlap_identification_fixture.json); no actual mobility or peace efficacy.
+
+- KC-CF-R268: [fictional group pair overlap bounds](../02-Design-and-Architecture/pre_feasibility/kc_temporal_group_pair_overlap_bounds_fixture.json); no actual mobility or peace efficacy.
