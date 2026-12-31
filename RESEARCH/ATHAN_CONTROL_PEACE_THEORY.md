@@ -309,3 +309,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R216](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r216-reservoir-capacity-match-cannot-resolve-a-name-conflict) public indexed stock and release arithmetic do not establish shared asset/site entitlement or peace.
 
 [KC-CF-R217](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r217-annual-snapshot-value-continuity-is-not-an-immutable-asset-id) historic documentary value continuity does not establish shared asset, site stock, rights or peace outcomes.
+
+[KC-CF-R218](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r218-catalog-record-and-historic-district-labels-do-not-identify-owner-site-service) documentary location and capacity disagreements do not establish actual site entitlement or peace.

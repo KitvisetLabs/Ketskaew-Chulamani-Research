@@ -908,3 +908,8 @@ jobs:
         run: |
           python scripts/analyze_kc_buriram_rid_annual_snapshot_continuity.py
           python -m unittest discover -s scripts -p 'test_kc_buriram_rid_annual_snapshot_continuity.py' -v
+
+      - name: Check kc buriram lam takhong registry location scope
+        run: |
+          python scripts/analyze_kc_buriram_lam_takhong_registry_location_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_lam_takhong_registry_location_scope.py' -v

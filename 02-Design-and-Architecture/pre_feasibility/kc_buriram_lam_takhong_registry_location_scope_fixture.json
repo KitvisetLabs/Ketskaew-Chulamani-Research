@@ -1,0 +1,82 @@
+{
+  "task": "KC-CF-R218",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "issuer": "Buriram Provincial Office with RID source",
+      "url": "https://data.go.th/dataset/data0012?is_fullscreen=1",
+      "metadata_date": "2026-08-01",
+      "dataset_id": "637a2071-00df-4c5e-9f8a-62e7ae1f87a3",
+      "scope": "metadata direct open; row10 indexed official search only, direct grid unavailable",
+      "license_label": "Open Data Common, exact variant unverified"
+    },
+    {
+      "issuer": "Department of Fisheries",
+      "url": "https://www4.fisheries.go.th/local/file_document/20200514152746_1_file.pdf#page=14",
+      "scope": "historical FY2561/62 row; capacity and service fields",
+      "license": "Unknown"
+    },
+    {
+      "issuer": "Budget Bureau",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=9",
+      "scope": "FY2564 plan item, not paid expense or works acceptance",
+      "license": "Unknown"
+    }
+  ],
+  "accessed": "2026-12-31",
+  "rows": [
+    {
+      "record": "2026 catalog indexed row10",
+      "name_th": "ลำตะโคง",
+      "tambon": "Hua Fai",
+      "district": "Khaen Dong",
+      "capacity_m3": 7531000,
+      "site_served": null
+    },
+    {
+      "record": "DOF historic",
+      "name_th": "ลำตะโคง",
+      "tambon": "Hua Fai",
+      "district": "Satuek",
+      "capacity_m3": 7530000,
+      "site_served": null
+    },
+    {
+      "record": "Budget FY2564 canal road item",
+      "name_th": "ลำตะโคง",
+      "tambon": "Hua Fai",
+      "district": "Khu Mueang",
+      "capacity_m3": null,
+      "site_served": null
+    },
+    {
+      "record": "Budget FY2564 repair item",
+      "name_th": "ลำตะโคง",
+      "tambon": "Hua Fai",
+      "district": "Khaen Dong",
+      "capacity_m3": null,
+      "site_served": null
+    }
+  ],
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_scope": {
+    "asset_id": null,
+    "site_stock": null,
+    "site_delivery": null,
+    "water_quality": null,
+    "rights": null,
+    "permit": null,
+    "efficacy": null
+  },
+  "expected": {
+    "unique_district_labels": 3,
+    "exact_name_count": 4,
+    "catalog_capacity_minus_dof_m3": 1000,
+    "owner_district_label_matches": 0,
+    "actual_asset_id": null,
+    "site_service": null
+  }
+}
