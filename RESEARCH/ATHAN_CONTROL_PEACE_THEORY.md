@@ -295,3 +295,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R209](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r209-transfer-list-heading-year-is-not-the-asset-row-year-or-accepted-supply) historical Fisheries listing years and distinct documentary rows do not establish current delivery, site rights, or equitable access/peace outcomes.
 
 [KC-CF-R210](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r210-historical-administrative-density-and-rice-register-do-not-identify-a-shared-water-asset) separate historical population and crop-location metadata from actual water access, rights and peace outcomes.
+
+[KC-CF-R211](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r211-paired-local-notice-dates-are-not-completed-dredging-or-water-supply) public index notice dates do not establish actual supply, rights or peace.

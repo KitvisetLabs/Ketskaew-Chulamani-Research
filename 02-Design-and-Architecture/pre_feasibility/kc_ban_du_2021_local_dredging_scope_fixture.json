@@ -1,0 +1,63 @@
+{
+  "task": "KC-CF-R211",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "issuer": "Ban Du SAO",
+      "url": "https://bandoo.go.th/index.php?_mod=eDNrS1hjVzRwWG89",
+      "scope": "indexed procurement invitation list 2021-02-24"
+    },
+    {
+      "issuer": "Ban Du SAO",
+      "url": "https://www.bandoo.go.th/index.php?_mod=eDNrS1hjVzRwWG89&g=aGc9PQ",
+      "scope": "indexed winner notice list 2021-03-22; direct open unavailable, linked full notices not obtained"
+    }
+  ],
+  "accessed": "2026-12-31",
+  "license": "Unknown; factual metadata only",
+  "observed": [
+    {
+      "asset": "Nong Wat",
+      "moo": 6,
+      "invitation": "2021-02-24",
+      "winner_notice": "2021-03-22",
+      "historical_fisheries_name": "Nong Na Phaeng",
+      "contract_id": null,
+      "completed": null,
+      "capacity_m3": null
+    },
+    {
+      "asset": "Nong Bon",
+      "moo": 3,
+      "invitation": "2021-02-24",
+      "winner_notice": "2021-03-22",
+      "historical_fisheries_name": "Nong Bon",
+      "contract_id": null,
+      "completed": null,
+      "capacity_m3": null
+    }
+  ],
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_scope": {
+    "stock": null,
+    "water_delivery": null,
+    "water_quality": null,
+    "permission": null,
+    "entitlement": null,
+    "peace_efficacy": null
+  },
+  "expected": {
+    "candidate_projects": 2,
+    "dated_notice_pairs": 2,
+    "interval_days": [
+      26,
+      26
+    ],
+    "same_name_candidates": 1,
+    "verified_asset_matches": 0,
+    "verified_completion": 0
+  }
+}

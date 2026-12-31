@@ -873,3 +873,8 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_dla_doae_admin_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_dla_doae_admin_scope.py' -v
+
+      - name: Check kc ban du 2021 local dredging scope
+        run: |
+          python scripts/analyze_kc_ban_du_2021_local_dredging_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_2021_local_dredging_scope.py' -v
