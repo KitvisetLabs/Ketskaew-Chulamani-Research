@@ -343,3 +343,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R233](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r233-งบถนนข้ามปีและทะเบียนหนังสือรับรองไม่ใช่ผลตรวจรับโครงการเดียวกัน) งบและดัชนีรับรองไม่ได้พิสูจน์การเข้าถึงจริงหรือสันติภาพ.
 
 [KC-CF-R234](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r234-เอกสารงบหลายรูปแบบยอดตรงแต่ชื่อปลายทางต่างกัน) เอกสารงบซ้ำไม่ใช่การเข้าถึงหรือผลสันติภาพจริง.
+
+[KC-CF-R235](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r235-งบถนนที่มีตัวหารกิโลเมตรกับจำนวนแห่งเป็นคนละหน่วย) หน่วยงบไม่ใช่ผลการเข้าถึงจริงหรือสันติภาพ.

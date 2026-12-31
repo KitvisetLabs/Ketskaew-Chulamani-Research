@@ -1,0 +1,53 @@
+{
+  "round": "KC-CF-R235",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "sources": [
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud62/PDF/item/02310000.pdf#page=34",
+      "year_be": 2562,
+      "road": "BR.5024",
+      "role": "road line",
+      "unit": "km",
+      "quantity": 1.5,
+      "budget_thb": 20000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud62/PDF/item/02310000.pdf#page=34",
+      "year_be": 2562,
+      "road": "BR.5024",
+      "role": "road safety",
+      "unit": "place",
+      "quantity": 1,
+      "budget_thb": 15000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud63/PDF/item/02310000.pdf#page=38",
+      "year_be": 2563,
+      "road": "BR.5024",
+      "role": "maintenance",
+      "unit": "place",
+      "quantity": 1,
+      "budget_thb": 7938000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
+      "year_be": 2564,
+      "road": "BR.5024",
+      "role": "safety efficiency",
+      "unit": "place",
+      "quantity": 1,
+      "budget_thb": 10000000
+    }
+  ],
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
