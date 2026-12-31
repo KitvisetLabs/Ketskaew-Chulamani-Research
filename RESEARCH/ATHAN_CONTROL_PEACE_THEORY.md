@@ -435,3 +435,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R279: [fictional association model ambiguity](../02-Design-and-Architecture/pre_feasibility/kc_temporal_association_model_ambiguity_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R280: [fictional coarsened signal model support](../02-Design-and-Architecture/pre_feasibility/kc_temporal_signal_coarsening_model_support_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R281: [fictional coarsening fee tradeoff](../02-Design-and-Architecture/pre_feasibility/kc_temporal_coarsening_observation_fee_tradeoff_fixture.json); no actual engineering or peace efficacy.
