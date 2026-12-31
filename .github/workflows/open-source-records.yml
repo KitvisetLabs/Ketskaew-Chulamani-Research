@@ -1213,3 +1213,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_signal_completion_association.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_signal_completion_association.py' -v
+
+      - name: Check kc temporal association model ambiguity
+        run: |
+          python scripts/analyze_kc_temporal_association_model_ambiguity.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_association_model_ambiguity.py' -v
