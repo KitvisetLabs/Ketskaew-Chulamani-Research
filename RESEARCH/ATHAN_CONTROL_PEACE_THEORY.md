@@ -321,3 +321,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R222](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r222-ระบบประปาหมู่บ้านและการมีส่วนร่วมต้องแยกจากจำนวนแหล่งน้ำ) แผนท้องถิ่นไม่ได้พิสูจน์ความยินยอม สิทธิหรือผลสันติภาพ.
 
 [KC-CF-R223](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r223-งบแผนห้าปีที่ซ้ำกันไม่ใช่ค่าใช้จ่ายจริงหรือจำนวนระบบประปา) งบตามแผนไม่ใช่ผลส่งมอบ น้ำ สิทธิหรือผลสันติภาพ.
+
+[KC-CF-R224](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r224-หลักฐานรับรองบริการสุขภาพในบ้านดู่ไม่ใช่การเข้าถึงจริงที่พื้นที่โครงการ) การรับรองมาตรฐานบริการไม่ใช่ผลเข้าถึงจริงหรือสันติภาพ.

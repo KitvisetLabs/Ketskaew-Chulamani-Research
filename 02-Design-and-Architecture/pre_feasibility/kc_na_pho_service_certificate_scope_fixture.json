@@ -1,0 +1,49 @@
+{
+  "round": "KC-CF-R224",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "source": {
+    "url": "https://www.dtam.moph.go.th/wp-content/uploads/dtam-ann/2026/ann0052-1.pdf#page=160",
+    "issuer": "Department of Thai Traditional and Alternative Medicine",
+    "certificate_valid_from": "2025-10-01",
+    "certificate_valid_to": "2027-09-30",
+    "category": "Thai traditional and alternative medicine service standards",
+    "buriram_passed_reported": 221,
+    "buriram_certificate_range": [
+      4140,
+      4360
+    ],
+    "rows": [
+      {
+        "id": 4223,
+        "tambon": "Na Pho",
+        "grade": "very good"
+      },
+      {
+        "id": 4224,
+        "tambon": "Ban Du",
+        "grade": "very good"
+      },
+      {
+        "id": 4225,
+        "tambon": "Ban Du",
+        "grade": "very good"
+      },
+      {
+        "id": 4226,
+        "tambon": "Don Kok",
+        "grade": "very good"
+      }
+    ]
+  },
+  "actual_site_health_service": null,
+  "actual_access": null,
+  "actual_capacity": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
