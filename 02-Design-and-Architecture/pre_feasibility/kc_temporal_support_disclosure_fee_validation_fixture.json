@@ -1,0 +1,127 @@
+{
+  "scope": "Fictional support disclosure with relative fee and incomplete validation; no actual data",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only, Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; original fictional continuation, no source equation/raw reuse"
+  },
+  "groups": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  ],
+  "budget": 8,
+  "models": {
+    "W1": {
+      "available": [
+        "b",
+        "d",
+        "f"
+      ],
+      "costs": [
+        2,
+        2
+      ],
+      "fee": 4
+    },
+    "W2": {
+      "available": [
+        "a",
+        "c",
+        "e"
+      ],
+      "costs": [
+        3,
+        2
+      ],
+      "fee": 3
+    }
+  },
+  "cases": [
+    {
+      "id": "complete-free",
+      "disclosed": [
+        "W1",
+        "W2"
+      ],
+      "fee": 0
+    },
+    {
+      "id": "complete-paid",
+      "disclosed": [
+        "W1",
+        "W2"
+      ],
+      "fee": 1
+    },
+    {
+      "id": "incomplete",
+      "disclosed": [
+        "W1"
+      ],
+      "fee": 0
+    },
+    {
+      "id": "unknown-fee",
+      "disclosed": [
+        "W1",
+        "W2"
+      ],
+      "fee": null
+    }
+  ],
+  "expected": [
+    {
+      "id": "complete-free",
+      "per_support": [
+        "1/4",
+        "1/4"
+      ],
+      "disclosed_worst": "1/4",
+      "fixed_without_disclosure": "0"
+    },
+    {
+      "id": "complete-paid",
+      "per_support": [
+        "0",
+        "0"
+      ],
+      "disclosed_worst": "0",
+      "fixed_without_disclosure": "0"
+    },
+    {
+      "id": "incomplete",
+      "per_support": null,
+      "disclosed_worst": null,
+      "fixed_without_disclosure": "0"
+    },
+    {
+      "id": "unknown-fee",
+      "per_support": null,
+      "disclosed_worst": null,
+      "fixed_without_disclosure": "0"
+    }
+  ],
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}
