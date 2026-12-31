@@ -1,0 +1,144 @@
+{
+  "scope": "Fictional service/opening/route temporal opportunity control, no actual mobility or site data",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "Public POI not survey/title; Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng, P., Dong, Q., Helbich, M., Liu, Y., Wang, X., Tian, T., & Che, Y. (2024). Assessing the inequality of park's contributions to human wellbeing in Shanghai, China. Cities, 150, 105028.",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "repository": "https://dspace.library.uu.nl/bitstream/handle/1874/438321/1-s2.0-S0264275124002427-main.pdf?sequence=1#page=4",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "scope": "Publisher and repository abstract directly observed; indexed university alternate section 2.5.1 describes opening hours and aggregate foot traffic. Direct page screenshot unavailable; no equation reproduced, no raw data reused.",
+    "rights": "All rights reserved displayed; citation and original toy only, not open-source data"
+  },
+  "groups": {
+    "G1": [
+      1,
+      2
+    ],
+    "G2": [
+      3,
+      4
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "early",
+      "open": [
+        1,
+        2
+      ],
+      "unknown_route": []
+    },
+    {
+      "id": "late",
+      "open": [
+        3,
+        4
+      ],
+      "unknown_route": []
+    },
+    {
+      "id": "split",
+      "open": [
+        1,
+        3
+      ],
+      "unknown_route": []
+    },
+    {
+      "id": "split-unknown",
+      "open": [
+        1,
+        3
+      ],
+      "unknown_route": [
+        [
+          "G2",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "early-closed-unknown",
+      "open": [
+        1,
+        2
+      ],
+      "unknown_route": [
+        [
+          "G2",
+          3
+        ]
+      ]
+    }
+  ],
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null,
+  "expected": [
+    {
+      "counts": [
+        2,
+        0
+      ],
+      "pooled": "1/2",
+      "bounds": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "counts": [
+        0,
+        2
+      ],
+      "pooled": "1/2",
+      "bounds": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "counts": [
+        1,
+        1
+      ],
+      "pooled": "1/2",
+      "bounds": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "counts": [
+        1,
+        null
+      ],
+      "pooled": null,
+      "bounds": [
+        "1/4",
+        "1/2"
+      ]
+    },
+    {
+      "counts": [
+        2,
+        0
+      ],
+      "pooled": "1/2",
+      "bounds": [
+        "1/2",
+        "1/2"
+      ]
+    }
+  ]
+}
