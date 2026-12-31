@@ -313,3 +313,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R218](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r218-catalog-record-and-historic-district-labels-do-not-identify-owner-site-service) documentary location and capacity disagreements do not establish actual site entitlement or peace.
 
 [KC-CF-R219](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r219-municipal-inspection-and-maintenance-are-not-proof-of-water-delivery) dated municipal activity evidence is not actual entitlement, water delivery or peace outcomes.
+
+[KC-CF-R220](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r220-contradictory-documentary-production-units-cannot-be-reconciled-by-assumption) contradictory documentary rate proxies do not establish actual site water, entitlement or peace.
