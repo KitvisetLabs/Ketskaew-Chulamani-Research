@@ -365,3 +365,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R244](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r244-งานคอขวดไหล่ทางแยกจากงานย่านชุมชนแม้รหัสและงบตรงกัน) งบไหล่ทางไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
 
 [KC-CF-R245](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r245-งบไฟฟ้าแสงสว่างและการตรวจยอดโครงการความปลอดภัยทั้งหมด) หัวงบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
+
+[KC-CF-R246](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r246-ส่วนต่างหัวผลผลิตพัฒนาทางเป็นครุภัณฑ์สนับสนุนอีกกิจกรรม) งบครุภัณฑ์ไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
