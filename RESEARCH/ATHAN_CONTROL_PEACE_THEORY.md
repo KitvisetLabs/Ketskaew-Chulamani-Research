@@ -425,3 +425,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R274: [fictional information partition scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_information_partition_scope_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R275: [fictional information fee/refinement](../02-Design-and-Architecture/pre_feasibility/kc_temporal_information_cost_refinement_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R276: [fictional information cost uncertainty bounds](../02-Design-and-Architecture/pre_feasibility/kc_temporal_uncertain_information_fee_bounds_fixture.json); no actual engineering or peace efficacy.
