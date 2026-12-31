@@ -339,3 +339,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R231](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r231-ระยะทางในแผนคมนาคมที่ซ้ำกันไม่ใช่เส้นทางที่สำรวจสามครั้ง) ระยะทางเอกสารไม่ใช่การเข้าถึงหรือผลสันติภาพ.
 
 [KC-CF-R232](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r232-งบบำรุงและความปลอดภัยถนนรหัสเดียวกันไม่ใช่ถนนหลายสายหรือผลจริง) งบความปลอดภัยไม่ใช่สภาพจริงหรือผลสันติภาพ.
+
+[KC-CF-R233](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r233-งบถนนข้ามปีและทะเบียนหนังสือรับรองไม่ใช่ผลตรวจรับโครงการเดียวกัน) งบและดัชนีรับรองไม่ได้พิสูจน์การเข้าถึงจริงหรือสันติภาพ.
