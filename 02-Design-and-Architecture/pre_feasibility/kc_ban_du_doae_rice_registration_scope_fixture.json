@@ -1,0 +1,77 @@
+{
+  "task": "KC-CF-R213",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "issuer": "DOAE",
+      "url": "https://farmer.doae.go.th/report/report6x/rice_ap/31/13/68_1/",
+      "season": "2568/69",
+      "as_of": "2026-12-31"
+    },
+    {
+      "issuer": "DOAE",
+      "url": "https://farmer.doae.go.th/report/report6x/rice_ap/31/13/69_1/",
+      "season": "2569/70",
+      "as_of": "2026-12-31"
+    }
+  ],
+  "license": "Unconfirmed; aggregate factual metadata only, no household lists accessed",
+  "scope": "Rice crop registrations by plot location, separate stages and reporting vintages",
+  "rows": [
+    {
+      "season": "2568/69",
+      "aggregate": "Ban Du",
+      "code": "4-311303",
+      "registered_rai": "19919.56",
+      "checked_rai": "19919.56",
+      "baac_sent_rai": "19927.81"
+    },
+    {
+      "season": "2569/70",
+      "aggregate": "Ban Du",
+      "code": "4-311303",
+      "registered_rai": "19660.82",
+      "checked_rai": "19660.82",
+      "baac_sent_rai": "0"
+    },
+    {
+      "season": "2568/69",
+      "aggregate": "moo6",
+      "code": "4-31130306",
+      "registered_rai": "780.69",
+      "checked_rai": "780.69",
+      "baac_sent_rai": "788.94"
+    },
+    {
+      "season": "2569/70",
+      "aggregate": "moo6",
+      "code": "4-31130306",
+      "registered_rai": "807.19",
+      "checked_rai": "807.19",
+      "baac_sent_rai": "0"
+    }
+  ],
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_scope": {
+    "site_stock": null,
+    "site_demand": null,
+    "water_quality": null,
+    "actual_irrigation": null,
+    "entitlement": null,
+    "permission": null,
+    "peace_efficacy": null
+  },
+  "expected": {
+    "ban_du_registered_change_rai": "-258.74",
+    "moo6_registered_change_rai": "26.50",
+    "ban_du_old_conditional_1mm_l": 31871296,
+    "ban_du_new_conditional_1mm_l": 31457312,
+    "moo6_new_conditional_1mm_l": 1291504,
+    "old_baac_above_registration_rai": "8.25",
+    "current_baac_zero_not_zero_registered": true,
+    "actual_water_demand": null
+  }
+}
