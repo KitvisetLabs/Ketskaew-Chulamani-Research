@@ -1,0 +1,38 @@
+{
+  "round": "KC-CF-R222",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "editions": [
+    {
+      "url": "https://banku.go.th/fileupload/479607963.pdf",
+      "period_be": [
+        2566,
+        2570
+      ],
+      "village_water_self_management": 15,
+      "ponds": 22,
+      "streams": 4,
+      "consultation": "preface states pandemic prevented local community meetings; previous plan reviewed"
+    },
+    {
+      "url": "https://www.banku.go.th/fileupload/5895985104.pdf#page=8",
+      "period_be": [
+        2566,
+        2570
+      ],
+      "village_water_self_management": 15,
+      "ponds": 22,
+      "streams": 4,
+      "consultation": null
+    }
+  ],
+  "site_water": null,
+  "site_rights": null,
+  "site_permits": null,
+  "site_consent": null,
+  "peace_efficacy": null
+}
