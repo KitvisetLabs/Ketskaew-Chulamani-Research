@@ -1,0 +1,53 @@
+{
+  "round": "KC-CF-R232",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "source": {
+    "url": "https://drr.go.th/wp-content/uploads/2021/04/%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%87%E0%B8%9A-2564-1.pdf",
+    "scope": "FY2564 DRR budget vol3, lines12505–12522 and15181–15184",
+    "rows": [
+      {
+        "item": "122",
+        "road": "BR.5045",
+        "role": "maintenance",
+        "budget_thb": 15500000,
+        "declared_count": 1,
+        "scope": "BR.5024 junction to Ban Na Lek, Na Pho"
+      },
+      {
+        "item": "1.205",
+        "road": "BR.5045",
+        "role": "safety",
+        "budget_thb": 3000000,
+        "declared_count": 1,
+        "scope": "BR.5024 junction to Ban Na Lek, Na Pho"
+      },
+      {
+        "item": "124",
+        "road": "BR.5024",
+        "role": "maintenance",
+        "budget_thb": 20000000,
+        "declared_count": 1,
+        "scope": "Na Pho to Ban Nong Bua Long"
+      },
+      {
+        "item": "125",
+        "road": "BR.5024",
+        "role": "maintenance",
+        "budget_thb": 12000000,
+        "declared_count": 1,
+        "scope": "Na Pho to Ban Nong Bua Long"
+      }
+    ]
+  },
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
