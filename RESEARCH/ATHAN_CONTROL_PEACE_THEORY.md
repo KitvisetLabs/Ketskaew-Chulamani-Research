@@ -293,3 +293,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R208](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r208-dated-rid-reserve-pump-inspection-is-not-delivered-supply) separates historic reserve supply preparation from equitable access, actual site and peace.
 
 [KC-CF-R209](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r209-transfer-list-heading-year-is-not-the-asset-row-year-or-accepted-supply) historical Fisheries listing years and distinct documentary rows do not establish current delivery, site rights, or equitable access/peace outcomes.
+
+[KC-CF-R210](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r210-historical-administrative-density-and-rice-register-do-not-identify-a-shared-water-asset) separate historical population and crop-location metadata from actual water access, rights and peace outcomes.

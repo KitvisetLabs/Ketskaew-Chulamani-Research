@@ -1,0 +1,89 @@
+{
+  "task": "KC-CF-R210",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "issuer": "DLA",
+      "url": "https://www.dla.go.th/upload/service/2011/9/158.pdf#page=65",
+      "as_of": "2011-06-20",
+      "scope": "SAO rows 2241–2245, population/area not water service"
+    },
+    {
+      "issuer": "DOAE",
+      "url": "https://co-farm.doae.go.th/profileslist.php?start=1401",
+      "year_be": 2562,
+      "scope": "rice large plot register rows 1811–1815, no water entitlement"
+    }
+  ],
+  "accessed": "2026-12-31",
+  "license": "Unknown; selected numeric factual metadata only",
+  "admin_rows": [
+    {
+      "id": 2241,
+      "name": "Ban Khu",
+      "established_be": 2539,
+      "area_km2": 63,
+      "population": 6298
+    },
+    {
+      "id": 2242,
+      "name": "Ban Du",
+      "established_be": 2540,
+      "area_km2": 42,
+      "population": 4670
+    }
+  ],
+  "farm_rows": [
+    {
+      "id": 1811,
+      "name": "Ban Khu",
+      "moo": 7
+    },
+    {
+      "id": 1812,
+      "name": "Na Pho",
+      "moo": 11
+    },
+    {
+      "id": 1813,
+      "name": "Ban Du",
+      "moo": 6
+    },
+    {
+      "id": 1814,
+      "name": "Don Kok",
+      "moo": 5
+    },
+    {
+      "id": 1815,
+      "name": "Si Sawang",
+      "moo": 5
+    }
+  ],
+  "fisheries_r209_prior": "b23d60379a8071105d19ad19a265c0f43fd5494f",
+  "fisheries_ban_du_moo": [
+    3,
+    10,
+    9,
+    6
+  ],
+  "owner_POI_WGS84": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_stock": null,
+  "actual_delivery": null,
+  "current_population": null,
+  "actual_entitlement": null,
+  "actual_permission": null,
+  "actual_efficacy": null,
+  "expected": {
+    "ban_du_density_2011": 111.1905,
+    "ban_khu_density_2011": 99.9683,
+    "selected_farm_records": 5,
+    "matched_ban_du_moo": [
+      6
+    ],
+    "actual_shared_asset": null
+  }
+}

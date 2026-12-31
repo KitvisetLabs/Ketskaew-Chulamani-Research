@@ -868,3 +868,8 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_fisheries_transfer_year_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_fisheries_transfer_year_scope.py' -v
+
+      - name: Check kc ban du dla doae admin scope
+        run: |
+          python scripts/analyze_kc_ban_du_dla_doae_admin_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_dla_doae_admin_scope.py' -v
