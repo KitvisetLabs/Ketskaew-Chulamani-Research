@@ -1,0 +1,59 @@
+{
+  "round": "KC-CF-R250",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "groups": [
+    {
+      "year_be": 2563,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud63/PDF/item/02310000.pdf#page=37",
+      "reported_equipment_thb": 108000,
+      "reported_other_construction_thb": 11644000,
+      "reported_support_thb": 11752000,
+      "rows": [
+        {
+          "role": "field asphalt specimen compaction set",
+          "unit": "set",
+          "quantity": 1,
+          "budget_thb": 78000
+        },
+        {
+          "role": "laboratory soil compaction test set",
+          "unit": "set",
+          "quantity": 1,
+          "budget_thb": 30000
+        }
+      ]
+    },
+    {
+      "year_be": 2566,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46",
+      "reported_equipment_thb": 638000,
+      "reported_other_construction_thb": 0,
+      "reported_support_thb": 638000,
+      "rows": [
+        {
+          "role": "field asphalt specimen compaction set",
+          "unit": "set",
+          "quantity": 1,
+          "budget_thb": 78000
+        },
+        {
+          "role": "automatic lab soil specimen compaction machine",
+          "unit": "machine",
+          "quantity": 1,
+          "budget_thb": 560000
+        }
+      ]
+    }
+  ],
+  "actual_spend": null,
+  "actual_stock": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

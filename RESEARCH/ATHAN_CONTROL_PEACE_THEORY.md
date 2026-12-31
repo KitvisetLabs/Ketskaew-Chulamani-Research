@@ -373,3 +373,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R248](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r248-ระยะทางบำรุงปกติในเอกสารเท่าเดิมแต่งบต่างปีเปลี่ยน) อัตรางบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
 
 [KC-CF-R249](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r249-ลำดับงบบำรุงปกติห้าปีแสดงปริมาณตามเอกสารที่เปลี่ยน) ปริมาณตามงบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
+
+[KC-CF-R250](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r250-ครุภัณฑ์ควบคุมคุณภาพข้ามปีต้องแยกหน่วยและประเภท) งบครุภัณฑ์ไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
