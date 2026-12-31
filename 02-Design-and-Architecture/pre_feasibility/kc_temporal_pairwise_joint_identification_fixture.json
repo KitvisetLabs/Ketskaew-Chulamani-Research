@@ -1,0 +1,87 @@
+{
+  "scope": "Fictional six opportunities with known marginals and pairwise counts; no observed joint data",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only; Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; citation and original fictional analysis only, no equation or raw reuse"
+  },
+  "slots": 6,
+  "marginals": {
+    "route": 4,
+    "opening": 3,
+    "visitor": 2
+  },
+  "pairwise": {
+    "route_opening": 2,
+    "route_visitor": 1,
+    "opening_visitor": 1
+  },
+  "examples": [
+    {
+      "route": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "opening": [
+        2,
+        5,
+        6
+      ],
+      "visitor": [
+        2,
+        4
+      ]
+    },
+    {
+      "route": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "opening": [
+        2,
+        5,
+        6
+      ],
+      "visitor": [
+        1,
+        6
+      ]
+    }
+  ],
+  "expected": {
+    "combinations": 4500,
+    "matching_pairwise": 720,
+    "triple_distribution": {
+      "0": 360,
+      "1": 360
+    },
+    "triple_bounds": [
+      0,
+      1
+    ],
+    "example_triples": [
+      0,
+      1
+    ],
+    "actual_joint": null
+  },
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}
