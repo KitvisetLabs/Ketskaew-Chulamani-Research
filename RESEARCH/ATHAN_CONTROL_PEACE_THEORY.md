@@ -319,3 +319,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R221](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r221-ประกาศหยุดน้ำและกลับมาให้บริการไม่ใช่เวลาหยุดจริง) ประกาศหยุดน้ำกับการคืนบริการไม่ใช่เวลาหยุดจริง สิทธิหรือผลสันติภาพ.
 
 [KC-CF-R222](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r222-ระบบประปาหมู่บ้านและการมีส่วนร่วมต้องแยกจากจำนวนแหล่งน้ำ) แผนท้องถิ่นไม่ได้พิสูจน์ความยินยอม สิทธิหรือผลสันติภาพ.
+
+[KC-CF-R223](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r223-งบแผนห้าปีที่ซ้ำกันไม่ใช่ค่าใช้จ่ายจริงหรือจำนวนระบบประปา) งบตามแผนไม่ใช่ผลส่งมอบ น้ำ สิทธิหรือผลสันติภาพ.
