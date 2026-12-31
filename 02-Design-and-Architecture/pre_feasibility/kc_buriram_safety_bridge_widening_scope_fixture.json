@@ -1,0 +1,53 @@
+{
+  "round": "KC-CF-R243",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "year_be": 2566,
+  "item_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+  "reported_activity_totals": {
+    "safety_efficiency": 25000000,
+    "bridge_widening": 37000000
+  },
+  "rows": [
+    {
+      "road": "BR.4032",
+      "role": "safety_efficiency",
+      "quantity_place": 1,
+      "budget_thb": 15000000
+    },
+    {
+      "road": "BR.5062",
+      "role": "safety_efficiency",
+      "quantity_place": 1,
+      "budget_thb": 10000000
+    },
+    {
+      "road": "BR.4032",
+      "role": "bridge_widening",
+      "quantity_place": 1,
+      "budget_thb": 6000000
+    },
+    {
+      "road": "BR.3001",
+      "role": "bridge_widening",
+      "quantity_place": 2,
+      "budget_thb": 10000000
+    },
+    {
+      "road": "BR.4034",
+      "role": "bridge_widening",
+      "quantity_place": 4,
+      "budget_thb": 21000000
+    }
+  ],
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
