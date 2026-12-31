@@ -381,3 +381,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R252: [historical mid-size bridge planned budget scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_medium_bridge_history_fixture.json); no site engineering or evidence of peace effects.
 
 - KC-CF-R253: [historical development heading role/denominator scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_development_role_history_fixture.json); no engineering or peace efficacy.
+
+- KC-CF-R254: [FY64 documentary development scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_fy64_development_role_scope_fixture.json); no actual engineering or peace efficacy.

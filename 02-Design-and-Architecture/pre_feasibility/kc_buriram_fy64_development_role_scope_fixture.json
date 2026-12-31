@@ -1,0 +1,95 @@
+{
+  "scope": "Public historical budgets not actual work or construction estimate",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only"
+  },
+  "source": {
+    "publisher": "สำนักงบประมาณ",
+    "year": 2564,
+    "urls": [
+      "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31",
+      "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=32"
+    ],
+    "visual_readback": true,
+    "parent": 184400000,
+    "road_standard": 159872000,
+    "bridge": 17215000,
+    "support": 7313000,
+    "road_rows": [
+      {
+        "label": "junction 348 - Nong Sai, Pakham",
+        "km": "6.07",
+        "budget": 47872000
+      },
+      {
+        "label": "BR5025 Krasang - Non Champa",
+        "km": "4.5",
+        "budget": 56000000
+      },
+      {
+        "label": "BR3001 junction224 - Ban Thanon Hak",
+        "km": "5",
+        "budget": 56000000
+      }
+    ],
+    "bridge_rows": [
+      {
+        "district": "Krasang",
+        "m": 50,
+        "budget": 9615000
+      },
+      {
+        "district": "Satuek",
+        "m": 30,
+        "budget": 7600000
+      }
+    ],
+    "support_building": 2800000,
+    "support_renovation": 4513000
+  },
+  "prior": {
+    "year": 2563,
+    "url": "https://www.bb.go.th/web/budget/province/province_bud63/PDF/item/02310000.pdf#page=36",
+    "road_rows": [
+      {
+        "km": "6.07",
+        "budget": 11968000
+      },
+      {
+        "km": "4.5",
+        "budget": 14000000
+      },
+      {
+        "km": "5",
+        "budget": 14000000
+      }
+    ]
+  },
+  "source_rights": "Public factual numerical rows only; no page images or license assertion",
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null,
+  "expected": {
+    "residuals": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "road_km": "1557/100",
+    "bridge_m": 80,
+    "row_budget_ratios": [
+      "4",
+      "4",
+      "4"
+    ],
+    "same_planned_km": true
+  }
+}

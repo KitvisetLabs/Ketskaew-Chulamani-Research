@@ -1088,3 +1088,8 @@ jobs:
         run: |
           python scripts/analyze_kc_buriram_development_role_history.py
           python -m unittest discover -s scripts -p 'test_kc_buriram_development_role_history.py' -v
+
+      - name: Check kc buriram fy64 development role scope
+        run: |
+          python scripts/analyze_kc_buriram_fy64_development_role_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_fy64_development_role_scope.py' -v
