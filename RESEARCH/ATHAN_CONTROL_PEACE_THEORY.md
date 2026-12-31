@@ -301,3 +301,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R212](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r212-shared-postal-code-cannot-repair-historical-village-code-conflicts) independent administrative code lookup does not establish historical boundaries, actual water, rights or peace outcomes.
 
 [KC-CF-R213](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r213-registered-rice-area-and-payment-transmission-are-different-denominators) crop registry and hypothetical water normalization do not establish entitlement, actual source stock or peace outcomes.
+
+[KC-CF-R214](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r214-dry-season-rice-registration-has-a-distinct-seasonal-denominator) seasonal rice area normalization is not actual irrigation, access, rights or peace outcomes.

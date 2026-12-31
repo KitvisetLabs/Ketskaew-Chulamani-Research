@@ -1,0 +1,77 @@
+{
+  "task": "KC-CF-R214",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "issuer": "DOAE",
+      "url": "https://farmer.doae.go.th/report/report6x/rice_ap/31/13/267_2/",
+      "season": "2567/68",
+      "as_of": "2026-12-31",
+      "scope": "dry-season rice registrations by plot location"
+    },
+    {
+      "issuer": "DOAE",
+      "url": "https://farmer.doae.go.th/report/report6x/rice_ap/31/13/68_2/",
+      "season": "2568/69",
+      "as_of": "2026-12-31",
+      "scope": "dry-season rice registrations by plot location"
+    }
+  ],
+  "license": "Unconfirmed; public aggregate factual area values only",
+  "rows": [
+    {
+      "season": "2567/68",
+      "district_rai": "168.25",
+      "ban_du_rai": "168.25",
+      "moo_area_rai": {
+        "11": "10.00",
+        "02": "125.25",
+        "04": "17.00",
+        "05": "16.00"
+      },
+      "baac_sent_rai": "168.25"
+    },
+    {
+      "season": "2568/69",
+      "district_rai": "372.00",
+      "ban_du_rai": "258.75",
+      "moo_area_rai": {
+        "11": "10.00",
+        "02": "187.25",
+        "04": "43.50",
+        "05": "18.00"
+      },
+      "baac_sent_rai": "0"
+    }
+  ],
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_scope": {
+    "stock": null,
+    "site_demand": null,
+    "actual_irrigation": null,
+    "water_quality": null,
+    "rights": null,
+    "permission": null,
+    "efficacy": null
+  },
+  "expected": {
+    "ban_du_change_rai": "90.50",
+    "district_share_pct": [
+      100,
+      69.5565
+    ],
+    "displayed_moo_sums_match": [
+      true,
+      true
+    ],
+    "conditional_1mm_l": [
+      269200,
+      414000
+    ],
+    "moo6_record_absent": true,
+    "actual_irrigation": null
+  }
+}
