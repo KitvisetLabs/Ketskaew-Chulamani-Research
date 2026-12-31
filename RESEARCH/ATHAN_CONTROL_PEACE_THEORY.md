@@ -415,3 +415,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R269: [fictional attainable fairness vectors](../02-Design-and-Architecture/pre_feasibility/kc_temporal_attainable_fairness_vectors_fixture.json); no actual mobility or peace efficacy.
 
 - KC-CF-R270: [fictional budget max-min scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_hypothetical_budget_maxmin_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R271: [fictional unequal cost exact/cap scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_unequal_cost_exact_cap_fixture.json); no actual engineering or peace efficacy.
