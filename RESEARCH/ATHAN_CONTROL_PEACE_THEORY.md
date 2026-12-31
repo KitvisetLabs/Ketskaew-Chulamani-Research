@@ -333,3 +333,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R228](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r228-จำนวนผู้เรียนเปลี่ยนแปลงไม่ใช่ความจุอาคารหรือการปิดโรงเรียน) จำนวนผู้เรียนไม่ใช่ความจุหรือผลสันติภาพ.
 
 [KC-CF-R229](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r229-งบครุภัณฑ์การศึกษาแยกตามชนิดไม่ใช่ราคาซื้อหรือทรัพย์สินจริง) งบครุภัณฑ์ไม่ใช่ราคาจริงหรือผลสันติภาพ.
+
+[KC-CF-R230](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r230-งบถนนบ้านดู่ตรงรหัสไม่ใช่การตรวจรับหรือเส้นทางเข้าถึงโครงการ) งบถนนไม่ใช่สิทธิเข้าถึงหรือผลสันติภาพ.

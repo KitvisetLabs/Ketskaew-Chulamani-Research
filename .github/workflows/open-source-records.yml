@@ -968,3 +968,8 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_education_equipment_budget_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_education_equipment_budget_scope.py' -v
+
+      - name: Check kc ban du road budget stage scope
+        run: |
+          python scripts/analyze_kc_ban_du_road_budget_stage_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_road_budget_stage_scope.py' -v

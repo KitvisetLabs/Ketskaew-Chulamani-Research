@@ -1,0 +1,38 @@
+{
+  "round": "KC-CF-R230",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "source": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/plan/bis61rchang2001_02310000.pdf#page=106",
+    "period_be": 2565,
+    "rows": [
+      {
+        "scope": "Ban Du BR.Th.115-002 new reinforced concrete",
+        "width_m": 4,
+        "length_m": 2000,
+        "thickness_m": 0.15,
+        "reported_area_m2": 8000,
+        "budget_thb": 4356000
+      },
+      {
+        "scope": "Si Sawang moo8 overlay, two segments",
+        "reported_area_m2": 10390,
+        "budget_thb": 4036000
+      }
+    ]
+  },
+  "prior_winner_listing": {
+    "url": "https://bandoo.go.th/index.php?_mod=eDNrS1hjVzRwWG89&no=Z1RWUA",
+    "scope": "same route label, previous index title only; full award document not recovered"
+  },
+  "actual_spend": null,
+  "actual_completion": null,
+  "actual_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
