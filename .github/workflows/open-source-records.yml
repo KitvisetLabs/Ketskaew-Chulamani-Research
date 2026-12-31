@@ -1133,3 +1133,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_weighted_access_equity.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_weighted_access_equity.py' -v
+
+      - name: Check kc temporal group denominator equity
+        run: |
+          python scripts/analyze_kc_temporal_group_denominator_equity.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_group_denominator_equity.py' -v
