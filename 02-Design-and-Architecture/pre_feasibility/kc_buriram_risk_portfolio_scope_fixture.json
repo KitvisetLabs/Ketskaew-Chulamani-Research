@@ -1,0 +1,187 @@
+{
+  "round": "KC-CF-R242",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "year_be": 2566,
+  "reported_risk_activity_thb": 645000000,
+  "rows": [
+    {
+      "road": "BR.5025",
+      "quantity_place": 1,
+      "budget_thb": 40000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.5062",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.5024",
+      "quantity_place": 2,
+      "budget_thb": 40000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.4060",
+      "quantity_place": 1,
+      "budget_thb": 50000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.4026",
+      "quantity_place": 1,
+      "budget_thb": 38000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.3008",
+      "quantity_place": 1,
+      "budget_thb": 13000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.4011",
+      "quantity_place": 1,
+      "budget_thb": 30000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.4027",
+      "quantity_place": 1,
+      "budget_thb": 20000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.3009",
+      "quantity_place": 2,
+      "budget_thb": 30000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.3047",
+      "quantity_place": 1,
+      "budget_thb": 30000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.4010",
+      "quantity_place": 1,
+      "budget_thb": 20000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "road": "BR.2016",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.3061",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.2003",
+      "quantity_place": 1,
+      "budget_thb": 35000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.4054",
+      "quantity_place": 1,
+      "budget_thb": 35000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.5071",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.3020",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.3018",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.4035",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.2014",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.4050",
+      "quantity_place": 1,
+      "budget_thb": 13000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.3012",
+      "quantity_place": 1,
+      "budget_thb": 18000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.5007",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.4029",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.4019",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.5030",
+      "quantity_place": 1,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.4046",
+      "quantity_place": 1,
+      "budget_thb": 13000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "road": "BR.5077",
+      "quantity_place": 1,
+      "budget_thb": 40000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    }
+  ],
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
