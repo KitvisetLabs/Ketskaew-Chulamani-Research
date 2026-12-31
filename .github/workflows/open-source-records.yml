@@ -1043,3 +1043,8 @@ jobs:
         run: |
           python scripts/analyze_kc_buriram_shoulder_portfolio_scope.py
           python -m unittest discover -s scripts -p 'test_kc_buriram_shoulder_portfolio_scope.py' -v
+
+      - name: Check kc buriram safety parent reconciliation
+        run: |
+          python scripts/analyze_kc_buriram_safety_parent_reconciliation.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_safety_parent_reconciliation.py' -v

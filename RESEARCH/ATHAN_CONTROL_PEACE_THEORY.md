@@ -363,3 +363,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R243](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r243-งานเพิ่มประสิทธิภาพความปลอดภัยและขยายสะพานแยกบทบาทแม้รหัสเดียวกัน) งบความปลอดภัยไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
 
 [KC-CF-R244](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r244-งานคอขวดไหล่ทางแยกจากงานย่านชุมชนแม้รหัสและงบตรงกัน) งบไหล่ทางไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
+
+[KC-CF-R245](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r245-งบไฟฟ้าแสงสว่างและการตรวจยอดโครงการความปลอดภัยทั้งหมด) หัวงบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
