@@ -361,3 +361,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R242](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r242-จำนวนแถวงานจุดเสี่ยงไม่เท่ากับจำนวนแห่งที่ตั้งงบ) จำนวนแห่งตามงบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
 
 [KC-CF-R243](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r243-งานเพิ่มประสิทธิภาพความปลอดภัยและขยายสะพานแยกบทบาทแม้รหัสเดียวกัน) งบความปลอดภัยไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
+
+[KC-CF-R244](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r244-งานคอขวดไหล่ทางแยกจากงานย่านชุมชนแม้รหัสและงบตรงกัน) งบไหล่ทางไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
