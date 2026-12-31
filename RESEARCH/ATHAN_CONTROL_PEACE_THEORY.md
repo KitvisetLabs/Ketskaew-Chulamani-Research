@@ -377,3 +377,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R250](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r250-ครุภัณฑ์ควบคุมคุณภาพข้ามปีต้องแยกหน่วยและประเภท) งบครุภัณฑ์ไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
 
 [KC-CF-R251](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r251-งบสนับสนุนพัฒนาทางปี2565-แยกครุภัณฑ์และอาคาร) งบอาคารไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
+
+- KC-CF-R252: [historical mid-size bridge planned budget scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_medium_bridge_history_fixture.json); no site engineering or evidence of peace effects.

@@ -1,0 +1,79 @@
+{
+  "scope": "Historical province-level budget allocations, not actual completed assets or engineering estimate",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "coordinate_scope": "public POI WGS84, not cadastral survey"
+  },
+  "sources": [
+    {
+      "year": 2565,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30",
+      "publisher": "สำนักงบประมาณ",
+      "page": 30,
+      "visual_readback": true,
+      "activity_budget": 16000000,
+      "rows": [
+        {
+          "district": "บ้านใหม่ไชยพจน์",
+          "label": "ลำห้วยแยก",
+          "quantity_m": 50,
+          "budget_thb": 9300000
+        },
+        {
+          "district": "บ้านกรวด",
+          "label": "ลำห้วยตะโก",
+          "quantity_m": 30,
+          "budget_thb": 6700000
+        }
+      ]
+    },
+    {
+      "year": 2566,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45",
+      "publisher": "สำนักงบประมาณ",
+      "page": 45,
+      "visual_readback": true,
+      "activity_budget": 18270000,
+      "rows": [
+        {
+          "district": "เฉลิมพระเกียรติ",
+          "label": "คลองปะเคีย",
+          "quantity_m": 25,
+          "budget_thb": 9900000
+        },
+        {
+          "district": "บ้านกรวด",
+          "label": "คลองทำนบ",
+          "quantity_m": 30,
+          "budget_thb": 8370000
+        }
+      ]
+    }
+  ],
+  "source_rights": "Public factual numeric rows only, no page-image republication or license assertion",
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permissions": null,
+  "peace_efficacy": null,
+  "site_engineering": null,
+  "expected": {
+    "planned_length_m": [
+      80,
+      55
+    ],
+    "planned_budgets": [
+      16000000,
+      18270000
+    ],
+    "residuals": [
+      0,
+      0
+    ],
+    "ratio": "1827/1100",
+    "same_district_distinct_labels": true
+  }
+}
