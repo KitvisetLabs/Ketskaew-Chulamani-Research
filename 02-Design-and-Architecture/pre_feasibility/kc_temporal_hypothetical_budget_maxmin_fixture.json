@@ -1,0 +1,96 @@
+{
+  "scope": "Fictional opportunity allocation budget; no actual resource constraints, site, attendance or optimal design",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only, Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; original fictional continuation, no equation or raw data reuse"
+  },
+  "group_denominators": [
+    2,
+    4
+  ],
+  "budgets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "threshold": "1/2",
+  "expected": {
+    "budgets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "allocation_counts": [
+      1,
+      2,
+      3,
+      3,
+      3,
+      2,
+      1
+    ],
+    "best_min_group": [
+      "0",
+      "0",
+      "1/4",
+      "1/2",
+      "1/2",
+      "3/4",
+      "1"
+    ],
+    "worst_min_group": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/2",
+      "1"
+    ],
+    "threshold_feasible": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold_robust": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "minimum_budget_feasible": 3,
+    "minimum_budget_robust": 5,
+    "actual": null
+  },
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}

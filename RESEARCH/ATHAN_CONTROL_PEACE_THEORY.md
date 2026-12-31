@@ -413,3 +413,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R268: [fictional group pair overlap bounds](../02-Design-and-Architecture/pre_feasibility/kc_temporal_group_pair_overlap_bounds_fixture.json); no actual mobility or peace efficacy.
 
 - KC-CF-R269: [fictional attainable fairness vectors](../02-Design-and-Architecture/pre_feasibility/kc_temporal_attainable_fairness_vectors_fixture.json); no actual mobility or peace efficacy.
+
+- KC-CF-R270: [fictional budget max-min scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_hypothetical_budget_maxmin_fixture.json); no actual engineering or peace efficacy.

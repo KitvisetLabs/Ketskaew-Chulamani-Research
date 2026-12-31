@@ -1168,3 +1168,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_attainable_fairness_vectors.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_attainable_fairness_vectors.py' -v
+
+      - name: Check kc temporal hypothetical budget maxmin
+        run: |
+          python scripts/analyze_kc_temporal_hypothetical_budget_maxmin.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_hypothetical_budget_maxmin.py' -v
