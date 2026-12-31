@@ -329,3 +329,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R226](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r226-ตัวหารของทะเบียนสุขภาพไม่ใช่ความครอบคลุมจริง) ตัวเลขทะเบียนไม่ใช่ผลการเข้าถึงหรือสันติภาพจริง.
 
 [KC-CF-R227](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r227-การปรากฏชื่อหน่วยบริการในหลายทะเบียนไม่ใช่ความต่อเนื่องของบริการจริง) ข้อมูลรายชื่อไม่ใช่การเข้าถึงหรือผลสันติภาพจริง.
+
+[KC-CF-R228](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r228-จำนวนผู้เรียนเปลี่ยนแปลงไม่ใช่ความจุอาคารหรือการปิดโรงเรียน) จำนวนผู้เรียนไม่ใช่ความจุหรือผลสันติภาพ.
