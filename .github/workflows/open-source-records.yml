@@ -1008,3 +1008,8 @@ jobs:
         run: |
           python scripts/analyze_kc_na_pho_branch_road_budget_scope.py
           python -m unittest discover -s scripts -p 'test_kc_na_pho_branch_road_budget_scope.py' -v
+
+      - name: Check kc na pho road role rate comparison
+        run: |
+          python scripts/analyze_kc_na_pho_road_role_rate_comparison.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_road_role_rate_comparison.py' -v
