@@ -419,3 +419,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R271: [fictional unequal cost exact/cap scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_unequal_cost_exact_cap_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R272: [fictional common allocation under uncertain costs](../02-Design-and-Architecture/pre_feasibility/kc_temporal_uncertain_cost_common_allocations_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R273: [fictional static vs adaptive availability](../02-Design-and-Architecture/pre_feasibility/kc_temporal_route_cost_static_adaptive_scope_fixture.json); no actual engineering or peace efficacy.
