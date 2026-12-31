@@ -437,3 +437,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R280: [fictional coarsened signal model support](../02-Design-and-Architecture/pre_feasibility/kc_temporal_signal_coarsening_model_support_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R281: [fictional coarsening fee tradeoff](../02-Design-and-Architecture/pre_feasibility/kc_temporal_coarsening_observation_fee_tradeoff_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R282: [fictional signal-specific fee scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_signal_specific_fee_scope_fixture.json); no actual engineering or peace efficacy.
