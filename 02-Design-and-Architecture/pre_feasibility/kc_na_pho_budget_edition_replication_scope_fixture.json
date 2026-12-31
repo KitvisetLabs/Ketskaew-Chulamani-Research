@@ -1,0 +1,92 @@
+{
+  "round": "KC-CF-R234",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "sources": [
+    {
+      "url": "https://drr.go.th/wp-content/uploads/2021/04/%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%87%E0%B8%9A-2564-1.pdf#page=134",
+      "edition": "DRR",
+      "period_be": 2564,
+      "rows": [
+        {
+          "road": "BR.5045",
+          "role": "maintenance",
+          "endpoint": "บ้านนาเหล็ก",
+          "budget_thb": 15500000
+        },
+        {
+          "road": "BR.5024",
+          "role": "maintenance",
+          "endpoint": "บ้านหนองบัวลอง",
+          "budget_thb": 20000000
+        },
+        {
+          "road": "BR.5024",
+          "role": "maintenance",
+          "endpoint": "บ้านหนองบัวลอง",
+          "budget_thb": 12000000
+        }
+      ]
+    },
+    {
+      "url": "https://bb.go.th/web/budget/province/province_bud64/PDF/plan/bis61rchang2001_02310000.pdf#page=28",
+      "edition": "Budget Bureau plan",
+      "period_be": 2564,
+      "rows": [
+        {
+          "road": "BR.5045",
+          "role": "maintenance",
+          "endpoint": "บ้านนาเหล็ก",
+          "budget_thb": 15500000
+        },
+        {
+          "road": "BR.5024",
+          "role": "maintenance",
+          "endpoint": "บ้านหนองบัวลอย",
+          "budget_thb": 20000000
+        },
+        {
+          "road": "BR.5024",
+          "role": "maintenance",
+          "endpoint": "บ้านหนองบัวลอย",
+          "budget_thb": 12000000
+        }
+      ]
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=33",
+      "edition": "Budget Bureau item",
+      "period_be": 2564,
+      "rows": [
+        {
+          "road": "BR.5045",
+          "role": "maintenance",
+          "endpoint": "บ้านนาเหล็ก",
+          "budget_thb": 15500000
+        },
+        {
+          "road": "BR.5024",
+          "role": "maintenance",
+          "endpoint": "บ้านหนองบัวลอง",
+          "budget_thb": 20000000
+        },
+        {
+          "road": "BR.5024",
+          "role": "maintenance",
+          "endpoint": "บ้านหนองบัวลอง",
+          "budget_thb": 12000000
+        }
+      ]
+    }
+  ],
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
