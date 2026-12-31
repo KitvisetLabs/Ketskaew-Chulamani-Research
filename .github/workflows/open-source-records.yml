@@ -923,3 +923,8 @@ jobs:
         run: |
           python scripts/analyze_kc_na_pho_capacity_unit_conflict.py
           python -m unittest discover -s scripts -p 'test_kc_na_pho_capacity_unit_conflict.py' -v
+
+      - name: Check kc na pho water interruption notice scope
+        run: |
+          python scripts/analyze_kc_na_pho_water_interruption_notice_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_water_interruption_notice_scope.py' -v

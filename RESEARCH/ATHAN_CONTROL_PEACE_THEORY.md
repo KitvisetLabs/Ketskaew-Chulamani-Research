@@ -315,3 +315,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R219](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r219-municipal-inspection-and-maintenance-are-not-proof-of-water-delivery) dated municipal activity evidence is not actual entitlement, water delivery or peace outcomes.
 
 [KC-CF-R220](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r220-contradictory-documentary-production-units-cannot-be-reconciled-by-assumption) contradictory documentary rate proxies do not establish actual site water, entitlement or peace.
+
+[KC-CF-R221](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r221-ประกาศหยุดน้ำและกลับมาให้บริการไม่ใช่เวลาหยุดจริง) ประกาศหยุดน้ำกับการคืนบริการไม่ใช่เวลาหยุดจริง สิทธิหรือผลสันติภาพ.

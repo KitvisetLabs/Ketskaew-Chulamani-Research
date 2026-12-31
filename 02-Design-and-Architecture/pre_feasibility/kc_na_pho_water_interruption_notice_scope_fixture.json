@@ -1,0 +1,39 @@
+{
+  "round": "KC-CF-R221",
+  "owner_poi": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "label": "สวนสาระธรรมวาสนาบารมี"
+  },
+  "sources": [
+    {
+      "id": 2673,
+      "date": "2020-04-30",
+      "kind": "interruption and repair notice",
+      "time": null
+    },
+    {
+      "id": 2674,
+      "date": "2020-04-30",
+      "kind": "normal service notice",
+      "time": null
+    },
+    {
+      "id": 4053,
+      "date": "2022-12-24",
+      "kind": "planned interruption all municipal communities",
+      "start": "2022-12-24T18:00:00+07:00",
+      "planned_through": "2022-12-25",
+      "actual_end": null
+    }
+  ],
+  "index": "https://naphomuni.go.th/public/list/data/showdetail/id//menu/1554/searchdata/search/keysearch/",
+  "individual_page_access": "unavailable; directly reopened index snippets",
+  "actual_site_supply": null,
+  "actual_duration": null,
+  "actual_quality": null,
+  "actual_rights": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
