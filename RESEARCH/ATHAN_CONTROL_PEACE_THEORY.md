@@ -323,3 +323,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R223](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r223-งบแผนห้าปีที่ซ้ำกันไม่ใช่ค่าใช้จ่ายจริงหรือจำนวนระบบประปา) งบตามแผนไม่ใช่ผลส่งมอบ น้ำ สิทธิหรือผลสันติภาพ.
 
 [KC-CF-R224](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r224-หลักฐานรับรองบริการสุขภาพในบ้านดู่ไม่ใช่การเข้าถึงจริงที่พื้นที่โครงการ) การรับรองมาตรฐานบริการไม่ใช่ผลเข้าถึงจริงหรือสันติภาพ.
+
+[KC-CF-R225](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r225-จำนวนกลุ่มเป้าหมายกิจกรรมสุขภาวะไม่ใช่ผู้เข้าร่วมจริง) เป้าหมายกิจกรรมไม่ใช่การเข้าถึงจริงหรือผลสันติภาพ.

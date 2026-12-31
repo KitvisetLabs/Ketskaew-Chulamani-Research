@@ -943,3 +943,8 @@ jobs:
         run: |
           python scripts/analyze_kc_na_pho_service_certificate_scope.py
           python -m unittest discover -s scripts -p 'test_kc_na_pho_service_certificate_scope.py' -v
+
+      - name: Check kc na pho network target scope
+        run: |
+          python scripts/analyze_kc_na_pho_network_target_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_network_target_scope.py' -v
