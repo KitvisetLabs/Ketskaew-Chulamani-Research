@@ -1,0 +1,159 @@
+{
+  "scope": "Public historic DRR Buriram budget factual rows only",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 not survey"
+  },
+  "sources": [
+    {
+      "year": 2563,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud63/PDF/item/02310000.pdf#page=37",
+      "construction": [
+        {
+          "role": "research/testing building",
+          "place": "Buriram office",
+          "budget": 7550000
+        }
+      ],
+      "renovation": [
+        {
+          "place": "Phutthaisong",
+          "budget": 1050000
+        },
+        {
+          "place": "Prakhon Chai",
+          "budget": 1050000
+        },
+        {
+          "place": "Nong Ki",
+          "budget": 1994000
+        }
+      ],
+      "building_heading": 11644000,
+      "equipment": 108000,
+      "support_heading": 11752000
+    },
+    {
+      "year": 2564,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=32",
+      "construction": [
+        {
+          "role": "store building",
+          "place": "Phutthaisong",
+          "budget": 1400000
+        },
+        {
+          "role": "store building",
+          "place": "Prakhon Chai",
+          "budget": 1400000
+        }
+      ],
+      "renovation": [
+        {
+          "place": "Buriram office",
+          "budget": 2413000
+        },
+        {
+          "place": "Nong Ki",
+          "budget": 800000
+        },
+        {
+          "place": "Prakhon Chai",
+          "budget": 600000
+        },
+        {
+          "place": "Phutthaisong",
+          "budget": 700000
+        }
+      ],
+      "building_heading": 7313000,
+      "equipment": 0,
+      "support_heading": 7313000
+    },
+    {
+      "year": 2565,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=31",
+      "construction": [
+        {
+          "role": "research/testing building",
+          "place": "Buriram office",
+          "budget": 7550000
+        },
+        {
+          "role": "store building",
+          "place": "Nong Ki",
+          "budget": 1400000
+        }
+      ],
+      "renovation": [
+        {
+          "place": "Nong Ki",
+          "budget": 1100000
+        },
+        {
+          "place": "Prakhon Chai",
+          "budget": 1100000
+        },
+        {
+          "place": "Phutthaisong",
+          "budget": 400000
+        }
+      ],
+      "building_heading": 11550000,
+      "equipment": 85000,
+      "support_heading": 11635000
+    }
+  ],
+  "equip_64_scope": "No equipment role in this support activity heading only; not inventory absence",
+  "source_rights": "Public numerical facts only, not page images or license assertion",
+  "actual_assets": null,
+  "actual_title": null,
+  "actual_site_access": null,
+  "actual_cost": null,
+  "permissions": null,
+  "actual_engineering": null,
+  "peace_efficacy": null,
+  "expected": {
+    "construction": [
+      7550000,
+      2800000,
+      8950000
+    ],
+    "renovation": [
+      4094000,
+      4513000,
+      2600000
+    ],
+    "construction_rows": [
+      1,
+      2,
+      2
+    ],
+    "renovation_rows": [
+      3,
+      4,
+      3
+    ],
+    "building_residuals": [
+      0,
+      0,
+      0
+    ],
+    "support_residuals": [
+      0,
+      0,
+      0
+    ],
+    "same_labeled_research_budget": [
+      7550000,
+      7550000
+    ],
+    "store_budget": [
+      1400000,
+      1400000,
+      1400000
+    ]
+  }
+}
