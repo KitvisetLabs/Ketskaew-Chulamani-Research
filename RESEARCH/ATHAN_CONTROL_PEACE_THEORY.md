@@ -457,3 +457,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R290: [fictional candidate multiplicity scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_candidate_multiplicity_scope_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R291: [fictional candidate metadata conflict](../02-Design-and-Architecture/pre_feasibility/kc_temporal_candidate_metadata_conflict_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R292: [fictional fee type alias](../02-Design-and-Architecture/pre_feasibility/kc_temporal_candidate_fee_type_alias_fixture.json); no actual engineering or peace efficacy.
