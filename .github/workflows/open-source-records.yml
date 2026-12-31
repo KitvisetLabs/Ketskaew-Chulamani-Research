@@ -1188,3 +1188,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_route_cost_static_adaptive_scope.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_route_cost_static_adaptive_scope.py' -v
+
+      - name: Check kc temporal information partition scope
+        run: |
+          python scripts/analyze_kc_temporal_information_partition_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_information_partition_scope.py' -v
