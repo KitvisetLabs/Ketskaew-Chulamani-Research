@@ -353,3 +353,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R238](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r238-อัตรางบตามระยะทางสองสายและบทบาทบำรุงแยกกัน) อัตรางบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
 
 [KC-CF-R239](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r239-เปรียบสัดส่วนงบและระยะในกลุ่มงานก่อสร้างถนนปีเดียวกัน) สัดส่วนงบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
+
+[KC-CF-R240](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r240-งบสะพานแยกจากงบถนนตามหน่วยเมตร) อัตรางบสะพานไม่ใช่ผลการเข้าถึงหรือสันติภาพ.

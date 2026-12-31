@@ -1,0 +1,38 @@
+{
+  "round": "KC-CF-R240",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "year_be": 2566,
+  "item_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41",
+  "plan_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/plan/bis61rchang2001_02310000.pdf#page=61",
+  "reported_bridge_activity_thb": 65488000,
+  "reported_road_activity_thb": 433000000,
+  "reported_parent_project_thb": 498488000,
+  "rows": [
+    {
+      "label": "Mun river bridge, Satuek",
+      "quantity_m": 160,
+      "budget_thb": 50088000
+    },
+    {
+      "label": "Chi river bridge, Krasang",
+      "quantity_m": 200,
+      "budget_thb": 12000000
+    },
+    {
+      "label": "overflow weir bridge, Huai Rat",
+      "quantity_m": 70,
+      "budget_thb": 3400000
+    }
+  ],
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
