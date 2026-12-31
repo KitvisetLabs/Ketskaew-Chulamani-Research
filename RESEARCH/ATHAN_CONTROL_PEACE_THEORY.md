@@ -393,3 +393,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R258: [historic lighting role scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_lighting_role_history_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R259: [historic bridge widening role scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_bridge_widening_role_history_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R260: [historic shoulder role scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_shoulder_role_history_fixture.json); no actual engineering or peace efficacy.

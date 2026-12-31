@@ -1,0 +1,340 @@
+{
+  "scope": "Historical provincial civilian shoulder budget only",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only"
+  },
+  "sources": [
+    {
+      "year": 2564,
+      "urls": [
+        "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
+        "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31"
+      ],
+      "heading": 334800000,
+      "rows": [
+        [
+          "BR3006",
+          2,
+          9000000
+        ],
+        [
+          "BR4023",
+          1,
+          9900000
+        ],
+        [
+          "BR4048",
+          1,
+          6000000
+        ],
+        [
+          "BR5007",
+          1,
+          9900000
+        ],
+        [
+          "BR5025",
+          1,
+          50000000
+        ],
+        [
+          "BR2016",
+          1,
+          16000000
+        ],
+        [
+          "BR2044",
+          1,
+          12000000
+        ],
+        [
+          "BR3001",
+          1,
+          12000000
+        ],
+        [
+          "BR3036",
+          1,
+          12000000
+        ],
+        [
+          "BR3052",
+          1,
+          13000000
+        ],
+        [
+          "BR3061",
+          1,
+          15000000
+        ],
+        [
+          "BR4010",
+          1,
+          15000000
+        ],
+        [
+          "BR4011",
+          1,
+          30000000
+        ],
+        [
+          "BR4017",
+          2,
+          15000000
+        ],
+        [
+          "BR4046",
+          1,
+          12000000
+        ],
+        [
+          "BR4050",
+          1,
+          20000000
+        ],
+        [
+          "BR4056",
+          1,
+          15000000
+        ],
+        [
+          "BR4068",
+          1,
+          15000000
+        ],
+        [
+          "BR4072",
+          1,
+          15000000
+        ],
+        [
+          "BR5028",
+          1,
+          15000000
+        ],
+        [
+          "BR5053",
+          1,
+          18000000
+        ]
+      ]
+    },
+    {
+      "year": 2565,
+      "urls": [
+        "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30"
+      ],
+      "heading": 312000000,
+      "rows": [
+        [
+          "BR4034",
+          1,
+          30000000
+        ],
+        [
+          "BR5062",
+          1,
+          30000000
+        ],
+        [
+          "BR4011",
+          1,
+          40000000
+        ],
+        [
+          "BR2014",
+          1,
+          20000000
+        ],
+        [
+          "BR3061",
+          1,
+          25000000
+        ],
+        [
+          "BR3018",
+          1,
+          30000000
+        ],
+        [
+          "BR3012",
+          1,
+          12000000
+        ],
+        [
+          "BR3001",
+          1,
+          25000000
+        ],
+        [
+          "BR4032",
+          1,
+          35000000
+        ],
+        [
+          "BR4027",
+          1,
+          30000000
+        ],
+        [
+          "BR3051",
+          1,
+          15000000
+        ],
+        [
+          "BR4054",
+          1,
+          20000000
+        ]
+      ]
+    },
+    {
+      "year": 2566,
+      "urls": [
+        "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+        "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+      ],
+      "heading": 239000000,
+      "rows": [
+        [
+          "BR4017",
+          2,
+          40000000
+        ],
+        [
+          "BR3001",
+          2,
+          25000000
+        ],
+        [
+          "BR4056",
+          1,
+          13000000
+        ],
+        [
+          "BR4013",
+          1,
+          20000000
+        ],
+        [
+          "BR5053",
+          1,
+          10000000
+        ],
+        [
+          "BR3005",
+          2,
+          15000000
+        ],
+        [
+          "BR3052",
+          2,
+          15000000
+        ],
+        [
+          "BR3070",
+          1,
+          12000000
+        ],
+        [
+          "BR5045",
+          2,
+          15000000
+        ],
+        [
+          "BR4065",
+          1,
+          10000000
+        ],
+        [
+          "BR4059",
+          1,
+          12000000
+        ],
+        [
+          "BR4072",
+          1,
+          12000000
+        ],
+        [
+          "BR4057",
+          1,
+          10000000
+        ],
+        [
+          "BR2055",
+          1,
+          10000000
+        ],
+        [
+          "BR4043",
+          1,
+          10000000
+        ],
+        [
+          "BR4042",
+          1,
+          10000000
+        ]
+      ]
+    }
+  ],
+  "prior_fy66_fixture": {
+    "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_shoulder_portfolio_scope_fixture.json",
+    "git_blob": "9d40390b4c18937fd95e91ea3820f46e95d06d75"
+  },
+  "rights": "Public numeric rows only, no image or license assertion",
+  "actual_assets": null,
+  "actual_cost": null,
+  "actual_site_access": null,
+  "title": null,
+  "permissions": null,
+  "engineering": null,
+  "peace_efficacy": null,
+  "expected": {
+    "residuals": [
+      0,
+      0,
+      0
+    ],
+    "row_counts": [
+      21,
+      12,
+      16
+    ],
+    "planned_units": [
+      23,
+      12,
+      21
+    ],
+    "common_64_65": [
+      "BR3001",
+      "BR3061",
+      "BR4011"
+    ],
+    "common_64_66": [
+      "BR3001",
+      "BR3052",
+      "BR4017",
+      "BR4056",
+      "BR4072",
+      "BR5053"
+    ],
+    "common_65_66": [
+      "BR3001"
+    ],
+    "br3001_planned_budget": [
+      12000000,
+      25000000,
+      25000000
+    ],
+    "br3001_planned_units": [
+      1,
+      1,
+      2
+    ]
+  }
+}
