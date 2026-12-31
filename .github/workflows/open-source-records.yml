@@ -973,3 +973,8 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_road_budget_stage_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_road_budget_stage_scope.py' -v
+
+      - name: Check kc na pho road plan replication scope
+        run: |
+          python scripts/analyze_kc_na_pho_road_plan_replication_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_road_plan_replication_scope.py' -v
