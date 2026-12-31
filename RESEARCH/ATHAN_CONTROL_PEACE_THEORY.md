@@ -433,3 +433,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R278: [fictional signal-completion association](../02-Design-and-Architecture/pre_feasibility/kc_temporal_signal_completion_association_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R279: [fictional association model ambiguity](../02-Design-and-Architecture/pre_feasibility/kc_temporal_association_model_ambiguity_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R280: [fictional coarsened signal model support](../02-Design-and-Architecture/pre_feasibility/kc_temporal_signal_coarsening_model_support_fixture.json); no actual engineering or peace efficacy.

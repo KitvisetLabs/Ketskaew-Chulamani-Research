@@ -1218,3 +1218,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_association_model_ambiguity.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_association_model_ambiguity.py' -v
+
+      - name: Check kc temporal signal coarsening model support
+        run: |
+          python scripts/analyze_kc_temporal_signal_coarsening_model_support.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_signal_coarsening_model_support.py' -v
