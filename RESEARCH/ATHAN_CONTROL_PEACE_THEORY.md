@@ -351,3 +351,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R237](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r237-ถนนสายแยกและถนนสายหลักเป็นคนละบทบาทงบ) งบถนนแยกไม่ได้พิสูจน์การเข้าถึงจริงหรือสันติภาพ.
 
 [KC-CF-R238](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r238-อัตรางบตามระยะทางสองสายและบทบาทบำรุงแยกกัน) อัตรางบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
+
+[KC-CF-R239](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r239-เปรียบสัดส่วนงบและระยะในกลุ่มงานก่อสร้างถนนปีเดียวกัน) สัดส่วนงบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.

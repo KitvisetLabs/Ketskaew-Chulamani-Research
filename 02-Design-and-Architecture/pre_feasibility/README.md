@@ -1413,3 +1413,9 @@ P007 สันติภาพนำหน้า เข้าถึงสมั�
 Reproduce `python scripts/analyze_kc_na_pho_road_role_rate_comparison.py`, `python -m unittest discover -s scripts -p 'test_kc_na_pho_road_role_rate_comparison.py' -v`; [fixture](./kc_na_pho_road_role_rate_comparison_fixture.json).
 
 [แนวทางวิจัย 16 คิวและการส่งต่องาน](../../OWNER_RESEARCH_PROCESSING_2026-12-31.md) — A11 คิวหลักเดิม ไม่ใช้เครดิตจาก B5 แทน.
+
+## KC-CF-R239: เปรียบสัดส่วนงบและระยะในกลุ่มงานก่อสร้างถนนปีเดียวกัน
+
+P007 สันติภาพนำหน้า การเข้าถึงเท่าเทียมสมัครใจ ไม่บังคับ. [Budget Bureau ปี2566 รายการหน้า40](https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=40) และ [หน้า41](https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41) เปิดอ่านรายการก่อสร้างถนน/ยกระดับ DRR จังหวัดบุรีรัมย์ 15 แถว (รวมเชิงลาดสะพาน1 แถว) ผลรวม433ล้านบาท ตรงหัวกิจกรรมและ [แผนจัดสรรหน้า61](https://www.bb.go.th/web/budget/province/province_bud66/PDF/plan/bis61rchang2001_02310000.pdf#page=61) ไม่บวกซ้ำหัวงบลงทุน/ที่ดิน/ค่าก่อสร้าง. ผลรวมปริมาณตามรายการ26.835กม. ไม่ใช่ระยะทางเครือข่ายสำรวจ. BR.4031 และ BR.5024 สองแถวที่ศึกษา R238 รวม60ล้าน/2.5กม. =13.8568% ของงบกิจกรรม และ9.3162% ของปริมาณกม. อัตรารวม nominal ทั้งกิจกรรม 433/26.835≈16.1356ล้านบาท/กม. ไม่ใช่ค่าจ้างจริงหรือราคามาตรฐานใช้กับโครงการ. กิจกรรมสะพาน65.488ล้านเป็นอีกหน่วยและไม่รวม. เจ้าของกำหนดสวนสาระธรรมวาสนาบารมี public POI WGS84 15.6882795N 102.9898702E ไม่ใช่พิกัดสำรวจหรือเส้นทางเข้า; all14 actual indicators/title/rights/permits/consent/peace efficacy null, M108 unknown M112 quarantined. ข้อเท็จจริงตารางสาธารณะ ไม่คัดลอกภาพ/แบบ. ต่อไปตรวจขอบเขตประเภทงานทางการ ไม่ติดต่อ/สำรวจ/ก่อสร้าง. No eGP before Jan4 06:01 ICT. A11 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_kc_na_pho_road_portfolio_scope.py`, `python -m unittest discover -s scripts -p 'test_kc_na_pho_road_portfolio_scope.py' -v`; [fixture](./kc_na_pho_road_portfolio_scope_fixture.json).
