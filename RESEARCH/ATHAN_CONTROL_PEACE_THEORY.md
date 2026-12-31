@@ -367,3 +367,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R245](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r245-งบไฟฟ้าแสงสว่างและการตรวจยอดโครงการความปลอดภัยทั้งหมด) หัวงบไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
 
 [KC-CF-R246](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r246-ส่วนต่างหัวผลผลิตพัฒนาทางเป็นครุภัณฑ์สนับสนุนอีกกิจกรรม) งบครุภัณฑ์ไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
+
+[KC-CF-R247](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r247-ครุภัณฑ์บำรุงทางสามหมวดไม่ใช่ทรัพย์สินก่อสร้างจริง) งบครุภัณฑ์ไม่ใช่ผลการเข้าถึงหรือสันติภาพ.
