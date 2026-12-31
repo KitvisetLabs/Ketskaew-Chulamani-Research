@@ -913,3 +913,8 @@ jobs:
         run: |
           python scripts/analyze_kc_buriram_lam_takhong_registry_location_scope.py
           python -m unittest discover -s scripts -p 'test_kc_buriram_lam_takhong_registry_location_scope.py' -v
+
+      - name: Check kc na pho municipal water activity scope
+        run: |
+          python scripts/analyze_kc_na_pho_municipal_water_activity_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_municipal_water_activity_scope.py' -v
