@@ -1003,3 +1003,8 @@ jobs:
         run: |
           python scripts/analyze_kc_na_pho_road_budget_edition_units.py
           python -m unittest discover -s scripts -p 'test_kc_na_pho_road_budget_edition_units.py' -v
+
+      - name: Check kc na pho branch road budget scope
+        run: |
+          python scripts/analyze_kc_na_pho_branch_road_budget_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_branch_road_budget_scope.py' -v
