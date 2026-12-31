@@ -1163,3 +1163,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_group_pair_overlap_bounds.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_group_pair_overlap_bounds.py' -v
+
+      - name: Check kc temporal attainable fairness vectors
+        run: |
+          python scripts/analyze_kc_temporal_attainable_fairness_vectors.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_attainable_fairness_vectors.py' -v
