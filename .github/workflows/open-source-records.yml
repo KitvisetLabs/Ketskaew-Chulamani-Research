@@ -953,3 +953,8 @@ jobs:
         run: |
           python scripts/analyze_kc_ban_du_health_dashboard_scope.py
           python -m unittest discover -s scripts -p 'test_kc_ban_du_health_dashboard_scope.py' -v
+
+      - name: Check kc na pho public program roster scope
+        run: |
+          python scripts/analyze_kc_na_pho_public_program_roster_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_public_program_roster_scope.py' -v

@@ -327,3 +327,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R225](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r225-จำนวนกลุ่มเป้าหมายกิจกรรมสุขภาวะไม่ใช่ผู้เข้าร่วมจริง) เป้าหมายกิจกรรมไม่ใช่การเข้าถึงจริงหรือผลสันติภาพ.
 
 [KC-CF-R226](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r226-ตัวหารของทะเบียนสุขภาพไม่ใช่ความครอบคลุมจริง) ตัวเลขทะเบียนไม่ใช่ผลการเข้าถึงหรือสันติภาพจริง.
+
+[KC-CF-R227](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r227-การปรากฏชื่อหน่วยบริการในหลายทะเบียนไม่ใช่ความต่อเนื่องของบริการจริง) ข้อมูลรายชื่อไม่ใช่การเข้าถึงหรือผลสันติภาพจริง.

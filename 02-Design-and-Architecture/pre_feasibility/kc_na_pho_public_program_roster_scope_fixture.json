@@ -1,0 +1,67 @@
+{
+  "round": "KC-CF-R227",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "source": {
+    "url": "https://mhc9.dmh.go.th/newweb/public/e-reports/data-catalog/DataSet_12_03/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%94%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B9%83%E0%B8%99%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B9%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A2%E0%B8%B8%20%E0%B8%9B%E0%B8%B5%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93%202566",
+    "scope": "Fiscal 2566 BE public institution-level program roster; no health status counts retained",
+    "rows": [
+      {
+        "id": 155,
+        "name": "Don Klang",
+        "tambon": "Ban Ku",
+        "listed_moph": true
+      },
+      {
+        "id": 156,
+        "name": "Na Pho",
+        "tambon": "Na Pho",
+        "listed_moph": true
+      },
+      {
+        "id": 157,
+        "name": "Na Lek",
+        "tambon": "Ban Du",
+        "listed_moph": true
+      },
+      {
+        "id": 158,
+        "name": "Hua Chang",
+        "tambon": "Ban Du",
+        "listed_moph": true
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "round": "KC-CF-R225",
+      "names": [
+        "Na Pho",
+        "Don Klang",
+        "Na Lek",
+        "Hua Chang",
+        "Nong Waeng",
+        "Nong Bua"
+      ]
+    },
+    {
+      "round": "KC-CF-R224",
+      "names": [
+        "Na Pho",
+        "Na Lek",
+        "Hua Chang",
+        "Nong Waeng"
+      ]
+    }
+  ],
+  "actual_service_delivery": null,
+  "actual_outcomes": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
