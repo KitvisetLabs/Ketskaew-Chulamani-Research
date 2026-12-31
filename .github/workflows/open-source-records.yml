@@ -1253,3 +1253,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_support_disclosure_fee_validation.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_support_disclosure_fee_validation.py' -v
+
+      - name: Check kc temporal partial disclosure scope bounds
+        run: |
+          python scripts/analyze_kc_temporal_partial_disclosure_scope_bounds.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_partial_disclosure_scope_bounds.py' -v
