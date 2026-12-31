@@ -403,3 +403,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R263: [fictional temporal group-denominator equity](../02-Design-and-Architecture/pre_feasibility/kc_temporal_group_denominator_equity_fixture.json); no actual demand or peace efficacy.
 
 - KC-CF-R264: [fictional missing denominator sensitivity](../02-Design-and-Architecture/pre_feasibility/kc_temporal_missing_denominator_bounds_fixture.json); no actual mobility or peace efficacy.
+
+- KC-CF-R265: [fictional joint overlap bounds](../02-Design-and-Architecture/pre_feasibility/kc_temporal_joint_overlap_bounds_fixture.json); no actual mobility or peace efficacy.
