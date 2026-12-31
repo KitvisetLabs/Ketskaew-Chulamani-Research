@@ -1,0 +1,115 @@
+{
+  "task": "KC-CF-R212",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "url": "https://gdf.dgr.go.th/public/upload/files/projectsupport/2553/20181126223618YY4WP.pdf#page=132",
+      "issuer": "DGR Office5",
+      "scope": "FY2553 closure table 132 rows299–309; selected factual codes only, no persons/coordinates"
+    },
+    {
+      "url": "https://www.admin.navy.mi.th/document/general/provincecode.pdf#page=55",
+      "issuer": "Royal Thai Navy",
+      "scope": "page55 administrative code lookup; publication date not explicit"
+    },
+    {
+      "url": "https://zipcode.industry.go.th/",
+      "issuer": "Ministry of Industry",
+      "scope": "indexed postal lookup, date unknown"
+    }
+  ],
+  "accessed": "2026-12-31",
+  "license": "Unconfirmed factual codes only",
+  "code_labels": {
+    "311302": "Ban Khu",
+    "311303": "Ban Du"
+  },
+  "postal_codes": {
+    "31130200": "31230",
+    "31130300": "31230"
+  },
+  "selected_rows": [
+    {
+      "row": 299,
+      "reported_tambon": "Ban Du",
+      "village_code": null
+    },
+    {
+      "row": 300,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130203"
+    },
+    {
+      "row": 301,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130209"
+    },
+    {
+      "row": 302,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130302"
+    },
+    {
+      "row": 303,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130302"
+    },
+    {
+      "row": 304,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130302"
+    },
+    {
+      "row": 305,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130305"
+    },
+    {
+      "row": 306,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130305"
+    },
+    {
+      "row": 307,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130306"
+    },
+    {
+      "row": 308,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130306"
+    },
+    {
+      "row": 309,
+      "reported_tambon": "Ban Du",
+      "village_code": "31130308"
+    }
+  ],
+  "excluded_row310": "Village label Si Sawang conflicts with stated Ban Du tambon; prior scope excluded, do not repair",
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_scope": {
+    "site_stock": null,
+    "water_quality": null,
+    "delivery": null,
+    "permission": null,
+    "entitlement": null,
+    "peace_efficacy": null
+  },
+  "expected": {
+    "rows": 11,
+    "code_present": 10,
+    "conditional_prefix_agreement": 8,
+    "conditional_conflicts": [
+      300,
+      301
+    ],
+    "missing": [
+      299
+    ],
+    "shared_postcode": true,
+    "actual_asset_matches": null
+  }
+}
