@@ -451,3 +451,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R287: [fictional partial disclosure scope bounds](../02-Design-and-Architecture/pre_feasibility/kc_temporal_partial_disclosure_scope_bounds_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R288: [fictional missing support count bounds](../02-Design-and-Architecture/pre_feasibility/kc_temporal_missing_support_count_bounds_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R289: [fictional missing count policy intersection](../02-Design-and-Architecture/pre_feasibility/kc_temporal_missing_count_policy_intersection_fixture.json); no actual engineering or peace efficacy.
