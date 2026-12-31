@@ -1258,3 +1258,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_partial_disclosure_scope_bounds.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_partial_disclosure_scope_bounds.py' -v
+
+      - name: Check kc temporal missing support count bounds
+        run: |
+          python scripts/analyze_kc_temporal_missing_support_count_bounds.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_missing_support_count_bounds.py' -v
