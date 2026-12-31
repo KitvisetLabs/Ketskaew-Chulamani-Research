@@ -1,0 +1,141 @@
+{
+  "scope": "Historic public lighting allocation, not actual completed infrastructure",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only"
+  },
+  "sources": [
+    {
+      "year": 2564,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31",
+      "heading": 17000000,
+      "rows": [
+        [
+          "BR2014",
+          1,
+          1000000
+        ],
+        [
+          "BR3009",
+          2,
+          6800000
+        ],
+        [
+          "BR3047",
+          1,
+          1000000
+        ],
+        [
+          "BR3061",
+          1,
+          1200000
+        ],
+        [
+          "BR4015",
+          1,
+          1000000
+        ],
+        [
+          "BR4027",
+          1,
+          1000000
+        ],
+        [
+          "BR5045",
+          1,
+          1000000
+        ],
+        [
+          "BR4056",
+          1,
+          1500000
+        ],
+        [
+          "BR4068",
+          1,
+          1500000
+        ],
+        [
+          "BR5024",
+          1,
+          1000000
+        ]
+      ]
+    },
+    {
+      "year": 2566,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45",
+      "heading": 7100000,
+      "rows": [
+        [
+          "BR3009",
+          1,
+          1900000
+        ],
+        [
+          "BR4011",
+          1,
+          5200000
+        ]
+      ]
+    }
+  ],
+  "other_roles": [
+    {
+      "year": 2564,
+      "road": "BR5024",
+      "role": "safety efficiency",
+      "planned_units": 1,
+      "budget": 10000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "year": 2564,
+      "road": "BR4011",
+      "role": "shoulder bottleneck",
+      "planned_units": 1,
+      "budget": 30000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "year": 2566,
+      "road": "BR5045",
+      "role": "shoulder bottleneck",
+      "planned_units": 2,
+      "budget": 15000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    }
+  ],
+  "rights": "Public factual numeric rows only, no image or license assertion",
+  "actual_assets": null,
+  "actual_cost": null,
+  "actual_site_access": null,
+  "title": null,
+  "permissions": null,
+  "engineering": null,
+  "peace_efficacy": null,
+  "expected": {
+    "lighting_residuals": [
+      0,
+      0
+    ],
+    "lighting_planned_units": [
+      11,
+      2
+    ],
+    "lighting_rows": [
+      10,
+      2
+    ],
+    "shared_lighting_codes": [
+      "BR3009"
+    ],
+    "shared_code_unit_rates": [
+      "3400000",
+      "1900000"
+    ],
+    "br5024_distinct_roles_64": 2
+  }
+}
