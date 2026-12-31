@@ -1243,3 +1243,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_coupled_fee_model_uncertainty.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_coupled_fee_model_uncertainty.py' -v
+
+      - name: Check kc temporal candidate joint support sets
+        run: |
+          python scripts/analyze_kc_temporal_candidate_joint_support_sets.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_candidate_joint_support_sets.py' -v

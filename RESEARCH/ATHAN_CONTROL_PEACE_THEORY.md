@@ -443,3 +443,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R283: [fictional fee interval policy](../02-Design-and-Architecture/pre_feasibility/kc_temporal_signal_fee_interval_policy_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R284: [fictional coupled fee/model uncertainty](../02-Design-and-Architecture/pre_feasibility/kc_temporal_coupled_fee_model_uncertainty_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R285: [fictional candidate joint support sets](../02-Design-and-Architecture/pre_feasibility/kc_temporal_candidate_joint_support_sets_fixture.json); no actual engineering or peace efficacy.
