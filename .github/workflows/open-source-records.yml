@@ -1208,3 +1208,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_fixed_policy_completion_robustness.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_fixed_policy_completion_robustness.py' -v
+
+      - name: Check kc temporal signal completion association
+        run: |
+          python scripts/analyze_kc_temporal_signal_completion_association.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_signal_completion_association.py' -v
