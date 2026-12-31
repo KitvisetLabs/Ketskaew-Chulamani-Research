@@ -305,3 +305,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 [KC-CF-R214](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r214-dry-season-rice-registration-has-a-distinct-seasonal-denominator) seasonal rice area normalization is not actual irrigation, access, rights or peace outcomes.
 
 [KC-CF-R215](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r215-project-allocation-is-not-rice-specific-water-demand-or-site-entitlement) project plan averages do not establish particular crop water, site entitlement or peace outcomes.
+
+[KC-CF-R216](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r216-reservoir-capacity-match-cannot-resolve-a-name-conflict) public indexed stock and release arithmetic do not establish shared asset/site entitlement or peace.

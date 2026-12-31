@@ -1,0 +1,59 @@
+{
+  "task": "KC-CF-R216",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "issuer": "RID reservoir database",
+      "url": "https://app.rid.go.th/reservoir/",
+      "scope": "indexed medium reservoir row168 dated 2026-12-30, direct open blank (not fresh data confirmation)"
+    },
+    {
+      "issuer": "RID dry-season plan",
+      "url": "https://water.rid.go.th/hwm/wmoc/planing/dry/manage_water2568-69.pdf",
+      "scope": "reservoir row252, historical planning document; not linked by immutable ID"
+    }
+  ],
+  "accessed": "2026-12-31",
+  "license": "Unknown, numeric factual metadata only",
+  "indexed_row168": {
+    "name_th": "ลำตะโคง",
+    "project": "Buriram Irrigation Project",
+    "province": "Buriram",
+    "capacity_million_m3": "7.531",
+    "minimum_million_m3": "0.308",
+    "prior_year_stock_million_m3": "6.469",
+    "current_stock_million_m3": "5.730",
+    "published_capacity_pct": "76.090",
+    "usable_million_m3": "5.422",
+    "daily_release_million_m3": "0.097"
+  },
+  "plan_row252": {
+    "name_th": "ลำสะโอง",
+    "province": "Buriram",
+    "capacity_million_m3": "7.531",
+    "minimum_million_m3": "0.308"
+  },
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_scope": {
+    "shared_asset": null,
+    "site_stock": null,
+    "site_delivery": null,
+    "site_demand": null,
+    "water_quality": null,
+    "rights": null,
+    "permit": null,
+    "efficacy": null
+  },
+  "expected": {
+    "computed_usable_million_m3": "5.422",
+    "same_capacity": true,
+    "same_minimum": true,
+    "same_name": false,
+    "conditional_daily_release_l": 97000000,
+    "asset_identity": null,
+    "site_delivery": null
+  }
+}
