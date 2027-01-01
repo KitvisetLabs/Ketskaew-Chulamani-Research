@@ -1643,3 +1643,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_frame_offsets_r24.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_frame_offsets_r24.py' -v
+
+      - name: Check kc buriram br3069 label scope
+        run: |
+          python scripts/analyze_kc_buriram_br3069_label_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3069_label_scope.py' -v
+
+      - name: Check kc peace noncoercion replay frame digest envelope r25
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_frame_digest_envelope_r25.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_frame_digest_envelope_r25.py' -v

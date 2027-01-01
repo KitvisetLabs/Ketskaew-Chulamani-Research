@@ -2003,3 +2003,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R252: BR3052 historical role-year and separate fictional R24
 - [BR3052 selected rows](kc_buriram_br3052_role_year_scope_fixture.json): FY64 28m, FY65 24.8m, FY66 35m THB; 5 place units and 4km separate; Pakham and Non Suwan qualifiers not physical identity. Historical category shares65/1674,150000/3736661,5/83,980/45233,20/433,15/239. Owner POI 15.6882795 N 102.9898702 E unchanged; no actual works, access, rights, permits, delivery or peace.
 - [Separate fictional R24](../../RESEARCH/kc_peace_noncoercion_replay_frame_offsets_r24_fixture.json): ranges5/10, digest claim8/10, raw8/10, strict1/10; no new consent and protected service/appeal10/10 stipulated. Next: digest envelope explicitly binds label/offset/length. No actual person or legal applicability.
+
+
+### R253: BR3069 historical coded and uncoded scope, separate fictional R25
+- [BR3069 selected evidence](kc_buriram_br3069_label_scope_fixture.json): FY65 coded maintenance20m/1 place (Non Din Daeng), FY66 coded development21m/1.8km (Nang Rong). FY64 uncoded same endpoint name60m/6km (Lahan Sai), no documentary code match, identity unresolved; no pooling. Parent shares2000/45233,21/433 and distinct uncoded150/1529. Owner POI 15.6882795 N 102.9898702 E unchanged, no actual works, rights, access, costs, permits, delivery or peace.
+- [Separate fictional R25](../../RESEARCH/kc_peace_noncoercion_replay_frame_digest_envelope_r25_fixture.json): self-consistent9/10, exact envelope2/10, exact raw9/10, strict1/10. No new consent; stipulated protected service/appeal10/10. Next: exact digest algorithm and version declaration independently bound. No actual person/authority/legal applicability.
