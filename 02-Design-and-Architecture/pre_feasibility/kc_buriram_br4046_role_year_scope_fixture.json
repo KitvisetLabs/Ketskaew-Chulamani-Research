@@ -1,0 +1,64 @@
+{
+  "scope": "Historical BR4046 public selected role/year and distinct category parent shares; no actual site access",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citations only; no PDF or blanket reuse license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br3006_role_year_scope_fixture.json",
+  "prior_blob": "d31206bff892d30c148da290cd0987d079d540b7",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not title, survey or actual access; Na Phu proposal distinct"
+  },
+  "fy65_status": "Exact BR4046 code indexed no match; not zero.",
+  "rows": [
+    {
+      "fy": 64,
+      "page": 31,
+      "parent_page": 30,
+      "role": "shoulder",
+      "budget_thb": 12000000,
+      "parent_thb": 334800000,
+      "planned_places": 1,
+      "subject": "BR4046",
+      "reference": "highway2061",
+      "district_label": "Phutthaisong",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "fy": 66,
+      "page": 43,
+      "parent_page": 42,
+      "role": "risk",
+      "budget_thb": 13000000,
+      "parent_thb": 645000000,
+      "planned_places": 1,
+      "subject": "BR4046",
+      "reference": "highway2061",
+      "district_label": "Phutthaisong",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    }
+  ],
+  "expected": {
+    "rows": 2,
+    "places": 2,
+    "shares": [
+      "10/279",
+      "13/645"
+    ],
+    "parent_residuals": [
+      322800000,
+      632000000
+    ]
+  },
+  "actual_assets": null,
+  "actual_delivery": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
