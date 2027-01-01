@@ -1,0 +1,92 @@
+{
+  "scope": "Historical BR5062 subject category shares as distinct historical portfolios; same source rows already listed as BR5025 references in R240, no new row-credit",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Citation/numerical facts only; no PDF redistribution or blanket license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5025_role_reference_history_fixture.json",
+  "prior_blob": "22a4a6a0c9a06bd4b7c0a0a4e7cd3105c8fa0e1a",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI, not survey/title; Na Phu proposal distinct"
+  },
+  "fy64_query_status": "Exact string not found in indexed text; no verified row; not zero",
+  "rows": [
+    {
+      "fy": 65,
+      "page": 30,
+      "parent_page": 30,
+      "role": "shoulder",
+      "budget_thb": 30000000,
+      "parent_thb": 312000000,
+      "planned_places": 1,
+      "subject": "BR5062",
+      "reference": "BR5025",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "fy": 66,
+      "page": 42,
+      "parent_page": 42,
+      "role": "risk",
+      "budget_thb": 15000000,
+      "parent_thb": 645000000,
+      "planned_places": 1,
+      "subject": "BR5062",
+      "reference": "BR5025",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "fy": 66,
+      "page": 44,
+      "parent_page": 43,
+      "role": "efficiency",
+      "budget_thb": 10000000,
+      "parent_thb": 25000000,
+      "planned_places": 1,
+      "subject": "BR5062",
+      "reference": "BR5025",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    },
+    {
+      "fy": 66,
+      "page": 49,
+      "parent_page": 49,
+      "role": "road-safety",
+      "budget_thb": 1900000,
+      "parent_thb": 101666100,
+      "planned_places": 1,
+      "subject": "BR5062",
+      "reference": "BR5025",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49"
+    }
+  ],
+  "expected": {
+    "rows": 4,
+    "places": 4,
+    "matched_prior_reference_rows": 4,
+    "shares": [
+      "5/52",
+      "1/43",
+      "2/5",
+      "19000/1016661"
+    ],
+    "category_residuals": [
+      282000000,
+      630000000,
+      15000000,
+      99766100
+    ]
+  },
+  "actual_assets": null,
+  "actual_rights": null,
+  "actual_access": null,
+  "actual_permits": null,
+  "actual_cost": null,
+  "actual_works": null,
+  "peace_efficacy": null
+}

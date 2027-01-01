@@ -1,0 +1,41 @@
+{
+  "scope": "Fictional replay receipt kind and evidence context differential controls; no new consent, stipulated protected service and appeal",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_context_evidence_r12_fixture.json",
+  "prior_blob": "338c110632277156ad0783bd0ec4ba26f0dcd668",
+  "expected_context": {
+    "receipt_kind": "replay-only",
+    "evidence_kind": "fixture",
+    "version": 2
+  },
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    "canonical",
+    "receipt-kind-alias",
+    "evidence-kind-alias",
+    "new-consent-claim",
+    "missing-kind",
+    "version-float",
+    "source-alias",
+    "evidence-mutated",
+    "extra-key"
+  ],
+  "expected": {
+    "cases": 9,
+    "exact_bytes": 8,
+    "exact_context": 2,
+    "strict_replay": 1,
+    "held": 8,
+    "new_consent": 0,
+    "protected_service_retained": 9,
+    "protected_appeal_retained": 9
+  },
+  "actual_people": null,
+  "actual_rights": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "peace_efficacy": null
+}

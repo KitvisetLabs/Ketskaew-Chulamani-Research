@@ -1523,3 +1523,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_context_evidence_r12.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_context_evidence_r12.py' -v
+
+      - name: Check kc buriram br5062 category share scope
+        run: |
+          python scripts/analyze_kc_buriram_br5062_category_share_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br5062_category_share_scope.py' -v
+
+      - name: Check kc peace noncoercion replay receipt kind r13
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_receipt_kind_r13.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_receipt_kind_r13.py' -v
