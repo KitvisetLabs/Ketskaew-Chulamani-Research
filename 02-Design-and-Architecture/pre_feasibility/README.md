@@ -2028,3 +2028,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R257: BR4054 historical role-year and separate fictional R29
 - [BR4054 selected evidence](kc_buriram_br4054_role_year_scope_fixture.json): FY64 safety18m, FY65 shoulder20m + maintenance20m distinct, FY66 risk35m + maintenance13m + safety2m; six planned place units, 18/40/50m nominal per year, shares 180000/3736661, 5/78, 2000/45233, 7/129, 13000/891803, 20000/1016661. No actual duplicate identity, construction, cost, access, rights, permits or peace. Owner POI 15.6882795 N 102.9898702 E unchanged.
 - [Separate fictional R29](../../RESEARCH/kc_peace_noncoercion_replay_digest_value_type_r29_fixture.json): lexical digest4/10, expected3/10, typed length9/10, body9/10, strict1/10. No new consent; protected service/appeal10/10 stipulated. Next: independently declared digest encoding. No actual person, authority or legal applicability.
+
+
+### R258: BR4058 historical role-year and separate fictional R30
+- [BR4058 selected evidence](kc_buriram_br4058_role_year_scope_fixture.json): FY64 risk15m, FY65 maintenance22m, FY66 maintenance9.5m, 3 planned place units. Parent shares 15/116, 2200/45233, 500/46937; maintenance ratio FY66/FY65 19/44 nominal vs 226165/1032614 share ratio; no actual work, delivery, rights, design, cost, access, permits or peace. Owner public POI 15.6882795 N 102.9898702 E unchanged.
+- [Separate fictional R30](../../RESEARCH/kc_peace_noncoercion_replay_digest_encoding_r30_fixture.json): decoded equality5/10, encoding7/10, text4/10, body9/10 strict1/10; no new consent and stipulated protected service/appeal10/10. Next: explicit encoding version/source declaration. No real person, authority or legal applicability.
