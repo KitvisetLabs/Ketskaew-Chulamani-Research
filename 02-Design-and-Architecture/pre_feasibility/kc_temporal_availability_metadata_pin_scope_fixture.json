@@ -1,0 +1,121 @@
+{
+  "scope": "Fictional availability evidence, prior documentary fixture pin only; no actual site route or service",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only; Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; fictional extension, no source equation/raw reuse"
+  },
+  "expected_manifest": {
+    "source": "S1",
+    "revision": "64c24da615b2ffbcf602d1a05e5a220d407b774a",
+    "path": "02-Design-and-Architecture/pre_feasibility/kc_temporal_independent_availability_policy_fixture.json",
+    "git_blob": "0b75d2d498c88618a4b53f2ce9298bcc041e3e43"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "manifest": {
+        "source": "S1",
+        "revision": "64c24da615b2ffbcf602d1a05e5a220d407b774a",
+        "path": "02-Design-and-Architecture/pre_feasibility/kc_temporal_independent_availability_policy_fixture.json",
+        "git_blob": "0b75d2d498c88618a4b53f2ce9298bcc041e3e43"
+      }
+    },
+    {
+      "id": "wrong-source",
+      "manifest": {
+        "source": "S9",
+        "revision": "64c24da615b2ffbcf602d1a05e5a220d407b774a",
+        "path": "02-Design-and-Architecture/pre_feasibility/kc_temporal_independent_availability_policy_fixture.json",
+        "git_blob": "0b75d2d498c88618a4b53f2ce9298bcc041e3e43"
+      }
+    },
+    {
+      "id": "wrong-path",
+      "manifest": {
+        "source": "S1",
+        "revision": "64c24da615b2ffbcf602d1a05e5a220d407b774a",
+        "path": "02-Design-and-Architecture/pre_feasibility/other.json",
+        "git_blob": "0b75d2d498c88618a4b53f2ce9298bcc041e3e43"
+      }
+    },
+    {
+      "id": "wrong-revision",
+      "manifest": {
+        "source": "S1",
+        "revision": "1da3f841858327edcf773f481c81271547f940bf",
+        "path": "02-Design-and-Architecture/pre_feasibility/kc_temporal_independent_availability_policy_fixture.json",
+        "git_blob": "0b75d2d498c88618a4b53f2ce9298bcc041e3e43"
+      }
+    },
+    {
+      "id": "short-revision",
+      "manifest": {
+        "source": "S1",
+        "revision": "64c24da",
+        "path": "02-Design-and-Architecture/pre_feasibility/kc_temporal_independent_availability_policy_fixture.json",
+        "git_blob": "0b75d2d498c88618a4b53f2ce9298bcc041e3e43"
+      }
+    },
+    {
+      "id": "wrong-blob",
+      "manifest": {
+        "source": "S1",
+        "revision": "64c24da615b2ffbcf602d1a05e5a220d407b774a",
+        "path": "02-Design-and-Architecture/pre_feasibility/kc_temporal_independent_availability_policy_fixture.json",
+        "git_blob": "0000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "id": "extra",
+      "manifest": {
+        "source": "S1",
+        "revision": "64c24da615b2ffbcf602d1a05e5a220d407b774a",
+        "path": "02-Design-and-Architecture/pre_feasibility/kc_temporal_independent_availability_policy_fixture.json",
+        "git_blob": "0b75d2d498c88618a4b53f2ce9298bcc041e3e43",
+        "verified": true
+      }
+    }
+  ],
+  "expected": {
+    "source_match": 6,
+    "path_match": 6,
+    "revision_match": 5,
+    "claimed_blob_match": 6,
+    "actual_pinned_blob": 7,
+    "strict": 1,
+    "loose_available_count": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strict_available_count": [
+      3,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}

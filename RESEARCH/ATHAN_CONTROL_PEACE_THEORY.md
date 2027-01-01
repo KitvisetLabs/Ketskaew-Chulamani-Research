@@ -463,3 +463,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R293: [fictional availability manifest scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_candidate_availability_manifest_scope_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R294: [fictional independent availability policy](../02-Design-and-Architecture/pre_feasibility/kc_temporal_independent_availability_policy_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R295: [fictional availability metadata pin scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_availability_metadata_pin_scope_fixture.json); no actual engineering or peace efficacy.
