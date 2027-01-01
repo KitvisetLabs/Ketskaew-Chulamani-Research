@@ -1,0 +1,81 @@
+{
+  "scope": "Historical civilian BR5045 subject with BR5024 reference, distinct planned categories",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_risk_role_history_fixture.json",
+  "prior_blob": "8004c7a3f6b8c883cde4baa13f986eb25d8224ed",
+  "sources": [
+    {
+      "year": "64",
+      "role": "risk",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29",
+      "heading": 116000000
+    },
+    {
+      "year": "65",
+      "role": "junction",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+      "heading": 45000000
+    },
+    {
+      "year": "66",
+      "role": "shoulder",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45",
+      "heading": 239000000
+    }
+  ],
+  "records": [
+    [
+      "64",
+      "BR5045",
+      "BR5024",
+      "risk",
+      1,
+      10000000
+    ],
+    [
+      "65",
+      "BR5045",
+      "BR5024",
+      "junction",
+      1,
+      12000000
+    ],
+    [
+      "66",
+      "BR5045",
+      "BR5024",
+      "shoulder",
+      2,
+      15000000
+    ]
+  ],
+  "rights": "Public numerical facts only, no images or license assertion",
+  "expected": {
+    "rows": 3,
+    "subject_code_count": 1,
+    "reference_code_count": 1,
+    "role_year_keys": 3,
+    "selected_remainders": [
+      106000000,
+      33000000,
+      224000000
+    ],
+    "planned_units": [
+      1,
+      1,
+      2
+    ]
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

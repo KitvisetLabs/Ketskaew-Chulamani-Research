@@ -1,0 +1,251 @@
+{
+  "scope": "Fictional matched choices review and confidential intake R02",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_matched_choices_fixture.json",
+  "prior_blob": "ded475223c7ab7dbb63c8c8e9cd7a37863122566",
+  "choices": [
+    "opt-in",
+    "decline",
+    "silence"
+  ],
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; citation/paraphrase; no applicability or compliance assertion"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "review_days": [
+        5,
+        5,
+        5
+      ],
+      "reviewer_independent": [
+        true,
+        true,
+        true
+      ],
+      "intake_confidential": [
+        true,
+        true,
+        true
+      ],
+      "reviewer_conflicted": [
+        false,
+        false,
+        false
+      ],
+      "sole_challenged_reviewer": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "unknown-independence",
+      "review_days": [
+        5,
+        5,
+        5
+      ],
+      "reviewer_independent": [
+        true,
+        null,
+        true
+      ],
+      "intake_confidential": [
+        true,
+        true,
+        true
+      ],
+      "reviewer_conflicted": [
+        false,
+        false,
+        false
+      ],
+      "sole_challenged_reviewer": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "missing-intake",
+      "review_days": [
+        5,
+        5,
+        5
+      ],
+      "reviewer_independent": [
+        true,
+        true,
+        true
+      ],
+      "reviewer_conflicted": [
+        false,
+        false,
+        false
+      ],
+      "sole_challenged_reviewer": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "exposed-intake",
+      "review_days": [
+        5,
+        5,
+        5
+      ],
+      "reviewer_independent": [
+        true,
+        true,
+        true
+      ],
+      "intake_confidential": [
+        true,
+        false,
+        true
+      ],
+      "reviewer_conflicted": [
+        false,
+        false,
+        false
+      ],
+      "sole_challenged_reviewer": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "conflicted-reviewer",
+      "review_days": [
+        5,
+        5,
+        5
+      ],
+      "reviewer_independent": [
+        true,
+        true,
+        true
+      ],
+      "intake_confidential": [
+        true,
+        true,
+        true
+      ],
+      "reviewer_conflicted": [
+        false,
+        true,
+        false
+      ],
+      "sole_challenged_reviewer": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "sole-challenged",
+      "review_days": [
+        5,
+        5,
+        5
+      ],
+      "reviewer_independent": [
+        true,
+        true,
+        true
+      ],
+      "intake_confidential": [
+        true,
+        true,
+        true
+      ],
+      "reviewer_conflicted": [
+        false,
+        false,
+        false
+      ],
+      "sole_challenged_reviewer": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "delayed-decline",
+      "review_days": [
+        5,
+        8,
+        5
+      ],
+      "reviewer_independent": [
+        true,
+        true,
+        true
+      ],
+      "intake_confidential": [
+        true,
+        true,
+        true
+      ],
+      "reviewer_conflicted": [
+        false,
+        false,
+        false
+      ],
+      "sole_challenged_reviewer": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "unknown-review",
+      "review_days": [
+        5,
+        5,
+        null
+      ],
+      "reviewer_independent": [
+        true,
+        true,
+        true
+      ],
+      "intake_confidential": [
+        true,
+        true,
+        true
+      ],
+      "reviewer_conflicted": [
+        false,
+        false,
+        false
+      ],
+      "sole_challenged_reviewer": [
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "expected": {
+    "cases": 8,
+    "review_equal_known": 6,
+    "independent_known": 7,
+    "confidential_known": 6,
+    "unconflicted": 7,
+    "not_sole_challenged": 7,
+    "strict": 1
+  },
+  "actual_people": null,
+  "actual_rights": null,
+  "actual_authority": null,
+  "actual_service": null,
+  "actual_legal_applicability": null,
+  "peace_efficacy": null
+}
