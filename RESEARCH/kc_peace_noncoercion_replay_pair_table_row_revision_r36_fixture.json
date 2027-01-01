@@ -1,0 +1,55 @@
+{
+  "scope": "Fictional replay source revision binding; no new consent",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_pair_table_row_identity_r35_fixture.json",
+  "prior_blob": "dce5324b69ec8cccde10e627974995885446f606",
+  "rows": [
+    {
+      "id": "row-01",
+      "encoding": "hex-lower-v1",
+      "version": 1,
+      "source": "template-A",
+      "revision": "rev-A"
+    },
+    {
+      "id": "row-02",
+      "encoding": "base64-v2",
+      "version": 2,
+      "source": "template-B",
+      "revision": "rev-B"
+    }
+  ],
+  "cases": [
+    "canonical",
+    "revision-swapped",
+    "source-swapped",
+    "id-swapped",
+    "revision-alias",
+    "revision-type",
+    "source-type",
+    "missing-key",
+    "extra-key",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "typed": 6,
+    "identity": 5,
+    "context_exact": 2,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9,
+    "new_consent": 0,
+    "protected_service": 10,
+    "protected_appeal": 10
+  },
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_rights": null,
+  "peace_efficacy": null,
+  "actual_authority": null
+}
