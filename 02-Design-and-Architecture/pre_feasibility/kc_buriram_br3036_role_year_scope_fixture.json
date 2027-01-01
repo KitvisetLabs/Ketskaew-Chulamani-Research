@@ -1,0 +1,72 @@
+{
+  "scope": "Historical BR3036 distinct planned civilian roles/year; FY65 indexed no match not zero",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citation only; no PDF redistribution or blanket licence.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br3033_role_year_scope_fixture.json",
+  "prior_blob": "af655d315d5edef688dd54aa14ee6ff4fd02d6d0",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 30,
+      "parent_page": 30,
+      "role": "shoulder",
+      "budget_thb": 12000000,
+      "parent_thb": 334800000,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "district_label": "Ban Kruat",
+      "subject": "BR3036",
+      "reference": "highway224",
+      "terminal_label": "Chong O Bok",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "fy": 66,
+      "page": 49,
+      "parent_page": 46,
+      "role": "maintenance",
+      "budget_thb": 15000000,
+      "parent_thb": 891803000,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "district_label": "Ban Kruat",
+      "subject": "BR3036",
+      "reference": "highway224",
+      "terminal_label": "Chong O Bok",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    }
+  ],
+  "expected": {
+    "rows": 2,
+    "places": 2,
+    "years": {
+      "64": 12000000,
+      "66": 15000000
+    },
+    "shares": [
+      "10/279",
+      "15000/891803"
+    ],
+    "nominal_66_to_64": "5/4",
+    "share_66_to_64": "418500/891803"
+  },
+  "actual_assets": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_delivery": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null,
+  "unresolved_fy65": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf"
+}
