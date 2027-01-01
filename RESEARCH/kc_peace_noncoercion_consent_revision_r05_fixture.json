@@ -1,0 +1,116 @@
+{
+  "scope": "Fictional explicit change of mind and independent consent revision",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_withdrawal_timing_r04_fixture.json",
+  "prior_blob": "96ac2d0626a61492b159db31e7628f4490713643",
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    {
+      "id": "withdraw",
+      "old_choice": "opt-in",
+      "new_choice": "decline",
+      "prior_revision": 1,
+      "new_revision": 2,
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "re-opt-in",
+      "old_choice": "decline",
+      "new_choice": "opt-in",
+      "prior_revision": 1,
+      "new_revision": 2,
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "stale-revision",
+      "old_choice": "opt-in",
+      "new_choice": "decline",
+      "prior_revision": 1,
+      "new_revision": 1,
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "missing-revision",
+      "old_choice": "opt-in",
+      "new_choice": "decline",
+      "prior_revision": 1,
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "bool-revision",
+      "old_choice": "opt-in",
+      "new_choice": "decline",
+      "prior_revision": true,
+      "new_revision": 2,
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "silence-as-change",
+      "old_choice": "opt-in",
+      "new_choice": "silence",
+      "prior_revision": 1,
+      "new_revision": 2,
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "unknown-explicit",
+      "old_choice": "opt-in",
+      "new_choice": "decline",
+      "prior_revision": 1,
+      "new_revision": 2,
+      "explicit_change": null,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "service-suspension",
+      "old_choice": "opt-in",
+      "new_choice": "decline",
+      "prior_revision": 1,
+      "new_revision": 2,
+      "explicit_change": true,
+      "service_continues": false,
+      "independent_appeal": true
+    },
+    {
+      "id": "unknown-appeal",
+      "old_choice": "opt-in",
+      "new_choice": "decline",
+      "prior_revision": 1,
+      "new_revision": 2,
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": null
+    }
+  ],
+  "expected": {
+    "cases": 9,
+    "revision_exact": 6,
+    "known_change": 8,
+    "explicit_known": 8,
+    "service_continues": 8,
+    "appeal_known": 8,
+    "strict": 2
+  },
+  "actual_people": null,
+  "actual_rights": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_legal_applicability": null,
+  "peace_efficacy": null
+}

@@ -1443,3 +1443,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_withdrawal_timing_r04.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_withdrawal_timing_r04.py' -v
+
+      - name: Check kc buriram br4011 role category history
+        run: |
+          python scripts/analyze_kc_buriram_br4011_role_category_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4011_role_category_history.py' -v
+
+      - name: Check independent synthetic consent revision R05
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_consent_revision_r05.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_consent_revision_r05.py' -v
