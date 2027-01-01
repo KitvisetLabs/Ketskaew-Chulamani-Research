@@ -1938,3 +1938,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R239: BR3061 historic roles and separate noncoercion R11
 - [BR3061 selected evidence](kc_buriram_br3061_role_category_history_fixture.json): FY64 31.2m, FY65 25m, FY66 67m THB planned across 7 selected rows; six place units and 2.3 km must remain separate. Same road label does not identify actual work or site access. No authority, rights, outcome, or efficacy. Owner first POI unchanged (15.6882795 N, 102.9898702 E); Na Phu proposal distinct.
 - [Separate fictional R11](../../RESEARCH/kc_peace_noncoercion_replay_source_envelope_r11_fixture.json): exact source envelope length and version 1/9, no new consent, stipulated service and appeal protected 9/9 even when documentation held. IFC/IDB comparator citation only. Next: explicit independently declared byte serialization and source scope.
+
+
+### R240: BR5025 historic role/reference and separate noncoercion R12
+- [BR5025 selected roles](kc_buriram_br5025_role_reference_history_fixture.json): 9 subject rows, 4 BR5062 reference rows, separate endpoint labels and place/km units; FY64/65/66 subject planned nominal amounts 112m/50m/146.6m THB, distinct from 30m/26.9m reference amounts FY65/66. Neither current assets nor rights, access, costs or peace. Owner POI 15.6882795 N, 102.9898702 E; Na Phu proposal distinct.
+- [Separate fictional R12](../../RESEARCH/kc_peace_noncoercion_replay_context_evidence_r12_fixture.json): evidence 6/9, context 4/9; only intersection 1/9 is documentary replay, no new consent, stipulated protected service/appeal 9/9. Institutional comparator only. Next: independent declaration of evidence source kind/version.
