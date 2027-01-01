@@ -1283,3 +1283,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_candidate_fee_type_alias.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_candidate_fee_type_alias.py' -v
+
+      - name: Check kc temporal candidate availability manifest scope
+        run: |
+          python scripts/analyze_kc_temporal_candidate_availability_manifest_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_candidate_availability_manifest_scope.py' -v
