@@ -1,0 +1,108 @@
+{
+  "scope": "Historical BR2040 distinct rural role/year labels and safety comparison",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citation only; no PDF redistribution or blanket licence.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br2038_role_year_scope_fixture.json",
+  "prior_blob": "27ad48bf0bf90e0103b0b3603c1b9bfac633172b",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 35,
+      "parent_page": 34,
+      "role": "road-safety",
+      "budget_thb": 18000000,
+      "parent_thb": 373666100,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "subject": "BR2040",
+      "reference": "highway24",
+      "district_label": "Nong Ki",
+      "terminal_label": "Ban Non Sombun",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=35",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=34"
+    },
+    {
+      "fy": 65,
+      "page": 29,
+      "parent_page": 29,
+      "role": "community",
+      "budget_thb": 5230000,
+      "parent_thb": 24230000,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "subject": "BR2040",
+      "reference": "highway24",
+      "district_label": "Nong Ki",
+      "terminal_label": "Ban Non Sombun",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 66,
+      "page": 48,
+      "parent_page": 46,
+      "role": "maintenance",
+      "budget_thb": 12000000,
+      "parent_thb": 891803000,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "subject": "BR2040",
+      "reference": "highway24",
+      "district_label": "Nong Ki",
+      "terminal_label": "Ban Non Sombun",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=48",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    },
+    {
+      "fy": 66,
+      "page": 50,
+      "parent_page": 49,
+      "role": "road-safety",
+      "budget_thb": 1900000,
+      "parent_thb": 101666100,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "subject": "BR2040",
+      "reference": "highway24",
+      "district_label": "Nong Ki",
+      "terminal_label": "Ban Non Sombun",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=50",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49"
+    }
+  ],
+  "expected": {
+    "rows": 4,
+    "places": 4,
+    "years": {
+      "64": 18000000,
+      "65": 5230000,
+      "66": 13900000
+    },
+    "shares": [
+      "180000/3736661",
+      "523/2423",
+      "12000/891803",
+      "19000/1016661"
+    ],
+    "safety_nominal_66_to_64": "19/180",
+    "safety_share_66_to_64": "70996559/182998980"
+  },
+  "actual_assets": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_delivery": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
