@@ -4,6 +4,8 @@
 > บริบท Na Phu / Yang Si Surat / Maha Sarakham ในเนื้อหาเดิมคงไว้เป็นประวัติแหล่งข้อมูล ไม่ใช่การยืนยันที่ตั้งแห่งแรกตามระเบียนใหม่. ไม่โอนข้อมูลจากพื้นที่เดิมหรือ AWG ไปยังสวนสาระธรรมวาสนาบารมีโดยอัตโนมัติ.
 
 
+> **หลักเจ้าของล่าสุด — ต้องอ่านก่อนทุกสาย:** [บารมีจากการลดมานะและการไม่เบียดเบียนเพื่อสันติภาพ](../../RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md) : สำรวมตน อดทน เมตตากรุณา ไม่ตอบโต้ ไม่บังคับผู้อื่น; ภาพเจตนาย้อนกลับและบันไดทางสังคมเป็นอุปมา/สมมติฐานของเจ้าของ ไม่ใช่หลักฐานว่าลงโทษหรือมีอำนาจเหนือผู้ใด. ประเมินความไว้วางใจโดยสมัครใจ การคืนดี และการไม่ตอบโต้แยกจากความเป็นไปได้ทางก่อสร้าง.
+
 **First priority: world peace (P-007), through the owner's proposed [Athan Control non-retaliatory peace theory](../../RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md), a metaphysical hypothesis rather than established causal fact.** Actual physical construction is an essential project objective serving that vision, not a higher priority or a proven peace mechanism. The 2026-12-29 owner clarification is recorded in separate [scope PR #1](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/pull/1), still pending review; this research PR does not merge or change that scope. **Status:** pre-feasibility evidence/requirements sheet and synthetic arithmetic fixture, NOT an approved design, permit, cost quote, procurement or authorization to build. Input: main `37e538e49c98311352248033b781d75cb5cc104b`, accessed 2026-12-29.
 
 Read the [LM-028/029 and LKL cross-corpus symbolic domain audit](../../RESEARCH/ATHAN_CONTROL_CROSS_CORPUS_R01.md) before choosing event-specific construction variables. Do not infer physical performance or classify people from those equations.
