@@ -2062,3 +2062,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R264 BR4042 role-year source and independent fictional R36
 - [Historical scope](kc_buriram_br4042_role_year_scope_fixture.json); FY64 10m, FY66 20.4m across maintenance/shoulder/safety; FY65 indexed no match is not zero. Owner POI 15.6882795 N, 102.9898702 E not survey/title/permission; Na Phu separate. Planned budgets only, not actual site works/cost/access or peace efficacy.
 - [Fictional R36](../../RESEARCH/kc_peace_noncoercion_replay_pair_table_row_revision_r36_fixture.json); typed 6/10, identity 5/10, exact context 2/10, strict replay 1/10; no new consent, protected service and appeal 10/10 stipulated only. Next: independent row source digests, separate historical role scope.
+
+### R265 BR4057 role-year scope and fictional R37
+- [Historical scope](kc_buriram_br4057_role_year_scope_fixture.json); FY64 safety5m Prakhon Chai, FY65 maintenance9.8m and FY66 shoulder10m Prakhon Chai/Nang Rong. Planned rows, two district labels do not establish identical asset/works. Owner POI 15.6882795 N, 102.9898702 E; not survey/rights/access/permits or peace efficacy.
+- [Fictional R37](../../RESEARCH/kc_peace_noncoercion_replay_pair_table_row_digest_r37_fixture.json); independent row payload digest rejects self-rehash, strict replay 1/9, no new consent, service/appeal protected 9/9 stipulated. Next independent algorithm and historical role scope.
