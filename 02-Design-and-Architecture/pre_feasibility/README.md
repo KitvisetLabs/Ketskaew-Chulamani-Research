@@ -1953,3 +1953,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R242: BR5045 historical role-year and separate fictional R14
 - [BR5045 selected budget rows](kc_buriram_br5045_role_year_scope_fixture.json): 7 roles/8 planned place units, FY64 29.5m, FY65 12m, FY66 30m THB. BR5024 is reference, not duplicate BR5045 subject. Owner public POI 15.6882795 N 102.9898702 E unchanged, no site title, actual works, permission, cost or peace efficacy.
 - [Separate fictional R14](../../RESEARCH/kc_peace_noncoercion_replay_independent_versions_r14_fixture.json): independent receipt and evidence versions; exact bytes 9/10/context 2/10/strict 1/10, no new consent, stipulated protected service/appeal 10/10. Next: explicit version pair compatibility declaration, no inferred legal applicability.
+
+
+### R243: BR4031 historical planned roles, separate fictional R15
+- [BR4031 selected rows](kc_buriram_br4031_role_year_scope_fixture.json): FY64 0.8m/FY65 16m/FY66 73m THB; four place units and 1.5km separate, Na Pho and Phutthaisong district qualifiers not conflated. No actual access, works, title, cost, permits or peace. Owner POI 15.6882795 N 102.9898702 E preserved, Na Phu proposal distinct.
+- [Separate fictional R15](../../RESEARCH/kc_peace_noncoercion_replay_version_pair_r15_fixture.json): two allowed documentary version pairs, strict 2/10; independent context8/10 and bytes9/10. Stipulated protected service/appeal 10/10, no new consent. Next: bind independently declared version-pair scope to policy revision, no actual compatibility or legal applicability.

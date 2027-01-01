@@ -1543,3 +1543,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_independent_versions_r14.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_independent_versions_r14.py' -v
+
+      - name: Check kc buriram br4031 role year scope
+        run: |
+          python scripts/analyze_kc_buriram_br4031_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4031_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay version pair r15
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_version_pair_r15.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_version_pair_r15.py' -v

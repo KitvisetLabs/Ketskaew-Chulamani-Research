@@ -1,0 +1,93 @@
+{
+  "scope": "Historic BR4031 highway2061–Na Pho selected role-year rows; district qualifiers differ; no physical linkage",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Citations/numeric facts only; no PDF or blanket reuse rights.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5045_role_year_scope_fixture.json",
+  "prior_blob": "a0a5a3da4705d01828521a5a481a095cb1273a17",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not title/survey/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 34,
+      "role": "road-safety",
+      "budget_thb": 800000,
+      "unit": "place",
+      "quantity": 1,
+      "district_label": "Na-Pho",
+      "subject": "BR4031",
+      "reference": "highway2061",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=34"
+    },
+    {
+      "fy": 65,
+      "page": 32,
+      "role": "maintenance",
+      "budget_thb": 16000000,
+      "unit": "place",
+      "quantity": 1,
+      "district_label": "Phutthaisong",
+      "subject": "BR4031",
+      "reference": "highway2061",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=32"
+    },
+    {
+      "fy": 66,
+      "page": 40,
+      "role": "development",
+      "budget_thb": 30000000,
+      "unit": "km",
+      "quantity": 1.5,
+      "district_label": "Phutthaisong",
+      "subject": "BR4031",
+      "reference": "highway2061",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=40"
+    },
+    {
+      "fy": 66,
+      "page": 48,
+      "role": "maintenance",
+      "budget_thb": 38000000,
+      "unit": "place",
+      "quantity": 1,
+      "district_label": "Na-Pho",
+      "subject": "BR4031",
+      "reference": "highway2061",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=48"
+    },
+    {
+      "fy": 66,
+      "page": 49,
+      "role": "road-safety",
+      "budget_thb": 5000000,
+      "unit": "place",
+      "quantity": 1,
+      "district_label": "Na-Pho",
+      "subject": "BR4031",
+      "reference": "highway2061",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49"
+    }
+  ],
+  "expected": {
+    "rows": 5,
+    "years": {
+      "64": 800000,
+      "65": 16000000,
+      "66": 73000000
+    },
+    "places": 4,
+    "km": 1.5,
+    "district_labels": 2
+  },
+  "actual_assets": null,
+  "actual_works": null,
+  "actual_rights": null,
+  "actual_access": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
