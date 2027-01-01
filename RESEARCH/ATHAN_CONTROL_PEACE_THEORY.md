@@ -473,3 +473,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R298: [historical safety-efficiency heading](../02-Design-and-Architecture/pre_feasibility/kc_buriram_safety_efficiency_history_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R299: [historical risk-role scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_risk_role_history_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R300: [historical community role scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_community_role_history_fixture.json); no actual engineering or peace efficacy.
