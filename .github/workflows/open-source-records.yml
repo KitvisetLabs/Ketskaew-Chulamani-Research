@@ -1933,3 +1933,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_length_metadata_receipt_source_r53.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_length_metadata_receipt_source_r53.py' -v
+
+      - name: Check kc buriram br3009 role reference scope
+        run: |
+          python scripts/analyze_kc_buriram_br3009_role_reference_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3009_role_reference_scope.py' -v
+
+      - name: Check kc peace noncoercion replay metadata payload serialization version r54
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_metadata_payload_serialization_version_r54.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_metadata_payload_serialization_version_r54.py' -v

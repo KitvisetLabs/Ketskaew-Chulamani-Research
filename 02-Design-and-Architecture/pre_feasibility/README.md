@@ -2130,3 +2130,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R281 BR4048 historical subject/reference roles and fictional R53
 - [Historical scope](kc_buriram_br4048_role_reference_scope_fixture.json); FY64 24m FY65 21m FY66 25m; six planned places. FY65 safety row cites highway226 while other entries cite2447; not immutable asset identity. Maintenance nominal5/3 vs parent-share2261650/2675409. Owner POI 15.6882795 N, 102.9898702 E public map only, no title/access/works/approval/design/peace efficacy; Na Phu distinct.
 - [Fictional R53](../../RESEARCH/kc_peace_noncoercion_replay_length_metadata_receipt_source_r53_fixture.json); independent length metadata receipt source, strict1/10, no new consent, protected service/appeal10/10 stipulated. Next metadata serialization version.
+
+### R282 BR3009 historical role/reference scope and fictional R54
+- [Historical scope](kc_buriram_br3009_role_reference_scope_fixture.json); FY64 25.7m FY66 41.9m; six rows, eight planned place units. FY65 indexed no match not zero. Lighting nominal19/68 vs parent-share95/142; FY66 maintenance cites highway2074 rather than219. No immutable asset identity. Owner POI 15.6882795 N, 102.9898702 E map only; no title/access/works/approval/design or peace efficacy; Na Phu separate.
+- [Fictional R54](../../RESEARCH/kc_peace_noncoercion_replay_metadata_payload_serialization_version_r54_fixture.json); independently scoped metadata/payload serialization/version strict1/10 no new consent, service/appeal10/10 stipulated. Next metadata context witness digest.
