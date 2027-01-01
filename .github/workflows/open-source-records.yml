@@ -1743,3 +1743,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_pair_table_duplicate_r34.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_pair_table_duplicate_r34.py' -v
+
+      - name: Check kc buriram br4043 role year scope
+        run: |
+          python scripts/analyze_kc_buriram_br4043_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4043_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay pair table row identity r35
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_pair_table_row_identity_r35.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_pair_table_row_identity_r35.py' -v
