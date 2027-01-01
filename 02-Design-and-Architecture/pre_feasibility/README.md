@@ -2070,3 +2070,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R266 BR4029 historical role scope and separate fictional R38
 - [Historical scope](kc_buriram_br4029_role_portfolio_scope_fixture.json); FY64 rural 9.9m, FY66 rural 32m across risk/maintenance/safety, and separate provincial road construction 10m/route from 20m parent. Four place rows and one route cannot be summed as identical assets. FY65 indexed no match not zero. Owner POI 15.6882795 N, 102.9898702 E not survey/title/rights/permissions, no actual works or peace efficacy.
 - [Fictional R38](../../RESEARCH/kc_peace_noncoercion_replay_row_digest_algorithm_r38_fixture.json); independent algorithm/version, strict replay 1/10 no new consent, protected service/appeal10/10 stipulated. Next independent serialization policy.
+
+### R267 BR2016 historical role scope and separate fictional R39
+- [Historical scope](kc_buriram_br2016_role_portfolio_scope_fixture.json); FY64 29.9m, FY65 15m, FY66 40.5m; six place rows and 1.51 km separate units, four district labels. Planned role allocations not actual asset/cost/delivery. Owner POI 15.6882795 N, 102.9898702 E not surveyed/title/rights/permission; Na Phu distinct; no peace efficacy.
+- [Fictional R39](../../RESEARCH/kc_peace_noncoercion_replay_row_serialization_r39_fixture.json); serialization policy, strict 1/10, no new consent, protected service/appeal10/10 stipulated. Next independent length/frame.

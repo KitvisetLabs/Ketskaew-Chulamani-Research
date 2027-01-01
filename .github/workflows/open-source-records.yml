@@ -1783,3 +1783,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_row_digest_algorithm_r38.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_row_digest_algorithm_r38.py' -v
+
+      - name: Check kc buriram br2016 role portfolio scope
+        run: |
+          python scripts/analyze_kc_buriram_br2016_role_portfolio_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br2016_role_portfolio_scope.py' -v
+
+      - name: Check kc peace noncoercion replay row serialization r39
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_row_serialization_r39.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_row_serialization_r39.py' -v
