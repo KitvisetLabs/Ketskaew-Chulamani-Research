@@ -1958,3 +1958,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R243: BR4031 historical planned roles, separate fictional R15
 - [BR4031 selected rows](kc_buriram_br4031_role_year_scope_fixture.json): FY64 0.8m/FY65 16m/FY66 73m THB; four place units and 1.5km separate, Na Pho and Phutthaisong district qualifiers not conflated. No actual access, works, title, cost, permits or peace. Owner POI 15.6882795 N 102.9898702 E preserved, Na Phu proposal distinct.
 - [Separate fictional R15](../../RESEARCH/kc_peace_noncoercion_replay_version_pair_r15_fixture.json): two allowed documentary version pairs, strict 2/10; independent context8/10 and bytes9/10. Stipulated protected service/appeal 10/10, no new consent. Next: bind independently declared version-pair scope to policy revision, no actual compatibility or legal applicability.
+
+
+### R244: BR5028 historic role-year, separate fictional R16
+- [BR5028 selected roles](kc_buriram_br5028_role_year_scope_fixture.json): FY64 shoulder15m; FY66 junction12m, maintenance15m, safety1.9m THB. Four planned place units; different Chaloem Phra Kiat/Lahan Sai district qualifiers, BR4013 reference not subject. Selected category shares 25/558, 2/15, 19000/1016661, unverified maintenance parent held. FY65 exact indexed search no match, not zero. Owner POI 15.6882795 N 102.9898702 E not actual access/title/design/permit or peace; Na Phu proposal distinct.
+- [Separate fictional R16](../../RESEARCH/kc_peace_noncoercion_replay_policy_revision_r16_fixture.json): independently pinned R15 version pair table and typed policy revision context; pair8/10, scope4/10, strict2/10; no new consent, stipulated protected service/appeal10/10. Next: strict source field set and policy revision evidence.

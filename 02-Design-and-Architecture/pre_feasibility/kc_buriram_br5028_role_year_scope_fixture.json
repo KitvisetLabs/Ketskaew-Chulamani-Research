@@ -1,0 +1,86 @@
+{
+  "scope": "Selected historical BR5028 role-year documentary scope; BR4013 reference not subject; district labels differ, no actual asset identity.",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts and citation only; no PDF or blanket reuse license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br4031_role_year_scope_fixture.json",
+  "prior_blob": "e6eb8960a15dc5bde2c327442c477c546b68dc67",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "fy65_status": "Exact string not found in indexed search; not zero.",
+  "rows": [
+    {
+      "fy": 64,
+      "page": 31,
+      "role": "shoulder",
+      "budget_thb": 15000000,
+      "parent_thb": 334800000,
+      "planned_places": 1,
+      "district_label": "Chaloem-Phra-Kiat",
+      "subject": "BR5028",
+      "reference": "BR4013",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "fy": 66,
+      "page": 41,
+      "role": "junction",
+      "budget_thb": 12000000,
+      "parent_thb": 90000000,
+      "planned_places": 1,
+      "district_label": "Lahan-Sai",
+      "subject": "BR5028",
+      "reference": "BR4013",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41"
+    },
+    {
+      "fy": 66,
+      "page": 48,
+      "role": "maintenance",
+      "budget_thb": 15000000,
+      "parent_thb": null,
+      "planned_places": 1,
+      "district_label": "Chaloem-Phra-Kiat",
+      "subject": "BR5028",
+      "reference": "BR4013",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=48"
+    },
+    {
+      "fy": 66,
+      "page": 49,
+      "role": "road-safety",
+      "budget_thb": 1900000,
+      "parent_thb": 101666100,
+      "planned_places": 1,
+      "district_label": "Lahan-Sai",
+      "subject": "BR5028",
+      "reference": "BR4013",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49"
+    }
+  ],
+  "expected": {
+    "rows": 4,
+    "places": 4,
+    "years": {
+      "64": 15000000,
+      "66": 28900000
+    },
+    "district_labels": 2,
+    "known_shares": [
+      "25/558",
+      "2/15",
+      "19000/1016661"
+    ],
+    "unknown_parent": 1
+  },
+  "actual_assets": null,
+  "actual_works": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
