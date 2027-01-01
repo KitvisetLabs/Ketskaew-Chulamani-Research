@@ -1,0 +1,115 @@
+{
+  "scope": "Historical civilian BR4013 subject vs referenced code; planned documentary population selected only",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_pins": [
+    {
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br4013_unit_scope_history_fixture.json",
+      "blob": "49acedaf030578e41861fbea3263e1d455a7ae2c"
+    },
+    {
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5053_role_history_fixture.json",
+      "blob": "4f1ed7f7f2c3fd8021480ca21c5c16304f1c4cfe"
+    }
+  ],
+  "owner_note": {
+    "commit": "6819be80131cab906393475a6a31240edfd3cac8",
+    "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+    "blob": "8ec33ee146daa568c32e7df2a3dd362c5eef08aa"
+  },
+  "sources": {
+    "FY64p30": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
+    "FY65p29": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+    "FY66p41": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41",
+    "FY66p44": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+  },
+  "records": [
+    [
+      "64",
+      "BR4013",
+      null,
+      "bridge widening",
+      "planned place",
+      "1",
+      6000000
+    ],
+    [
+      "65",
+      "BR4013",
+      null,
+      "network development",
+      "km",
+      "2.4",
+      22000000
+    ],
+    [
+      "66",
+      "BR4013",
+      null,
+      "network development",
+      "km",
+      "2.3",
+      38400000
+    ],
+    [
+      "66",
+      "BR4013",
+      null,
+      "shoulder",
+      "planned place",
+      "1",
+      20000000
+    ],
+    [
+      "64",
+      "BR5053",
+      "BR4013",
+      "bridge widening",
+      "planned place",
+      "1",
+      5000000
+    ],
+    [
+      "66",
+      "BR5053",
+      "BR4013",
+      "shoulder",
+      "planned place",
+      "1",
+      10000000
+    ],
+    [
+      "66",
+      "BR5028",
+      "BR4013",
+      "junction",
+      "planned place",
+      "1",
+      12000000
+    ]
+  ],
+  "rights": "Public factual numeric transcription only, no image reuse or license assertion",
+  "expected": {
+    "mentions": 7,
+    "subject_rows": 4,
+    "reference_rows": 3,
+    "subject_nominal": 86400000,
+    "reference_nominal": 27000000,
+    "reference_subjects": [
+      "BR5028",
+      "BR5053"
+    ],
+    "mixed_denominator": "hold"
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

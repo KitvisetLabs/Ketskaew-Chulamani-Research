@@ -1388,3 +1388,8 @@ jobs:
         run: |
           python scripts/analyze_kc_buriram_br5024_reference_scope_history.py
           python -m unittest discover -s scripts -p 'test_kc_buriram_br5024_reference_scope_history.py' -v
+
+      - name: Check kc buriram br4013 reference scope history
+        run: |
+          python scripts/analyze_kc_buriram_br4013_reference_scope_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4013_reference_scope_history.py' -v
