@@ -1943,3 +1943,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_metadata_payload_serialization_version_r54.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_metadata_payload_serialization_version_r54.py' -v
+
+      - name: Check kc buriram br3049 role portfolio scope
+        run: |
+          python scripts/analyze_kc_buriram_br3049_role_portfolio_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3049_role_portfolio_scope.py' -v
+
+      - name: Check kc peace noncoercion replay metadata payload context witness r55
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_metadata_payload_context_witness_r55.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_metadata_payload_context_witness_r55.py' -v
