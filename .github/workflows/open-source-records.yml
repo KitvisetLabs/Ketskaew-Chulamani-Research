@@ -1873,3 +1873,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_revision_receipt_format_r47.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_revision_receipt_format_r47.py' -v
+
+      - name: Check kc buriram br4015 role portfolio scope
+        run: |
+          python scripts/analyze_kc_buriram_br4015_role_portfolio_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4015_role_portfolio_scope.py' -v
+
+      - name: Check kc peace noncoercion replay receipt format source scope r48
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_receipt_format_source_scope_r48.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_receipt_format_source_scope_r48.py' -v
