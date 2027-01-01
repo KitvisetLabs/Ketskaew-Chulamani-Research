@@ -1298,3 +1298,8 @@ jobs:
         run: |
           python scripts/analyze_kc_temporal_availability_metadata_pin_scope.py
           python -m unittest discover -s scripts -p 'test_kc_temporal_availability_metadata_pin_scope.py' -v
+
+      - name: Check kc temporal same blob revision scope
+        run: |
+          python scripts/analyze_kc_temporal_same_blob_revision_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_same_blob_revision_scope.py' -v
