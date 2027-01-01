@@ -1,0 +1,129 @@
+{
+  "scope": "Fictional consent-respecting complaint intake and appeal state traces",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_review_intake_r02_fixture.json",
+  "prior_blob": "6e39e935514fe985fc32e9447b9e6ecc16168b76",
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; not legal applicability or compliance"
+  },
+  "cases": [
+    {
+      "id": "open-appeal",
+      "events": [
+        "received",
+        "independent-review",
+        "appeal-open"
+      ],
+      "independent_reviewer": true,
+      "confidential_intake": true,
+      "appeal_available": true,
+      "withdrawal_voluntary": null,
+      "service_continues": true
+    },
+    {
+      "id": "voluntary-withdrawal",
+      "events": [
+        "received",
+        "withdrawn"
+      ],
+      "independent_reviewer": true,
+      "confidential_intake": true,
+      "appeal_available": true,
+      "withdrawal_voluntary": true,
+      "service_continues": true
+    },
+    {
+      "id": "unknown-reviewer",
+      "events": [
+        "received",
+        "independent-review",
+        "appeal-open"
+      ],
+      "independent_reviewer": null,
+      "confidential_intake": true,
+      "appeal_available": true,
+      "withdrawal_voluntary": null,
+      "service_continues": true
+    },
+    {
+      "id": "missing-appeal",
+      "events": [
+        "received",
+        "independent-review",
+        "appeal-open"
+      ],
+      "independent_reviewer": true,
+      "confidential_intake": true,
+      "appeal_available": null,
+      "withdrawal_voluntary": null,
+      "service_continues": true
+    },
+    {
+      "id": "exposed-intake",
+      "events": [
+        "received",
+        "independent-review",
+        "appeal-open"
+      ],
+      "independent_reviewer": true,
+      "confidential_intake": false,
+      "appeal_available": true,
+      "withdrawal_voluntary": null,
+      "service_continues": true
+    },
+    {
+      "id": "forced-withdrawal",
+      "events": [
+        "received",
+        "withdrawn"
+      ],
+      "independent_reviewer": true,
+      "confidential_intake": true,
+      "appeal_available": true,
+      "withdrawal_voluntary": false,
+      "service_continues": true
+    },
+    {
+      "id": "service-suspended",
+      "events": [
+        "received",
+        "withdrawn"
+      ],
+      "independent_reviewer": true,
+      "confidential_intake": true,
+      "appeal_available": true,
+      "withdrawal_voluntary": true,
+      "service_continues": false
+    },
+    {
+      "id": "out-of-order",
+      "events": [
+        "appeal-open",
+        "received",
+        "independent-review"
+      ],
+      "independent_reviewer": true,
+      "confidential_intake": true,
+      "appeal_available": true,
+      "withdrawal_voluntary": null,
+      "service_continues": true
+    }
+  ],
+  "expected": {
+    "cases": 8,
+    "allowed_trace": 7,
+    "independence_known": 7,
+    "confidential_known": 7,
+    "appeal_known": 7,
+    "voluntary_if_withdrawn": 7,
+    "service_continues": 7,
+    "strict": 2
+  },
+  "actual_people": null,
+  "actual_rights": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_legal_applicability": null,
+  "peace_efficacy": null
+}
