@@ -1923,3 +1923,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_tuple_receipt_length_units_version_r52.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_tuple_receipt_length_units_version_r52.py' -v
+
+      - name: Check kc buriram br4048 role reference scope
+        run: |
+          python scripts/analyze_kc_buriram_br4048_role_reference_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4048_role_reference_scope.py' -v
+
+      - name: Check kc peace noncoercion replay length metadata receipt source r53
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_length_metadata_receipt_source_r53.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_length_metadata_receipt_source_r53.py' -v

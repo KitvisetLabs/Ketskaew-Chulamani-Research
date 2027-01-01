@@ -2126,3 +2126,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R280 BR4011 historical roles and separate fictional R52
 - [Historical scope](kc_buriram_br4011_role_year_scope_fixture.json); FY64 64.8m, FY65 40m, FY66 85.2m; nine source rows, nine planned place units and 2km distinct. Three district labels. Owner POI 15.6882795 N, 102.9898702 E map only, not title/access/design/approval or actual peace; Na Phu distinct.
 - [Fictional R52](../../RESEARCH/kc_peace_noncoercion_replay_tuple_receipt_length_units_version_r52_fixture.json); independent length units/version strict1/10 no new consent, service/appeal10/10 stipulated. Next length metadata receipt source.
+
+### R281 BR4048 historical subject/reference roles and fictional R53
+- [Historical scope](kc_buriram_br4048_role_reference_scope_fixture.json); FY64 24m FY65 21m FY66 25m; six planned places. FY65 safety row cites highway226 while other entries cite2447; not immutable asset identity. Maintenance nominal5/3 vs parent-share2261650/2675409. Owner POI 15.6882795 N, 102.9898702 E public map only, no title/access/works/approval/design/peace efficacy; Na Phu distinct.
+- [Fictional R53](../../RESEARCH/kc_peace_noncoercion_replay_length_metadata_receipt_source_r53_fixture.json); independent length metadata receipt source, strict1/10, no new consent, protected service/appeal10/10 stipulated. Next metadata serialization version.
