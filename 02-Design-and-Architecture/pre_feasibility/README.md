@@ -2102,3 +2102,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R274 BR2014 historical role-year and fictional R46
 - [Historical scope](kc_buriram_br2014_role_year_scope_fixture.json); FY64 lighting1m/1 safety3m/2, FY65 shoulder20m/1, FY66 risk15m/1 maintenance12m/1. Five rows and six planned place units, three district labels not actual assets. Owner POI 15.6882795 N, 102.9898702 E map only, not title/rights/access/design/approvals; Na Phu distinct, no works/peace efficacy.
 - [Fictional R46](../../RESEARCH/kc_peace_noncoercion_replay_revision_receipt_payload_r46_fixture.json); independently bound revision receipt payload, strict1/10, no new consent, protected service/appeal10/10 stipulated. Next receipt format/version.
+
+### R275 BR4019 historical role-year and separate fictional R47
+- [Historical scope](kc_buriram_br4019_role_year_scope_fixture.json); FY64 junction9.9m/efficiency9m/maintenance9.9m=28.8m; FY66 risk15m and two maintenance rows3m/26m =44m; FY65 indexed no match not zero. Six planned place rows, two endpoint/district labels cannot identify actual asset. Owner POI 15.6882795 N, 102.9898702 E map only, no title/rights/access/approval/design/peace efficacy; Na Phu distinct.
+- [Fictional R47](../../RESEARCH/kc_peace_noncoercion_replay_revision_receipt_format_r47_fixture.json); independently declared format/version, strict1/10, no new consent, stipulated service/appeal10/10. Next receipt format source scope.

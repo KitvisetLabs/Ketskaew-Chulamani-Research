@@ -1863,3 +1863,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_revision_receipt_payload_r46.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_revision_receipt_payload_r46.py' -v
+
+      - name: Check kc buriram br4019 role year scope
+        run: |
+          python scripts/analyze_kc_buriram_br4019_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4019_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay revision receipt format r47
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_revision_receipt_format_r47.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_revision_receipt_format_r47.py' -v
