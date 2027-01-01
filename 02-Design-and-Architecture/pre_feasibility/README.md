@@ -2074,3 +2074,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R267 BR2016 historical role scope and separate fictional R39
 - [Historical scope](kc_buriram_br2016_role_portfolio_scope_fixture.json); FY64 29.9m, FY65 15m, FY66 40.5m; six place rows and 1.51 km separate units, four district labels. Planned role allocations not actual asset/cost/delivery. Owner POI 15.6882795 N, 102.9898702 E not surveyed/title/rights/permission; Na Phu distinct; no peace efficacy.
 - [Fictional R39](../../RESEARCH/kc_peace_noncoercion_replay_row_serialization_r39_fixture.json); serialization policy, strict 1/10, no new consent, protected service/appeal10/10 stipulated. Next independent length/frame.
+
+### R268 BR2022 historical role scope and fictional R40
+- [Historical scope](kc_buriram_br2022_role_year_scope_fixture.json); FY64 9.5m, FY65 13m, FY66 9.9m across five planned place rows. Three district labels, three terminal OCR labels; same code cannot establish unified asset or route. Owner POI 15.6882795 N, 102.9898702 E public map not title/access/permit; separate Na Phu proposal, no actual works or peace efficacy.
+- [Fictional R40](../../RESEARCH/kc_peace_noncoercion_replay_row_frame_length_r40_fixture.json); strict replay1/10, no new consent, protected service/appeal10/10 stipulated. Separate research; next independent frame header/schema.

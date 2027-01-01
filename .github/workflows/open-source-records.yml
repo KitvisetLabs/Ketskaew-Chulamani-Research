@@ -1793,3 +1793,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_row_serialization_r39.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_row_serialization_r39.py' -v
+
+      - name: Check kc buriram br2022 role year scope
+        run: |
+          python scripts/analyze_kc_buriram_br2022_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br2022_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay row frame length r40
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_row_frame_length_r40.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_row_frame_length_r40.py' -v
