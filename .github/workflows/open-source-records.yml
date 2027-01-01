@@ -1703,3 +1703,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_digest_encoding_r30.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_digest_encoding_r30.py' -v
+
+      - name: Check kc buriram br4068 role year scope
+        run: |
+          python scripts/analyze_kc_buriram_br4068_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4068_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay encoding version source r31
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_encoding_version_source_r31.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_encoding_version_source_r31.py' -v

@@ -1,0 +1,95 @@
+{
+  "scope": "Historical BR4068 selected role-year rows, equal 15m planned amounts not duplicate assets",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numeric facts/citations only; no PDF or blanket reuse license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br4058_role_year_scope_fixture.json",
+  "prior_blob": "bf87f4d574bb85c6c0a04e874366217a1213b0ee",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "fy65_status": "Exact code indexed no match; not zero.",
+  "rows": [
+    {
+      "fy": 64,
+      "page": 29,
+      "parent_page": 29,
+      "role": "risk",
+      "budget_thb": 15000000,
+      "parent_thb": 116000000,
+      "planned_places": 1,
+      "subject": "BR4068",
+      "reference": "highway2120",
+      "district_label": "Lahan-Sai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 64,
+      "page": 31,
+      "parent_page": 30,
+      "role": "shoulder",
+      "budget_thb": 15000000,
+      "parent_thb": 334800000,
+      "planned_places": 1,
+      "subject": "BR4068",
+      "reference": "highway2120",
+      "district_label": "Lahan-Sai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "fy": 64,
+      "page": 31,
+      "parent_page": 31,
+      "role": "lighting",
+      "budget_thb": 1500000,
+      "parent_thb": 17000000,
+      "planned_places": 1,
+      "subject": "BR4068",
+      "reference": "highway2120",
+      "district_label": "Lahan-Sai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "fy": 66,
+      "page": 47,
+      "parent_page": 46,
+      "role": "maintenance",
+      "budget_thb": 6000000,
+      "parent_thb": 891803000,
+      "planned_places": 1,
+      "subject": "BR4068",
+      "reference": "highway2120",
+      "district_label": "Lahan-Sai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=47",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    }
+  ],
+  "expected": {
+    "rows": 4,
+    "places": 4,
+    "years": {
+      "64": 31500000,
+      "66": 6000000
+    },
+    "shares": [
+      "15/116",
+      "25/558",
+      "3/34",
+      "6000/891803"
+    ],
+    "equal_fy64_roles": 2
+  },
+  "actual_assets": null,
+  "actual_delivery": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
