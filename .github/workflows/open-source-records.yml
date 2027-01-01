@@ -1333,3 +1333,8 @@ jobs:
         run: |
           python scripts/analyze_kc_buriram_geometry_role_history.py
           python -m unittest discover -s scripts -p 'test_kc_buriram_geometry_role_history.py' -v
+
+      - name: Check kc buriram cross role code history
+        run: |
+          python scripts/analyze_kc_buriram_cross_role_code_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_cross_role_code_history.py' -v

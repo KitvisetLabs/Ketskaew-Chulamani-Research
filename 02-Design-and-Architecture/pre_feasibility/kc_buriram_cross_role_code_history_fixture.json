@@ -1,0 +1,87 @@
+{
+  "scope": "Historical civilian Buriram road code cross-role planned budget, not actual works",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "pins": [
+    {
+      "role": "geometry",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_geometry_role_history_fixture.json",
+      "blob": "3b813ab047d976123cb46ea5f85734096f17ab4d"
+    },
+    {
+      "role": "risk",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_risk_role_history_fixture.json",
+      "blob": "8004c7a3f6b8c883cde4baa13f986eb25d8224ed"
+    },
+    {
+      "role": "community",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_community_role_history_fixture.json",
+      "blob": "3bd828979aeb96d58b689e6aef848714880d6455"
+    },
+    {
+      "role": "efficiency",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_safety_efficiency_history_fixture.json",
+      "blob": "6efe64c361e464763abb1ff93a5e24a30695e829"
+    }
+  ],
+  "records": [
+    [
+      "BR4023",
+      "65",
+      "risk",
+      15000000
+    ],
+    [
+      "BR4023",
+      "66",
+      "geometry",
+      15000000
+    ],
+    [
+      "BR4032",
+      "64",
+      "geometry",
+      20000000
+    ],
+    [
+      "BR4032",
+      "65",
+      "community",
+      9000000
+    ],
+    [
+      "BR4032",
+      "66",
+      "efficiency",
+      15000000
+    ]
+  ],
+  "additional66": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+    "code": "BR4032",
+    "role": "bridge widening",
+    "planned_amount": 6000000,
+    "planned_units": 1,
+    "scope": "distinct primary page row, not included in selected five pinned records"
+  },
+  "publisher": "สำนักงบประมาณ",
+  "rights": "Public numeric facts only; no image reproduction or license assertion",
+  "expected": {
+    "pinned_records": 5,
+    "code_amount_groups": 4,
+    "code_year_role_groups": 5,
+    "br4032_roles": 3,
+    "br4023_roles": 2
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}
