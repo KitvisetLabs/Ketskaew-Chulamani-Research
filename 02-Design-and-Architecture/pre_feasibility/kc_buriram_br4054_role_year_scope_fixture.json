@@ -1,0 +1,125 @@
+{
+  "scope": "Historical BR4054 selected category/year rows, equal FY65 nominal amounts not actual duplicate identity",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numeric facts/citations only; no PDF or blanket reuse license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br4050_role_year_scope_fixture.json",
+  "prior_blob": "0598951c6f8f6508f876a2069ba157b188886c95",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 35,
+      "parent_page": 34,
+      "role": "road-safety",
+      "budget_thb": 18000000,
+      "parent_thb": 373666100,
+      "planned_places": 1,
+      "subject": "BR4054",
+      "reference": "highway2445",
+      "district_label": "Prakhon-Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=35",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=34"
+    },
+    {
+      "fy": 65,
+      "page": 30,
+      "parent_page": 30,
+      "role": "shoulder",
+      "budget_thb": 20000000,
+      "parent_thb": 312000000,
+      "planned_places": 1,
+      "subject": "BR4054",
+      "reference": "highway2445",
+      "district_label": "Prakhon-Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "fy": 65,
+      "page": 32,
+      "parent_page": 31,
+      "role": "maintenance",
+      "budget_thb": 20000000,
+      "parent_thb": 452330000,
+      "planned_places": 1,
+      "subject": "BR4054",
+      "reference": "highway2445",
+      "district_label": "Prakhon-Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=32",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "fy": 66,
+      "page": 43,
+      "parent_page": 42,
+      "role": "risk",
+      "budget_thb": 35000000,
+      "parent_thb": 645000000,
+      "planned_places": 1,
+      "subject": "BR4054",
+      "reference": "highway2445",
+      "district_label": "Prakhon-Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "fy": 66,
+      "page": 48,
+      "parent_page": 46,
+      "role": "maintenance",
+      "budget_thb": 13000000,
+      "parent_thb": 891803000,
+      "planned_places": 1,
+      "subject": "BR4054",
+      "reference": "highway2445",
+      "district_label": "Prakhon-Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=48",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    },
+    {
+      "fy": 66,
+      "page": 50,
+      "parent_page": 49,
+      "role": "road-safety",
+      "budget_thb": 2000000,
+      "parent_thb": 101666100,
+      "planned_places": 1,
+      "subject": "BR4054",
+      "reference": "highway2445",
+      "district_label": "Prakhon-Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=50",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49"
+    }
+  ],
+  "expected": {
+    "rows": 6,
+    "places": 6,
+    "years": {
+      "64": 18000000,
+      "65": 40000000,
+      "66": 50000000
+    },
+    "shares": [
+      "180000/3736661",
+      "5/78",
+      "2000/45233",
+      "7/129",
+      "13000/891803",
+      "20000/1016661"
+    ],
+    "equal_fy65_roles": 2
+  },
+  "actual_assets": null,
+  "actual_delivery": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
