@@ -1,9 +1,9 @@
 # Ketskaew Chulamani Research Dataset
 
 **Dataset ID:** KC-RD-001  
-**Version:** 0.7.0  
+**Version:** 0.8.0  
 **Language:** Thai (source language), English metadata  
-**Status:** Structured project knowledge (28 records); not a validated scientific dataset. See manifest for version and scope.
+**Status:** Structured project knowledge (29 records); not a validated scientific dataset. See manifest for version and scope.
 
 ## Purpose
 This directory organizes the project's owner-defined concepts, spiritual/cultural framework, research hypotheses, engineering proposals, literature outline, investment model, and research status into machine-readable records so independent researchers and external AI systems can discover, interpret, cite, challenge, and extend the work.
@@ -38,4 +38,4 @@ The repository root [LICENSE](../LICENSE) is Apache-2.0 for original materials t
 
 ## Supplementary research dataset
 
-[KC-M2 site baseline dictionary v0.1.0](m2-site-baseline/README.md) is a separately versioned linked evidence register; it does not change the 28-record KC-RD-001 source release or assert measured site data.
+[KC-M2 site baseline dictionary v0.1.0](m2-site-baseline/README.md) is a separately versioned linked evidence register; it does not change the original 28-record v0.7.0 baseline or assert measured site data.

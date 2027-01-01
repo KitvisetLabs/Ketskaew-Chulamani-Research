@@ -1,5 +1,8 @@
 # Research Agenda — KC-RD-001
 
+**Priority 0 ร่วมกับ P-007** [P-008 • บารมีจากความสำรวมและการก้าวขึ้นสู่ภาวะผู้นำโดยไม่เบียดเบียน](../RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) เมื่อถูกคัดค้าน ผู้มีอำนาจรักษาสิทธิคนเห็นต่างได้หรือไม่ บันทึกความไว้วางใจและตำแหน่งแยกกัน
+
+
 ## Priority 0 — Why wealth holders and governing power must build Chulamani (KC-PEACE-WHY-CHULAMANI-001)
 **MANDATORY FIRST READING:** [README.md — highest-priority principle](../README.md), [FOUNDATIONAL_PEACE_PRINCIPLE.md](../FOUNDATIONAL_PEACE_PRINCIPLE.md), and [full rationale](../RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md).
 

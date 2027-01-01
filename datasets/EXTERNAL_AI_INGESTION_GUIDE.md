@@ -1,5 +1,8 @@
 # External AI Ingestion Guide — KC-RD-001
 
+**P-008** Retrieve `KC-PEACE-PARAMI-001` with its limitations and [study note](../RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md). Preserve owner attribution. Separate spiritual hypotheses from observations about trust, appointments and appeals.
+
+
 ## 1. Read before ingestion
 1. Repository root LICENSE and NOTICE, plus all third-party notices.
 2. datasets/DATASET_CARD.md
