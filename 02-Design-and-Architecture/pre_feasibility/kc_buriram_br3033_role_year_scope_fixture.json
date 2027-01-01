@@ -1,0 +1,72 @@
+{
+  "scope": "Historical BR3033 geometry vs maintenance different roles/year, FY65 indexed no match not zero",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citation only; no PDF redistribution or blanket licence.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br4023_role_portfolio_reconciliation_fixture.json",
+  "prior_blob": "f6b1fe1d1d1d680dd1e72e49a8bd1180ae192255",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 28,
+      "parent_page": 28,
+      "role": "geometry",
+      "budget_thb": 9900000,
+      "parent_thb": 70700000,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "district_label": "Nang Rong",
+      "subject": "BR3033",
+      "reference": "highway348",
+      "terminal_label": "Ban Nong Muang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "fy": 66,
+      "page": 49,
+      "parent_page": 46,
+      "role": "maintenance",
+      "budget_thb": 17000000,
+      "parent_thb": 891803000,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "district_label": "Nang Rong",
+      "subject": "BR3033",
+      "reference": "highway348",
+      "terminal_label": "Ban Nong Muang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    }
+  ],
+  "expected": {
+    "rows": 2,
+    "places": 2,
+    "years": {
+      "64": 9900000,
+      "66": 17000000
+    },
+    "shares": [
+      "99/707",
+      "1000/52459"
+    ],
+    "nominal_66_to_64": "170/99",
+    "share_66_to_64": "707000/5193441"
+  },
+  "actual_assets": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_delivery": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null,
+  "unresolved_fy65": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf"
+}

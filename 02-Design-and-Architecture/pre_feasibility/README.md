@@ -2146,3 +2146,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R285 BR4023 role portfolio reconciliation and fictional R57
 - [Historical scope](kc_buriram_br4023_role_portfolio_reconciliation_fixture.json); FY64 rural12.3m, FY65 15m, FY66 72m and separate FY66 construction10m/route. Seven selected rows, six place units,1.5km and one route distinct. FY65 risk and FY66 geometry already compared, no new-row credit; wider portfolio is distinct. Owner POI 15.6882795 N, 102.9898702 E public map only, no title/access/works/approval/design or peace efficacy, Na Phu distinct.
 - [Fictional R57](../../RESEARCH/kc_peace_noncoercion_replay_witness_tuple_frame_version_r57_fixture.json); independently scoped witness tuple frame/version, strict1/10 no new consent, service/appeal10/10 stipulated. Next version-specific frame length.
+
+### R286 BR3033 historical role-year and fictional R58
+- [Historical scope](kc_buriram_br3033_role_year_scope_fixture.json); FY64 geometry9.9m/1, FY66 maintenance17m/1, FY65 indexed no match not zero. Nominal170/99 vs parent-share707000/5193441, distinct roles; two planned place rows not actual assets. Owner POI 15.6882795 N, 102.9898702 E map only, not title/access/approval/design or actual works/peace efficacy; Na Phu separate.
+- [Fictional R58](../../RESEARCH/kc_peace_noncoercion_replay_witness_frame_version_length_r58_fixture.json); independently declared witness frame/version length, strict1/10 no new consent and service/appeal10/10 stipulated. Next independent frame length source metadata.
