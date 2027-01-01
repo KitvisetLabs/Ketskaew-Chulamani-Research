@@ -2038,3 +2038,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R259: BR4068 historical role-year and separate fictional R31
 - [BR4068 selected evidence](kc_buriram_br4068_role_year_scope_fixture.json): FY64 risk15m, shoulder15m, lighting1.5m distinct categories (31.5m); FY66 maintenance6m; 4 planned place units, shares 15/116, 25/558, 3/34, 6000/891803. FY65 indexed no-match not zero. No actual identity, works, design, costs, access, rights, permits, delivery or peace. Owner POI 15.6882795 N 102.9898702 E unchanged.
 - [Separate fictional R31](../../RESEARCH/kc_peace_noncoercion_replay_encoding_version_source_r31_fixture.json): exact header3/10, digest9/10, body9/10 strict1/10. No new consent; protected service/appeal10/10 stipulated. Next: independent encoding/version pair declaration. No actual people/authority/legal applicability.
+
+
+### R260: BR4072 historical role-year and separate fictional R32
+- [BR4072 selected evidence](kc_buriram_br4072_role_year_scope_fixture.json): FY64 junction9.9m/risk15m/shoulder15m/safety1.9m (41.8m), FY65 safety3m, FY66 shoulder12m. Six planned place units, district qualifiers Khu Mueang, Lam Plai Mat and combined labels distinct. Parent shares 99/955, 15/116, 25/558, 19000/3736661, 30000/715361, 12/239. Owner public POI 15.6882795 N 102.9898702 E unchanged; no actual site access, rights, permits, design, works, costs, delivery or peace.
+- [Separate fictional R32](../../RESEARCH/kc_peace_noncoercion_replay_encoding_version_pair_r32_fixture.json): independent allowed pairs6/10, context8/10, digest9/10, body9/10, strict2/10; no new consent and stipulated service/appeal10/10. Next: independently pinned pair table revision. No actual person, authority or legal applicability.
