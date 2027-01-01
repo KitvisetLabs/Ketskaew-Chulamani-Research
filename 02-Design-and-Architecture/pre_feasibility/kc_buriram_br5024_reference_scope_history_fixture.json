@@ -9,8 +9,10 @@
   "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_safety_efficiency_history_fixture.json",
   "prior_blob": "6efe64c361e464763abb1ff93a5e24a30695e829",
   "owner_note": {
-    "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
-    "blob": "c4237a1eea1be1fc9d06540bc0e101a1c71f1dfa"
+    "path": "RESEARCH/snapshots/PARAMI_RESTRAINT_NONCOERCIVE_PEACE_3cad83e2.md",
+    "blob": "c4237a1eea1be1fc9d06540bc0e101a1c71f1dfa",
+    "original_path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+    "original_commit": "3cad83e2c03a34ab1b02fd682dec92cca0341372"
   },
   "sources": {
     "FY64p30": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
