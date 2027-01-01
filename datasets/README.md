@@ -1,7 +1,7 @@
 # Ketskaew Chulamani Research Dataset
 
 **Dataset ID:** KC-RD-001  
-**Version:** 0.8.0  
+**Version:** 0.9.0  
 **Language:** Thai (source language), English metadata  
 **Status:** Structured project knowledge (29 records); not a validated scientific dataset. See manifest for version and scope.
 
