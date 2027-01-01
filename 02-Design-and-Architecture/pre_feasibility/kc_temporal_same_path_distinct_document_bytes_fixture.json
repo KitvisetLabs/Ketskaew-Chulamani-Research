@@ -1,0 +1,47 @@
+{
+  "scope": "Actual documentary workflow path changed bytes at exact revisions; no site authority or actual implementation",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only, Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; prior fictional research citation only, no source equation/raw reuse"
+  },
+  "path": ".github/workflows/open-source-records.yml",
+  "observations": [
+    {
+      "revision": "c32e1b6dbf5a5b9b02b02987dff788b3ed381669",
+      "blob": "e9aa7214df11f8ca9678daea78d31b8b2c716e66",
+      "byte_length": 74897,
+      "nonascii": 0
+    },
+    {
+      "revision": "a3cbeff6e06de48be3fadcfb2ef8e85139906744",
+      "blob": "2a690d6c49a92c5fe8334018bfefc1807185ba30",
+      "byte_length": 75145,
+      "nonascii": 0
+    }
+  ],
+  "append_delta": "\n      - name: Check kc temporal same blob revision scope\n        run: |\n          python scripts/analyze_kc_temporal_same_blob_revision_scope.py\n          python -m unittest discover -s scripts -p 'test_kc_temporal_same_blob_revision_scope.py' -v\n",
+  "expected": {
+    "old_blob_exact": true,
+    "new_blob_exact": true,
+    "distinct": true,
+    "prefix_exact": true,
+    "append_bytes": 248,
+    "actual_site_authority": null
+  },
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}

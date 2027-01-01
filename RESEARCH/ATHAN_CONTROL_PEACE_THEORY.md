@@ -467,3 +467,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R295: [fictional availability metadata pin scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_availability_metadata_pin_scope_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R296: [fictional same blob revision scope](../02-Design-and-Architecture/pre_feasibility/kc_temporal_same_blob_revision_scope_fixture.json); no actual engineering or peace efficacy.
+
+- KC-CF-R297: [documentary same path distinct bytes](../02-Design-and-Architecture/pre_feasibility/kc_temporal_same_path_distinct_document_bytes_fixture.json); no actual engineering or peace efficacy.
