@@ -1,0 +1,43 @@
+{
+  "scope": "Fictional replay explicit digest algorithm and version declaration versus self-consistent hashes; no new consent",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_frame_digest_envelope_r25_fixture.json",
+  "prior_blob": "541dff5e3edd96197a40bc7ada9addb4cac26e1d",
+  "expected_declaration": {
+    "algorithm": "sha256",
+    "version": 1,
+    "serialization": "compact-json"
+  },
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    "canonical",
+    "sha512-self",
+    "uppercase-algorithm",
+    "numeric-algorithm",
+    "missing-algorithm",
+    "bool-version",
+    "float-version",
+    "envelope-mutation",
+    "wrong-digest",
+    "extra-declaration"
+  ],
+  "expected": {
+    "cases": 10,
+    "self_digest": 6,
+    "declaration_exact": 3,
+    "envelope_exact": 9,
+    "strict_replay": 1,
+    "held": 9,
+    "new_consent": 0,
+    "protected_service_retained": 10,
+    "protected_appeal_retained": 10
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_rights": null,
+  "peace_efficacy": null
+}

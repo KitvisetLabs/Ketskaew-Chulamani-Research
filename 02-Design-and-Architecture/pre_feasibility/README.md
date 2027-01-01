@@ -2008,3 +2008,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R253: BR3069 historical coded and uncoded scope, separate fictional R25
 - [BR3069 selected evidence](kc_buriram_br3069_label_scope_fixture.json): FY65 coded maintenance20m/1 place (Non Din Daeng), FY66 coded development21m/1.8km (Nang Rong). FY64 uncoded same endpoint name60m/6km (Lahan Sai), no documentary code match, identity unresolved; no pooling. Parent shares2000/45233,21/433 and distinct uncoded150/1529. Owner POI 15.6882795 N 102.9898702 E unchanged, no actual works, rights, access, costs, permits, delivery or peace.
 - [Separate fictional R25](../../RESEARCH/kc_peace_noncoercion_replay_frame_digest_envelope_r25_fixture.json): self-consistent9/10, exact envelope2/10, exact raw9/10, strict1/10. No new consent; stipulated protected service/appeal10/10. Next: exact digest algorithm and version declaration independently bound. No actual person/authority/legal applicability.
+
+
+### R254: BR3006 historical role-year and separate fictional R26
+- [BR3006 selected evidence](kc_buriram_br3006_role_year_scope_fixture.json): FY64 shoulder9m/2 planned places (parent334.8m, share5/186); FY66 development24m/1.8km (parent433m, share24/433). FY65 indexed code and endpoint no-match not zero. No actual site access, rights, permits, works, costs, delivery or peace. Owner public POI 15.6882795 N 102.9898702 E unchanged.
+- [Separate fictional R26](../../RESEARCH/kc_peace_noncoercion_replay_digest_algorithm_r26_fixture.json): self-digest6/10, declaration3/10, envelope9/10 strict1/10. No new consent; service/appeal10/10 stipulated. Next: independently pinned declaration raw/lexical evidence. No actual person/authority/legal applicability.
