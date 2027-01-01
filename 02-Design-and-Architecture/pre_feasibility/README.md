@@ -2118,3 +2118,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R278 BR4035 historical role-year and fictional R50
 - [Historical scope](kc_buriram_br4035_role_year_scope_fixture.json); FY64 25.2m, FY66 30m, FY65 indexed no match not zero. Risk nominal5/4 vs parent-share29/129; different district labels preclude asset equivalence. Five planned place rows. Owner POI 15.6882795 N, 102.9898702 E map only; title/rights/access/approval/design/peace efficacy unknown; Na Phu distinct.
 - [Fictional R50](../../RESEARCH/kc_peace_noncoercion_replay_source_tuple_encoding_version_r50_fixture.json); source tuple encoding/version strict1/10, no new consent, protected service/appeal10/10 stipulated. Next independent encoding receipt schema.
+
+### R279 BR4002 historical role-year and fictional R51
+- [Historical scope](kc_buriram_br4002_role_year_scope_fixture.json); FY64 efficiency9.5m+safety1.5m=11m; FY66 junction13m+maintenance18m+safety2m=33m; five planned place rows, FY65 indexed no match not zero. Safety nominal4/3 vs parent-share14946644/3049983. District labels differ Mueang/Prakhon Chai. Owner POI 15.6882795 N, 102.9898702 E map only; no actual site rights/works/approval/peace efficacy; Na Phu distinct.
+- [Fictional R51](../../RESEARCH/kc_peace_noncoercion_replay_tuple_encoding_receipt_length_r51_fixture.json); UTF8 encoding receipt length strict1/10 no new consent, stipulated service/appeal10/10. Next independent length units/version.
