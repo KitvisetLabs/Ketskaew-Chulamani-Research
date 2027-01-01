@@ -2138,3 +2138,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R283 BR3049 historical role portfolio and fictional R55
 - [Historical scope](kc_buriram_br3049_role_portfolio_scope_fixture.json); FY64 rural15m, FY65 14.95m, FY66 42.5m plus separate FY66 road improvement10m/route. Six rows, five place units and one route distinct, two district labels. Owner POI 15.6882795 N, 102.9898702 E public map only, no title/access/actual works/approval/design/peace efficacy; Na Phu distinct.
 - [Fictional R55](../../RESEARCH/kc_peace_noncoercion_replay_metadata_payload_context_witness_r55_fixture.json); independent context witness metadata/payload strict1/10, no new consent, protected service/appeal10/10 stipulated. Next witness channel tuple framing.
+
+### R284 BR3051 historical role-year and fictional R56
+- [Historical scope](kc_buriram_br3051_role_year_scope_fixture.json); FY65 shoulder15m/1 against312m parent, FY66 maintenance15m/1 against891.803m parent. Equal nominal value not equal role or actual asset; parent share ratio312000/891803. FY64 indexed no match not zero. Owner POI 15.6882795 N, 102.9898702 E map only, no title/access/actual works/approval/design or peace efficacy; Na Phu distinct.
+- [Fictional R56](../../RESEARCH/kc_peace_noncoercion_replay_metadata_payload_witness_tuple_frame_r56_fixture.json); independently framed witness tuple strict1/10, no new consent, protected service/appeal10/10 stipulated. Next independent witness tuple frame version.
