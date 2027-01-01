@@ -1948,3 +1948,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R241: BR5062 historical category shares and separate fictional R13
 - [BR5062 category scope](kc_buriram_br5062_category_share_scope_fixture.json): four BR5062 subject rows are the same four R240 references, not new row-credit. New category-specific historical nominal shares: shoulder 5/52, risk 1/43, efficiency 2/5, road-safety 19000/1016661. FY64 indexed exact-string search no match (not zero). No actual project, access, property, permits or peace. Owner POI 15.6882795 N, 102.9898702 E separate from Na Phu proposal.
 - [Separate fictional R13](../../RESEARCH/kc_peace_noncoercion_replay_receipt_kind_r13_fixture.json): exact evidence bytes 8/9, independent receipt/evidence kind context 2/9, strict replay 1/9; new consent 0, protected service and appeal 9/9 stipulated. No legal applicability or real person. Next: distinguish independently declared receipt and evidence versions.
+
+
+### R242: BR5045 historical role-year and separate fictional R14
+- [BR5045 selected budget rows](kc_buriram_br5045_role_year_scope_fixture.json): 7 roles/8 planned place units, FY64 29.5m, FY65 12m, FY66 30m THB. BR5024 is reference, not duplicate BR5045 subject. Owner public POI 15.6882795 N 102.9898702 E unchanged, no site title, actual works, permission, cost or peace efficacy.
+- [Separate fictional R14](../../RESEARCH/kc_peace_noncoercion_replay_independent_versions_r14_fixture.json): independent receipt and evidence versions; exact bytes 9/10/context 2/10/strict 1/10, no new consent, stipulated protected service/appeal 10/10. Next: explicit version pair compatibility declaration, no inferred legal applicability.

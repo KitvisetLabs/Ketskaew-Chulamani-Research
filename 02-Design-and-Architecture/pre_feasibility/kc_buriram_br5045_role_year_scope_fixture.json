@@ -1,0 +1,102 @@
+{
+  "scope": "Historical selected BR5045 Na Pho subject uses BR5024 reference; planned roles only",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Citations and numeric facts only; no PDF or blanket reuse rights.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5062_category_share_scope_fixture.json",
+  "prior_blob": "f891aeee62e30c2f2dff52a4adb4ef8d32bf51c2",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not title, survey or access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 29,
+      "role": "risk",
+      "budget_thb": 10000000,
+      "planned_places": 1,
+      "subject": "BR5045",
+      "reference": "BR5024",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 64,
+      "page": 31,
+      "role": "lighting",
+      "budget_thb": 1000000,
+      "planned_places": 1,
+      "subject": "BR5045",
+      "reference": "BR5024",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "fy": 64,
+      "page": 33,
+      "role": "maintenance",
+      "budget_thb": 15500000,
+      "planned_places": 1,
+      "subject": "BR5045",
+      "reference": "BR5024",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=33"
+    },
+    {
+      "fy": 64,
+      "page": 34,
+      "role": "road-safety",
+      "budget_thb": 3000000,
+      "planned_places": 1,
+      "subject": "BR5045",
+      "reference": "BR5024",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=34"
+    },
+    {
+      "fy": 65,
+      "page": 29,
+      "role": "junction",
+      "budget_thb": 12000000,
+      "planned_places": 1,
+      "subject": "BR5045",
+      "reference": "BR5024",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 66,
+      "page": 42,
+      "role": "community",
+      "budget_thb": 15000000,
+      "planned_places": 1,
+      "subject": "BR5045",
+      "reference": "BR5024",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "fy": 66,
+      "page": 45,
+      "role": "shoulder",
+      "budget_thb": 15000000,
+      "planned_places": 2,
+      "subject": "BR5045",
+      "reference": "BR5024",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    }
+  ],
+  "expected": {
+    "rows": 7,
+    "places": 8,
+    "years": {
+      "64": 29500000,
+      "65": 12000000,
+      "66": 30000000
+    },
+    "distinct_roles": 7
+  },
+  "actual_assets": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_cost": null,
+  "actual_works": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
