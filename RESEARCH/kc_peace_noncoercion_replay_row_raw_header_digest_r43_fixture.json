@@ -1,0 +1,108 @@
+{
+  "scope": "Fictional raw header digest independent via prior pinned documentary bytes; no new consent",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_row_frame_raw_header_r42_fixture.json",
+  "prior_blob": "30463ef5ada2be4952c590313d9eb7146ab2a4ec",
+  "rows": [
+    {
+      "id": "row-01",
+      "encoding": "hex-lower-v1",
+      "version": 1,
+      "source": "template-A",
+      "revision": "rev-A"
+    },
+    {
+      "id": "row-02",
+      "encoding": "base64-v2",
+      "version": 2,
+      "source": "template-B",
+      "revision": "rev-B"
+    }
+  ],
+  "expected_digests": [
+    "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+    "3e23e8160039594a33894f6564e1b1348bbd7a0088d42c4acb73eeaed59c009d"
+  ],
+  "cases": [
+    "canonical",
+    "whitespace",
+    "whitespace-rehash",
+    "order",
+    "digest-swapped",
+    "digest-alias",
+    "digest-bool",
+    "missing-digest",
+    "body-mutated",
+    "headers-swapped"
+  ],
+  "expected": {
+    "cases": 10,
+    "typed": 8,
+    "pin_exact": 5,
+    "payload_matches": 3,
+    "raw_exact": 6,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9,
+    "new_consent": 0,
+    "protected_service": 10,
+    "protected_appeal": 10
+  },
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_rights": null,
+  "peace_efficacy": null,
+  "actual_authority": null,
+  "algorithms": [
+    {
+      "algorithm": "sha256",
+      "version": 1
+    },
+    {
+      "algorithm": "sha256",
+      "version": 2
+    }
+  ],
+  "policies": [
+    {
+      "serialization": "raw-v1",
+      "version": 1
+    },
+    {
+      "serialization": "raw-v2",
+      "version": 2
+    }
+  ],
+  "frames": [
+    {
+      "offset": 0,
+      "length": 1
+    },
+    {
+      "offset": 1,
+      "length": 1
+    }
+  ],
+  "headers": [
+    {
+      "name": "record-A",
+      "schema": "frame-A",
+      "version": 1,
+      "length": 1
+    },
+    {
+      "name": "record-B",
+      "schema": "frame-B",
+      "version": 2,
+      "length": 1
+    }
+  ],
+  "raw_headers": [
+    "{\"name\":\"record-A\",\"schema\":\"frame-A\",\"version\":1,\"length\":1}",
+    "{\"name\":\"record-B\",\"schema\":\"frame-B\",\"version\":2,\"length\":1}"
+  ]
+}

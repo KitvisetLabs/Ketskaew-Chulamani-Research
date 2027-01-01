@@ -2086,3 +2086,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R270 BR2040 historical role-year and fictional R42
 - [Historical scope](kc_buriram_br2040_role_year_scope_fixture.json); FY64 safety18m, FY65 community5.23m, FY66 maintenance12m plus safety1.9m; four planned place rows. Safety nominal19/180 vs parent-share70996559/182998980. Owner POI 15.6882795 N, 102.9898702 E public map only; no actual title/rights/access/works/peace efficacy or approval, Na Phu separate.
 - [Fictional R42](../../RESEARCH/kc_peace_noncoercion_replay_row_frame_raw_header_r42_fixture.json); raw header vs projected equality, strict1/10, no new consent, service/appeal10/10 stipulated; next independent byte digest.
+
+### R271 BR2003 historical role portfolio and fictional R43
+- [Historical scope](kc_buriram_br2003_role_portfolio_scope_fixture.json); FY64 rural28.9m, FY65 rural24m, FY66 rural71.79m incl two distinct maintenance rows; separate provincial5m/route. Nine places, 2.5km and one route cannot be added as one unit. Owner POI 15.6882795 N, 102.9898702 E not title/access/rights/approval, Na Phu separate, no actual works or peace efficacy.
+- [Fictional R43](../../RESEARCH/kc_peace_noncoercion_replay_row_raw_header_digest_r43_fixture.json); prior exact raw header digest, strict1/10, no new consent and protected service/appeal10/10 stipulated. Next digest declaration source context.
