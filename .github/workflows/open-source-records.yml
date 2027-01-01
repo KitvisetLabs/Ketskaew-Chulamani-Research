@@ -1483,3 +1483,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_cross_batch_replay_r08.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_cross_batch_replay_r08.py' -v
+
+      - name: Check kc buriram br3021 role category history
+        run: |
+          python scripts/analyze_kc_buriram_br3021_role_category_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3021_role_category_history.py' -v
+
+      - name: Check independent synthetic immutable replay R09
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_immutable_replay_bytes_r09.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_immutable_replay_bytes_r09.py' -v

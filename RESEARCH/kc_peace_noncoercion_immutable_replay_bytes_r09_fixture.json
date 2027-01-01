@@ -1,0 +1,36 @@
+{
+  "scope": "Fictional immutable consent receipt replay distinction; protected service and appeal",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_cross_batch_replay_r08_fixture.json",
+  "prior_blob": "d6bb3185576a703494b2bb6c944969aa4de9b7aa",
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    "canonical",
+    "whitespace",
+    "reordered",
+    "changed-metadata",
+    "service-flag-change",
+    "appeal-flag-change",
+    "unknown-explicit",
+    "different-id"
+  ],
+  "expected": {
+    "cases": 8,
+    "parsed_equal": 3,
+    "raw_equal": 1,
+    "exact_replay": 1,
+    "held": 7,
+    "new_consent": 0,
+    "protected_service_retained": 8,
+    "protected_appeal_retained": 8
+  },
+  "actual_people": null,
+  "actual_rights": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_legal_applicability": null,
+  "peace_efficacy": null
+}
