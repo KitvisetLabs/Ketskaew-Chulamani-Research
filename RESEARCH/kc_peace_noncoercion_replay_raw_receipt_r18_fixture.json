@@ -1,0 +1,42 @@
+{
+  "scope": "Fictional replay receipt duplicate field syntax vs parsed projection, no new consent and protected service/appeal",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_receipt_field_set_r17_fixture.json",
+  "prior_blob": "27bf57019fae7d82ea89e6ba13e74d9cff3a64b8",
+  "expected_context": {
+    "revision": "R17",
+    "schema": 1,
+    "purpose": "replay-only"
+  },
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    "canonical",
+    "duplicate-same",
+    "duplicate-good-last",
+    "duplicate-bad-last",
+    "escaped-duplicate",
+    "extra-field",
+    "missing",
+    "bool-schema",
+    "nested",
+    "whitespace"
+  ],
+  "expected": {
+    "cases": 10,
+    "projection_exact": 5,
+    "duplicate_denied": 4,
+    "strict_replay": 2,
+    "held": 8,
+    "new_consent": 0,
+    "protected_service_retained": 10,
+    "protected_appeal_retained": 10
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_rights": null,
+  "actual_authority": null,
+  "peace_efficacy": null
+}
