@@ -1,0 +1,88 @@
+{
+  "scope": "Historical civilian BR3009 planned category quantity scopes, no actual building/asset",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_junction_role_history_fixture.json",
+  "prior_blob": "6577016f97d959c8841c418e8c6deb90bd71d9dc",
+  "sources": [
+    {
+      "year": "64",
+      "role": "junction",
+      "heading": 95500000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "year": "64",
+      "role": "efficiency",
+      "heading": 114500000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "year": "64",
+      "role": "lighting",
+      "heading": 17000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "year": "66",
+      "role": "lighting",
+      "heading": 7100000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    }
+  ],
+  "records": [
+    [
+      "64",
+      "junction",
+      1,
+      9900000
+    ],
+    [
+      "64",
+      "efficiency",
+      1,
+      9000000
+    ],
+    [
+      "64",
+      "lighting",
+      2,
+      6800000
+    ],
+    [
+      "66",
+      "lighting",
+      1,
+      1900000
+    ]
+  ],
+  "rights": "Public numerical facts only; no image reuse or license assertion",
+  "expected": {
+    "rows": 4,
+    "role_year_keys": 4,
+    "selected_units": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "selected_remainders": [
+      85600000,
+      105500000,
+      10200000,
+      5200000
+    ],
+    "lighting_nominal_delta": -4900000
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

@@ -1,0 +1,123 @@
+{
+  "scope": "Fictional pre/post-review withdrawal and independent continuation safeguards",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_appeal_transitions_r03_fixture.json",
+  "prior_blob": "dc8a969f5748303552b2ee75bff08a85dd9ac953",
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator citation only; no real legal applicability"
+  },
+  "cases": [
+    {
+      "id": "before-review",
+      "trace": [
+        "received",
+        "withdrawn"
+      ],
+      "consent_to_withdraw": true,
+      "service_continues": true,
+      "independent_appeal_available": true
+    },
+    {
+      "id": "after-review",
+      "trace": [
+        "received",
+        "independent-review",
+        "withdrawn"
+      ],
+      "consent_to_withdraw": true,
+      "service_continues": true,
+      "independent_appeal_available": true
+    },
+    {
+      "id": "unknown-consent",
+      "trace": [
+        "received",
+        "independent-review",
+        "withdrawn"
+      ],
+      "consent_to_withdraw": null,
+      "service_continues": true,
+      "independent_appeal_available": true
+    },
+    {
+      "id": "forced",
+      "trace": [
+        "received",
+        "withdrawn"
+      ],
+      "consent_to_withdraw": false,
+      "service_continues": true,
+      "independent_appeal_available": true
+    },
+    {
+      "id": "unknown-service",
+      "trace": [
+        "received",
+        "independent-review",
+        "withdrawn"
+      ],
+      "consent_to_withdraw": true,
+      "service_continues": null,
+      "independent_appeal_available": true
+    },
+    {
+      "id": "suspended-service",
+      "trace": [
+        "received",
+        "withdrawn"
+      ],
+      "consent_to_withdraw": true,
+      "service_continues": false,
+      "independent_appeal_available": true
+    },
+    {
+      "id": "unknown-appeal",
+      "trace": [
+        "received",
+        "independent-review",
+        "withdrawn"
+      ],
+      "consent_to_withdraw": true,
+      "service_continues": true,
+      "independent_appeal_available": null
+    },
+    {
+      "id": "missing-appeal",
+      "trace": [
+        "received",
+        "independent-review",
+        "withdrawn"
+      ],
+      "consent_to_withdraw": true,
+      "service_continues": true
+    },
+    {
+      "id": "out-of-order",
+      "trace": [
+        "received",
+        "withdrawn",
+        "independent-review"
+      ],
+      "consent_to_withdraw": true,
+      "service_continues": true,
+      "independent_appeal_available": true
+    }
+  ],
+  "expected": {
+    "cases": 9,
+    "trace_valid": 8,
+    "voluntary_known": 7,
+    "continuation_known": 7,
+    "appeal_known": 7,
+    "strict": 2,
+    "before_accepted": 1,
+    "after_accepted": 1
+  },
+  "actual_people": null,
+  "actual_rights": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_legal_applicability": null,
+  "peace_efficacy": null
+}

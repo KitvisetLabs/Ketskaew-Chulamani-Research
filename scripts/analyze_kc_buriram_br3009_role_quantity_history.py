@@ -1,0 +1,11 @@
+import json,hashlib
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+def load():return json.loads((ROOT/'02-Design-and-Architecture/pre_feasibility/kc_buriram_br3009_role_quantity_history_fixture.json').read_text())
+def run(f):
+    b=(ROOT/f['prior_path']).read_bytes();assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==f['prior_blob']
+    old=json.loads(b);assert ['BR3009',9900000] in old['source64']['rows']
+    a=f['records']
+    return dict(rows=len(a),role_year_keys=len({(y,r) for y,r,n,v in a}),selected_units=[n for y,r,n,v in a],selected_remainders=[s['heading']-sum(v for y,r,n,v in a if y==s['year'] and r==s['role']) for s in f['sources']],lighting_nominal_delta=a[3][3]-a[2][3])
+if __name__=='__main__':
+    f=load();r=run(f);assert r==f['expected'];print(r)
