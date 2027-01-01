@@ -1853,3 +1853,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_raw_header_declaration_revision_r45.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_raw_header_declaration_revision_r45.py' -v
+
+      - name: Check kc buriram br2014 role year scope
+        run: |
+          python scripts/analyze_kc_buriram_br2014_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br2014_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay revision receipt payload r46
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_revision_receipt_payload_r46.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_revision_receipt_payload_r46.py' -v
