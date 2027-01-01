@@ -1,0 +1,118 @@
+{
+  "scope": "Historic BR3008 source roles distinguish rural road and agricultural-development portfolio; same label amounts are not duplicate proof",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts and citations only; no PDF or blanket reuse license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5028_role_year_scope_fixture.json",
+  "prior_blob": "ed6e595e573c087282a5fd3decc9289a355fe410",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not title/survey/access; Na Phu proposal distinct"
+  },
+  "fy65_status": "Exact indexed query no match, not zero.",
+  "parent_scope_notes": [
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=34",
+      "scope": "Road safety heading 373866100, construction subcategory 373666100, equipment difference 200000; use construction only."
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=191",
+      "scope": "Agricultural development heading separate, road improvement category 116000000 p192."
+    }
+  ],
+  "rows": [
+    {
+      "fy": 64,
+      "page": 35,
+      "role": "road-safety",
+      "budget_thb": 20000000,
+      "parent_thb": 373666100,
+      "portfolio": "rural-roads",
+      "unit": "place",
+      "quantity": 1,
+      "subject": "BR3008",
+      "reference": "highway219",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=35"
+    },
+    {
+      "fy": 66,
+      "page": 42,
+      "role": "risk",
+      "budget_thb": 13000000,
+      "parent_thb": 645000000,
+      "portfolio": "rural-roads",
+      "unit": "place",
+      "quantity": 1,
+      "subject": "BR3008",
+      "reference": "highway219",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "fy": 66,
+      "page": 47,
+      "role": "maintenance",
+      "budget_thb": 13000000,
+      "parent_thb": null,
+      "portfolio": "rural-roads",
+      "unit": "place",
+      "quantity": 1,
+      "subject": "BR3008",
+      "reference": "highway219",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=47"
+    },
+    {
+      "fy": 66,
+      "page": 50,
+      "role": "road-safety",
+      "budget_thb": 4000000,
+      "parent_thb": 101666100,
+      "portfolio": "rural-roads",
+      "unit": "place",
+      "quantity": 1,
+      "subject": "BR3008",
+      "reference": "highway219",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=50"
+    },
+    {
+      "fy": 66,
+      "page": 193,
+      "role": "road-improvement",
+      "budget_thb": 10000000,
+      "parent_thb": 116000000,
+      "portfolio": "agricultural-development",
+      "unit": "route",
+      "quantity": 1,
+      "subject": "BR3008",
+      "reference": "highway219",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=193"
+    }
+  ],
+  "expected": {
+    "rows": 5,
+    "places": 4,
+    "routes": 1,
+    "rural_road_years": {
+      "64": 20000000,
+      "66": 30000000
+    },
+    "agriculture_years": {
+      "66": 10000000
+    },
+    "same_amount_different_role": 2,
+    "known_shares": [
+      "200000/3736661",
+      "13/645",
+      "40000/1016661",
+      "5/58"
+    ]
+  },
+  "actual_identity": null,
+  "actual_delivery": null,
+  "actual_rights": null,
+  "actual_access": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}

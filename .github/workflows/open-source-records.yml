@@ -1563,3 +1563,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_policy_revision_r16.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_policy_revision_r16.py' -v
+
+      - name: Check kc buriram br3008 role portfolio scope
+        run: |
+          python scripts/analyze_kc_buriram_br3008_role_portfolio_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3008_role_portfolio_scope.py' -v
+
+      - name: Check kc peace noncoercion replay receipt field set r17
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_receipt_field_set_r17.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_receipt_field_set_r17.py' -v
