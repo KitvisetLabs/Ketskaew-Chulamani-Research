@@ -1353,3 +1353,8 @@ jobs:
         run: |
           python scripts/analyze_kc_buriram_br3001_role_quantity_history.py
           python -m unittest discover -s scripts -p 'test_kc_buriram_br3001_role_quantity_history.py' -v
+
+      - name: Check kc buriram br4056 role history
+        run: |
+          python scripts/analyze_kc_buriram_br4056_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4056_role_history.py' -v
