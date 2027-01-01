@@ -1,0 +1,87 @@
+{
+  "scope": "Historical civilian BR4059 selected role/category rows, no real works",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_geometry_role_history_fixture.json",
+  "prior_blob": "3b813ab047d976123cb46ea5f85734096f17ab4d",
+  "sources": [
+    {
+      "year": "64",
+      "role": "geometry",
+      "heading": 70700000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "year": "64",
+      "role": "community",
+      "heading": 40800000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "year": "66",
+      "role": "community",
+      "heading": 101000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41"
+    },
+    {
+      "year": "66",
+      "role": "shoulder",
+      "heading": 239000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    }
+  ],
+  "records": [
+    [
+      "64",
+      "geometry",
+      1,
+      9900000
+    ],
+    [
+      "64",
+      "community",
+      1,
+      9000000
+    ],
+    [
+      "66",
+      "community",
+      1,
+      7000000
+    ],
+    [
+      "66",
+      "shoulder",
+      1,
+      12000000
+    ]
+  ],
+  "rights": "Public numeric facts only; no imagery or license assertion",
+  "expected": {
+    "rows": 4,
+    "year_role_keys": 4,
+    "year_keys": 2,
+    "selected_remainders": [
+      60800000,
+      31800000,
+      94000000,
+      227000000
+    ],
+    "selected_nominal_by_year": [
+      18900000,
+      19000000
+    ],
+    "community_nominal_delta": -2000000
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

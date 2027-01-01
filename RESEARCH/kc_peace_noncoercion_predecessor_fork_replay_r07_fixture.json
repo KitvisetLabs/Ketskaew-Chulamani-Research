@@ -1,0 +1,179 @@
+{
+  "scope": "Fictional independently pinned consent event batch fork/replay control",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_predecessor_revision_r06_fixture.json",
+  "prior_blob": "a59bc2af64e504e3b05023f92f1dcd8833ae6cee",
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "events": [
+        {
+          "id": "event4",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": true
+        }
+      ]
+    },
+    {
+      "id": "replay",
+      "events": [
+        {
+          "id": "event4",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": true
+        },
+        {
+          "id": "event4",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": true
+        }
+      ]
+    },
+    {
+      "id": "fork",
+      "events": [
+        {
+          "id": "event4",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": true
+        },
+        {
+          "id": "event4b",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": true
+        }
+      ]
+    },
+    {
+      "id": "conflicting-fork",
+      "events": [
+        {
+          "id": "event4",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": true
+        },
+        {
+          "id": "event4b",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "opt-in",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": true
+        }
+      ]
+    },
+    {
+      "id": "stale",
+      "events": [
+        {
+          "id": "event4",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 3,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": true
+        }
+      ]
+    },
+    {
+      "id": "unknown-service",
+      "events": [
+        {
+          "id": "event4",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": null,
+          "independent_appeal": true
+        }
+      ]
+    },
+    {
+      "id": "unknown-appeal",
+      "events": [
+        {
+          "id": "event4",
+          "predecessor": "canonical",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": null
+        }
+      ]
+    },
+    {
+      "id": "wrong-predecessor",
+      "events": [
+        {
+          "id": "event4",
+          "predecessor": "wrong-predecessor",
+          "prior_revision": 3,
+          "new_revision": 4,
+          "new_choice": "decline",
+          "explicit_change": true,
+          "service_continues": true,
+          "independent_appeal": true
+        }
+      ]
+    }
+  ],
+  "expected": {
+    "cases": 8,
+    "unique_event_ids": 7,
+    "one_successor": 5,
+    "exact_predecessor": 7,
+    "adjacency": 7,
+    "explicit_known": 8,
+    "service_continues": 7,
+    "appeal_known": 7,
+    "strict": 1
+  },
+  "actual_people": null,
+  "actual_rights": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_legal_applicability": null,
+  "peace_efficacy": null
+}
