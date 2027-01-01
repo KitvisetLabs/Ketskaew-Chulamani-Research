@@ -1,0 +1,74 @@
+{
+  "scope": "Historical FY66 BR5077 place-year rows, categories and row counts not actual assets or costs",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citations only; no PDF or blanket reuse license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5071_role_year_portfolio_fixture.json",
+  "prior_blob": "a2441d4a53fa164135c6681df9b49eb72374a7f6",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "fy64_fy65_status": "Indexed exact string no match, not zero.",
+  "rows": [
+    {
+      "fy": 66,
+      "page": 43,
+      "parent_page": 42,
+      "role": "risk",
+      "budget_thb": 40000000,
+      "parent_thb": 645000000,
+      "places": 1,
+      "subject": "BR5077",
+      "reference": "BR3070",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "fy": 66,
+      "page": 48,
+      "parent_page": 46,
+      "role": "maintenance",
+      "budget_thb": 12000000,
+      "parent_thb": 891803000,
+      "places": 1,
+      "subject": "BR5077",
+      "reference": "BR3070",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=48",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    },
+    {
+      "fy": 66,
+      "page": 50,
+      "parent_page": 49,
+      "role": "road-safety",
+      "budget_thb": 6900000,
+      "parent_thb": 101666100,
+      "places": 3,
+      "subject": "BR5077",
+      "reference": "BR3070",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=50",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49"
+    }
+  ],
+  "expected": {
+    "rows": 3,
+    "places": 5,
+    "nominal_thb": 58900000,
+    "shares": [
+      "8/129",
+      "12000/891803",
+      "23000/338887"
+    ],
+    "safety_budget_arithmetic_per_planned_place": 2300000
+  },
+  "actual_assets": null,
+  "actual_delivery": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}

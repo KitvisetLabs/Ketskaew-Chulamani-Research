@@ -1603,3 +1603,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_nested_raw_projection_r20.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_nested_raw_projection_r20.py' -v
+
+      - name: Check kc buriram br5077 role place scope
+        run: |
+          python scripts/analyze_kc_buriram_br5077_role_place_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br5077_role_place_scope.py' -v
+
+      - name: Check kc peace noncoercion replay serialization declaration r21
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_serialization_declaration_r21.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_serialization_declaration_r21.py' -v
