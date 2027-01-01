@@ -477,3 +477,5 @@ See [KC-CF-R41](../02-Design-and-Architecture/pre_feasibility/README.md#kc-cf-r4
 - KC-CF-R299: [historical risk-role scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_risk_role_history_fixture.json); no actual engineering or peace efficacy.
 
 - KC-CF-R300: [historical community role scope](../02-Design-and-Architecture/pre_feasibility/kc_buriram_community_role_history_fixture.json); no actual engineering or peace efficacy.
+
+**อ่านคู่กับหลักสำคัญสูงสุด** [โลกาธิบดี • บททดสอบสามระดับ](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) · [จุฬามณี • P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) แยกสมมติฐานเรื่องผลสะท้อนตามความบริสุทธิ์ออกจากหลักฐานว่าผู้คัดค้านได้รับการคุ้มครองจริง
