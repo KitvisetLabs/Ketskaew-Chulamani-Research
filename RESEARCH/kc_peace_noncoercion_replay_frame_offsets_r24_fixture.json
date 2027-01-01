@@ -1,0 +1,42 @@
+{
+  "scope": "Fictional replay frame offsets and digest evidence, no actual consent or rights",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_frame_lengths_r23_fixture.json",
+  "prior_blob": "41b9d16939088aed6f604673fc15ed250232bee6",
+  "serialization": {
+    "profile": "compact-insertion-v1",
+    "version": 1
+  },
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    "canonical",
+    "overlap",
+    "gap",
+    "swapped-labels",
+    "offset-bool",
+    "offset-float",
+    "wrong-header-digest",
+    "wrong-body-digest",
+    "body-same-length-change",
+    "swapped-bytes"
+  ],
+  "expected": {
+    "cases": 10,
+    "range_exact": 5,
+    "digest_claim_exact": 8,
+    "raw_segments_exact": 8,
+    "strict_replay": 1,
+    "held": 9,
+    "new_consent": 0,
+    "protected_service_retained": 10,
+    "protected_appeal_retained": 10
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_rights": null,
+  "peace_efficacy": null
+}

@@ -1998,3 +1998,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R251: BR3005 historical role-year and separate fictional R23
 - [BR3005 selected evidence](kc_buriram_br3005_role_year_scope_fixture.json): FY64 safety15m/1 place, FY65 development50m/4.594km, FY66 shoulder15m/2 places and maintenance20m/1. Separate Satuek and Khaen Dong district qualifiers; historical parent shares150000/3736661,50/249,15/239,20000/891803. No actual site access, delivery, rights, costs, permits, works or peace. Owner public POI 15.6882795 N 102.9898702 E unchanged.
 - [Separate fictional R23](../../RESEARCH/kc_peace_noncoercion_replay_frame_lengths_r23_fixture.json): declared total5/10, typed declaration2/10, observed lengths5/10, strict1/10; no new consent, protected service/appeal10/10 stipulated. Next: independent frame offsets. No actual person, authority or legal applicability.
+
+
+### R252: BR3052 historical role-year and separate fictional R24
+- [BR3052 selected rows](kc_buriram_br3052_role_year_scope_fixture.json): FY64 28m, FY65 24.8m, FY66 35m THB; 5 place units and 4km separate; Pakham and Non Suwan qualifiers not physical identity. Historical category shares65/1674,150000/3736661,5/83,980/45233,20/433,15/239. Owner POI 15.6882795 N 102.9898702 E unchanged; no actual works, access, rights, permits, delivery or peace.
+- [Separate fictional R24](../../RESEARCH/kc_peace_noncoercion_replay_frame_offsets_r24_fixture.json): ranges5/10, digest claim8/10, raw8/10, strict1/10; no new consent and protected service/appeal10/10 stipulated. Next: digest envelope explicitly binds label/offset/length. No actual person or legal applicability.
