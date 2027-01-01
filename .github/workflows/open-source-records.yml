@@ -1913,3 +1913,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_tuple_encoding_receipt_length_r51.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_tuple_encoding_receipt_length_r51.py' -v
+
+      - name: Check kc buriram br4011 role year scope
+        run: |
+          python scripts/analyze_kc_buriram_br4011_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4011_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay tuple receipt length units version r52
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_tuple_receipt_length_units_version_r52.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_tuple_receipt_length_units_version_r52.py' -v
