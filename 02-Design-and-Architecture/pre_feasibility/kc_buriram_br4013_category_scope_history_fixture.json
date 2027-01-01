@@ -1,0 +1,66 @@
+{
+  "scope": "Historical civilian selected BR4013 subject/reference rows versus printed category heading, no actual asset",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br4013_reference_scope_history_fixture.json",
+  "prior_blob": "4623596d1aea54674cb79dda86aa114d55b21701",
+  "sources": [
+    {
+      "year": "64",
+      "role": "bridge widening",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
+      "heading": 24000000
+    },
+    {
+      "year": "66",
+      "role": "junction",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41",
+      "heading": 90000000
+    },
+    {
+      "year": "66",
+      "role": "shoulder",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+      "heading": 239000000
+    }
+  ],
+  "rights": "Public numerical facts only; no image reuse or license assertion",
+  "expected": {
+    "heading": [
+      24000000,
+      90000000,
+      239000000
+    ],
+    "subject": [
+      6000000,
+      0,
+      20000000
+    ],
+    "reference": [
+      5000000,
+      12000000,
+      10000000
+    ],
+    "unselected_remainder": [
+      13000000,
+      78000000,
+      209000000
+    ],
+    "selected_rows": [
+      2,
+      1,
+      2
+    ]
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}
