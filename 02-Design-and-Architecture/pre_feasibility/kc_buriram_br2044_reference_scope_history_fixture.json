@@ -1,0 +1,65 @@
+{
+  "scope": "Historical civilian BR2044 subject vs BR5007 references, planned documentary scope",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_safety_efficiency_history_fixture.json",
+  "prior_blob": "6efe64c361e464763abb1ff93a5e24a30695e829",
+  "sources": [
+    {
+      "role": "efficiency",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29",
+      "heading": 114500000
+    },
+    {
+      "role": "shoulder",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
+      "heading": 334800000
+    }
+  ],
+  "records": [
+    [
+      "BR5007",
+      "BR2044",
+      "efficiency",
+      1,
+      8000000
+    ],
+    [
+      "BR5007",
+      "BR2044",
+      "shoulder",
+      1,
+      9900000
+    ],
+    [
+      "BR2044",
+      null,
+      "shoulder",
+      1,
+      12000000
+    ]
+  ],
+  "rights": "Public numerical facts only; no image reuse or license assertion",
+  "expected": {
+    "mentions": 3,
+    "subject_rows": 1,
+    "reference_rows": 2,
+    "subject_nominal": 12000000,
+    "reference_nominal": 17900000,
+    "selected_remainders": [
+      106500000,
+      312900000
+    ]
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

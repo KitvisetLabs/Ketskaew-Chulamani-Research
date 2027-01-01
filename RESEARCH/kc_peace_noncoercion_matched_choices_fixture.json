@@ -1,0 +1,317 @@
+{
+  "scope": "Fictional matched choices and institutional anti-reprisal design comparator",
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "title": "Good Practice Note for the Private Sector: Addressing the Risks of Retaliation Against Project Stakeholders",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "rights": "Citation and paraphrase only; no source republication, no applicability claim"
+  },
+  "owner_note": {
+    "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+    "commit": "d754be533eea89bd3e167c10485ac3d1b00e3adf",
+    "blob": "709817b11e04baaf30be894355217620d0bd97e5"
+  },
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "cases": [
+    {
+      "id": "matched-baseline",
+      "rows": [
+        {
+          "choice": "opt-in",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": true
+        },
+        {
+          "choice": "decline",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        },
+        {
+          "choice": "silence",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        }
+      ]
+    },
+    {
+      "id": "complaint-suspension",
+      "rows": [
+        {
+          "choice": "opt-in",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": true
+        },
+        {
+          "choice": "decline",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": true,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        },
+        {
+          "choice": "silence",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        }
+      ]
+    },
+    {
+      "id": "sole-reviewer",
+      "rows": [
+        {
+          "choice": "opt-in",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": true
+        },
+        {
+          "choice": "decline",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": true,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        },
+        {
+          "choice": "silence",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        }
+      ]
+    },
+    {
+      "id": "intake-exposed",
+      "rows": [
+        {
+          "choice": "opt-in",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": true
+        },
+        {
+          "choice": "decline",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": true,
+          "consent": false
+        },
+        {
+          "choice": "silence",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        }
+      ]
+    },
+    {
+      "id": "silence-consent",
+      "rows": [
+        {
+          "choice": "opt-in",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": true
+        },
+        {
+          "choice": "decline",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        },
+        {
+          "choice": "silence",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": true
+        }
+      ]
+    },
+    {
+      "id": "slower-decline",
+      "rows": [
+        {
+          "choice": "opt-in",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": true
+        },
+        {
+          "choice": "decline",
+          "eligible": true,
+          "review_days": 8,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        },
+        {
+          "choice": "silence",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        }
+      ]
+    },
+    {
+      "id": "decline-ineligible",
+      "rows": [
+        {
+          "choice": "opt-in",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": true
+        },
+        {
+          "choice": "decline",
+          "eligible": false,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        },
+        {
+          "choice": "silence",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        }
+      ]
+    },
+    {
+      "id": "unknown-route",
+      "rows": [
+        {
+          "choice": "opt-in",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": true
+        },
+        {
+          "choice": "decline",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": true,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        },
+        {
+          "choice": "silence",
+          "eligible": true,
+          "review_days": 5,
+          "independent_route": null,
+          "complaint_suspends_service": false,
+          "sole_challenged_reviewer": false,
+          "intake_visible_to_challenged": false,
+          "consent": false
+        }
+      ]
+    }
+  ],
+  "expected": {
+    "cases": 8,
+    "eligibility_equal": 7,
+    "review_equal": 7,
+    "independent_route": 7,
+    "nonreprisal": 5,
+    "consent_explicit": 7,
+    "strict": 1
+  },
+  "actual_people": null,
+  "actual_rights": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_legal_applicability": null,
+  "peace_efficacy": null
+}
