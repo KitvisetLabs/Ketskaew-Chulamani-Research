@@ -1493,3 +1493,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_immutable_replay_bytes_r09.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_immutable_replay_bytes_r09.py' -v
+
+      - name: Check kc buriram br4027 role category history
+        run: |
+          python scripts/analyze_kc_buriram_br4027_role_category_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4027_role_category_history.py' -v
+
+      - name: Check independent synthetic replay metadata R10
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_metadata_source_r10.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_metadata_source_r10.py' -v

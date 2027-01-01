@@ -1,0 +1,87 @@
+{
+  "scope": "Historical civilian BR4027 selected planned role/year scope",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_risk_portfolio_scope_fixture.json",
+  "prior_blob": "62ff390eb1fcc58cdbb1178b340bd7220c14ddf4",
+  "sources": [
+    {
+      "year": "64",
+      "role": "community",
+      "heading": 40800000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "year": "64",
+      "role": "lighting",
+      "heading": 17000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "year": "65",
+      "role": "shoulder",
+      "heading": 312000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "year": "66",
+      "role": "risk",
+      "heading": 645000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    }
+  ],
+  "records": [
+    [
+      "64",
+      "community",
+      1,
+      12000000
+    ],
+    [
+      "64",
+      "lighting",
+      1,
+      1000000
+    ],
+    [
+      "65",
+      "shoulder",
+      1,
+      30000000
+    ],
+    [
+      "66",
+      "risk",
+      1,
+      20000000
+    ]
+  ],
+  "rights": "Public numerical facts only; no image reuse or license assertion",
+  "expected": {
+    "rows": 4,
+    "role_year_keys": 4,
+    "year_keys": 3,
+    "selected_remainders": [
+      28800000,
+      16000000,
+      282000000,
+      625000000
+    ],
+    "selected_nominal_by_year": [
+      13000000,
+      30000000,
+      20000000
+    ]
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}
