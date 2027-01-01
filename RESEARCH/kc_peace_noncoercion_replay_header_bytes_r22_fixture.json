@@ -1,0 +1,43 @@
+{
+  "scope": "Fictional replay serialization header raw versus parsed and independent body evidence, no new consent",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_serialization_declaration_r21_fixture.json",
+  "prior_blob": "72b03f5542a259c339614cce5593d8310a34e879",
+  "serialization": {
+    "profile": "compact-insertion-v1",
+    "version": 1
+  },
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    "canonical",
+    "header-whitespace",
+    "header-reordered",
+    "header-duplicate-same",
+    "header-good-last",
+    "header-bool",
+    "header-extra",
+    "header-missing",
+    "header-wrong-profile",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "header_projection": 6,
+    "header_duplicate_free": 4,
+    "header_raw_exact": 2,
+    "body_exact": 9,
+    "strict_replay": 1,
+    "held": 9,
+    "new_consent": 0,
+    "protected_service_retained": 10,
+    "protected_appeal_retained": 10
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_rights": null,
+  "peace_efficacy": null
+}

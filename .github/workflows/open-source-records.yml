@@ -1613,3 +1613,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_serialization_declaration_r21.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_serialization_declaration_r21.py' -v
+
+      - name: Check kc buriram br3070 subject reference scope
+        run: |
+          python scripts/analyze_kc_buriram_br3070_subject_reference_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3070_subject_reference_scope.py' -v
+
+      - name: Check kc peace noncoercion replay header bytes r22
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_header_bytes_r22.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_header_bytes_r22.py' -v

@@ -1,0 +1,94 @@
+{
+  "scope": "Historical BR3070 subject vs reference code in separate branch road; R249 BR5077 reference rows cited only, no duplicate row credit",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numeric facts and citations only; no PDF or blanket reuse license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5077_role_place_scope_fixture.json",
+  "prior_blob": "7b39bf0ea9d41e4439459e5a1653b336e1528dfb",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 27,
+      "parent_page": 27,
+      "role": "development",
+      "budget_thb": 50000000,
+      "parent_thb": 611600000,
+      "identity_role": "reference",
+      "subject": "unassigned-branch",
+      "unit": "km",
+      "quantity": 6,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=27",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=27"
+    },
+    {
+      "fy": 64,
+      "page": 32,
+      "parent_page": 32,
+      "role": "maintenance",
+      "budget_thb": 9500000,
+      "parent_thb": 468280000,
+      "identity_role": "subject",
+      "subject": "BR3070",
+      "unit": "place",
+      "quantity": 1,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=32",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=32"
+    },
+    {
+      "fy": 65,
+      "page": 28,
+      "parent_page": 28,
+      "role": "development",
+      "budget_thb": 25000000,
+      "parent_thb": 249000000,
+      "identity_role": "subject",
+      "subject": "BR3070",
+      "unit": "km",
+      "quantity": 2.1,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=28",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "fy": 66,
+      "page": 44,
+      "parent_page": 44,
+      "role": "shoulder",
+      "budget_thb": 12000000,
+      "parent_thb": 239000000,
+      "identity_role": "subject",
+      "subject": "BR3070",
+      "unit": "place",
+      "quantity": 1,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    }
+  ],
+  "expected": {
+    "subject_rows": 3,
+    "subject_place_units": 2,
+    "subject_km": 2.1,
+    "reference_rows": 1,
+    "reference_km": 6,
+    "prior_reference_rows": 3,
+    "subject_shares": [
+      "475/23414",
+      "25/249",
+      "12/239"
+    ],
+    "reference_share": "125/1529"
+  },
+  "actual_assets": null,
+  "actual_water_stock": null,
+  "actual_delivery": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
