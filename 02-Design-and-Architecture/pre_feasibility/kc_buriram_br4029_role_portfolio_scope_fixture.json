@@ -1,0 +1,123 @@
+{
+  "scope": "Historical BR4029 planned distinct rural and separate provincial portfolios; separate units; FY65 indexed no-match not zero",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citation only; no PDF redistribution or blanket licence.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br4057_role_year_scope_fixture.json",
+  "prior_blob": "58e49ac38cdec837469da20615789481aa2d962c",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 28,
+      "parent_page": 28,
+      "role": "junction",
+      "budget_thb": 9900000,
+      "parent_thb": 95500000,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "subject": "BR4029",
+      "reference": "highway2445",
+      "district_label": "Prakhon Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "fy": 66,
+      "page": 43,
+      "parent_page": 42,
+      "role": "risk",
+      "budget_thb": 15000000,
+      "parent_thb": 645000000,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "subject": "BR4029",
+      "reference": "highway2445",
+      "district_label": "Prakhon Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "fy": 66,
+      "page": 47,
+      "parent_page": 46,
+      "role": "maintenance",
+      "budget_thb": 15000000,
+      "parent_thb": 891803000,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "subject": "BR4029",
+      "reference": "highway2445",
+      "district_label": "Prakhon Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=47",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    },
+    {
+      "fy": 66,
+      "page": 50,
+      "parent_page": 49,
+      "role": "road-safety",
+      "budget_thb": 2000000,
+      "parent_thb": 101666100,
+      "portfolio": "rural",
+      "unit": "place",
+      "count": 1,
+      "subject": "BR4029",
+      "reference": "highway2445",
+      "district_label": "Prakhon Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=50",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=49"
+    },
+    {
+      "fy": 66,
+      "page": 191,
+      "parent_page": 191,
+      "role": "road-construction",
+      "budget_thb": 10000000,
+      "parent_thb": 20000000,
+      "portfolio": "separate-provincial",
+      "unit": "route",
+      "count": 1,
+      "subject": "BR4029",
+      "reference": "highway2445",
+      "district_label": "Prakhon Chai",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=191",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=191"
+    }
+  ],
+  "expected": {
+    "rows": 5,
+    "places": 4,
+    "routes": 1,
+    "rural_years": {
+      "64": 9900000,
+      "66": 32000000
+    },
+    "separate_years": {
+      "66": 10000000
+    },
+    "shares": [
+      "99/955",
+      "1/43",
+      "15000/891803",
+      "20000/1016661",
+      "1/2"
+    ]
+  },
+  "actual_assets": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_delivery": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null,
+  "unresolved_fy65": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf"
+}
