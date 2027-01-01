@@ -1,0 +1,103 @@
+{
+  "scope": "Historical selected BR3061 subject rows, Buriram provincial planned budgets FY2564–2566, not completion or comparable costs",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Source citation and numerical facts only; no reproduction of PDF or blanket license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_risk_portfolio_scope_fixture.json",
+  "prior_blob": "62ff390eb1fcc58cdbb1178b340bd7220c14ddf4",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI, not survey/title; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 29,
+      "role": "risk",
+      "budget_thb": 15000000,
+      "unit": "place",
+      "quantity": 1,
+      "parent_budget_thb": 116000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 64,
+      "page": 30,
+      "role": "shoulder",
+      "budget_thb": 15000000,
+      "unit": "place",
+      "quantity": 1,
+      "parent_budget_thb": 334800000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "fy": 64,
+      "page": 31,
+      "role": "lighting",
+      "budget_thb": 1200000,
+      "unit": "place",
+      "quantity": 1,
+      "parent_budget_thb": 17000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "fy": 65,
+      "page": 30,
+      "role": "shoulder",
+      "budget_thb": 25000000,
+      "unit": "place",
+      "quantity": 1,
+      "parent_budget_thb": 312000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "fy": 66,
+      "page": 41,
+      "role": "development",
+      "budget_thb": 38000000,
+      "unit": "km",
+      "quantity": 2.3,
+      "parent_budget_thb": null,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41"
+    },
+    {
+      "fy": 66,
+      "page": 42,
+      "role": "community",
+      "budget_thb": 14000000,
+      "unit": "place",
+      "quantity": 1,
+      "parent_budget_thb": 101000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    },
+    {
+      "fy": 66,
+      "page": 43,
+      "role": "risk",
+      "budget_thb": 15000000,
+      "unit": "place",
+      "quantity": 1,
+      "parent_budget_thb": 645000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    }
+  ],
+  "expected": {
+    "rows": 7,
+    "year_totals": {
+      "64": 31200000,
+      "65": 25000000,
+      "66": 67000000
+    },
+    "planned_place_units": 6,
+    "planned_km_units": 2.3,
+    "distinct_roles": 5
+  },
+  "actual_assets": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_cost": null,
+  "actual_works": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}

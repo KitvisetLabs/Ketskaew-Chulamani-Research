@@ -1933,3 +1933,8 @@ Pin R08 `d6bb3185576a703494b2bb6c944969aa4de9b7aa`; [IFC/IDB institutional compa
 ### Separate peace-ethics fictional R10 — replay metadata and source witness
 Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Eight fictional metadata cases: projection4, typed5, exact source6, strict replay1, held7; no new consent, protected service/appeal policy remains8/8. Boolean/float versions, source aliases/wrong source, channel alias, extra/missing fields held independently of access. No actual people/rights/authority/service/peace/legal applicability, current CI unavailable.
 - [Fixture](../../RESEARCH/kc_peace_noncoercion_replay_metadata_source_r10_fixture.json) · [Analyzer](../../scripts/analyze_kc_peace_noncoercion_replay_metadata_source_r10.py)
+
+
+### R239: BR3061 historic roles and separate noncoercion R11
+- [BR3061 selected evidence](kc_buriram_br3061_role_category_history_fixture.json): FY64 31.2m, FY65 25m, FY66 67m THB planned across 7 selected rows; six place units and 2.3 km must remain separate. Same road label does not identify actual work or site access. No authority, rights, outcome, or efficacy. Owner first POI unchanged (15.6882795 N, 102.9898702 E); Na Phu proposal distinct.
+- [Separate fictional R11](../../RESEARCH/kc_peace_noncoercion_replay_source_envelope_r11_fixture.json): exact source envelope length and version 1/9, no new consent, stipulated service and appeal protected 9/9 even when documentation held. IFC/IDB comparator citation only. Next: explicit independently declared byte serialization and source scope.

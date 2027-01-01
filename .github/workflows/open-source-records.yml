@@ -1503,3 +1503,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_metadata_source_r10.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_metadata_source_r10.py' -v
+
+      - name: Check kc buriram br3061 role category history
+        run: |
+          python scripts/analyze_kc_buriram_br3061_role_category_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3061_role_category_history.py' -v
+
+      - name: Check kc peace noncoercion replay source envelope r11
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_source_envelope_r11.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_source_envelope_r11.py' -v
