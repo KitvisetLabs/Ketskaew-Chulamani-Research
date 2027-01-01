@@ -1,0 +1,134 @@
+{
+  "scope": "Historical public civilian provincial safety activity allocation, no actual works or engineering",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "source64": {
+    "publisher": "สำนักงบประมาณ",
+    "urls": [
+      "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29",
+      "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30"
+    ],
+    "heading": 114500000,
+    "rows": [
+      [
+        "BR2003",
+        8000000
+      ],
+      [
+        "BR2004",
+        9500000
+      ],
+      [
+        "BR3001",
+        9500000
+      ],
+      [
+        "BR3009",
+        9000000
+      ],
+      [
+        "BR3047",
+        9500000
+      ],
+      [
+        "BR4002",
+        9500000
+      ],
+      [
+        "BR4015",
+        8000000
+      ],
+      [
+        "BR4019",
+        9000000
+      ],
+      [
+        "BR5007",
+        8000000
+      ],
+      [
+        "BR5053",
+        9500000
+      ],
+      [
+        "BR4017",
+        15000000
+      ],
+      [
+        "BR5024",
+        10000000
+      ]
+    ]
+  },
+  "source65": {
+    "publisher": "สำนักงบประมาณ",
+    "urls": [
+      "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+      "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30"
+    ],
+    "parent": 477230000,
+    "activities": [
+      [
+        "junction",
+        45000000
+      ],
+      [
+        "geometry",
+        15000000
+      ],
+      [
+        "community",
+        24230000
+      ],
+      [
+        "risk",
+        70000000
+      ],
+      [
+        "bridge widening",
+        11000000
+      ],
+      [
+        "shoulder bottleneck",
+        312000000
+      ]
+    ]
+  },
+  "source66": {
+    "publisher": "สำนักงบประมาณ",
+    "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+    "heading": 25000000,
+    "rows": [
+      [
+        "BR4032",
+        15000000
+      ],
+      [
+        "BR5062",
+        10000000
+      ]
+    ],
+    "scope": "R155 prior primary page readback, same heading"
+  },
+  "rights": "Public factual numbers only, no page-image reuse or license assertion",
+  "expected": {
+    "residual64": 0,
+    "residual65": 0,
+    "residual66": 0,
+    "planned_rows64": 12,
+    "planned_rows66": 2,
+    "common_codes": [],
+    "separate_efficiency_heading65": false
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}
