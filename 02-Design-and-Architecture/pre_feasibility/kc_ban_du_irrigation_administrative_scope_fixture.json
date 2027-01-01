@@ -1,0 +1,39 @@
+{
+  "actual_site": null,
+  "source_pin": "752409301e968a8a37036604aa8022522427ba7b",
+  "cases": [
+    {
+      "id": "table",
+      "district": 9467,
+      "ban_du": 7241,
+      "si_sawang": 2226,
+      "expect": {
+        "sum_match": true,
+        "ban_du_share": 76.49,
+        "site_water": null
+      }
+    },
+    {
+      "id": "synthetic_duplicate",
+      "district": 9467,
+      "ban_du": 7241,
+      "si_sawang": 7241,
+      "expect": {
+        "sum_match": false,
+        "ban_du_share": null,
+        "site_water": null
+      }
+    },
+    {
+      "id": "missing",
+      "district": 9467,
+      "ban_du": 7241,
+      "si_sawang": null,
+      "expect": {
+        "sum_match": null,
+        "ban_du_share": null,
+        "site_water": null
+      }
+    }
+  ]
+}

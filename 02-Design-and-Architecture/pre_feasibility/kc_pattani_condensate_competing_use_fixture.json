@@ -1,0 +1,83 @@
+{
+  "source": "https://cloud-3001.lib.cmu.ac.th/knowledge/client/file/6370938b509429c2eacd296f#page=1",
+  "actual_kc_supply": null,
+  "cases": [
+    {
+      "id": "all cooling",
+      "gross": 60,
+      "cooling": 60,
+      "returned": 0,
+      "quality": true,
+      "expect": {
+        "conditional_irrigation_l": 0,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "cooling 40",
+      "gross": 60,
+      "cooling": 40,
+      "returned": 0,
+      "quality": true,
+      "expect": {
+        "conditional_irrigation_l": 20,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "cooling 40 return10",
+      "gross": 60,
+      "cooling": 40,
+      "returned": 10,
+      "quality": true,
+      "expect": {
+        "conditional_irrigation_l": 30,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "unknown return",
+      "gross": 60,
+      "cooling": 40,
+      "returned": null,
+      "quality": true,
+      "expect": {
+        "conditional_irrigation_l": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "unqualified",
+      "gross": 60,
+      "cooling": 40,
+      "returned": 10,
+      "quality": null,
+      "expect": {
+        "conditional_irrigation_l": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "gross50 cooling40",
+      "gross": 50,
+      "cooling": 40,
+      "returned": 0,
+      "quality": true,
+      "expect": {
+        "conditional_irrigation_l": 10,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "invalid duplicate",
+      "gross": 60,
+      "cooling": 70,
+      "returned": 0,
+      "quality": true,
+      "expect": {
+        "conditional_irrigation_l": null,
+        "actual_kc_supply": null
+      }
+    }
+  ]
+}

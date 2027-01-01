@@ -1,0 +1,126 @@
+{
+  "poi": {
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "Google Maps POI not parcel"
+  },
+  "actual_coverage": {
+    "point": null,
+    "route": null,
+    "parcel": null
+  },
+  "actual_recurrence": null,
+  "source_urls": [
+    "https://opendata.gistda.or.th/dataset/disasters-01",
+    "https://opendata.gistda.or.th/dataset/disasters-01/resource/6533f035-7b40-47ba-ad62-5d99fa4969e4",
+    "https://global-flood.emergency.copernicus.eu/technical-information/glofas-gfm/",
+    "https://european-flood.emergency.copernicus.eu/sites/default/files/2021-10/2021_CEMS_GFM_final-min.pdf#page=35"
+  ],
+  "cases": [
+    {
+      "id": "point-no-detection",
+      "scope": "point",
+      "coverage": "covered",
+      "detection": "none",
+      "geometry": true,
+      "expect": {
+        "synthetic_observation": "none",
+        "actual_hazard": null,
+        "actual_safe_access": null,
+        "actual_parcel_rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "route-uncovered",
+      "scope": "route",
+      "coverage": "uncovered",
+      "detection": "none",
+      "geometry": true,
+      "expect": {
+        "synthetic_observation": null,
+        "actual_hazard": null,
+        "actual_safe_access": null,
+        "actual_parcel_rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "parcel-excluded",
+      "scope": "parcel",
+      "coverage": "excluded",
+      "detection": "none",
+      "geometry": true,
+      "expect": {
+        "synthetic_observation": null,
+        "actual_hazard": null,
+        "actual_safe_access": null,
+        "actual_parcel_rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "point-detected",
+      "scope": "point",
+      "coverage": "covered",
+      "detection": "detected",
+      "geometry": true,
+      "expect": {
+        "synthetic_observation": "detected",
+        "actual_hazard": null,
+        "actual_safe_access": null,
+        "actual_parcel_rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "route-partial",
+      "scope": "route",
+      "coverage": "partial",
+      "detection": "none",
+      "geometry": true,
+      "expect": {
+        "synthetic_observation": null,
+        "actual_hazard": null,
+        "actual_safe_access": null,
+        "actual_parcel_rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "parcel-no-geometry",
+      "scope": "parcel",
+      "coverage": "covered",
+      "detection": "none",
+      "geometry": false,
+      "expect": {
+        "synthetic_observation": null,
+        "actual_hazard": null,
+        "actual_safe_access": null,
+        "actual_parcel_rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "point-no-source",
+      "scope": "point",
+      "coverage": "unknown",
+      "detection": "none",
+      "geometry": true,
+      "expect": {
+        "synthetic_observation": null,
+        "actual_hazard": null,
+        "actual_safe_access": null,
+        "actual_parcel_rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}

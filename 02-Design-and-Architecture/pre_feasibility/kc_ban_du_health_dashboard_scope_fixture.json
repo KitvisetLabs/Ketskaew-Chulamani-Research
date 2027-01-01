@@ -1,0 +1,38 @@
+{
+  "round": "KC-CF-R226",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "source": {
+    "url": "https://3doctor.hss.moph.go.th/main/rp_tambon?ampid=3113&ampn=4LiZ4Liy4LmC4Lie4LiY4Li04LmM&prov=MzE%3D&provn=4Lia4Li44Lij4Li14Lij4Lix4Lih4Lii4LmM&region=9",
+    "issuer": "Department of Health Service Support",
+    "scope": "Ban Du aggregate dashboard rows; direct view and separately indexed snapshot, no person data",
+    "snapshots": [
+      {
+        "access": "direct archived view",
+        "timestamp": "2025-05-11T04:05:44+07:00",
+        "population": 2638,
+        "families_2021": 1180,
+        "population_three_doctors": 2427,
+        "displayed_percent": 100
+      },
+      {
+        "access": "indexed snippet only; not direct view",
+        "timestamp": "2026-09-12T01:35:15+07:00",
+        "population": 2640,
+        "families_2021": 1180,
+        "population_three_doctors": 2434,
+        "displayed_percent": 100
+      }
+    ]
+  },
+  "actual_access": null,
+  "actual_coverage": null,
+  "site_health_service": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

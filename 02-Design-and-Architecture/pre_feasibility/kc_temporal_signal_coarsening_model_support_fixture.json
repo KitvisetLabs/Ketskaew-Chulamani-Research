@@ -1,0 +1,318 @@
+{
+  "scope": "Fictional coarsened signal support across stipulated association models; no observed mobility",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only, Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; original fictional extension, no source equation/raw reuse"
+  },
+  "groups": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  ],
+  "budget": 8,
+  "costs": [
+    3,
+    2
+  ],
+  "worlds": {
+    "W1": [
+      "b",
+      "d",
+      "f"
+    ],
+    "W2": [
+      "a",
+      "c",
+      "e"
+    ],
+    "W3": [
+      "b",
+      "c",
+      "f"
+    ]
+  },
+  "models": {
+    "M1": {
+      "x": "W1",
+      "y": "W2",
+      "z": "W3"
+    },
+    "M3": {
+      "x": "W3",
+      "y": "W2",
+      "z": "W1"
+    }
+  },
+  "cases": [
+    {
+      "id": "single-full",
+      "models": [
+        "M1"
+      ],
+      "cells": [
+        [
+          "x"
+        ],
+        [
+          "y"
+        ],
+        [
+          "z"
+        ]
+      ]
+    },
+    {
+      "id": "single-xz",
+      "models": [
+        "M1"
+      ],
+      "cells": [
+        [
+          "x",
+          "z"
+        ],
+        [
+          "y"
+        ]
+      ]
+    },
+    {
+      "id": "ambiguous-full",
+      "models": [
+        "M1",
+        "M3"
+      ],
+      "cells": [
+        [
+          "x"
+        ],
+        [
+          "y"
+        ],
+        [
+          "z"
+        ]
+      ]
+    },
+    {
+      "id": "ambiguous-xz",
+      "models": [
+        "M1",
+        "M3"
+      ],
+      "cells": [
+        [
+          "x",
+          "z"
+        ],
+        [
+          "y"
+        ]
+      ]
+    },
+    {
+      "id": "ambiguous-xy",
+      "models": [
+        "M1",
+        "M3"
+      ],
+      "cells": [
+        [
+          "x",
+          "y"
+        ],
+        [
+          "z"
+        ]
+      ]
+    },
+    {
+      "id": "all-coarse",
+      "models": [
+        "M1",
+        "M3"
+      ],
+      "cells": [
+        [
+          "x",
+          "y",
+          "z"
+        ]
+      ]
+    },
+    {
+      "id": "unknown-model",
+      "models": null,
+      "cells": [
+        [
+          "x"
+        ],
+        [
+          "y"
+        ],
+        [
+          "z"
+        ]
+      ]
+    },
+    {
+      "id": "incomplete-cell-map",
+      "models": [
+        "M1",
+        "M3"
+      ],
+      "cells": [
+        [
+          "x",
+          "z"
+        ]
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "id": "single-full",
+      "support": [
+        [
+          "W1"
+        ],
+        [
+          "W2"
+        ],
+        [
+          "W3"
+        ]
+      ],
+      "cell_best": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "worst": "1/2"
+    },
+    {
+      "id": "single-xz",
+      "support": [
+        [
+          "W1",
+          "W3"
+        ],
+        [
+          "W2"
+        ]
+      ],
+      "cell_best": [
+        "1/4",
+        "1/2"
+      ],
+      "worst": "1/4"
+    },
+    {
+      "id": "ambiguous-full",
+      "support": [
+        [
+          "W1",
+          "W3"
+        ],
+        [
+          "W2"
+        ],
+        [
+          "W1",
+          "W3"
+        ]
+      ],
+      "cell_best": [
+        "1/4",
+        "1/2",
+        "1/4"
+      ],
+      "worst": "1/4"
+    },
+    {
+      "id": "ambiguous-xz",
+      "support": [
+        [
+          "W1",
+          "W3"
+        ],
+        [
+          "W2"
+        ]
+      ],
+      "cell_best": [
+        "1/4",
+        "1/2"
+      ],
+      "worst": "1/4"
+    },
+    {
+      "id": "ambiguous-xy",
+      "support": [
+        [
+          "W1",
+          "W2",
+          "W3"
+        ],
+        [
+          "W1",
+          "W3"
+        ]
+      ],
+      "cell_best": [
+        "0",
+        "1/4"
+      ],
+      "worst": "0"
+    },
+    {
+      "id": "all-coarse",
+      "support": [
+        [
+          "W1",
+          "W2",
+          "W3"
+        ]
+      ],
+      "cell_best": [
+        "0"
+      ],
+      "worst": "0"
+    },
+    {
+      "id": "unknown-model",
+      "support": null,
+      "cell_best": null,
+      "worst": null
+    },
+    {
+      "id": "incomplete-cell-map",
+      "support": null,
+      "cell_best": null,
+      "worst": null
+    }
+  ],
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}

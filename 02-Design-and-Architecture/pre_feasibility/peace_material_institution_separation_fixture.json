@@ -1,0 +1,54 @@
+{
+  "source": "Casey et al 2012 DOI10.1093/qje/qje027; hypothetical gates",
+  "actual_kc_outcomes": null,
+  "cases": [
+    {
+      "id": "goods_only",
+      "material": true,
+      "institution": null,
+      "durable": null,
+      "voluntary": true,
+      "expect": "material_only"
+    },
+    {
+      "id": "both_independent",
+      "material": true,
+      "institution": true,
+      "durable": true,
+      "voluntary": true,
+      "expect": "comparative_candidate"
+    },
+    {
+      "id": "short_only",
+      "material": true,
+      "institution": true,
+      "durable": false,
+      "voluntary": true,
+      "expect": "material_only"
+    },
+    {
+      "id": "unknown_consent",
+      "material": true,
+      "institution": true,
+      "durable": true,
+      "voluntary": null,
+      "expect": "hold"
+    },
+    {
+      "id": "coerced",
+      "material": true,
+      "institution": true,
+      "durable": true,
+      "voluntary": false,
+      "expect": "stop"
+    },
+    {
+      "id": "no_material",
+      "material": false,
+      "institution": true,
+      "durable": true,
+      "voluntary": true,
+      "expect": "comparative_candidate"
+    }
+  ]
+}

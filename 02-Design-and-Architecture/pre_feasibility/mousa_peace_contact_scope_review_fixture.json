@@ -1,0 +1,49 @@
+{
+  "source": "https://poverty-action.org/sites/default/files/publications/Building-social-cohesion-between-Christians-and-Muslims-through-soccer-in-post-ISIS-Iraq.pdf#page=3",
+  "status": "published_study_aggregate_report",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "team_next_season",
+      "context": "within",
+      "pp": 13,
+      "p_reported": "0.044",
+      "expect": "reported_bounded_effect"
+    },
+    {
+      "id": "sportsmanship_vote",
+      "context": "within",
+      "pp": 26,
+      "p_reported": "0.003",
+      "expect": "reported_bounded_effect"
+    },
+    {
+      "id": "training_6mo",
+      "context": "within",
+      "pp": 49,
+      "p_reported": "<0.001",
+      "expect": "reported_bounded_effect"
+    },
+    {
+      "id": "mixed_event",
+      "context": "outside",
+      "pp": null,
+      "p_reported": null,
+      "expect": "not_detected_not_zero"
+    },
+    {
+      "id": "restaurant",
+      "context": "outside",
+      "pp": null,
+      "p_reported": null,
+      "expect": "not_detected_not_zero"
+    },
+    {
+      "id": "broader_world_peace",
+      "context": "not_measured",
+      "pp": null,
+      "p_reported": null,
+      "expect": "not_measured"
+    }
+  ]
+}

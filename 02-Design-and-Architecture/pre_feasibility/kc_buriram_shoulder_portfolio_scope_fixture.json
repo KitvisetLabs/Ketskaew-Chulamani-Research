@@ -1,0 +1,120 @@
+{
+  "round": "KC-CF-R244",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "year_be": 2566,
+  "reported_shoulder_activity_thb": 239000000,
+  "rows": [
+    {
+      "road": "BR.4017",
+      "quantity_place": 2,
+      "budget_thb": 40000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    },
+    {
+      "road": "BR.3001",
+      "quantity_place": 2,
+      "budget_thb": 25000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    },
+    {
+      "road": "BR.4056",
+      "quantity_place": 1,
+      "budget_thb": 13000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    },
+    {
+      "road": "BR.4013",
+      "quantity_place": 1,
+      "budget_thb": 20000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    },
+    {
+      "road": "BR.5053",
+      "quantity_place": 1,
+      "budget_thb": 10000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    },
+    {
+      "road": "BR.3005",
+      "quantity_place": 2,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    },
+    {
+      "road": "BR.3052",
+      "quantity_place": 2,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    },
+    {
+      "road": "BR.3070",
+      "quantity_place": 1,
+      "budget_thb": 12000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    },
+    {
+      "road": "BR.5045",
+      "quantity_place": 2,
+      "budget_thb": 15000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "road": "BR.4065",
+      "quantity_place": 1,
+      "budget_thb": 10000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "road": "BR.4059",
+      "quantity_place": 1,
+      "budget_thb": 12000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "road": "BR.4072",
+      "quantity_place": 1,
+      "budget_thb": 12000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "road": "BR.4057",
+      "quantity_place": 1,
+      "budget_thb": 10000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "road": "BR.2055",
+      "quantity_place": 1,
+      "budget_thb": 10000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "road": "BR.4043",
+      "quantity_place": 1,
+      "budget_thb": 10000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "road": "BR.4042",
+      "quantity_place": 1,
+      "budget_thb": 10000000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    }
+  ],
+  "prior_community_br5045": {
+    "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42",
+    "quantity_place": 1,
+    "budget_thb": 15000000
+  },
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

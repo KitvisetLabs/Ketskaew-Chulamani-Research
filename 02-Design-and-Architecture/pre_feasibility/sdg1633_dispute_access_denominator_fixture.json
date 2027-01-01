@@ -1,0 +1,75 @@
+{
+  "source": "https://unstats.un.org/sdgs/metadata/files/Metadata-16-03-03.pdf",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "all_disputes",
+      "disputes": 100,
+      "access": 50,
+      "voluntary": 0,
+      "unknown": 0,
+      "expect": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "id": "documented_voluntary",
+      "disputes": 100,
+      "access": 50,
+      "voluntary": 25,
+      "unknown": 0,
+      "expect": [
+        "2/3",
+        "2/3"
+      ]
+    },
+    {
+      "id": "uncertain_reason",
+      "disputes": 100,
+      "access": 50,
+      "voluntary": 0,
+      "unknown": 25,
+      "expect": [
+        "1/2",
+        "2/3"
+      ]
+    },
+    {
+      "id": "involuntary_barriers",
+      "disputes": 100,
+      "access": 50,
+      "voluntary": 0,
+      "unknown": 0,
+      "expect": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "id": "all_voluntary",
+      "disputes": 25,
+      "access": 0,
+      "voluntary": 25,
+      "unknown": 0,
+      "expect": null
+    },
+    {
+      "id": "impossible_overlap",
+      "disputes": 100,
+      "access": 90,
+      "voluntary": 20,
+      "unknown": 0,
+      "expect": null
+    },
+    {
+      "id": "missing_reason_count",
+      "disputes": 100,
+      "access": 50,
+      "voluntary": null,
+      "unknown": 0,
+      "expect": null
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "scope": "Historical civilian Buriram road-geometry category planned allocation, not engineering or actual works",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "source64": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28",
+    "heading": 70700000,
+    "rows": [
+      [
+        "BR3020",
+        9900000
+      ],
+      [
+        "BR3033",
+        9900000
+      ],
+      [
+        "BR4059",
+        9900000
+      ],
+      [
+        "BR5053",
+        9000000
+      ],
+      [
+        "BR4032",
+        20000000
+      ],
+      [
+        "BR4060",
+        12000000
+      ]
+    ]
+  },
+  "source65": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+    "heading": 15000000,
+    "rows": [
+      [
+        "BR4034",
+        15000000
+      ]
+    ]
+  },
+  "source66": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41",
+    "heading": 15000000,
+    "rows": [
+      [
+        "BR4023",
+        15000000
+      ]
+    ]
+  },
+  "publisher": "สำนักงบประมาณ",
+  "unit": "one planned แห่ง per row; nominal THB",
+  "rights": "Public numeric facts only; no source image reproduction or license assertion",
+  "expected": {
+    "residuals": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      6,
+      1,
+      1
+    ],
+    "planned_units": [
+      6,
+      1,
+      1
+    ],
+    "common64_65": [],
+    "common64_66": [],
+    "common65_66": [],
+    "equal65_66_heading": true
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

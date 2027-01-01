@@ -1,0 +1,96 @@
+{
+  "source": "https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-01.pdf",
+  "status": "verification_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "short_path",
+      "edges": [
+        [
+          "home",
+          "gate",
+          300
+        ]
+      ],
+      "open": true,
+      "expect": 300
+    },
+    {
+      "id": "detour",
+      "edges": [
+        [
+          "home",
+          "junction",
+          250
+        ],
+        [
+          "junction",
+          "gate",
+          250
+        ]
+      ],
+      "open": true,
+      "expect": 500
+    },
+    {
+      "id": "barrier",
+      "edges": [
+        [
+          "home",
+          "junction",
+          200
+        ]
+      ],
+      "open": true,
+      "expect": null
+    },
+    {
+      "id": "unknown_public_access",
+      "edges": [
+        [
+          "home",
+          "gate",
+          100
+        ]
+      ],
+      "open": null,
+      "expect": null
+    },
+    {
+      "id": "not_public",
+      "edges": [
+        [
+          "home",
+          "gate",
+          100
+        ]
+      ],
+      "open": false,
+      "expect": null
+    },
+    {
+      "id": "exact_boundary",
+      "edges": [
+        [
+          "home",
+          "gate",
+          400
+        ]
+      ],
+      "open": true,
+      "expect": 400
+    },
+    {
+      "id": "negative_distance",
+      "edges": [
+        [
+          "home",
+          "gate",
+          -1
+        ]
+      ],
+      "open": true,
+      "expect": null
+    }
+  ]
+}

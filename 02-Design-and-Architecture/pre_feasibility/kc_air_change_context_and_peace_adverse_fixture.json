@@ -1,0 +1,53 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "cross_room_context",
+      "kind": "air",
+      "a_peak": 1243,
+      "b_peak": 5310,
+      "a_ach_hi": 0.37,
+      "b_ach_lo": 0.81,
+      "a_occupancy": 73,
+      "b_occupancy": 175,
+      "expect": {
+        "higher_ach": true,
+        "higher_peak": true,
+        "different_occupancy": true,
+        "causal_rank": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "matched_occupancy_still_no_causal",
+      "kind": "air",
+      "a_peak": 1243,
+      "b_peak": 5310,
+      "a_ach_hi": 0.37,
+      "b_ach_lo": 0.81,
+      "a_occupancy": 73,
+      "b_occupancy": 73,
+      "expect": {
+        "higher_ach": true,
+        "higher_peak": true,
+        "different_occupancy": false,
+        "causal_rank": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "peace_overall_adverse",
+      "kind": "peace",
+      "liberia": 997,
+      "ghana": 1390,
+      "reported_adverse": true,
+      "donation_null": true,
+      "expect": {
+        "activity_sample": 2387,
+        "endpoint_n": null,
+        "harm_hold": true,
+        "efficacy": false
+      }
+    }
+  ]
+}

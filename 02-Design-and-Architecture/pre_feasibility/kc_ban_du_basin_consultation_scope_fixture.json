@@ -1,0 +1,119 @@
+{
+  "source_urls": [
+    "https://backofficeminisite.disaster.go.th/apiv1/apps/minisite_directing/194/content/33376/download?filename=77a5f7e66eb6da347f6ea70913025cdf.pdf#page=4",
+    "https://mahasarakham.prd.go.th/th/file/get/file/20210730c334a35fc59897a146acd60f1ef52293151304.pdf#page=5",
+    "https://kkpao.go.th/kkpao/news/12322"
+  ],
+  "regional_river_length_km_approx": 53,
+  "regional_2021_consultation_participants": 424,
+  "award_title_thb": 462600,
+  "actual_site_supply": null,
+  "actual_consent": null,
+  "cases": [
+    {
+      "id": "official-baseline",
+      "kind": "regional-description",
+      "matched": true,
+      "completion": false,
+      "refused": false,
+      "expect": {
+        "historical_context": true,
+        "synthetic_completion_match": false,
+        "consent_or_rights": null,
+        "actual_site_water": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "meeting-is-not-consent",
+      "kind": "meeting-report",
+      "matched": true,
+      "completion": false,
+      "refused": false,
+      "expect": {
+        "historical_context": true,
+        "synthetic_completion_match": false,
+        "consent_or_rights": null,
+        "actual_site_water": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "proposal-is-not-completion",
+      "kind": "proposal",
+      "matched": true,
+      "completion": false,
+      "refused": false,
+      "expect": {
+        "historical_context": true,
+        "synthetic_completion_match": false,
+        "consent_or_rights": null,
+        "actual_site_water": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "award-is-not-completion",
+      "kind": "award",
+      "matched": true,
+      "completion": false,
+      "refused": false,
+      "expect": {
+        "historical_context": true,
+        "synthetic_completion_match": false,
+        "consent_or_rights": null,
+        "actual_site_water": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-matched-completion",
+      "kind": "completion",
+      "matched": true,
+      "completion": true,
+      "refused": false,
+      "expect": {
+        "historical_context": true,
+        "synthetic_completion_match": true,
+        "consent_or_rights": null,
+        "actual_site_water": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-wrong-area",
+      "kind": "completion",
+      "matched": false,
+      "completion": true,
+      "refused": false,
+      "expect": {
+        "historical_context": true,
+        "synthetic_completion_match": false,
+        "consent_or_rights": null,
+        "actual_site_water": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-refusal",
+      "kind": "completion",
+      "matched": true,
+      "completion": true,
+      "refused": true,
+      "expect": {
+        "historical_context": true,
+        "synthetic_completion_match": true,
+        "consent_or_rights": null,
+        "actual_site_water": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}

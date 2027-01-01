@@ -1,0 +1,61 @@
+{
+  "source": "Hidrobo et al 2026 primary Table1 and Results",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "combined_mental",
+      "effect": 0.095,
+      "se": 0.063,
+      "voluntary": true,
+      "expect": [
+        -0.02848,
+        0.21848,
+        "compare_only"
+      ]
+    },
+    {
+      "id": "combined_economic",
+      "effect": 0.234,
+      "se": 0.046,
+      "voluntary": true,
+      "expect": [
+        0.14384,
+        0.32416,
+        "compare_only"
+      ]
+    },
+    {
+      "id": "therapy_time",
+      "effect": -0.05,
+      "se": 0.022,
+      "voluntary": true,
+      "expect": [
+        -0.09312,
+        -0.00688,
+        "compare_only"
+      ]
+    },
+    {
+      "id": "rights_denied",
+      "effect": 0.234,
+      "se": 0.046,
+      "voluntary": false,
+      "expect": [
+        0.14384,
+        0.32416,
+        "stop"
+      ]
+    },
+    {
+      "id": "unknown_rights",
+      "effect": 0.234,
+      "se": 0.046,
+      "voluntary": null,
+      "expect": [
+        0.14384,
+        0.32416,
+        "hold"
+      ]
+    }
+  ]
+}

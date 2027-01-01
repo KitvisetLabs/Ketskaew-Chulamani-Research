@@ -1,0 +1,73 @@
+{
+  "source": "https://doi.org/10.1017/S0003055418000151",
+  "kind": "synthetic gate on aggregate source facts",
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "abstract comparison",
+      "contrast": true,
+      "baseline": false,
+      "attitudes": true,
+      "rights": null,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "adverse homogeneous arm",
+      "contrast": true,
+      "baseline": false,
+      "attitudes": true,
+      "rights": false,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "positive only vs adverse arm",
+      "contrast": true,
+      "baseline": false,
+      "attitudes": false,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "missing comparator",
+      "contrast": null,
+      "baseline": true,
+      "attitudes": true,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "rights refusal",
+      "contrast": true,
+      "baseline": true,
+      "attitudes": true,
+      "rights": false,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "hypothetical complete",
+      "contrast": true,
+      "baseline": true,
+      "attitudes": true,
+      "rights": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    }
+  ]
+}

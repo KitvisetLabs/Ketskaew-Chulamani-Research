@@ -1,0 +1,135 @@
+{
+  "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1c3e206abc5d7836815985366c5b81ebe188899c/datasets/drive-import/records/finance/LM-002-chulamani-financial-plan.jsonl#L437-L447",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "synthetic_positive",
+      "participants": 20,
+      "beneficiaries": 10,
+      "active": 20,
+      "complaints": 2,
+      "harm": false,
+      "coercion": false,
+      "consent": true,
+      "claims": true,
+      "expect": [
+        "review_only",
+        "1/2",
+        "1/10"
+      ]
+    },
+    {
+      "id": "no_denominator",
+      "participants": 0,
+      "beneficiaries": 0,
+      "active": 0,
+      "complaints": 0,
+      "harm": false,
+      "coercion": false,
+      "consent": true,
+      "claims": true,
+      "expect": [
+        "hold",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "not_independently_counted",
+      "participants": 20,
+      "beneficiaries": null,
+      "active": 20,
+      "complaints": 0,
+      "harm": false,
+      "coercion": false,
+      "consent": true,
+      "claims": true,
+      "expect": [
+        "hold",
+        null,
+        "0"
+      ]
+    },
+    {
+      "id": "severe_harm",
+      "participants": 20,
+      "beneficiaries": 18,
+      "active": 20,
+      "complaints": 0,
+      "harm": true,
+      "coercion": false,
+      "consent": true,
+      "claims": true,
+      "expect": [
+        "stop",
+        "9/10",
+        "0"
+      ]
+    },
+    {
+      "id": "coercion",
+      "participants": 20,
+      "beneficiaries": 18,
+      "active": 20,
+      "complaints": 0,
+      "harm": false,
+      "coercion": true,
+      "consent": false,
+      "claims": true,
+      "expect": [
+        "stop",
+        "9/10",
+        "0"
+      ]
+    },
+    {
+      "id": "supernatural_misclaim",
+      "participants": 20,
+      "beneficiaries": 20,
+      "active": 20,
+      "complaints": 0,
+      "harm": false,
+      "coercion": false,
+      "consent": true,
+      "claims": false,
+      "expect": [
+        "stop",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "id": "unresolved_harm",
+      "participants": 20,
+      "beneficiaries": 20,
+      "active": 20,
+      "complaints": 0,
+      "harm": null,
+      "coercion": false,
+      "consent": true,
+      "claims": true,
+      "expect": [
+        "hold",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "id": "count_mismatch",
+      "participants": 20,
+      "beneficiaries": 21,
+      "active": 20,
+      "complaints": 0,
+      "harm": false,
+      "coercion": false,
+      "consent": true,
+      "claims": true,
+      "expect": [
+        "hold",
+        null,
+        "0"
+      ]
+    }
+  ]
+}

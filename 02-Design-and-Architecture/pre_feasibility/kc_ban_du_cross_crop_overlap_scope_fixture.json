@@ -1,0 +1,71 @@
+{
+  "sources": [
+    "https://e-library.ldd.go.th/library/Ebook/bib10580.pdf#page=31",
+    "https://e-library.ldd.go.th/library/Ebook/bib10580.pdf#page=39",
+    "https://e-library.ldd.go.th/library/Ebook/bib10580.pdf#page=55"
+  ],
+  "historical_totals": [
+    131293,
+    131302,
+    131302
+  ],
+  "cases": [
+    {
+      "id": "historical-crop-sums",
+      "values": [
+        5188,
+        9909,
+        93974
+      ],
+      "common_scope": false,
+      "expect": {
+        "naive_sum": 109071,
+        "conditional_union_bounds": null,
+        "actual_unique_land": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-common-exact",
+      "values": [
+        5188,
+        9909,
+        93974
+      ],
+      "common_scope": true,
+      "expect": {
+        "naive_sum": 109071,
+        "conditional_union_bounds": [
+          93974,
+          109071
+        ],
+        "actual_unique_land": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-overlap-complete",
+      "values": [
+        10,
+        10,
+        10
+      ],
+      "common_scope": true,
+      "expect": {
+        "naive_sum": 30,
+        "conditional_union_bounds": [
+          10,
+          30
+        ],
+        "actual_unique_land": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}

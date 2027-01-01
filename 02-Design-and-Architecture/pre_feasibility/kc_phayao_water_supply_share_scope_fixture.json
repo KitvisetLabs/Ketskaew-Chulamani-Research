@@ -1,0 +1,32 @@
+{
+  "source": "University of Phayao official Water Supply and Loss Management",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "published",
+      "internal": 282997,
+      "external": 67898,
+      "printed_internal": 79,
+      "printed_external": 19.35,
+      "expect": [
+        350895,
+        80.65,
+        19.35,
+        1.65
+      ]
+    },
+    {
+      "id": "toy_matched",
+      "internal": 79,
+      "external": 21,
+      "printed_internal": 79,
+      "printed_external": 21,
+      "expect": [
+        100,
+        79,
+        21,
+        0
+      ]
+    }
+  ]
+}

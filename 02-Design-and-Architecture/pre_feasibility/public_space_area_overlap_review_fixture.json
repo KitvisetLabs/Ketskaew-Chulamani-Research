@@ -1,0 +1,108 @@
+{
+  "source": "https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-01.pdf",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "verified_nonoverlap",
+      "total": 100,
+      "areas": [
+        [
+          "park",
+          20,
+          "open",
+          true
+        ],
+        [
+          "road",
+          15,
+          "street",
+          true
+        ]
+      ],
+      "expect": "7/20"
+    },
+    {
+      "id": "park_double_count",
+      "total": 100,
+      "areas": [
+        [
+          "park",
+          20,
+          "open",
+          true
+        ],
+        [
+          "park",
+          20,
+          "street",
+          true
+        ]
+      ],
+      "expect": null
+    },
+    {
+      "id": "proposed_road",
+      "total": 100,
+      "areas": [
+        [
+          "park",
+          20,
+          "open",
+          true
+        ],
+        [
+          "future",
+          15,
+          "street",
+          false
+        ]
+      ],
+      "expect": "1/5"
+    },
+    {
+      "id": "uncertain_open",
+      "total": 100,
+      "areas": [
+        [
+          "park",
+          20,
+          "open",
+          null
+        ]
+      ],
+      "expect": null
+    },
+    {
+      "id": "over_total",
+      "total": 100,
+      "areas": [
+        [
+          "park",
+          70,
+          "open",
+          true
+        ],
+        [
+          "road",
+          50,
+          "street",
+          true
+        ]
+      ],
+      "expect": null
+    },
+    {
+      "id": "zero_total",
+      "total": 0,
+      "areas": [],
+      "expect": null
+    },
+    {
+      "id": "empty_verified_inventory",
+      "total": 100,
+      "areas": [],
+      "expect": null
+    }
+  ]
+}

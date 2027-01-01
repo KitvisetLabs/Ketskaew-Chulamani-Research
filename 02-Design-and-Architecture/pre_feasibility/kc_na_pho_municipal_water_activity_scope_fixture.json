@@ -1,0 +1,68 @@
+{
+  "task": "KC-CF-R219",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "issuer": "Na Pho Municipality",
+      "url": "https://naphomuni.go.th/public/list/data/detail/id//menu/1559/searchdata/search/keysearch/",
+      "scope": "direct public activity index; individual pages inaccessible",
+      "accessed": "2026-12-31",
+      "license": "Unknown, paraphrase factual metadata only"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2020-08-19",
+      "id": "2019",
+      "scope": "Nong Waeng Ban Hua Khua waterworks construction inspection",
+      "record_type": "inspection",
+      "url": "https://naphomuni.go.th/public/list/data/detail/id/2019/menu/1559",
+      "full_page_access": false,
+      "asset_id": null,
+      "actual_water_delivery_m3": null
+    },
+    {
+      "date": "2020-11-06",
+      "id": "2079",
+      "scope": "Nong Fai Mai to Nong Waeng damaged transmission-line maintenance",
+      "record_type": "maintenance",
+      "url": "https://naphomuni.go.th/public/list/data/detail/id/2079/menu/1559",
+      "full_page_access": false,
+      "asset_id": null,
+      "actual_water_delivery_m3": null
+    },
+    {
+      "date": "2021-08-17",
+      "id": "2149",
+      "scope": "Huai Lam Phang Chu leak repair and pump installation activity",
+      "record_type": "installation_activity",
+      "url": "https://naphomuni.go.th/public/list/data/detail/id/2149/menu/1559",
+      "full_page_access": false,
+      "asset_id": null,
+      "actual_water_delivery_m3": null
+    }
+  ],
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_scope": {
+    "site_stock": null,
+    "site_delivery": null,
+    "water_quality": null,
+    "rights": null,
+    "permit": null,
+    "efficacy": null
+  },
+  "expected": {
+    "activity_records": 3,
+    "distinct_activity_types": 3,
+    "documentary_date_gaps_days": [
+      79,
+      284
+    ],
+    "verified_asset_matches": 0,
+    "verified_dated_delivery": 0,
+    "site_supply": null
+  }
+}

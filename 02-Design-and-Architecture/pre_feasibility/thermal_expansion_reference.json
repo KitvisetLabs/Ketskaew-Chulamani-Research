@@ -1,0 +1,77 @@
+{
+  "id": "KC-CF-R15",
+  "status": "published material property reference comparison; no assembly/joint design",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "creator": "Pilkington North America, Inc.",
+      "url": "https://www.pilkington.com/-/media/pilkington/site-content/usa/window-manufacturers/technical-bulletins/ats-129---properties-of-soda-lime-silica-float-glass.pdf",
+      "version": "ATS-129 Properties of Soda-Lime-Silica Float Glass, p.2; revision 2025-04-29 p.4; accessed 2026-12-29",
+      "rights": "Manufacturer reference only, no proprietary tables/figures/adaptations copied",
+      "point": "Reference linear thermal expansion 8.3e-6 mm/mm/°C averaged 75–575°F; not proposed glass assembly, no warranty or design approval"
+    },
+    {
+      "creator": "Palram Industries Ltd",
+      "url": "https://www.palram.com/au/wp-content/uploads/sites/3/2020/03/PALSUN_En_Technical_Guide_Feb2016.pdf",
+      "version": "PALSUN Technical Guide Feb 2016 p.4 physical properties, accessed 2026-12-29",
+      "rights": "Manufacturer reference only, no proprietary tables/figures/installation dimensions copied",
+      "point": "3mm PALSUN/PALTUF sheet reference ASTM D696, coefficient 0.065 mm/m/°C; separate grade/conditions from R05 CS coil stock"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/bfc8cb6ebde21cffff3b271618daa9b37ac2a7c9/02-Design-and-Architecture/pre_feasibility/transparent_material_reference.json",
+      "version": "bfc8cb6ebde21cffff3b271618daa9b37ac2a7c9",
+      "rights": "Apache-2.0 authorized originals; external sources retain terms",
+      "accessed": "2026-12-29",
+      "point": "C09 material literature reference; not selected grade or actual structural assembly"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Different material conditions and interface dependencies as analogy; not engineering proof."
+  },
+  "references": {
+    "glass": {
+      "coefficient": "0.0000083",
+      "unit": "mm/mm/C"
+    },
+    "polycarbonate": {
+      "coefficient": "0.065",
+      "unit": "mm/m/C"
+    }
+  },
+  "expected_normalized": {
+    "glass_mm_m_C": "0.0083",
+    "pc_mm_m_C": "0.0650",
+    "reference_coefficient_ratio": "7.83"
+  },
+  "actual": {
+    "selected_assembly": null,
+    "site_temperature_range": null,
+    "temperature_gradient": null,
+    "solar_exposure": null,
+    "actual_panel_length": null,
+    "actual_frame_coefficient": null,
+    "joint_clearance": null,
+    "thermal_stress": null,
+    "signed_review": null
+  },
+  "required_evidence": [
+    "Exact grade/laminate, coating and relevant temperature range",
+    "Actual panel curvature/geometry/solar exposure and thermal gradient",
+    "Frame material and boundary conditions",
+    "Tested joint/mounting compatibility and durability",
+    "Competent structural, thermal, fire, public safety and maintenance review",
+    "Reviewed drawing and measured takeoff before cost or material order"
+  ]
+}

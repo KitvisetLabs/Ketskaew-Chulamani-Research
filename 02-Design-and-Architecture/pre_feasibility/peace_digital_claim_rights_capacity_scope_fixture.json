@@ -1,0 +1,51 @@
+{
+  "source": "Franke et al 2025 primary Results/Discussion",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "reported_mixed",
+      "benefit": true,
+      "capacity": true,
+      "detention": true,
+      "cost_ok": true,
+      "rights": false,
+      "expect": "stop"
+    },
+    {
+      "id": "uncertain_detention",
+      "benefit": true,
+      "capacity": true,
+      "detention": null,
+      "cost_ok": true,
+      "rights": true,
+      "expect": "hold"
+    },
+    {
+      "id": "capacity_adverse",
+      "benefit": true,
+      "capacity": false,
+      "detention": false,
+      "cost_ok": true,
+      "rights": true,
+      "expect": "adverse"
+    },
+    {
+      "id": "toy_positive",
+      "benefit": true,
+      "capacity": true,
+      "detention": false,
+      "cost_ok": true,
+      "rights": true,
+      "expect": "compare_only"
+    },
+    {
+      "id": "unknown_rights",
+      "benefit": true,
+      "capacity": true,
+      "detention": false,
+      "cost_ok": true,
+      "rights": null,
+      "expect": "hold"
+    }
+  ]
+}

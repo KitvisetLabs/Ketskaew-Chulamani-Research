@@ -1,0 +1,124 @@
+{
+  "schema": "research evidence gate only",
+  "cases": [
+    {
+      "id": "M108-metadata-only",
+      "area_km2": 1190.85,
+      "station_match": true,
+      "trend_aligned": null,
+      "cross_section_known": null,
+      "cross_section_changed": null,
+      "range_covered": null,
+      "expect": {
+        "small_catchment_class": true,
+        "historical_points_reviewable": false,
+        "current_discharge": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-small-same-section",
+      "area_km2": 1190.85,
+      "station_match": true,
+      "trend_aligned": true,
+      "cross_section_known": true,
+      "cross_section_changed": false,
+      "range_covered": true,
+      "expect": {
+        "small_catchment_class": true,
+        "historical_points_reviewable": true,
+        "current_discharge": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-small-changed",
+      "area_km2": 1190.85,
+      "station_match": true,
+      "trend_aligned": true,
+      "cross_section_known": true,
+      "cross_section_changed": true,
+      "range_covered": true,
+      "expect": {
+        "small_catchment_class": true,
+        "historical_points_reviewable": false,
+        "current_discharge": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-small-missing-range",
+      "area_km2": 1190.85,
+      "station_match": true,
+      "trend_aligned": true,
+      "cross_section_known": true,
+      "cross_section_changed": false,
+      "range_covered": null,
+      "expect": {
+        "small_catchment_class": true,
+        "historical_points_reviewable": false,
+        "current_discharge": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-boundary",
+      "area_km2": 1500,
+      "station_match": true,
+      "trend_aligned": true,
+      "cross_section_known": true,
+      "cross_section_changed": true,
+      "range_covered": true,
+      "expect": {
+        "small_catchment_class": true,
+        "historical_points_reviewable": false,
+        "current_discharge": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-larger",
+      "area_km2": 1500.01,
+      "station_match": true,
+      "trend_aligned": true,
+      "cross_section_known": true,
+      "cross_section_changed": true,
+      "range_covered": true,
+      "expect": {
+        "small_catchment_class": false,
+        "historical_points_reviewable": true,
+        "current_discharge": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "M112-quarantine",
+      "area_km2": 1226.95,
+      "station_match": false,
+      "trend_aligned": true,
+      "cross_section_known": true,
+      "cross_section_changed": false,
+      "range_covered": true,
+      "expect": {
+        "small_catchment_class": true,
+        "historical_points_reviewable": false,
+        "current_discharge": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    }
+  ]
+}

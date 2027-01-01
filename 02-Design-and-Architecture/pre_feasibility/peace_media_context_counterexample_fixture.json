@@ -1,0 +1,49 @@
+{
+  "source": "https://doi.org/10.1037/a0011989",
+  "status": "published_abstract_scope",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "rwanda_norms",
+      "setting": "Rwanda",
+      "outcome": "perceived_norms",
+      "direction": "reported_change",
+      "expect": "bounded_positive"
+    },
+    {
+      "id": "rwanda_behavior",
+      "setting": "Rwanda",
+      "outcome": "behavior",
+      "direction": "reported_change",
+      "expect": "bounded_positive"
+    },
+    {
+      "id": "rwanda_belief",
+      "setting": "Rwanda",
+      "outcome": "private_beliefs",
+      "direction": "little_change",
+      "expect": "limited_evidence"
+    },
+    {
+      "id": "drc_discussion",
+      "setting": "DRC",
+      "outcome": "discussion",
+      "direction": "more",
+      "expect": "metric_not_peace"
+    },
+    {
+      "id": "drc_hostility",
+      "setting": "DRC",
+      "outcome": "tolerance_or_help",
+      "direction": "adverse",
+      "expect": "stop_review"
+    },
+    {
+      "id": "kc_outcome",
+      "setting": "KC",
+      "outcome": "peace",
+      "direction": "unmeasured",
+      "expect": "unmeasured"
+    }
+  ]
+}

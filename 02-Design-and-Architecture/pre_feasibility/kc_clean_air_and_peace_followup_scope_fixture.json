@@ -1,0 +1,44 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "pm_mode_bounds",
+      "kind": "physical",
+      "baseline": [
+        9,
+        10
+      ],
+      "comparison": 2,
+      "expect": {
+        "difference": [
+          7,
+          8
+        ],
+        "conditional_pct": [
+          77.78,
+          80
+        ],
+        "exact_co2_delta": null,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "linked_mediation_round",
+      "kind": "peace",
+      "prior_communities": 88,
+      "followup_communities": 88,
+      "comparison": 41,
+      "mediation": 19,
+      "both": 10.4,
+      "expect": {
+        "independent_trial_count": null,
+        "mediation_delta_pp": -22,
+        "both_delta_pp": -30.6,
+        "added_dialogue_arithmetic_pp": -8.6,
+        "added_dialogue_effect": null,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}

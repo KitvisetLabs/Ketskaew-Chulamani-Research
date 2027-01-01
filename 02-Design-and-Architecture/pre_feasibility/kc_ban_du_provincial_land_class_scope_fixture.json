@@ -1,0 +1,67 @@
+{
+  "source_urls": [
+    "https://orgweb.ldd.go.th/sources/img/part_yearsreport/FILES_10004_2566_6641c078b1289.pdf#page=10",
+    "https://orgweb.ldd.go.th/sources/img/part_yearsreport/FILES_10004_2566_6641c078b1289.pdf#page=11",
+    "https://sql.ldd.go.th/ldddata/mapsoilB1.html"
+  ],
+  "cases": [
+    {
+      "id": "historical-province",
+      "land": [
+        481217,
+        3172989,
+        1196358,
+        535588,
+        26614,
+        2767,
+        14130,
+        5988,
+        2179,
+        621262,
+        287657,
+        104429
+      ],
+      "land_total": 6451178,
+      "a1": 3172989,
+      "rice": [
+        151158,
+        1779639,
+        1158106,
+        118162
+      ],
+      "rice_total": 3207064,
+      "expect": {
+        "land_residual": 0,
+        "rice_residual": 1,
+        "reported_difference": 34075,
+        "actual_overlap": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-matching-numbers",
+      "land": [
+        10,
+        10
+      ],
+      "land_total": 20,
+      "a1": 10,
+      "rice": [
+        5,
+        5
+      ],
+      "rice_total": 10,
+      "expect": {
+        "land_residual": 0,
+        "rice_residual": 0,
+        "reported_difference": 0,
+        "actual_overlap": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}

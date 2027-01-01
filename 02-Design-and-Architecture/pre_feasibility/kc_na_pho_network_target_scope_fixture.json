@@ -1,0 +1,72 @@
+{
+  "round": "KC-CF-R225",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "source": {
+    "url": "https://mhc9.dmh.go.th/newweb/public/e-reports/data-catalog/dataset_11_09_11/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%97%E0%B8%B5%E0%B9%88%209",
+    "scope": "Mental Health Center 9 network activity areas; target counts and activity dates, not unique attendees or outcomes",
+    "rows": [
+      {
+        "id": 239,
+        "name": "Na Pho",
+        "tambon": "Na Pho",
+        "target": 30,
+        "date": "2022-02-02"
+      },
+      {
+        "id": 240,
+        "name": "Don Klang",
+        "tambon": "Ban Ku",
+        "target": 30,
+        "date": "2022-02-09"
+      },
+      {
+        "id": 241,
+        "name": "Na Lek",
+        "tambon": "Ban Du",
+        "target": 30,
+        "date": "2022-02-08"
+      },
+      {
+        "id": 242,
+        "name": "Hua Chang",
+        "tambon": "Ban Du",
+        "target": 30,
+        "date": "2022-02-10"
+      },
+      {
+        "id": 243,
+        "name": "Nong Waeng",
+        "tambon": "Don Kok",
+        "target": 30,
+        "date": "2022-02-10"
+      },
+      {
+        "id": 244,
+        "name": "Nong Bua",
+        "tambon": "Don Kok",
+        "target": 30,
+        "date": "2022-02-07"
+      }
+    ]
+  },
+  "comparison": {
+    "source": "https://www.dtam.moph.go.th/wp-content/uploads/dtam-ann/2026/ann0052-1.pdf#page=160",
+    "selected_names": [
+      "Na Pho",
+      "Na Lek",
+      "Hua Chang",
+      "Nong Waeng"
+    ]
+  },
+  "actual_participants": null,
+  "actual_outcomes": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

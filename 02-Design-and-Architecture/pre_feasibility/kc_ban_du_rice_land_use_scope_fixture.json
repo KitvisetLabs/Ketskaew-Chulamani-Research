@@ -1,0 +1,103 @@
+{
+  "source_url": "https://e-library.ldd.go.th/library/Ebook/bib10580.pdf#page=55",
+  "printed_table": 3,
+  "printed_page": 8,
+  "cases": [
+    {
+      "id": "rice-historical",
+      "potential": [
+        12058,
+        25251,
+        77130,
+        16854
+      ],
+      "planted": [
+        8435,
+        23686,
+        61851,
+        7956
+      ],
+      "remain": [
+        3623,
+        1565,
+        null,
+        null
+      ],
+      "expect": {
+        "total_potential": 131293,
+        "total_planted": 101928,
+        "all_difference": 29365,
+        "selected_remaining": 5188,
+        "excluded_difference": 24177,
+        "actual_available_land": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-zero-remaining",
+      "potential": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "planted": [
+        10,
+        10,
+        0,
+        0
+      ],
+      "remain": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "expect": {
+        "total_potential": 40,
+        "total_planted": 20,
+        "all_difference": 20,
+        "selected_remaining": 0,
+        "excluded_difference": 20,
+        "actual_available_land": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-missing-s1",
+      "potential": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "planted": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "remain": [
+        null,
+        5,
+        null,
+        null
+      ],
+      "expect": {
+        "total_potential": 40,
+        "total_planted": 20,
+        "all_difference": 20,
+        "selected_remaining": null,
+        "excluded_difference": null,
+        "actual_available_land": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}

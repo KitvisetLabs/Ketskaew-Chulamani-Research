@@ -27,3 +27,1364 @@ jobs:
           python scripts/validate_dataset.py
           python scripts/validate_m2_site_baseline.py
           python -m unittest discover -s scripts -p 'test_m2_site_baseline.py' -v
+      - name: Check construction pre-feasibility evidence and synthetic water balance
+        run: |
+          python scripts/validate_construction_prefeasibility.py
+          python -m unittest discover -s scripts -p 'test_construction_prefeasibility.py' -v
+      - name: Check requirement-to-cost trace and missing-data behavior
+        run: |
+          python scripts/validate_requirement_cost_trace.py
+          python -m unittest discover -s scripts -p 'test_requirement_cost_trace.py' -v
+      - name: Verify construction evidence request coverage and receipt metadata
+        run: |
+          python scripts/validate_evidence_request_plan.py
+          python -m unittest discover -s scripts -p 'test_evidence_request_plan.py' -v
+      - name: Check Abhidhamma research crosswalk and synthetic access arithmetic
+        run: |
+          python scripts/analyze_abhidhamma_crosswalk.py
+          python -m unittest discover -s scripts -p 'test_abhidhamma_crosswalk.py' -v
+      - name: Validate transparent material reference unit comparison
+        run: |
+          python scripts/analyze_transparent_material_reference.py
+          python -m unittest discover -s scripts -p 'test_transparent_material_reference.py' -v
+      - name: Verify reference phase enthalpy bookkeeping
+        run: |
+          python scripts/analyze_phase_heat_reference.py
+          python -m unittest discover -s scripts -p 'test_phase_heat_reference.py' -v
+      - name: Check synthetic daily reserve conservation
+        run: |
+          python scripts/analyze_daily_reserve.py
+          python -m unittest discover -s scripts -p 'test_daily_reserve.py' -v
+      - name: Check cross-repo AWG makeup timing fixture
+        run: |
+          python scripts/analyze_awg_makeup_timing.py
+          python -m unittest discover -s scripts -p 'test_awg_makeup_timing.py' -v
+      - name: Verify canonical architecture object register without invented takeoff
+        run: |
+          python scripts/analyze_concept_object_register.py
+          python -m unittest discover -s scripts -p 'test_concept_object_register.py' -v
+      - name: Check synthetic quantity measurement rule and missing areas
+        run: |
+          python scripts/analyze_measurement_rule.py
+          python -m unittest discover -s scripts -p 'test_measurement_rule.py' -v
+      - name: Check accessibility research screen and missing-route control
+        run: |
+          python scripts/analyze_access_evidence_screen.py
+          python -m unittest discover -s scripts -p 'test_access_evidence_screen.py' -v
+      - name: Check passive windcatcher literature context and normalized indices
+        run: |
+          python scripts/analyze_windcatcher_literature.py
+          python -m unittest discover -s scripts -p 'test_windcatcher_literature.py' -v
+      - name: Check published MOF measurement reference and unit boundaries
+        run: |
+          python scripts/analyze_mof_evidence_reference.py
+          python -m unittest discover -s scripts -p 'test_mof_evidence_reference.py' -v
+      - name: Check independent water-power availability negative controls
+        run: |
+          python scripts/analyze_joint_water_power.py
+          python -m unittest discover -s scripts -p 'test_joint_water_power.py' -v
+      - name: Validate envelope thermal coefficient reference units
+        run: |
+          python scripts/analyze_thermal_expansion_reference.py
+          python -m unittest discover -s scripts -p 'test_thermal_expansion_reference.py' -v
+      - name: Check dynamic-pressure reference and null design inputs
+        run: |
+          python scripts/analyze_dynamic_pressure_reference.py
+          python -m unittest discover -s scripts -p 'test_dynamic_pressure_reference.py' -v
+      - name: Check site-map metadata and nominal scale negative controls
+        run: |
+          python scripts/analyze_site_map_metadata.py
+          python -m unittest discover -s scripts -p 'test_site_map_metadata.py' -v
+      - name: Verify synthetic lifecycle cost and missing-service controls
+        run: |
+          python scripts/analyze_lifecycle_cost_review.py
+          python -m unittest discover -s scripts -p 'test_lifecycle_cost_review.py' -v
+      - name: Verify decorative fountain health evidence holds without clearance
+        run: |
+          python scripts/analyze_fountain_health_review.py
+          python -m unittest discover -s scripts -p 'test_fountain_health_review.py' -v
+      - name: Validate solar fraction reference and unequal-incidence negative
+        run: |
+          python scripts/analyze_solar_glazing_reference.py
+          python -m unittest discover -s scripts -p 'test_solar_glazing_reference.py' -v
+      - name: Verify actual EPD source-version discrepancy and comparison holds
+        run: |
+          python scripts/analyze_epd_version_review.py
+          python -m unittest discover -s scripts -p 'test_epd_version_review.py' -v
+      - name: Check abstract schedule dependency delays and missing duration
+        run: |
+          python scripts/analyze_schedule_dependency_review.py
+          python -m unittest discover -s scripts -p 'test_schedule_dependency_review.py' -v
+      - name: Check synthetic half-hour precipitation aggregation and peak distinction
+        run: |
+          python scripts/analyze_rain_rate_review.py
+          python -m unittest discover -s scripts -p 'test_rain_rate_review.py' -v
+      - name: Check synthetic specimen comparison and missing evidence
+        run: |
+          python scripts/analyze_concrete_sample_review.py
+          python -m unittest discover -s scripts -p 'test_concrete_sample_review.py' -v
+      - name: Check sampled acoustic decay counterexample and missing data
+        run: |
+          python scripts/analyze_acoustic_decay_review.py
+          python -m unittest discover -s scripts -p 'test_acoustic_decay_review.py' -v
+      - name: Verify regional TMD station arithmetic without site transfer
+        run: |
+          python scripts/analyze_station_climate_reference.py
+          python -m unittest discover -s scripts -p 'test_station_climate_reference.py' -v
+      - name: Check regional pan rainfall arithmetic without site water-budget claim
+        run: |
+          python scripts/analyze_station_pan_reference.py
+          python -m unittest discover -s scripts -p 'test_station_pan_reference.py' -v
+      - name: Check Na Phu source area totals without parcel inference
+        run: |
+          python scripts/analyze_na_phu_land_use_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_land_use_review.py' -v
+      - name: Check Na Phu regional resource evidence and period mismatch
+        run: |
+          python scripts/analyze_na_phu_resource_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_resource_review.py' -v
+      - name: Verify independent Na Phu source area discrepancy without plot inference
+        run: |
+          python scripts/analyze_na_phu_boundary_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_boundary_review.py' -v
+      - name: Verify local plan target arithmetic without actual implementation claim
+        run: |
+          python scripts/analyze_local_plan_target_review.py
+          python -m unittest discover -s scripts -p 'test_local_plan_target_review.py' -v
+      - name: Check nong yai dual season review
+        run: |
+          python scripts/analyze_nong_yai_dual_season_review.py
+          python -m unittest discover -s scripts -p 'test_nong_yai_dual_season_review.py' -v
+      - name: Check na phu road award reference
+        run: |
+          python scripts/analyze_na_phu_road_award_reference.py
+          python -m unittest discover -s scripts -p 'test_na_phu_road_award_reference.py' -v
+      - name: Check na phu water action review
+        run: |
+          python scripts/analyze_na_phu_water_action_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_water_action_review.py' -v
+      - name: Check na phu lighting lifecycle review
+        run: |
+          python scripts/analyze_na_phu_lighting_lifecycle_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_lighting_lifecycle_review.py' -v
+      - name: Check na phu road award compare
+        run: |
+          python scripts/analyze_na_phu_road_award_compare.py
+          python -m unittest discover -s scripts -p 'test_na_phu_road_award_compare.py' -v
+      - name: Check na phu community forest review
+        run: |
+          python scripts/analyze_na_phu_community_forest_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_community_forest_review.py' -v
+      - name: Check na phu wetland catalog review
+        run: |
+          python scripts/analyze_na_phu_wetland_catalog_review.py
+          python -m unittest discover -s scripts -p 'test_na_phu_wetland_catalog_review.py' -v
+      - name: Check wetland catalog missingness review
+        run: |
+          python scripts/analyze_wetland_catalog_missingness_review.py
+          python -m unittest discover -s scripts -p 'test_wetland_catalog_missingness_review.py' -v
+      - name: Check symbolic Athan Control model domain without actual efficacy claim
+        run: |
+          python scripts/analyze_athan_control_symbolic_domain.py
+          python -m unittest discover -s scripts -p 'test_athan_control_symbolic_domain.py' -v
+      - name: Check LM002 C28 source readiness and peace priority
+        run: |
+          python scripts/analyze_lm002_c28_readiness_crosswalk.py
+          python -m unittest discover -s scripts -p 'test_lm002_c28_readiness_crosswalk.py' -v
+      - name: Check lm002 c30 peace measurement
+        run: |
+          python scripts/analyze_lm002_c30_peace_measurement.py
+          python -m unittest discover -s scripts -p 'test_lm002_c30_peace_measurement.py' -v
+      - name: Check sdg1633 dispute access denominator
+        run: |
+          python scripts/analyze_sdg1633_dispute_access_denominator.py
+          python -m unittest discover -s scripts -p 'test_sdg1633_dispute_access_denominator.py' -v
+      - name: Check lm002 c10 twin observation review
+        run: |
+          python scripts/analyze_lm002_c10_twin_observation_review.py
+          python -m unittest discover -s scripts -p 'test_lm002_c10_twin_observation_review.py' -v
+      - name: Check sdg1672 inclusive response review
+        run: |
+          python scripts/analyze_sdg1672_inclusive_response_review.py
+          python -m unittest discover -s scripts -p 'test_sdg1672_inclusive_response_review.py' -v
+      - name: Check lm002 c15 phase cash gate
+        run: |
+          python scripts/analyze_lm002_c15_phase_cash_gate.py
+          python -m unittest discover -s scripts -p 'test_lm002_c15_phase_cash_gate.py' -v
+      - name: Check na phu plan stage trace
+        run: |
+          python scripts/analyze_na_phu_plan_stage_trace.py
+          python -m unittest discover -s scripts -p 'test_na_phu_plan_stage_trace.py' -v
+      - name: Check public space network access review
+        run: |
+          python scripts/analyze_public_space_network_access_review.py
+          python -m unittest discover -s scripts -p 'test_public_space_network_access_review.py' -v
+      - name: Check public space area overlap review
+        run: |
+          python scripts/analyze_public_space_area_overlap_review.py
+          python -m unittest discover -s scripts -p 'test_public_space_area_overlap_review.py' -v
+      - name: Check yangsi water asset count audit
+        run: |
+          python scripts/analyze_yangsi_water_asset_count_audit.py
+          python -m unittest discover -s scripts -p 'test_yangsi_water_asset_count_audit.py' -v
+      - name: Check yangsi rice data reconciliation
+        run: |
+          python scripts/analyze_yangsi_rice_data_reconciliation.py
+          python -m unittest discover -s scripts -p 'test_yangsi_rice_data_reconciliation.py' -v
+      - name: Check kc awg inventory comparison gate
+        run: |
+          python scripts/analyze_kc_awg_inventory_comparison_gate.py
+          python -m unittest discover -s scripts -p 'test_kc_awg_inventory_comparison_gate.py' -v
+      - name: Check dgr catalog coverage gate
+        run: |
+          python scripts/analyze_dgr_catalog_coverage_gate.py
+          python -m unittest discover -s scripts -p 'test_dgr_catalog_coverage_gate.py' -v
+      - name: Check dgr quality selection gate
+        run: |
+          python scripts/analyze_dgr_quality_selection_gate.py
+          python -m unittest discover -s scripts -p 'test_dgr_quality_selection_gate.py' -v
+      - name: Check dgr private map scope review
+        run: |
+          python scripts/analyze_dgr_private_map_scope_review.py
+          python -m unittest discover -s scripts -p 'test_dgr_private_map_scope_review.py' -v
+      - name: Check mousa peace contact scope review
+        run: |
+          python scripts/analyze_mousa_peace_contact_scope_review.py
+          python -m unittest discover -s scripts -p 'test_mousa_peace_contact_scope_review.py' -v
+      - name: Check mexico condensate storage boundary
+        run: |
+          python scripts/analyze_mexico_condensate_storage_boundary.py
+          python -m unittest discover -s scripts -p 'test_mexico_condensate_storage_boundary.py' -v
+      - name: Check contact meta scope review
+        run: |
+          python scripts/analyze_contact_meta_scope_review.py
+          python -m unittest discover -s scripts -p 'test_contact_meta_scope_review.py' -v
+      - name: Check kc awg withdrawal timing boundary
+        run: |
+          python scripts/analyze_kc_awg_withdrawal_timing_boundary.py
+          python -m unittest discover -s scripts -p 'test_kc_awg_withdrawal_timing_boundary.py' -v
+      - name: Check kc awg accepted delivery boundary
+        run: |
+          python scripts/analyze_kc_awg_accepted_delivery_boundary.py
+          python -m unittest discover -s scripts -p 'test_kc_awg_accepted_delivery_boundary.py' -v
+      - name: Check subsurface quality energy stage boundary
+        run: |
+          python scripts/analyze_subsurface_quality_energy_stage_boundary.py
+          python -m unittest discover -s scripts -p 'test_subsurface_quality_energy_stage_boundary.py' -v
+      - name: Check liberia adr peace tradeoff review
+        run: |
+          python scripts/analyze_liberia_adr_peace_tradeoff_review.py
+          python -m unittest discover -s scripts -p 'test_liberia_adr_peace_tradeoff_review.py' -v
+      - name: Check liberia adr longitudinal scope review
+        run: |
+          python scripts/analyze_liberia_adr_longitudinal_scope_review.py
+          python -m unittest discover -s scripts -p 'test_liberia_adr_longitudinal_scope_review.py' -v
+      - name: Check natural resource negotiation peace scope
+        run: |
+          python scripts/analyze_natural_resource_negotiation_peace_scope.py
+          python -m unittest discover -s scripts -p 'test_natural_resource_negotiation_peace_scope.py' -v
+      - name: Check kc awg differential future acceptance
+        run: |
+          python scripts/analyze_kc_awg_differential_future_acceptance.py
+          python -m unittest discover -s scripts -p 'test_kc_awg_differential_future_acceptance.py' -v
+      - name: Check guatemala peace synthetic control scope
+        run: |
+          python scripts/analyze_guatemala_peace_synthetic_control_scope.py
+          python -m unittest discover -s scripts -p 'test_guatemala_peace_synthetic_control_scope.py' -v
+      - name: Check kc awg interval robust acceptance
+        run: |
+          python scripts/analyze_kc_awg_interval_robust_acceptance.py
+          python -m unittest discover -s scripts -p 'test_kc_awg_interval_robust_acceptance.py' -v
+      - name: Check peace media context counterexample
+        run: |
+          python scripts/analyze_peace_media_context_counterexample.py
+          python -m unittest discover -s scripts -p 'test_peace_media_context_counterexample.py' -v
+      - name: Check kc awg joint acceptance dependency
+        run: |
+          python scripts/analyze_kc_awg_joint_acceptance_dependency.py
+          python -m unittest discover -s scripts -p 'test_kc_awg_joint_acceptance_dependency.py' -v
+      - name: Check peace contact active comparator boundary
+        run: |
+          python scripts/analyze_peace_contact_active_comparator_boundary.py
+          python -m unittest discover -s scripts -p 'test_peace_contact_active_comparator_boundary.py' -v
+      - name: Check kc transparent assembly rating scope
+        run: |
+          python scripts/analyze_kc_transparent_assembly_rating_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_transparent_assembly_rating_scope.py' -v
+      - name: Check kc na phu nong chum residual gate
+        run: |
+          python scripts/analyze_kc_na_phu_nong_chum_residual_gate.py
+          python -m unittest discover -s scripts -p 'test_kc_na_phu_nong_chum_residual_gate.py' -v
+      - name: Check peace contact cooperation competition boundary
+        run: |
+          python scripts/analyze_peace_contact_cooperation_competition_boundary.py
+          python -m unittest discover -s scripts -p 'test_peace_contact_cooperation_competition_boundary.py' -v
+      - name: Check kc shared public water nonduplication
+        run: |
+          python scripts/analyze_kc_shared_public_water_nonduplication.py
+          python -m unittest discover -s scripts -p 'test_kc_shared_public_water_nonduplication.py' -v
+      - name: Check kc water chain operational verification
+        run: |
+          python scripts/analyze_kc_water_chain_operational_verification.py
+          python -m unittest discover -s scripts -p 'test_kc_water_chain_operational_verification.py' -v
+      - name: Check kc humidity recovery quality boundary
+        run: |
+          python scripts/analyze_kc_humidity_recovery_quality_boundary.py
+          python -m unittest discover -s scripts -p 'test_kc_humidity_recovery_quality_boundary.py' -v
+      - name: Check peace reconciliation wellbeing boundary
+        run: |
+          python scripts/analyze_peace_reconciliation_wellbeing_boundary.py
+          python -m unittest discover -s scripts -p 'test_peace_reconciliation_wellbeing_boundary.py' -v
+      - name: Check kc thai awg prototype installation scope
+        run: |
+          python scripts/analyze_kc_thai_awg_prototype_installation_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_thai_awg_prototype_installation_scope.py' -v
+      - name: Check peace social class outcome coverage
+        run: |
+          python scripts/analyze_peace_social_class_outcome_coverage.py
+          python -m unittest discover -s scripts -p 'test_peace_social_class_outcome_coverage.py' -v
+      - name: Check kc thai awg time denominator scope
+        run: |
+          python scripts/analyze_kc_thai_awg_time_denominator_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_thai_awg_time_denominator_scope.py' -v
+      - name: Check peace empathy contact spillover scope
+        run: |
+          python scripts/analyze_peace_empathy_contact_spillover_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_empathy_contact_spillover_scope.py' -v
+      - name: Check kc ridge dew area quality boundary
+        run: |
+          python scripts/analyze_kc_ridge_dew_area_quality_boundary.py
+          python -m unittest discover -s scripts -p 'test_kc_ridge_dew_area_quality_boundary.py' -v
+      - name: Check peace network spillover temporal boundary
+        run: |
+          python scripts/analyze_peace_network_spillover_temporal_boundary.py
+          python -m unittest discover -s scripts -p 'test_peace_network_spillover_temporal_boundary.py' -v
+      - name: Check kc baac condensate capacity scope
+        run: |
+          python scripts/analyze_kc_baac_condensate_capacity_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_baac_condensate_capacity_scope.py' -v
+      - name: Check peace school safety outcome temporal scope
+        run: |
+          python scripts/analyze_peace_school_safety_outcome_temporal_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_school_safety_outcome_temporal_scope.py' -v
+      - name: Check kc pattani condensate competing use
+        run: |
+          python scripts/analyze_kc_pattani_condensate_competing_use.py
+          python -m unittest discover -s scripts -p 'test_kc_pattani_condensate_competing_use.py' -v
+      - name: Check peace community behavioral spillover scope
+        run: |
+          python scripts/analyze_peace_community_behavioral_spillover_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_community_behavioral_spillover_scope.py' -v
+      - name: Check kc rmut condensate concrete endpoint scope
+        run: |
+          python scripts/analyze_kc_rmut_condensate_concrete_endpoint_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_rmut_condensate_concrete_endpoint_scope.py' -v
+      - name: Check peace mediation ongoing consent scope
+        run: |
+          python scripts/analyze_peace_mediation_ongoing_consent_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_mediation_ongoing_consent_scope.py' -v
+      - name: Check kc rmut companion concrete age scope
+        run: |
+          python scripts/analyze_kc_rmut_companion_concrete_age_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_rmut_companion_concrete_age_scope.py' -v
+      - name: Check peace restorative nonpunitive refusal
+        run: |
+          python scripts/analyze_peace_restorative_nonpunitive_refusal.py
+          python -m unittest discover -s scripts -p 'test_peace_restorative_nonpunitive_refusal.py' -v
+      - name: Check kc fog first flush volume rights scope
+        run: |
+          python scripts/analyze_kc_fog_first_flush_volume_rights_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_fog_first_flush_volume_rights_scope.py' -v
+      - name: Check peace freedom of belief access scope
+        run: |
+          python scripts/analyze_peace_freedom_of_belief_access_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_freedom_of_belief_access_scope.py' -v
+      - name: Check kc film finite room inventory scope
+        run: |
+          python scripts/analyze_kc_film_finite_room_inventory_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_film_finite_room_inventory_scope.py' -v
+      - name: Check peace collective cooperation condition scope
+        run: |
+          python scripts/analyze_peace_collective_cooperation_condition_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_collective_cooperation_condition_scope.py' -v
+      - name: Check peace material institution separation
+        run: |
+          python scripts/analyze_peace_material_institution_separation.py
+          python -m unittest discover -s scripts -p 'test_peace_material_institution_separation.py' -v
+      - name: Check kc sweihan daily sequence scope
+        run: |
+          python scripts/analyze_kc_sweihan_daily_sequence_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_sweihan_daily_sequence_scope.py' -v
+      - name: Check peace gobifo longitudinal revision
+        run: |
+          python scripts/analyze_peace_gobifo_longitudinal_revision.py
+          python -m unittest discover -s scripts -p 'test_peace_gobifo_longitudinal_revision.py' -v
+      - name: Check kc dew joint quality scope
+        run: |
+          python scripts/analyze_kc_dew_event_joint_quality_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_dew_event_joint_quality_scope.py' -v
+      - name: Check peace radio single exposure multiplicity
+        run: |
+          python scripts/analyze_peace_radio_single_exposure_multiplicity.py
+          python -m unittest discover -s scripts -p 'test_peace_radio_single_exposure_multiplicity.py' -v
+      - name: Check kc tec area normalized scope
+        run: |
+          python scripts/analyze_kc_tec_area_normalized_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_tec_area_normalized_scope.py' -v
+      - name: Check peace congo infrastructure separation
+        run: |
+          python scripts/analyze_peace_congo_infrastructure_separation.py
+          python -m unittest discover -s scripts -p 'test_peace_congo_infrastructure_separation.py' -v
+      - name: Check kc fog generated reaching accepted scope
+        run: |
+          python scripts/analyze_kc_fog_generated_reaching_accepted_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_fog_generated_reaching_accepted_scope.py' -v
+      - name: Check kc wash source household health scope
+        run: |
+          python scripts/analyze_kc_wash_source_household_health_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_wash_source_household_health_scope.py' -v
+      - name: Check kc bangkok edge category gap
+        run: |
+          python scripts/analyze_kc_bangkok_edge_category_gap.py
+          python -m unittest discover -s scripts -p 'test_kc_bangkok_edge_category_gap.py' -v
+      - name: Check kc wash longitudinal same trial scope
+        run: |
+          python scripts/analyze_kc_wash_longitudinal_same_trial_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_wash_longitudinal_same_trial_scope.py' -v
+      - name: Check kc edge water individual joint scope
+        run: |
+          python scripts/analyze_kc_edge_water_individual_joint_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_edge_water_individual_joint_scope.py' -v
+      - name: Check peace community center pilot scope
+        run: |
+          python scripts/analyze_peace_community_center_pilot_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_community_center_pilot_scope.py' -v
+      - name: Check kc walailak reported reuse denominator conflict
+        run: |
+          python scripts/analyze_kc_walailak_reported_reuse_denominator_conflict.py
+          python -m unittest discover -s scripts -p 'test_kc_walailak_reported_reuse_denominator_conflict.py' -v
+      - name: Check peace center attendance denominator revision
+        run: |
+          python scripts/analyze_peace_center_attendance_denominator_revision.py
+          python -m unittest discover -s scripts -p 'test_peace_center_attendance_denominator_revision.py' -v
+      - name: Check kc walailak capacity policy endpoint scope
+        run: |
+          python scripts/analyze_kc_walailak_capacity_policy_endpoint_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_walailak_capacity_policy_endpoint_scope.py' -v
+      - name: Check kc thaksin reported reuse unit conflict
+        run: |
+          python scripts/analyze_kc_thaksin_reported_reuse_unit_conflict.py
+          python -m unittest discover -s scripts -p 'test_kc_thaksin_reported_reuse_unit_conflict.py' -v
+      - name: Check peace virtual contact mixed outcomes scope
+        run: |
+          python scripts/analyze_peace_virtual_contact_mixed_outcomes_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_virtual_contact_mixed_outcomes_scope.py' -v
+      - name: Check kc kmutt water consumption metric scope
+        run: |
+          python scripts/analyze_kc_kmutt_water_consumption_metric_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_kmutt_water_consumption_metric_scope.py' -v
+      - name: Check peace zimbabwe pilot adverse scope
+        run: |
+          python scripts/analyze_peace_zimbabwe_pilot_adverse_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_zimbabwe_pilot_adverse_scope.py' -v
+      - name: Check kc phayao water supply share scope
+        run: |
+          python scripts/analyze_kc_phayao_water_supply_share_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_phayao_water_supply_share_scope.py' -v
+      - name: Check peace cash transfer inclusion scope
+        run: |
+          python scripts/analyze_peace_cash_transfer_inclusion_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_cash_transfer_inclusion_scope.py' -v
+      - name: Check kc phayao study use class scope
+        run: |
+          python scripts/analyze_kc_phayao_study_use_class_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_phayao_study_use_class_scope.py' -v
+      - name: Check peace selective inclusion mixed cost scope
+        run: |
+          python scripts/analyze_peace_selective_inclusion_mixed_cost_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_selective_inclusion_mixed_cost_scope.py' -v
+      - name: Check kc thaksin reuse monthly annual scope
+        run: |
+          python scripts/analyze_kc_thaksin_reuse_monthly_annual_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_thaksin_reuse_monthly_annual_scope.py' -v
+      - name: Check peace digital claim rights capacity scope
+        run: |
+          python scripts/analyze_peace_digital_claim_rights_capacity_scope.py
+          python -m unittest discover -s scripts -p 'test_peace_digital_claim_rights_capacity_scope.py' -v
+      - name: Check kc glazing office energy boundary
+        run: |
+          python scripts/analyze_kc_glazing_office_energy_boundary.py
+          python -m unittest discover -s scripts -p 'test_kc_glazing_office_energy_boundary.py' -v
+      - name: Check peace economic psychosocial independent domains
+        run: |
+          python scripts/analyze_peace_economic_psychosocial_independent_domains.py
+          python -m unittest discover -s scripts -p 'test_peace_economic_psychosocial_independent_domains.py' -v
+      - name: Check kc ruts water reuse meter boundary
+        run: |
+          python scripts/analyze_kc_ruts_water_reuse_meter_boundary.py
+          python -m unittest discover -s scripts -p 'test_kc_ruts_water_reuse_meter_boundary.py' -v
+      - name: Check peace contact empathy mixed outcomes
+        run: |
+          python scripts/analyze_peace_contact_empathy_mixed_outcomes.py
+          python -m unittest discover -s scripts -p 'test_peace_contact_empathy_mixed_outcomes.py' -v
+      - name: Check kc ruts monthly area denominators
+        run: |
+          python scripts/analyze_kc_ruts_monthly_area_denominators.py
+          python -m unittest discover -s scripts -p 'test_kc_ruts_monthly_area_denominators.py' -v
+      - name: Check peace museum emotion equivalence
+        run: |
+          python scripts/analyze_peace_museum_emotion_equivalence.py
+          python -m unittest discover -s scripts -p 'test_peace_museum_emotion_equivalence.py' -v
+      - name: Check kc ait backup capacity and peace context
+        run: |
+          python scripts/analyze_kc_ait_backup_capacity_and_peace_context.py
+          python -m unittest discover -s scripts -p 'test_kc_ait_backup_capacity_and_peace_context.py' -v
+      - name: Check kc ait year population and peace endpoints
+        run: |
+          python scripts/analyze_kc_ait_year_population_and_peace_endpoints.py
+          python -m unittest discover -s scripts -p 'test_kc_ait_year_population_and_peace_endpoints.py' -v
+      - name: Check kc ait outlet and peace acknowledgment
+        run: |
+          python scripts/analyze_kc_ait_outlet_and_peace_acknowledgment.py
+          python -m unittest discover -s scripts -p 'test_kc_ait_outlet_and_peace_acknowledgment.py' -v
+      - name: Check kc ait quality pairs and digital peace
+        run: |
+          python scripts/analyze_kc_ait_quality_pairs_and_digital_peace.py
+          python -m unittest discover -s scripts -p 'test_kc_ait_quality_pairs_and_digital_peace.py' -v
+      - name: Check kc daylight grid and partner trust
+        run: |
+          python scripts/analyze_kc_daylight_grid_and_partner_trust.py
+          python -m unittest discover -s scripts -p 'test_kc_daylight_grid_and_partner_trust.py' -v
+      - name: Check kc circadian model and peace attrition
+        run: |
+          python scripts/analyze_kc_circadian_model_and_peace_attrition.py
+          python -m unittest discover -s scripts -p 'test_kc_circadian_model_and_peace_attrition.py' -v
+      - name: Check kc existing daylight validation and peace durability
+        run: |
+          python scripts/analyze_kc_existing_daylight_validation_and_peace_durability.py
+          python -m unittest discover -s scripts -p 'test_kc_existing_daylight_validation_and_peace_durability.py' -v
+      - name: Check kc thai glare response and peace game scope
+        run: |
+          python scripts/analyze_kc_thai_glare_response_and_peace_game_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_thai_glare_response_and_peace_game_scope.py' -v
+      - name: Check kc thermal glare sample and peace analogy
+        run: |
+          python scripts/analyze_kc_thermal_glare_sample_and_peace_analogy.py
+          python -m unittest discover -s scripts -p 'test_kc_thermal_glare_sample_and_peace_analogy.py' -v
+      - name: Check kc dynamic window denominator and peace behavior
+        run: |
+          python scripts/analyze_kc_dynamic_window_denominator_and_peace_behavior.py
+          python -m unittest discover -s scripts -p 'test_kc_dynamic_window_denominator_and_peace_behavior.py' -v
+      - name: Check kc lifecycle cost and peace followup
+        run: |
+          python scripts/analyze_kc_lifecycle_cost_and_peace_followup.py
+          python -m unittest discover -s scripts -p 'test_kc_lifecycle_cost_and_peace_followup.py' -v
+      - name: Check kc lighting end use and peace donation scope
+        run: |
+          python scripts/analyze_kc_lighting_end_use_and_peace_donation_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_lighting_end_use_and_peace_donation_scope.py' -v
+      - name: Check kc north shading and peace contact scope
+        run: |
+          python scripts/analyze_kc_north_shading_and_peace_contact_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_north_shading_and_peace_contact_scope.py' -v
+      - name: Check kc pv time balance and peace scope
+        run: |
+          python scripts/analyze_kc_pv_time_balance_and_peace_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_pv_time_balance_and_peace_scope.py' -v
+      - name: Check kc seasonal glazing and peace duration
+        run: |
+          python scripts/analyze_kc_seasonal_glazing_and_peace_duration.py
+          python -m unittest discover -s scripts -p 'test_kc_seasonal_glazing_and_peace_duration.py' -v
+      - name: Check kc ventilation time and peace fusion scope
+        run: |
+          python scripts/analyze_kc_ventilation_time_and_peace_fusion_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ventilation_time_and_peace_fusion_scope.py' -v
+      - name: Check kc iaq scope and peace attendance
+        run: |
+          python scripts/analyze_kc_iaq_scope_and_peace_attendance.py
+          python -m unittest discover -s scripts -p 'test_kc_iaq_scope_and_peace_attendance.py' -v
+      - name: Check kc co2 statistic and peace cohort dedup
+        run: |
+          python scripts/analyze_kc_co2_statistic_and_peace_cohort_dedup.py
+          python -m unittest discover -s scripts -p 'test_kc_co2_statistic_and_peace_cohort_dedup.py' -v
+      - name: Check kc airflow unit and peace longitudinal scope
+        run: |
+          python scripts/analyze_kc_airflow_unit_and_peace_longitudinal_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_airflow_unit_and_peace_longitudinal_scope.py' -v
+      - name: Check kc air change context and peace adverse
+        run: |
+          python scripts/analyze_kc_air_change_context_and_peace_adverse.py
+          python -m unittest discover -s scripts -p 'test_kc_air_change_context_and_peace_adverse.py' -v
+      - name: Check kc lab classifications and peace prediction
+        run: |
+          python scripts/analyze_kc_lab_classifications_and_peace_prediction.py
+          python -m unittest discover -s scripts -p 'test_kc_lab_classifications_and_peace_prediction.py' -v
+      - name: Check kc pm season and peace outcome scope
+        run: |
+          python scripts/analyze_kc_pm_season_and_peace_outcome_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_pm_season_and_peace_outcome_scope.py' -v
+      - name: Check kc decay range and peace mediation scope
+        run: |
+          python scripts/analyze_kc_decay_range_and_peace_mediation_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_decay_range_and_peace_mediation_scope.py' -v
+      - name: Check kc clean air and peace followup scope
+        run: |
+          python scripts/analyze_kc_clean_air_and_peace_followup_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_clean_air_and_peace_followup_scope.py' -v
+      - name: Check kc haze ratio and peace trust scope
+        run: |
+          python scripts/analyze_kc_haze_ratio_and_peace_trust_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_haze_ratio_and_peace_trust_scope.py' -v
+      - name: Check kc campus ratio and peace reciprocity
+        run: |
+          python scripts/analyze_kc_campus_ratio_and_peace_reciprocity.py
+          python -m unittest discover -s scripts -p 'test_kc_campus_ratio_and_peace_reciprocity.py' -v
+      - name: Check kc short campaign ratio and peace context
+        run: |
+          python scripts/analyze_kc_short_campaign_ratio_and_peace_context.py
+          python -m unittest discover -s scripts -p 'test_kc_short_campaign_ratio_and_peace_context.py' -v
+      - name: Check kc building age sampling and peace followup
+        run: |
+          python scripts/analyze_kc_building_age_sampling_and_peace_followup.py
+          python -m unittest discover -s scripts -p 'test_kc_building_age_sampling_and_peace_followup.py' -v
+      - name: Check kc material chamber and peace window
+        run: |
+          python scripts/analyze_kc_material_chamber_and_peace_window.py
+          python -m unittest discover -s scripts -p 'test_kc_material_chamber_and_peace_window.py' -v
+      - name: Check kc aldehyde ratio and peace game
+        run: |
+          python scripts/analyze_kc_aldehyde_ratio_and_peace_game.py
+          python -m unittest discover -s scripts -p 'test_kc_aldehyde_ratio_and_peace_game.py' -v
+      - name: Check kc formaldehyde baseline and peace perception
+        run: |
+          python scripts/analyze_kc_formaldehyde_baseline_and_peace_perception.py
+          python -m unittest discover -s scripts -p 'test_kc_formaldehyde_baseline_and_peace_perception.py' -v
+      - name: Check kc kalasin particle nesting and peace trajectory
+        run: |
+          python scripts/analyze_kc_kalasin_particle_nesting_and_peace_trajectory.py
+          python -m unittest discover -s scripts -p 'test_kc_kalasin_particle_nesting_and_peace_trajectory.py' -v
+      - name: Check kc radon unit and peace coding scope
+        run: |
+          python scripts/analyze_kc_radon_unit_and_peace_coding_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_radon_unit_and_peace_coding_scope.py' -v
+      - name: Check kc community center final denominator
+        run: |
+          python scripts/analyze_kc_community_center_final_denominator.py
+          python -m unittest discover -s scripts -p 'test_kc_community_center_final_denominator.py' -v
+      - name: Check kc ban du irrigation administrative scope
+        run: |
+          python scripts/analyze_kc_ban_du_irrigation_administrative_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_irrigation_administrative_scope.py' -v
+      - name: Check kc ban du public works stage scope
+        run: |
+          python scripts/analyze_kc_ban_du_public_works_stage_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_public_works_stage_scope.py' -v
+      - name: Check kc ban du basin project scope
+        run: |
+          python scripts/analyze_kc_ban_du_basin_project_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_basin_project_scope.py' -v
+      - name: Check kc ban du basin consultation scope
+        run: |
+          python scripts/analyze_kc_ban_du_basin_consultation_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_basin_consultation_scope.py' -v
+      - name: Check kc ban du historical well closure
+        run: |
+          python scripts/analyze_kc_ban_du_historical_well_closure.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_historical_well_closure.py' -v
+      - name: Check kc ban du flood coverage scope
+        run: |
+          python scripts/analyze_kc_ban_du_flood_coverage_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_flood_coverage_scope.py' -v
+      - name: Check kc ban du terrain resolution scope
+        run: |
+          python scripts/analyze_kc_ban_du_terrain_resolution_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_terrain_resolution_scope.py' -v
+      - name: Check kc ban du surface water denominator
+        run: |
+          python scripts/analyze_kc_ban_du_surface_water_denominator.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_surface_water_denominator.py' -v
+      - name: Check kc ban du surface water inventory
+        run: |
+          python scripts/analyze_kc_ban_du_surface_water_inventory.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_surface_water_inventory.py' -v
+      - name: Check kc ban du rice land use scope
+        run: |
+          python scripts/analyze_kc_ban_du_rice_land_use_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rice_land_use_scope.py' -v
+      - name: Check kc ban du cross crop overlap scope
+        run: |
+          python scripts/analyze_kc_ban_du_cross_crop_overlap_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_cross_crop_overlap_scope.py' -v
+      - name: Check kc ban du provincial land class scope
+        run: |
+          python scripts/analyze_kc_ban_du_provincial_land_class_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_provincial_land_class_scope.py' -v
+      - name: Check kc ban du erosion model scope
+        run: |
+          python scripts/analyze_kc_ban_du_erosion_model_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_erosion_model_scope.py' -v
+      - name: Check kc ban du historical runoff station scope
+        run: |
+          python scripts/analyze_kc_ban_du_historical_runoff_station_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_historical_runoff_station_scope.py' -v
+      - name: Check kc ban du runoff station identity revision
+        run: |
+          python scripts/analyze_kc_ban_du_runoff_station_identity_revision.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_runoff_station_identity_revision.py' -v
+      - name: Check kc ban du station measurement type scope
+        run: |
+          python scripts/analyze_kc_ban_du_station_measurement_type_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_station_measurement_type_scope.py' -v
+      - name: Check kc ban du rating curve cross year scope
+        run: |
+          python scripts/analyze_kc_ban_du_rating_curve_cross_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rating_curve_cross_year_scope.py' -v
+      - name: Check kc ban du station sampling peak scope
+        run: |
+          python scripts/analyze_kc_ban_du_station_sampling_peak_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_station_sampling_peak_scope.py' -v
+      - name: Check kc ban du rating zero flow datum scope
+        run: |
+          python scripts/analyze_kc_ban_du_rating_zero_flow_datum_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rating_zero_flow_datum_scope.py' -v
+      - name: Check kc peace perspective giving pool scope
+        run: |
+          python scripts/analyze_kc_peace_perspective_giving_pool_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_perspective_giving_pool_scope.py' -v
+      - name: Check kc peace perspective giving randomized subset scope
+        run: |
+          python scripts/analyze_kc_peace_perspective_giving_randomized_subset_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_perspective_giving_randomized_subset_scope.py' -v
+      - name: Check kc peace discourse quality shared cohort
+        run: |
+          python scripts/analyze_kc_peace_discourse_quality_shared_cohort.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_discourse_quality_shared_cohort.py' -v
+      - name: Check kc ban du tmd rainfall station period scope
+        run: |
+          python scripts/analyze_kc_ban_du_tmd_rainfall_station_period_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_tmd_rainfall_station_period_scope.py' -v
+      - name: Check kc ban du tmd annual rainfall pair scope
+        run: |
+          python scripts/analyze_kc_ban_du_tmd_annual_rainfall_pair_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_tmd_annual_rainfall_pair_scope.py' -v
+      - name: Check kc ban du tmd historical station selection scope
+        run: |
+          python scripts/analyze_kc_ban_du_tmd_historical_station_selection_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_tmd_historical_station_selection_scope.py' -v
+      - name: Check kc ban du mun basin aggregate extreme scope
+        run: |
+          python scripts/analyze_kc_ban_du_mun_basin_aggregate_extreme_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_mun_basin_aggregate_extreme_scope.py' -v
+      - name: Check kc peace uganda workplace contact scope
+        run: |
+          python scripts/analyze_kc_peace_uganda_workplace_contact_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_uganda_workplace_contact_scope.py' -v
+      - name: Check kc peace uganda outcome equality scope
+        run: |
+          python scripts/analyze_kc_peace_uganda_outcome_equality_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_uganda_outcome_equality_scope.py' -v
+      - name: Check kc peace kosovo apology reported outcome scope
+        run: |
+          python scripts/analyze_kc_peace_kosovo_apology_reported_outcome_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_kosovo_apology_reported_outcome_scope.py' -v
+      - name: Check kc peace zimbabwe pilot mixed scope
+        run: |
+          python scripts/analyze_kc_peace_zimbabwe_pilot_mixed_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_zimbabwe_pilot_mixed_scope.py' -v
+      - name: Check kc ban du na pho reported rain event scope
+        run: |
+          python scripts/analyze_kc_ban_du_na_pho_reported_rain_event_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_na_pho_reported_rain_event_scope.py' -v
+      - name: Check kc ban du na pho rain event window intersection
+        run: |
+          python scripts/analyze_kc_ban_du_na_pho_rain_event_window_intersection.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_na_pho_rain_event_window_intersection.py' -v
+      - name: Check kc ban du rain disaster reporting scope
+        run: |
+          python scripts/analyze_kc_ban_du_rain_disaster_reporting_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rain_disaster_reporting_scope.py' -v
+      - name: Check kc ban du neighbor banku water inventory scope
+        run: |
+          python scripts/analyze_kc_ban_du_neighbor_banku_water_inventory_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_neighbor_banku_water_inventory_scope.py' -v
+      - name: Check kc na pho water procurement stage scope
+        run: |
+          python scripts/analyze_kc_na_pho_water_procurement_stage_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_water_procurement_stage_scope.py' -v
+      - name: Check kc na pho historic raw transfer scope
+        run: |
+          python scripts/analyze_kc_na_pho_historic_raw_transfer_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_historic_raw_transfer_scope.py' -v
+      - name: Check kc na pho historical named storage arithmetic
+        run: |
+          python scripts/analyze_kc_na_pho_historical_named_storage_arithmetic.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_historical_named_storage_arithmetic.py' -v
+      - name: Check kc na pho historical water plan repeated budget scope
+        run: |
+          python scripts/analyze_kc_na_pho_historical_water_plan_repeated_budget_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_historical_water_plan_repeated_budget_scope.py' -v
+      - name: Check kc na pho historical intended service boundaries
+        run: |
+          python scripts/analyze_kc_na_pho_historical_intended_service_boundaries.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_historical_intended_service_boundaries.py' -v
+      - name: Check kc ban du rid lam phang chu completed report scope
+        run: |
+          python scripts/analyze_kc_ban_du_rid_lam_phang_chu_completed_report_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rid_lam_phang_chu_completed_report_scope.py' -v
+      - name: Check kc ban du rid cross date completion scope
+        run: |
+          python scripts/analyze_kc_ban_du_rid_cross_date_completion_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_rid_cross_date_completion_scope.py' -v
+      - name: Check kc ban du gate inventory vs storage work scope
+        run: |
+          python scripts/analyze_kc_ban_du_gate_inventory_vs_storage_work_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_gate_inventory_vs_storage_work_scope.py' -v
+      - name: Check kc ban du gate independent area budget scope
+        run: |
+          python scripts/analyze_kc_ban_du_gate_independent_area_budget_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_gate_independent_area_budget_scope.py' -v
+      - name: Check kc ban du hii small project registry scope
+        run: |
+          python scripts/analyze_kc_ban_du_hii_small_project_registry_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_hii_small_project_registry_scope.py' -v
+      - name: Check kc ban du small project transfer monitoring scope
+        run: |
+          python scripts/analyze_kc_ban_du_small_project_transfer_monitoring_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_small_project_transfer_monitoring_scope.py' -v
+      - name: Check kc ban du dla info transfer metadata scope
+        run: |
+          python scripts/analyze_kc_ban_du_dla_info_transfer_metadata_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_dla_info_transfer_metadata_scope.py' -v
+      - name: Check kc ban du dla public export scope
+        run: |
+          python scripts/analyze_kc_ban_du_dla_public_export_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_dla_public_export_scope.py' -v
+      - name: Check kc na pho rid 2021 reserve pump scope
+        run: |
+          python scripts/analyze_kc_na_pho_rid_2021_reserve_pump_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_rid_2021_reserve_pump_scope.py' -v
+
+      - name: Check kc ban du fisheries transfer year scope
+        run: |
+          python scripts/analyze_kc_ban_du_fisheries_transfer_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_fisheries_transfer_year_scope.py' -v
+
+      - name: Check kc ban du dla doae admin scope
+        run: |
+          python scripts/analyze_kc_ban_du_dla_doae_admin_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_dla_doae_admin_scope.py' -v
+
+      - name: Check kc ban du 2021 local dredging scope
+        run: |
+          python scripts/analyze_kc_ban_du_2021_local_dredging_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_2021_local_dredging_scope.py' -v
+
+      - name: Check kc ban du dgr admin code crosscheck
+        run: |
+          python scripts/analyze_kc_ban_du_dgr_admin_code_crosscheck.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_dgr_admin_code_crosscheck.py' -v
+
+      - name: Check kc ban du doae rice registration scope
+        run: |
+          python scripts/analyze_kc_ban_du_doae_rice_registration_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_doae_rice_registration_scope.py' -v
+
+      - name: Check kc ban du dry rice registration scope
+        run: |
+          python scripts/analyze_kc_ban_du_dry_rice_registration_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_dry_rice_registration_scope.py' -v
+
+      - name: Check kc buriram rid project allocation scope
+        run: |
+          python scripts/analyze_kc_buriram_rid_project_allocation_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_rid_project_allocation_scope.py' -v
+
+      - name: Check kc buriram rid reservoir name scope
+        run: |
+          python scripts/analyze_kc_buriram_rid_reservoir_name_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_rid_reservoir_name_scope.py' -v
+
+      - name: Check kc buriram rid annual snapshot continuity
+        run: |
+          python scripts/analyze_kc_buriram_rid_annual_snapshot_continuity.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_rid_annual_snapshot_continuity.py' -v
+
+      - name: Check kc buriram lam takhong registry location scope
+        run: |
+          python scripts/analyze_kc_buriram_lam_takhong_registry_location_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_lam_takhong_registry_location_scope.py' -v
+
+      - name: Check kc na pho municipal water activity scope
+        run: |
+          python scripts/analyze_kc_na_pho_municipal_water_activity_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_municipal_water_activity_scope.py' -v
+
+      - name: Check kc na pho capacity unit conflict
+        run: |
+          python scripts/analyze_kc_na_pho_capacity_unit_conflict.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_capacity_unit_conflict.py' -v
+
+      - name: Check kc na pho water interruption notice scope
+        run: |
+          python scripts/analyze_kc_na_pho_water_interruption_notice_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_water_interruption_notice_scope.py' -v
+
+      - name: Check kc ban ku plan edition governance scope
+        run: |
+          python scripts/analyze_kc_ban_ku_plan_edition_governance_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_ku_plan_edition_governance_scope.py' -v
+
+      - name: Check kc ban ku moo7 water budget scope
+        run: |
+          python scripts/analyze_kc_ban_ku_moo7_water_budget_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_ku_moo7_water_budget_scope.py' -v
+
+      - name: Check kc na pho service certificate scope
+        run: |
+          python scripts/analyze_kc_na_pho_service_certificate_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_service_certificate_scope.py' -v
+
+      - name: Check kc na pho network target scope
+        run: |
+          python scripts/analyze_kc_na_pho_network_target_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_network_target_scope.py' -v
+
+      - name: Check kc ban du health dashboard scope
+        run: |
+          python scripts/analyze_kc_ban_du_health_dashboard_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_health_dashboard_scope.py' -v
+
+      - name: Check kc na pho public program roster scope
+        run: |
+          python scripts/analyze_kc_na_pho_public_program_roster_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_public_program_roster_scope.py' -v
+
+      - name: Check kc ban du school enrollment scope
+        run: |
+          python scripts/analyze_kc_ban_du_school_enrollment_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_school_enrollment_scope.py' -v
+
+      - name: Check kc ban du education equipment budget scope
+        run: |
+          python scripts/analyze_kc_ban_du_education_equipment_budget_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_education_equipment_budget_scope.py' -v
+
+      - name: Check kc ban du road budget stage scope
+        run: |
+          python scripts/analyze_kc_ban_du_road_budget_stage_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_ban_du_road_budget_stage_scope.py' -v
+
+      - name: Check kc na pho road plan replication scope
+        run: |
+          python scripts/analyze_kc_na_pho_road_plan_replication_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_road_plan_replication_scope.py' -v
+
+      - name: Check kc na pho drr road budget roles
+        run: |
+          python scripts/analyze_kc_na_pho_drr_road_budget_roles.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_drr_road_budget_roles.py' -v
+
+      - name: Check kc na pho road multi year budget scope
+        run: |
+          python scripts/analyze_kc_na_pho_road_multi_year_budget_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_road_multi_year_budget_scope.py' -v
+
+      - name: Check kc na pho budget edition replication scope
+        run: |
+          python scripts/analyze_kc_na_pho_budget_edition_replication_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_budget_edition_replication_scope.py' -v
+
+      - name: Check kc na pho older road budget units
+        run: |
+          python scripts/analyze_kc_na_pho_older_road_budget_units.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_older_road_budget_units.py' -v
+
+      - name: Check kc na pho road budget edition units
+        run: |
+          python scripts/analyze_kc_na_pho_road_budget_edition_units.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_road_budget_edition_units.py' -v
+
+      - name: Check kc na pho branch road budget scope
+        run: |
+          python scripts/analyze_kc_na_pho_branch_road_budget_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_branch_road_budget_scope.py' -v
+
+      - name: Check kc na pho road role rate comparison
+        run: |
+          python scripts/analyze_kc_na_pho_road_role_rate_comparison.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_road_role_rate_comparison.py' -v
+
+      - name: Check kc na pho road portfolio scope
+        run: |
+          python scripts/analyze_kc_na_pho_road_portfolio_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_na_pho_road_portfolio_scope.py' -v
+
+      - name: Check kc buriram bridge portfolio scope
+        run: |
+          python scripts/analyze_kc_buriram_bridge_portfolio_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_bridge_portfolio_scope.py' -v
+
+      - name: Check kc buriram safety activity scope
+        run: |
+          python scripts/analyze_kc_buriram_safety_activity_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_safety_activity_scope.py' -v
+
+      - name: Check kc buriram risk portfolio scope
+        run: |
+          python scripts/analyze_kc_buriram_risk_portfolio_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_risk_portfolio_scope.py' -v
+
+      - name: Check kc buriram safety bridge widening scope
+        run: |
+          python scripts/analyze_kc_buriram_safety_bridge_widening_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_safety_bridge_widening_scope.py' -v
+
+      - name: Check kc buriram shoulder portfolio scope
+        run: |
+          python scripts/analyze_kc_buriram_shoulder_portfolio_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_shoulder_portfolio_scope.py' -v
+
+      - name: Check kc buriram safety parent reconciliation
+        run: |
+          python scripts/analyze_kc_buriram_safety_parent_reconciliation.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_safety_parent_reconciliation.py' -v
+
+      - name: Check kc buriram basic development reconciliation
+        run: |
+          python scripts/analyze_kc_buriram_basic_development_reconciliation.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_basic_development_reconciliation.py' -v
+
+      - name: Check kc buriram maintenance equipment scope
+        run: |
+          python scripts/analyze_kc_buriram_maintenance_equipment_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_maintenance_equipment_scope.py' -v
+
+      - name: Check kc buriram routine maintenance scope
+        run: |
+          python scripts/analyze_kc_buriram_routine_maintenance_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_routine_maintenance_scope.py' -v
+
+      - name: Check kc buriram routine maintenance history
+        run: |
+          python scripts/analyze_kc_buriram_routine_maintenance_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_routine_maintenance_history.py' -v
+
+      - name: Check kc buriram lab equipment historical scope
+        run: |
+          python scripts/analyze_kc_buriram_lab_equipment_historical_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_lab_equipment_historical_scope.py' -v
+
+      - name: Check kc buriram support activity history
+        run: |
+          python scripts/analyze_kc_buriram_support_activity_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_support_activity_history.py' -v
+
+      - name: Check kc buriram medium bridge history
+        run: |
+          python scripts/analyze_kc_buriram_medium_bridge_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_medium_bridge_history.py' -v
+
+      - name: Check kc buriram development role history
+        run: |
+          python scripts/analyze_kc_buriram_development_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_development_role_history.py' -v
+
+      - name: Check kc buriram fy64 development role scope
+        run: |
+          python scripts/analyze_kc_buriram_fy64_development_role_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_fy64_development_role_scope.py' -v
+
+      - name: Check kc buriram building support role history
+        run: |
+          python scripts/analyze_kc_buriram_building_support_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_building_support_role_history.py' -v
+
+      - name: Check kc buriram maintenance equipment history
+        run: |
+          python scripts/analyze_kc_buriram_maintenance_equipment_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_maintenance_equipment_history.py' -v
+
+      - name: Check kc buriram maintenance budget denominator history
+        run: |
+          python scripts/analyze_kc_buriram_maintenance_budget_denominator_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_maintenance_budget_denominator_history.py' -v
+
+      - name: Check kc buriram lighting role history
+        run: |
+          python scripts/analyze_kc_buriram_lighting_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_lighting_role_history.py' -v
+
+      - name: Check kc buriram bridge widening role history
+        run: |
+          python scripts/analyze_kc_buriram_bridge_widening_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_bridge_widening_role_history.py' -v
+
+      - name: Check kc buriram shoulder role history
+        run: |
+          python scripts/analyze_kc_buriram_shoulder_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_shoulder_role_history.py' -v
+
+      - name: Check kc temporal access window equity
+        run: |
+          python scripts/analyze_kc_temporal_access_window_equity.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_access_window_equity.py' -v
+
+      - name: Check kc temporal weighted access equity
+        run: |
+          python scripts/analyze_kc_temporal_weighted_access_equity.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_weighted_access_equity.py' -v
+
+      - name: Check kc temporal group denominator equity
+        run: |
+          python scripts/analyze_kc_temporal_group_denominator_equity.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_group_denominator_equity.py' -v
+
+      - name: Check kc temporal missing denominator bounds
+        run: |
+          python scripts/analyze_kc_temporal_missing_denominator_bounds.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_missing_denominator_bounds.py' -v
+
+      - name: Check kc temporal joint overlap bounds
+        run: |
+          python scripts/analyze_kc_temporal_joint_overlap_bounds.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_joint_overlap_bounds.py' -v
+
+      - name: Check kc temporal pairwise joint identification
+        run: |
+          python scripts/analyze_kc_temporal_pairwise_joint_identification.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_pairwise_joint_identification.py' -v
+
+      - name: Check kc temporal group overlap identification
+        run: |
+          python scripts/analyze_kc_temporal_group_overlap_identification.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_group_overlap_identification.py' -v
+
+      - name: Check kc temporal group pair overlap bounds
+        run: |
+          python scripts/analyze_kc_temporal_group_pair_overlap_bounds.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_group_pair_overlap_bounds.py' -v
+
+      - name: Check kc temporal attainable fairness vectors
+        run: |
+          python scripts/analyze_kc_temporal_attainable_fairness_vectors.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_attainable_fairness_vectors.py' -v
+
+      - name: Check kc temporal hypothetical budget maxmin
+        run: |
+          python scripts/analyze_kc_temporal_hypothetical_budget_maxmin.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_hypothetical_budget_maxmin.py' -v
+
+      - name: Check kc temporal unequal cost exact cap
+        run: |
+          python scripts/analyze_kc_temporal_unequal_cost_exact_cap.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_unequal_cost_exact_cap.py' -v
+
+      - name: Check kc temporal uncertain cost common allocations
+        run: |
+          python scripts/analyze_kc_temporal_uncertain_cost_common_allocations.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_uncertain_cost_common_allocations.py' -v
+
+      - name: Check kc temporal route cost static adaptive scope
+        run: |
+          python scripts/analyze_kc_temporal_route_cost_static_adaptive_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_route_cost_static_adaptive_scope.py' -v
+
+      - name: Check kc temporal information partition scope
+        run: |
+          python scripts/analyze_kc_temporal_information_partition_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_information_partition_scope.py' -v
+
+      - name: Check kc temporal information cost refinement
+        run: |
+          python scripts/analyze_kc_temporal_information_cost_refinement.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_information_cost_refinement.py' -v
+
+      - name: Check kc temporal uncertain information fee bounds
+        run: |
+          python scripts/analyze_kc_temporal_uncertain_information_fee_bounds.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_uncertain_information_fee_bounds.py' -v
+
+      - name: Check kc temporal fixed policy completion robustness
+        run: |
+          python scripts/analyze_kc_temporal_fixed_policy_completion_robustness.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_fixed_policy_completion_robustness.py' -v
+
+      - name: Check kc temporal signal completion association
+        run: |
+          python scripts/analyze_kc_temporal_signal_completion_association.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_signal_completion_association.py' -v
+
+      - name: Check kc temporal association model ambiguity
+        run: |
+          python scripts/analyze_kc_temporal_association_model_ambiguity.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_association_model_ambiguity.py' -v
+
+      - name: Check kc temporal signal coarsening model support
+        run: |
+          python scripts/analyze_kc_temporal_signal_coarsening_model_support.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_signal_coarsening_model_support.py' -v
+
+      - name: Check kc temporal coarsening observation fee tradeoff
+        run: |
+          python scripts/analyze_kc_temporal_coarsening_observation_fee_tradeoff.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_coarsening_observation_fee_tradeoff.py' -v
+
+      - name: Check kc temporal signal specific fee scope
+        run: |
+          python scripts/analyze_kc_temporal_signal_specific_fee_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_signal_specific_fee_scope.py' -v
+
+      - name: Check kc temporal signal fee interval policy
+        run: |
+          python scripts/analyze_kc_temporal_signal_fee_interval_policy.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_signal_fee_interval_policy.py' -v
+
+      - name: Check kc temporal coupled fee model uncertainty
+        run: |
+          python scripts/analyze_kc_temporal_coupled_fee_model_uncertainty.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_coupled_fee_model_uncertainty.py' -v
+
+      - name: Check kc temporal candidate joint support sets
+        run: |
+          python scripts/analyze_kc_temporal_candidate_joint_support_sets.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_candidate_joint_support_sets.py' -v
+
+      - name: Check kc temporal support disclosure fee validation
+        run: |
+          python scripts/analyze_kc_temporal_support_disclosure_fee_validation.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_support_disclosure_fee_validation.py' -v
+
+      - name: Check kc temporal partial disclosure scope bounds
+        run: |
+          python scripts/analyze_kc_temporal_partial_disclosure_scope_bounds.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_partial_disclosure_scope_bounds.py' -v
+
+      - name: Check kc temporal missing support count bounds
+        run: |
+          python scripts/analyze_kc_temporal_missing_support_count_bounds.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_missing_support_count_bounds.py' -v
+
+      - name: Check kc temporal missing count policy intersection
+        run: |
+          python scripts/analyze_kc_temporal_missing_count_policy_intersection.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_missing_count_policy_intersection.py' -v
+
+      - name: Check kc temporal candidate multiplicity scope
+        run: |
+          python scripts/analyze_kc_temporal_candidate_multiplicity_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_candidate_multiplicity_scope.py' -v
+
+      - name: Check kc temporal candidate metadata conflict
+        run: |
+          python scripts/analyze_kc_temporal_candidate_metadata_conflict.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_candidate_metadata_conflict.py' -v
+
+      - name: Check kc temporal candidate fee type alias
+        run: |
+          python scripts/analyze_kc_temporal_candidate_fee_type_alias.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_candidate_fee_type_alias.py' -v
+
+      - name: Check kc temporal candidate availability manifest scope
+        run: |
+          python scripts/analyze_kc_temporal_candidate_availability_manifest_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_candidate_availability_manifest_scope.py' -v
+
+      - name: Check kc temporal independent availability policy
+        run: |
+          python scripts/analyze_kc_temporal_independent_availability_policy.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_independent_availability_policy.py' -v
+
+      - name: Check kc temporal availability metadata pin scope
+        run: |
+          python scripts/analyze_kc_temporal_availability_metadata_pin_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_availability_metadata_pin_scope.py' -v
+
+      - name: Check kc temporal same blob revision scope
+        run: |
+          python scripts/analyze_kc_temporal_same_blob_revision_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_same_blob_revision_scope.py' -v
+
+      - name: Check kc temporal same path distinct document bytes
+        run: |
+          python scripts/analyze_kc_temporal_same_path_distinct_document_bytes.py
+          python -m unittest discover -s scripts -p 'test_kc_temporal_same_path_distinct_document_bytes.py' -v
+
+      - name: Check kc buriram safety efficiency history
+        run: |
+          python scripts/analyze_kc_buriram_safety_efficiency_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_safety_efficiency_history.py' -v
+
+      - name: Check kc buriram risk role history
+        run: |
+          python scripts/analyze_kc_buriram_risk_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_risk_role_history.py' -v
+
+      - name: Check kc buriram community role history
+        run: |
+          python scripts/analyze_kc_buriram_community_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_community_role_history.py' -v
+
+      - name: Check kc buriram junction role history
+        run: |
+          python scripts/analyze_kc_buriram_junction_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_junction_role_history.py' -v
+
+      - name: Check kc buriram geometry role history
+        run: |
+          python scripts/analyze_kc_buriram_geometry_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_geometry_role_history.py' -v
+
+      - name: Check kc buriram cross role code history
+        run: |
+          python scripts/analyze_kc_buriram_cross_role_code_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_cross_role_code_history.py' -v
+
+      - name: Check kc buriram bridge role cross history
+        run: |
+          python scripts/analyze_kc_buriram_bridge_role_cross_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_bridge_role_cross_history.py' -v
+
+      - name: Check kc buriram bridge widening complete history
+        run: |
+          python scripts/analyze_kc_buriram_bridge_widening_complete_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_bridge_widening_complete_history.py' -v
+
+      - name: Check kc buriram br3001 role quantity history
+        run: |
+          python scripts/analyze_kc_buriram_br3001_role_quantity_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3001_role_quantity_history.py' -v
+
+      - name: Check kc buriram br4056 role history
+        run: |
+          python scripts/analyze_kc_buriram_br4056_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4056_role_history.py' -v
+
+      - name: Check kc buriram br4034 role quantity history
+        run: |
+          python scripts/analyze_kc_buriram_br4034_role_quantity_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4034_role_quantity_history.py' -v
+
+      - name: Check kc buriram br4032 five role history
+        run: |
+          python scripts/analyze_kc_buriram_br4032_five_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4032_five_role_history.py' -v
+
+      - name: Check kc buriram br3018 role history
+        run: |
+          python scripts/analyze_kc_buriram_br3018_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3018_role_history.py' -v
+
+      - name: Check kc buriram br5053 role history
+        run: |
+          python scripts/analyze_kc_buriram_br5053_role_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br5053_role_history.py' -v
+
+      - name: Check kc buriram br4013 unit scope history
+        run: |
+          python scripts/analyze_kc_buriram_br4013_unit_scope_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br4013_unit_scope_history.py' -v
+
+      - name: Check kc buriram br5024 reference scope history
+        run: |
+          python scripts/analyze_kc_buriram_br5024_reference_scope_history.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br5024_reference_scope_history.py' -v

@@ -1,0 +1,90 @@
+{
+  "source": "https://digitallibrary.un.org/record/475864",
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "independent rights",
+      "consent": true,
+      "noncoercion": true,
+      "safety": true,
+      "nonpunitive": true,
+      "justice": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "withdrawal",
+      "consent": false,
+      "noncoercion": true,
+      "safety": true,
+      "nonpunitive": true,
+      "justice": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "pressure",
+      "consent": true,
+      "noncoercion": false,
+      "safety": true,
+      "nonpunitive": true,
+      "justice": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unsafe",
+      "consent": true,
+      "noncoercion": true,
+      "safety": false,
+      "nonpunitive": true,
+      "justice": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "punitive refusal",
+      "consent": true,
+      "noncoercion": true,
+      "safety": true,
+      "nonpunitive": false,
+      "justice": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "alternative unknown",
+      "consent": true,
+      "noncoercion": true,
+      "safety": true,
+      "nonpunitive": true,
+      "justice": null,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "informed unknown",
+      "consent": null,
+      "noncoercion": true,
+      "safety": true,
+      "nonpunitive": true,
+      "justice": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    }
+  ]
+}

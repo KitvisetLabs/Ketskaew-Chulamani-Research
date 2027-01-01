@@ -1,0 +1,46 @@
+{
+  "source": "Della Guardia et al 2022 primary qualitative article",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "reported_mixed",
+      "recipient": true,
+      "nonrecipient": true,
+      "harm": true,
+      "voluntary": true,
+      "expect": "adverse"
+    },
+    {
+      "id": "positive_only",
+      "recipient": true,
+      "nonrecipient": true,
+      "harm": false,
+      "voluntary": true,
+      "expect": "compare_only"
+    },
+    {
+      "id": "unknown_harm",
+      "recipient": true,
+      "nonrecipient": true,
+      "harm": null,
+      "voluntary": true,
+      "expect": "hold"
+    },
+    {
+      "id": "coerced",
+      "recipient": true,
+      "nonrecipient": true,
+      "harm": false,
+      "voluntary": false,
+      "expect": "stop"
+    },
+    {
+      "id": "unknown_rights",
+      "recipient": true,
+      "nonrecipient": true,
+      "harm": false,
+      "voluntary": null,
+      "expect": "hold"
+    }
+  ]
+}

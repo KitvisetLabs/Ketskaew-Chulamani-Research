@@ -1,0 +1,72 @@
+{
+  "round": "KC-CF-R246",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "year_be": 2566,
+  "reported_output_thb": 19292000,
+  "reported_activity_totals": {
+    "road_standard": 384000,
+    "medium_bridges": 18270000,
+    "development_support": 638000
+  },
+  "rows": [
+    {
+      "role": "road_standard",
+      "label": "total station",
+      "unit": "set",
+      "quantity": 1,
+      "budget_thb": 360000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "role": "road_standard",
+      "label": "level",
+      "unit": "set",
+      "quantity": 1,
+      "budget_thb": 24000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "role": "medium_bridges",
+      "label": "Pa Thia canal bridge",
+      "unit": "m",
+      "quantity": 25,
+      "budget_thb": 9900000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "role": "medium_bridges",
+      "label": "Tham canal bridge",
+      "unit": "m",
+      "quantity": 30,
+      "budget_thb": 8370000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45"
+    },
+    {
+      "role": "development_support",
+      "label": "automatic laboratory soil specimen compaction",
+      "unit": "machine",
+      "quantity": 1,
+      "budget_thb": 560000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    },
+    {
+      "role": "development_support",
+      "label": "field asphalt concrete quality specimen compaction",
+      "unit": "set",
+      "quantity": 1,
+      "budget_thb": 78000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    }
+  ],
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

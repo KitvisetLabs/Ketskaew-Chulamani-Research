@@ -1,0 +1,71 @@
+{
+  "actual_site": null,
+  "peace_efficacy": null,
+  "cases": [
+    {
+      "id": "source_aggregate",
+      "total": 252,
+      "buildings": 9,
+      "counts": null,
+      "early": 0.52,
+      "late": 0.48,
+      "expect": {
+        "mean": 28,
+        "min": null,
+        "difference": 0.04,
+        "formal_decay": null,
+        "site": null
+      }
+    },
+    {
+      "id": "synthetic_balanced",
+      "total": 252,
+      "buildings": 9,
+      "counts": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "early": 0.52,
+      "late": 0.48,
+      "expect": {
+        "mean": 28,
+        "min": 28,
+        "difference": 0.04,
+        "formal_decay": null,
+        "site": null
+      }
+    },
+    {
+      "id": "synthetic_unbalanced",
+      "total": 252,
+      "buildings": 9,
+      "counts": [
+        4,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "early": 0.4,
+      "late": null,
+      "expect": {
+        "mean": 28,
+        "min": 4,
+        "difference": null,
+        "formal_decay": null,
+        "site": null
+      }
+    }
+  ]
+}

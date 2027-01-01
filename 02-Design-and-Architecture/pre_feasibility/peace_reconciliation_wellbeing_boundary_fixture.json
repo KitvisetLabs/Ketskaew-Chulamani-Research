@@ -1,0 +1,72 @@
+{
+  "source": "https://doi.org/10.1126/science.aad9682",
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "social positive harm",
+      "social": true,
+      "health": false,
+      "rights": true,
+      "followup": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "social positive unknown",
+      "social": true,
+      "health": null,
+      "rights": true,
+      "followup": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "no refusal",
+      "social": true,
+      "health": true,
+      "rights": false,
+      "followup": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "followup absent",
+      "social": true,
+      "health": true,
+      "rights": true,
+      "followup": false,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "social null",
+      "social": null,
+      "health": true,
+      "rights": true,
+      "followup": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "all hypothetical",
+      "social": true,
+      "health": true,
+      "rights": true,
+      "followup": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "source excerpt and toy contrast",
+  "source": "https://doi.org/10.1111/pops.12324",
+  "cases": [
+    {
+      "id": "primary-method-excerpt",
+      "invited": 900,
+      "pool": 429,
+      "randomized": 174,
+      "arms": [
+        59,
+        57,
+        58
+      ],
+      "expect": {
+        "pool_share": "143/300",
+        "randomized_pool_share": "58/143",
+        "not_in_experimental_subset": 255,
+        "arm_sum": 174,
+        "arm_sum_matches_randomized": true,
+        "all_pool_assigned": false,
+        "actual_kc_effect": null,
+        "durable_peace": null,
+        "actual_site_supply": null
+      }
+    },
+    {
+      "id": "toy-wrong-pool-denominator",
+      "invited": 900,
+      "pool": 429,
+      "randomized": 174,
+      "arms": [
+        143,
+        143,
+        143
+      ],
+      "expect": {
+        "pool_share": "143/300",
+        "randomized_pool_share": "58/143",
+        "not_in_experimental_subset": 255,
+        "arm_sum": 429,
+        "arm_sum_matches_randomized": false,
+        "all_pool_assigned": true,
+        "actual_kc_effect": null,
+        "durable_peace": null,
+        "actual_site_supply": null
+      }
+    }
+  ]
+}

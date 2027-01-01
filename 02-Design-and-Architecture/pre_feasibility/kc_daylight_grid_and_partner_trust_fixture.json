@@ -1,0 +1,41 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "published",
+      "coarse": 92,
+      "fine": 368,
+      "accepted_coarse": 29,
+      "accepted_rechecked": 28,
+      "total": 72,
+      "rights": null,
+      "expect": {
+        "coarse_pp": 1.087,
+        "fine_pp": 0.272,
+        "coarse_fraction_pct": 40.28,
+        "rechecked_fraction_pct": 38.89,
+        "actual_glare": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "synthetic_rights_failure",
+      "coarse": 92,
+      "fine": 368,
+      "accepted_coarse": 29,
+      "accepted_rechecked": 28,
+      "total": 72,
+      "rights": false,
+      "expect": {
+        "coarse_pp": 1.087,
+        "fine_pp": 0.272,
+        "coarse_fraction_pct": 40.28,
+        "rechecked_fraction_pct": 38.89,
+        "actual_glare": null,
+        "peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}

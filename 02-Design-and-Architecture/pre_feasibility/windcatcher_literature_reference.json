@@ -1,0 +1,84 @@
+{
+  "id": "KC-CF-R12",
+  "status": "external passive ventilation literature evidence, no KC geometry or ventilation design",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "creator": "Payam Nejat, John Kaiser Calautit, Muhd Zaimi Abd. Majid, Ben Richard Hughes, Iman Zeynali, Fatemeh Jomehzadeh",
+      "url": "https://strathprints.strath.ac.uk/73264/1/Nejat_etal_DIB2016_Wind_tunnel_numerical_data_ventilation_performance_windcatcher_wing_wall.pdf",
+      "doi": "10.1016/j.dib.2016.09.007",
+      "version": "Data in Brief 9 (2016), pp.448–452, sections 2.1–2.2; accessed 2026-12-29",
+      "rights": "CC BY 4.0, authors and source credited, no CAD/figures/tables reproduced",
+      "point": "Report methodology: 1:10 scaled model, six inlet/six outlet positions, 1 min samples, instrument resolution 0.01 m/s and reported accuracy 5% of reading."
+    },
+    {
+      "creator": "Ahmad Zaki and Rajnish Sharma",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0360132323008533",
+      "doi": "10.1016/j.buildenv.2023.110826",
+      "version": "Building and Environment 244 (2023) 110826, publisher abstract; accessed 2026-12-29",
+      "rights": "Publisher reports Creative Commons/open access; exact variant not verified; cite factual abstract results only, no copied wording/figures",
+      "point": "Model wind tunnel: maximum reductions in ventilation rate relative to isolated case 30% inline, 42% staggered neighboring arrangements; context-specific maxima, not site design values."
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/PROJECT_CONCEPT_AND_REQUIREMENTS.md",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "rights": "Apache-2.0 authorized originals, external rights separate",
+      "accessed": "2026-12-29",
+      "point": "Owner proposes windcatcher/passive ventilation for actual construction research; engineering target not verified"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Conditions of neighboring terrain, orientation and measurement affect outcomes; canonical relation analogy only"
+  },
+  "published_observations": {
+    "experimental_method": {
+      "scale_denominator": 10,
+      "inlet_measurement_points": 6,
+      "outlet_measurement_points": 6,
+      "sample_seconds": 60,
+      "instrument_resolution_m_s": 0.01,
+      "instrument_reported_accuracy_percent": 5
+    },
+    "surroundings": {
+      "inline_reported_max_reduction_pct": 30,
+      "staggered_reported_max_reduction_pct": 42,
+      "reference": "isolated wind-tunnel configuration"
+    }
+  },
+  "reference_arithmetic": {
+    "index_without_surroundings": 100,
+    "expected_index_inline_at_reported_max": 70,
+    "expected_index_staggered_at_reported_max": 58,
+    "scope": "dimensionless normalized representation of reported max differences; not comparable to KC or absolute airflow, wind loads, comfort or energy saving."
+  },
+  "actual": {
+    "exact_site": null,
+    "geometry": null,
+    "orientation_deg": null,
+    "site_wind_rose": null,
+    "surrounding_obstacles": null,
+    "pressure_coefficients": null,
+    "measured_airflow_m3_s": null,
+    "measured_air_quality": null,
+    "safety_review": null
+  },
+  "next_evidence": [
+    "Approved actual site and geometry; owner brief",
+    "Seasonal wind direction, speed, topography and obstacles",
+    "Measured indoor/outdoor pressure and airflow with repeat/calibration/uncertainty",
+    "Compare safe passive/backup ventilation, comfort, humidity, rain/dust/insect ingress and air quality",
+    "Qualified architect, engineer, fire/public-health review before design and occupancy"
+  ]
+}

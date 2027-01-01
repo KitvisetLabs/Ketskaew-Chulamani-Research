@@ -1,0 +1,74 @@
+{
+  "source": "https://doi.org/10.1016/j.jhydrol.2011.05.019",
+  "gross_l": 6545,
+  "reported_ph": 4.74,
+  "actual_kc_supply": null,
+  "cases": [
+    {
+      "id": "full",
+      "area": 850,
+      "accepted": 1,
+      "quality": true,
+      "expect": {
+        "gross_l_m2": 7.7,
+        "qualified_l_m2": 7.7,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "active",
+      "area": 680,
+      "accepted": 1,
+      "quality": true,
+      "expect": {
+        "gross_l_m2": 9.625,
+        "qualified_l_m2": 9.625,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "full .5",
+      "area": 850,
+      "accepted": 0.5,
+      "quality": true,
+      "expect": {
+        "gross_l_m2": 7.7,
+        "qualified_l_m2": 3.85,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "active .5",
+      "area": 680,
+      "accepted": 0.5,
+      "quality": true,
+      "expect": {
+        "gross_l_m2": 9.625,
+        "qualified_l_m2": 4.8125,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "quality unknown",
+      "area": 850,
+      "accepted": null,
+      "quality": null,
+      "expect": {
+        "gross_l_m2": 7.7,
+        "qualified_l_m2": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "quality fail",
+      "area": 850,
+      "accepted": 0,
+      "quality": false,
+      "expect": {
+        "gross_l_m2": 7.7,
+        "qualified_l_m2": null,
+        "actual_kc_supply": null
+      }
+    }
+  ]
+}

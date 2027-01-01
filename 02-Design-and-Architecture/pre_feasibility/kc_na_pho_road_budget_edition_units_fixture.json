@@ -1,0 +1,59 @@
+{
+  "round": "KC-CF-R236",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "prior_r235": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud62/PDF/item/02310000.pdf#page=34",
+    "year_be": 2562,
+    "road": "BR.5024",
+    "role": "road line",
+    "unit": "km",
+    "quantity": 1.5,
+    "budget_thb": 20000000
+  },
+  "sources": [
+    {
+      "url": "https://drr.go.th/wp-content/uploads/2024/04/เอกสารงบประมาณรายจ่าย-ของกรมทางหลวงชนบท.pdf#page=166",
+      "edition": "FY2566 volume5 committee reduction August2565",
+      "year_be": 2566,
+      "road": "BR.5024",
+      "role": "road construction/upgrading",
+      "destination": "หนองบัวลอง",
+      "unit": "km",
+      "quantity": 1,
+      "budget_thb": 30000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41",
+      "edition": "FY2566 item",
+      "year_be": 2566,
+      "road": "BR.5024",
+      "role": "road construction/upgrading",
+      "destination": "หนองบัวลอง",
+      "unit": "km",
+      "quantity": 1,
+      "budget_thb": 30000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/plan/bis61rchang2001_02310000.pdf#page=61",
+      "edition": "FY2566 allocation plan",
+      "year_be": 2566,
+      "road": "BR.5024",
+      "role": "road construction/upgrading",
+      "destination": "หนองบัวลอย",
+      "unit": null,
+      "quantity": null,
+      "budget_thb": 30000000
+    }
+  ],
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

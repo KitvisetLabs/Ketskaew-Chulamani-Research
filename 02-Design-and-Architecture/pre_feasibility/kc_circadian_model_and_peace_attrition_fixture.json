@@ -1,0 +1,41 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "reported",
+      "sda_low": 70,
+      "sda_high": 74.3,
+      "energy_reduction": 36.9,
+      "analysis_n": 592,
+      "wave3": 326,
+      "control": false,
+      "rights": null,
+      "expect": {
+        "delta_sda_pp": 4.3,
+        "modeled_energy_units": 63.1,
+        "wave3_pct": 55.07,
+        "causal_estimate": null,
+        "actual_energy": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "synthetic_rights_hold",
+      "sda_low": 70,
+      "sda_high": 74.3,
+      "energy_reduction": 36.9,
+      "analysis_n": 592,
+      "wave3": 326,
+      "control": false,
+      "rights": false,
+      "expect": {
+        "delta_sda_pp": 4.3,
+        "modeled_energy_units": 63.1,
+        "wave3_pct": 55.07,
+        "causal_estimate": null,
+        "actual_energy": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}

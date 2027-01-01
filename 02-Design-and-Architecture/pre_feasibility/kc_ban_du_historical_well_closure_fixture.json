@@ -1,0 +1,110 @@
+{
+  "source_urls": [
+    "https://gdf.dgr.go.th/public/upload/files/projectsupport/2552/20181126223321GLZ6B.pdf#page=77",
+    "https://gdf.dgr.go.th/public/upload/files/projectsupport/2553/20181126223618YY4WP.pdf#page=132"
+  ],
+  "historical_2009_rows": [
+    232,
+    233
+  ],
+  "historical_2010_rows": [
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+  ],
+  "dry_reason_rows_2010": [
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+  ],
+  "well_northing_anomaly_rows": [
+    303,
+    304
+  ],
+  "actual_water": null,
+  "cases": [
+    {
+      "id": "archived-wells",
+      "status": "closed",
+      "role": "well",
+      "northing_digits": 7,
+      "datum_known": false,
+      "expect": {
+        "coordinate_metadata_match": false,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "short-northing",
+      "status": "closed",
+      "role": "well",
+      "northing_digits": 6,
+      "datum_known": false,
+      "expect": {
+        "coordinate_metadata_match": false,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "village-not-well",
+      "status": "closed",
+      "role": "village",
+      "northing_digits": 7,
+      "datum_known": false,
+      "expect": {
+        "coordinate_metadata_match": false,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-complete",
+      "status": "closed",
+      "role": "well",
+      "northing_digits": 7,
+      "datum_known": true,
+      "expect": {
+        "coordinate_metadata_match": true,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-active-unknown-quality",
+      "status": "active",
+      "role": "well",
+      "northing_digits": 7,
+      "datum_known": true,
+      "expect": {
+        "coordinate_metadata_match": true,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}

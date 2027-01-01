@@ -1,0 +1,39 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "2025",
+      "pwa": 350600,
+      "monthly_pwa": 350600,
+      "inlet": 164396,
+      "outlet": 149250,
+      "rights": null,
+      "expect": {
+        "gap": 0,
+        "inlet_pct": 46.89,
+        "outlet_inlet_pct": 90.79,
+        "outlet_pwa_pct": 42.57,
+        "accepted_reuse": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "2024_conflict",
+      "pwa": 432884,
+      "monthly_pwa": 465853,
+      "inlet": 151170,
+      "outlet": 137288,
+      "rights": false,
+      "expect": {
+        "gap": 32969,
+        "inlet_pct": null,
+        "outlet_inlet_pct": 90.82,
+        "outlet_pwa_pct": null,
+        "accepted_reuse": null,
+        "peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}

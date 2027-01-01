@@ -1,0 +1,72 @@
+{
+  "source": "https://doi.org/10.1257/aer.20180044",
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "advantaged only",
+      "advantaged": true,
+      "other": null,
+      "safeguards": true,
+      "followup": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "other group harms",
+      "advantaged": true,
+      "other": false,
+      "safeguards": true,
+      "followup": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "no safeguarding",
+      "advantaged": true,
+      "other": true,
+      "safeguards": false,
+      "followup": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "missing longterm",
+      "advantaged": true,
+      "other": true,
+      "safeguards": true,
+      "followup": null,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "advantaged null",
+      "advantaged": null,
+      "other": true,
+      "safeguards": true,
+      "followup": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "hypothetical complete",
+      "advantaged": true,
+      "other": true,
+      "safeguards": true,
+      "followup": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "source": "https://doi.org/10.1016/j.csite.2025.106378",
+  "status": "published_source_stage_and_synthetic_examples",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "published_quality",
+      "stage": "unpaired_source_table",
+      "coliform": 1,
+      "matched_after": null,
+      "kc_site": null,
+      "expect": "hold_quality"
+    },
+    {
+      "id": "source_uv_claim",
+      "stage": "prose_claim",
+      "coliform": null,
+      "matched_after": null,
+      "kc_site": null,
+      "expect": "hold_quality"
+    },
+    {
+      "id": "source_model_energy",
+      "stage": "simulation",
+      "coliform": null,
+      "matched_after": null,
+      "kc_site": null,
+      "expect": "hold_quality"
+    },
+    {
+      "id": "synthetic_after_zero_missing_site",
+      "stage": "synthetic_paired",
+      "coliform": 0,
+      "matched_after": true,
+      "kc_site": null,
+      "expect": "hold_site"
+    },
+    {
+      "id": "synthetic_all_markers",
+      "stage": "synthetic_paired",
+      "coliform": 0,
+      "matched_after": true,
+      "kc_site": true,
+      "expect": "qualified_review_only"
+    }
+  ]
+}

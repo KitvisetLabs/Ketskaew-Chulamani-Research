@@ -1,0 +1,43 @@
+{
+  "source": "https://doi.org/10.1017/S0003055413000543",
+  "status": "published_aggregate_outcomes",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "land_unresolved",
+      "outcome": "reported_benefit",
+      "relative_pct": -29,
+      "expect": "bounded_benefit"
+    },
+    {
+      "id": "property_destruction",
+      "outcome": "reported_benefit",
+      "relative_pct": -32,
+      "expect": "bounded_benefit"
+    },
+    {
+      "id": "satisfaction",
+      "outcome": "reported_benefit",
+      "relative_pct": 10,
+      "expect": "bounded_benefit"
+    },
+    {
+      "id": "money_disputes",
+      "outcome": "little_change",
+      "relative_pct": null,
+      "expect": "not_detected_not_zero"
+    },
+    {
+      "id": "extrajudicial_punishment",
+      "outcome": "rights_harm",
+      "relative_pct": null,
+      "expect": "stop_for_nonharm_review"
+    },
+    {
+      "id": "general_world_peace",
+      "outcome": "unmeasured",
+      "relative_pct": null,
+      "expect": "unmeasured"
+    }
+  ]
+}

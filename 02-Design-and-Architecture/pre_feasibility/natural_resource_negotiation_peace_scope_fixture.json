@@ -1,0 +1,42 @@
+{
+  "source": "https://doi.org/10.1093/jeea/jvaf047",
+  "status": "published_aggregate_evidence",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "beneficial_agreement",
+      "domain": "lab",
+      "measure": "relative_percent",
+      "value": "27",
+      "expect": "bounded_lab_report"
+    },
+    {
+      "id": "total_surplus",
+      "domain": "lab",
+      "measure": "USD_delta",
+      "value": "2.74",
+      "expect": "bounded_lab_report"
+    },
+    {
+      "id": "outside_appraisal",
+      "domain": "mechanism",
+      "measure": "no_detected_improvement",
+      "value": null,
+      "expect": "do_not_infer"
+    },
+    {
+      "id": "forest_external_use",
+      "domain": "environment",
+      "measure": "standardized_index",
+      "value": "-0.265",
+      "expect": "qualified_real_world_signal"
+    },
+    {
+      "id": "kc_land_agreement",
+      "domain": "not_measured",
+      "measure": "actual_consent",
+      "value": null,
+      "expect": "do_not_infer"
+    }
+  ]
+}

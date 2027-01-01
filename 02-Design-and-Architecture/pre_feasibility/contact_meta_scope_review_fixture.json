@@ -1,0 +1,31 @@
+{
+  "source": "https://doi.org/10.1017/bpp.2018.25",
+  "status": "published_meta_analysis_counts",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "review_positive_share",
+      "n": 24,
+      "d": 27,
+      "expect": "8/9"
+    },
+    {
+      "id": "racial_ethnic_scope",
+      "n": 11,
+      "d": 27,
+      "expect": "11/27"
+    },
+    {
+      "id": "missing_eligible_count",
+      "n": 24,
+      "d": null,
+      "expect": null
+    },
+    {
+      "id": "invalid_count",
+      "n": 28,
+      "d": 27,
+      "expect": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "published",
+      "saving": 76,
+      "light_error": 49,
+      "heat_error": 37,
+      "initial": 116,
+      "delayed": 96,
+      "rights": null,
+      "expect": {
+        "normalized_model_lighting": 24,
+        "light_rrmse": 49,
+        "heat_rrmse": 37,
+        "delayed_pct": 82.76,
+        "actual_savings": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "synthetic_rights_stop",
+      "saving": 76,
+      "light_error": 49,
+      "heat_error": 37,
+      "initial": 116,
+      "delayed": 96,
+      "rights": false,
+      "expect": {
+        "normalized_model_lighting": 24,
+        "light_rrmse": 49,
+        "heat_rrmse": 37,
+        "delayed_pct": 82.76,
+        "actual_savings": null,
+        "peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "Historical civilian BR5024 subject versus cross-reference planned roles, no actual route/work",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_safety_efficiency_history_fixture.json",
+  "prior_blob": "6efe64c361e464763abb1ff93a5e24a30695e829",
+  "owner_note": {
+    "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+    "blob": "c4237a1eea1be1fc9d06540bc0e101a1c71f1dfa"
+  },
+  "sources": {
+    "FY64p30": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
+    "FY65p29": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+    "FY66p41": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41"
+  },
+  "records": [
+    [
+      "64",
+      "BR5024",
+      null,
+      "efficiency",
+      "planned place",
+      "1",
+      10000000
+    ],
+    [
+      "65",
+      "BR5045",
+      "BR5024",
+      "junction",
+      "planned place",
+      "1",
+      12000000
+    ],
+    [
+      "66",
+      "BR5024",
+      null,
+      "development",
+      "km",
+      "1",
+      30000000
+    ]
+  ],
+  "rights": "Public numerical facts only; no image reuse or license assertion",
+  "expected": {
+    "mentions": 3,
+    "subject_matches": 2,
+    "reference_only": 1,
+    "subject_nominal": 40000000,
+    "reference_nominal": 12000000,
+    "subject_unit_classes": [
+      "km",
+      "planned place"
+    ],
+    "mixed_denominator": "hold"
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

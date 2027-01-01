@@ -1,0 +1,47 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "reported_mixed",
+      "attendance_sd": 0.38,
+      "competence": "negative_self_report",
+      "parent_integration_sd": -0.7,
+      "voluntary": null,
+      "expect": {
+        "behavior": "positive",
+        "competence": "negative_self_report",
+        "parent": "negative",
+        "rights": "unknown",
+        "overall": null
+      }
+    },
+    {
+      "id": "synthetic_positive_not_rights",
+      "attendance_sd": 0.38,
+      "competence": "positive",
+      "parent_integration_sd": 0.1,
+      "voluntary": false,
+      "expect": {
+        "behavior": "positive",
+        "competence": "positive",
+        "parent": "positive",
+        "rights": "hold",
+        "overall": null
+      }
+    },
+    {
+      "id": "synthetic_null",
+      "attendance_sd": 0,
+      "competence": null,
+      "parent_integration_sd": 0,
+      "voluntary": true,
+      "expect": {
+        "behavior": "zero",
+        "competence": null,
+        "parent": "zero",
+        "rights": "review_only",
+        "overall": null
+      }
+    }
+  ]
+}

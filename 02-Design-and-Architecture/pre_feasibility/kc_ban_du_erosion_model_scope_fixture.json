@@ -1,0 +1,57 @@
+{
+  "source_urls": [
+    "https://e-library.ldd.go.th/library/flip/bib10329f/files/basic-html/page106.html",
+    "https://orgweb.ldd.go.th/sources/img/part_km/FILES_13252_67ecfdfb6e17f.pdf#page=117"
+  ],
+  "regional_areas_rai": [
+    86120532,
+    12096270,
+    5640647,
+    349607,
+    1326905
+  ],
+  "cases": [
+    {
+      "id": "actual-historical-methods",
+      "method": false,
+      "scale": false,
+      "period": false,
+      "expect": {
+        "comparability": false,
+        "actual_site_erosion": null,
+        "actual_hazard": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-matched",
+      "method": true,
+      "scale": true,
+      "period": true,
+      "expect": {
+        "comparability": true,
+        "actual_site_erosion": null,
+        "actual_hazard": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "synthetic-wrong-period",
+      "method": true,
+      "scale": true,
+      "period": false,
+      "expect": {
+        "comparability": false,
+        "actual_site_erosion": null,
+        "actual_hazard": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "source": "Siddique et al 2026 DOI10.1093/qje/qjag001",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "observed_mixed",
+      "behavior": true,
+      "belief": null,
+      "complaints_decline": true,
+      "adverse_opinion": true,
+      "voluntary": true,
+      "expect": "mixed"
+    },
+    {
+      "id": "complaint_only",
+      "behavior": null,
+      "belief": null,
+      "complaints_decline": true,
+      "adverse_opinion": null,
+      "voluntary": true,
+      "expect": "hold"
+    },
+    {
+      "id": "forced",
+      "behavior": true,
+      "belief": true,
+      "complaints_decline": false,
+      "adverse_opinion": false,
+      "voluntary": false,
+      "expect": "stop"
+    },
+    {
+      "id": "unknown_rights",
+      "behavior": true,
+      "belief": true,
+      "complaints_decline": false,
+      "adverse_opinion": false,
+      "voluntary": null,
+      "expect": "hold"
+    },
+    {
+      "id": "toy_consistent",
+      "behavior": true,
+      "belief": true,
+      "complaints_decline": false,
+      "adverse_opinion": false,
+      "voluntary": true,
+      "expect": "comparative_only"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "actual_site": null,
+  "peace_efficacy": null,
+  "cases": [
+    {
+      "id": "formaldehyde",
+      "indoor": 35.5,
+      "outdoor": 10.1,
+      "mean_ratio": 3.5,
+      "expect": {
+        "ratio_of_means": 3.51,
+        "difference": -0.01,
+        "site": null
+      }
+    },
+    {
+      "id": "acetaldehyde",
+      "indoor": 17.1,
+      "outdoor": 7.9,
+      "mean_ratio": 5.7,
+      "expect": {
+        "ratio_of_means": 2.16,
+        "difference": 3.54,
+        "site": null
+      }
+    },
+    {
+      "id": "unknown_site",
+      "indoor": null,
+      "outdoor": null,
+      "mean_ratio": null,
+      "expect": {
+        "ratio_of_means": null,
+        "difference": null,
+        "site": null
+      }
+    }
+  ]
+}

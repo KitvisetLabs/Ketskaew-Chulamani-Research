@@ -1,0 +1,177 @@
+{
+  "scope": "Fictional partial signal association and completion overlap; no actual observation or data",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only, Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; original fictional continuation only, no equation/raw reuse"
+  },
+  "groups": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  ],
+  "budget": 8,
+  "costs": [
+    3,
+    2
+  ],
+  "worlds": {
+    "W1": [
+      "b",
+      "d",
+      "f"
+    ],
+    "W2": [
+      "a",
+      "c",
+      "e"
+    ],
+    "W3": [
+      "b",
+      "c",
+      "f"
+    ]
+  },
+  "cases": [
+    {
+      "id": "full",
+      "signals": {
+        "x": [
+          "W1"
+        ],
+        "y": [
+          "W2"
+        ],
+        "z": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "id": "partial",
+      "signals": {
+        "x": [
+          "W1",
+          "W3"
+        ],
+        "y": [
+          "W2"
+        ]
+      }
+    },
+    {
+      "id": "crossed",
+      "signals": {
+        "x": [
+          "W1",
+          "W2"
+        ],
+        "y": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "id": "overlap",
+      "signals": {
+        "x": [
+          "W1",
+          "W3"
+        ],
+        "y": [
+          "W2",
+          "W3"
+        ]
+      }
+    },
+    {
+      "id": "incomplete",
+      "signals": {
+        "x": [
+          "W1",
+          "W3"
+        ]
+      }
+    },
+    {
+      "id": "unresolved-signal",
+      "signals": {
+        "x": [
+          "W1",
+          "W3"
+        ],
+        "y": null
+      }
+    }
+  ],
+  "expected": [
+    {
+      "id": "full",
+      "signal_best": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "worst_best": "1/2"
+    },
+    {
+      "id": "partial",
+      "signal_best": [
+        "1/4",
+        "1/2"
+      ],
+      "worst_best": "1/4"
+    },
+    {
+      "id": "crossed",
+      "signal_best": [
+        "0",
+        "1/2"
+      ],
+      "worst_best": "0"
+    },
+    {
+      "id": "overlap",
+      "signal_best": [
+        "1/4",
+        "0"
+      ],
+      "worst_best": "0"
+    },
+    {
+      "id": "incomplete",
+      "signal_best": null,
+      "worst_best": null
+    },
+    {
+      "id": "unresolved-signal",
+      "signal_best": [
+        "1/4",
+        null
+      ],
+      "worst_best": null
+    }
+  ],
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}

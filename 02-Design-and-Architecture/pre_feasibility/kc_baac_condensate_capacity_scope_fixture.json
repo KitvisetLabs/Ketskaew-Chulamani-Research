@@ -1,0 +1,84 @@
+{
+  "source": "https://www.baac.or.th/file-upload/000244-849523-543577.pdf#page=78",
+  "reported_reuse_l": 249000,
+  "actual_kc_available": null,
+  "cases": [
+    {
+      "id": "31 days",
+      "days": 31,
+      "stock": 0,
+      "other": 0,
+      "expect": {
+        "possible": false,
+        "gross_lower_sufficient": false,
+        "actual_kc_available": null
+      }
+    },
+    {
+      "id": "32 days",
+      "days": 32,
+      "stock": 0,
+      "other": 0,
+      "expect": {
+        "possible": true,
+        "gross_lower_sufficient": false,
+        "actual_kc_available": null
+      }
+    },
+    {
+      "id": "42 days",
+      "days": 42,
+      "stock": 0,
+      "other": 0,
+      "expect": {
+        "possible": true,
+        "gross_lower_sufficient": true,
+        "actual_kc_available": null
+      }
+    },
+    {
+      "id": "40 days",
+      "days": 40,
+      "stock": 0,
+      "other": 0,
+      "expect": {
+        "possible": true,
+        "gross_lower_sufficient": false,
+        "actual_kc_available": null
+      }
+    },
+    {
+      "id": "31 plus stock",
+      "days": 31,
+      "stock": 1000,
+      "other": 0,
+      "expect": {
+        "possible": true,
+        "gross_lower_sufficient": false,
+        "actual_kc_available": null
+      }
+    },
+    {
+      "id": "30 other",
+      "days": 30,
+      "stock": 0,
+      "other": 9000,
+      "expect": {
+        "possible": true,
+        "gross_lower_sufficient": false,
+        "actual_kc_available": null
+      }
+    },
+    {
+      "id": "unknown days",
+      "days": null,
+      "stock": 0,
+      "other": 0,
+      "expect": {
+        "possible": null,
+        "gross_lower_sufficient": null,
+        "actual_kc_available": null
+      }
+    }
+  ]
+}

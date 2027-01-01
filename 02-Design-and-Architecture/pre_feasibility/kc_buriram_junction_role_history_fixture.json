@@ -1,0 +1,132 @@
+{
+  "scope": "Historical civilian Buriram provincial junction-role planned allocations, not actual works",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "source64": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28",
+    "heading": 95500000,
+    "rows": [
+      [
+        "BR2016",
+        9900000
+      ],
+      [
+        "BR2022",
+        8000000
+      ],
+      [
+        "BR3009",
+        9900000
+      ],
+      [
+        "BR3021",
+        9000000
+      ],
+      [
+        "BR3047",
+        9000000
+      ],
+      [
+        "BR4019",
+        9900000
+      ],
+      [
+        "BR4029",
+        9900000
+      ],
+      [
+        "BR4035",
+        8000000
+      ],
+      [
+        "BR4072",
+        9900000
+      ],
+      [
+        "BR4010",
+        12000000
+      ]
+    ]
+  },
+  "source65": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+    "heading": 45000000,
+    "rows": [
+      [
+        "BR3018",
+        12000000
+      ],
+      [
+        "BR5045",
+        12000000
+      ],
+      [
+        "BR4056",
+        21000000
+      ]
+    ]
+  },
+  "source66": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41",
+    "heading": 90000000,
+    "rows": [
+      [
+        "BR3021",
+        35000000
+      ],
+      [
+        "BR4011",
+        15000000
+      ],
+      [
+        "BR3047",
+        15000000
+      ],
+      [
+        "BR5028",
+        12000000
+      ],
+      [
+        "BR4002",
+        13000000
+      ]
+    ]
+  },
+  "publisher": "สำนักงบประมาณ",
+  "unit": "one planned แห่ง per row; nominal THB",
+  "rights": "Public factual numeric transcription only, no image reproduction or license assertion",
+  "expected": {
+    "residuals": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      10,
+      3,
+      5
+    ],
+    "planned_units": [
+      10,
+      3,
+      5
+    ],
+    "common64_65": [],
+    "common64_66": [
+      "BR3021",
+      "BR3047"
+    ],
+    "common65_66": []
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

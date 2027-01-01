@@ -1,0 +1,54 @@
+{
+  "round": "KC-CF-R228",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "source": {
+    "url": "https://info.bopp.go.th/school/31040150?area=105",
+    "school": "Chumchon Ban Na Phaeng",
+    "smis": "31040150",
+    "moe_id": "1031260647",
+    "tambon": "Ban Du",
+    "annual_date": "June 10",
+    "counts": [
+      {
+        "year_be": 2565,
+        "n": 108
+      },
+      {
+        "year_be": 2566,
+        "n": 91
+      },
+      {
+        "year_be": 2567,
+        "n": 78
+      },
+      {
+        "year_be": 2568,
+        "n": 74
+      },
+      {
+        "year_be": 2569,
+        "n": 64
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "url": "https://smart.obec.go.th/upload/book/upload_files/1615795216x52495622_5.pdf#page=29",
+      "scope": "section 5.4 approval ending lower-secondary extension in academic year 2564, not whole school closure"
+    },
+    {
+      "url": "https://brm4.go.th/2026/07/6498/",
+      "scope": "July13 2026 official inspection of three schools including this school"
+    }
+  ],
+  "actual_capacity": null,
+  "actual_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

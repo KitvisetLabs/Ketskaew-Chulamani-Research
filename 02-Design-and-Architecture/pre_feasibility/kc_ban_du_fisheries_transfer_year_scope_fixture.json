@@ -1,0 +1,120 @@
+{
+  "task": "KC-CF-R209",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "issuer": "Department of Fisheries, local-government transfer list; public local-government-hosted copy",
+    "url": "https://www.uthailocal.go.th/dnm_file/govdoc_stj/75825915_side4.pdf",
+    "printed_pages": [
+      320,
+      327,
+      335
+    ],
+    "accessed": "2026-12-31",
+    "license": "Unknown; factual fields only; no full document reproduced.",
+    "scope": "Selected six historical entries; not exhaustive inventory, row fiscal year is distinct from 2546 listing heading"
+  },
+  "owner_POI_WGS84": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_site_water_stock": null,
+  "actual_site_entitlement": null,
+  "actual_site_quality": null,
+  "actual_construction_permission": null,
+  "actual_peace_efficacy": null,
+  "observed_rows": [
+    {
+      "id": 1,
+      "row_year_be": 2536,
+      "page": 320,
+      "listing_year_be": 2546,
+      "tambon": "บ้านคู",
+      "moo": 6,
+      "village": "นาแพง",
+      "source_name": "รร.ชุมชนบ้านนาแพง",
+      "asset_id": null,
+      "acceptance_date": null,
+      "current_volume_m3": null
+    },
+    {
+      "id": 2,
+      "row_year_be": 2536,
+      "page": 320,
+      "listing_year_be": 2546,
+      "tambon": "บ้านคู",
+      "moo": 3,
+      "village": "นาเหล็ก",
+      "source_name": "รร.วัดทรงสุวรรณ",
+      "asset_id": null,
+      "acceptance_date": null,
+      "current_volume_m3": null
+    },
+    {
+      "id": 3,
+      "row_year_be": 2543,
+      "page": 327,
+      "listing_year_be": 2546,
+      "tambon": "บ้านดู่",
+      "moo": 3,
+      "village": "นาเหล็ก",
+      "source_name": "หนองบอน",
+      "asset_id": null,
+      "acceptance_date": null,
+      "current_volume_m3": null
+    },
+    {
+      "id": 4,
+      "row_year_be": 2545,
+      "page": 335,
+      "listing_year_be": 2546,
+      "tambon": "บ้านดู่",
+      "moo": 10,
+      "village": "นาแพง",
+      "source_name": "หนองอีเต็น",
+      "asset_id": null,
+      "acceptance_date": null,
+      "current_volume_m3": null
+    },
+    {
+      "id": 5,
+      "row_year_be": 2545,
+      "page": 335,
+      "listing_year_be": 2546,
+      "tambon": "บ้านดู่",
+      "moo": 9,
+      "village": "หญ้าคา",
+      "source_name": "หนองหญ้าคา",
+      "asset_id": null,
+      "acceptance_date": null,
+      "current_volume_m3": null
+    },
+    {
+      "id": 6,
+      "row_year_be": 2545,
+      "page": 335,
+      "listing_year_be": 2546,
+      "tambon": "บ้านดู่",
+      "moo": 6,
+      "village": "นาแพง",
+      "source_name": "หนองนาแพง",
+      "asset_id": null,
+      "acceptance_date": null,
+      "current_volume_m3": null
+    }
+  ],
+  "expected_counts": {
+    "selected_rows": 6,
+    "ban_du_rows": 4,
+    "ban_du_row_years": {
+      "2543": 1,
+      "2545": 3
+    },
+    "distinct_ban_du_village_labels": 3,
+    "distinct_ban_du_row_keys": 4,
+    "same_village_label_cross_tambon_conflicts": [
+      "นาเหล็ก",
+      "นาแพง"
+    ],
+    "confirmed_asset_matches": 0
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "scope": "Fictional information partition availability states, no actual routes or data",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only, Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; fictional continuation only, no equation/raw reuse"
+  },
+  "groups": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  ],
+  "budget": 8,
+  "states": {
+    "A": {
+      "available": [
+        "a",
+        "c",
+        "d"
+      ],
+      "costs": [
+        2,
+        3
+      ]
+    },
+    "B": {
+      "available": [
+        "b",
+        "e",
+        "f"
+      ],
+      "costs": [
+        3,
+        2
+      ]
+    },
+    "C": {
+      "available": [
+        "a",
+        "c",
+        "e"
+      ],
+      "costs": [
+        2,
+        3
+      ]
+    },
+    "D": {
+      "available": [
+        "b",
+        "d",
+        "f"
+      ],
+      "costs": [
+        3,
+        2
+      ]
+    }
+  },
+  "partitions": [
+    {
+      "id": "static",
+      "cells": [
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      ]
+    },
+    {
+      "id": "informative",
+      "cells": [
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ]
+    },
+    {
+      "id": "crossed",
+      "cells": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C",
+          "D"
+        ]
+      ]
+    },
+    {
+      "id": "full",
+      "cells": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "C"
+        ],
+        [
+          "D"
+        ]
+      ]
+    },
+    {
+      "id": "incomplete",
+      "cells": [
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "unknown-state",
+      "cells": [
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "unknown": [
+        "D"
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "id": "static",
+      "cell_best": [
+        "0"
+      ],
+      "worst_best": "0"
+    },
+    {
+      "id": "informative",
+      "cell_best": [
+        "1/4",
+        "1/4"
+      ],
+      "worst_best": "1/4"
+    },
+    {
+      "id": "crossed",
+      "cell_best": [
+        "0",
+        "0"
+      ],
+      "worst_best": "0"
+    },
+    {
+      "id": "full",
+      "cell_best": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "worst_best": "1/2"
+    },
+    {
+      "id": "incomplete",
+      "cell_best": null,
+      "worst_best": null
+    },
+    {
+      "id": "unknown-state",
+      "cell_best": [
+        "1/4",
+        null
+      ],
+      "worst_best": null
+    }
+  ],
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}

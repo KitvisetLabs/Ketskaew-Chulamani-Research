@@ -1,0 +1,91 @@
+{
+  "round": "KC-CF-R251",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "year_be": 2565,
+  "source_heading": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30",
+  "source_items": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=31",
+  "reported_support_thb": 11635000,
+  "reported_equipment_thb": 85000,
+  "reported_construction_thb": 8950000,
+  "reported_renovation_thb": 2600000,
+  "reported_development_output_thb": 27635000,
+  "reported_medium_bridge_thb": 16000000,
+  "rows": [
+    {
+      "role": "equipment",
+      "unit": "machine",
+      "quantity": 1,
+      "budget_thb": 60000,
+      "label": "road-marking thickness gauge"
+    },
+    {
+      "role": "equipment",
+      "unit": "machine",
+      "quantity": 1,
+      "budget_thb": 25000,
+      "label": "scale"
+    },
+    {
+      "role": "construction",
+      "unit": "place",
+      "quantity": 1,
+      "budget_thb": 7550000,
+      "label": "research and testing building"
+    },
+    {
+      "role": "construction",
+      "unit": "place",
+      "quantity": 1,
+      "budget_thb": 1400000,
+      "label": "Nong Ki store building"
+    },
+    {
+      "role": "renovation",
+      "unit": "place",
+      "quantity": 1,
+      "budget_thb": 1100000,
+      "label": "Nong Ki"
+    },
+    {
+      "role": "renovation",
+      "unit": "place",
+      "quantity": 1,
+      "budget_thb": 1100000,
+      "label": "Prakhon Chai"
+    },
+    {
+      "role": "renovation",
+      "unit": "place",
+      "quantity": 1,
+      "budget_thb": 400000,
+      "label": "Phutthaisong"
+    }
+  ],
+  "historical_support": [
+    {
+      "year_be": 2563,
+      "equipment_thb": 108000,
+      "building_thb": 11644000,
+      "support_thb": 11752000,
+      "prior": "9c74bdd3a073006ff8d6469565f0c8e7bf886abe"
+    },
+    {
+      "year_be": 2566,
+      "equipment_thb": 638000,
+      "building_thb": 0,
+      "support_thb": 638000,
+      "prior": "7ed48fb22f99a23cdf3617478504c1f70eb961bd"
+    }
+  ],
+  "actual_spend": null,
+  "actual_stock": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

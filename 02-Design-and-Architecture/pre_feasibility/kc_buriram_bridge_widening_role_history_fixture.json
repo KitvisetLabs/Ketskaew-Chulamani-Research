@@ -1,0 +1,150 @@
+{
+  "scope": "Historical public provincial bridge widening allocations only",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only"
+  },
+  "sources": [
+    {
+      "year": 2564,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
+      "heading": 24000000,
+      "rows": [
+        [
+          "BR2003",
+          1,
+          4000000
+        ],
+        [
+          "BR2016",
+          1,
+          4000000
+        ],
+        [
+          "BR3018",
+          1,
+          5000000
+        ],
+        [
+          "BR4013",
+          1,
+          6000000
+        ],
+        [
+          "BR5053",
+          1,
+          5000000
+        ]
+      ]
+    },
+    {
+      "year": 2565,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30",
+      "heading": 11000000,
+      "rows": [
+        [
+          "BR3001",
+          1,
+          7000000
+        ],
+        [
+          "BR4056",
+          1,
+          4000000
+        ]
+      ]
+    },
+    {
+      "year": 2566,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+      "heading": 37000000,
+      "rows": [
+        [
+          "BR4032",
+          1,
+          6000000
+        ],
+        [
+          "BR3001",
+          2,
+          10000000
+        ],
+        [
+          "BR4034",
+          4,
+          21000000
+        ]
+      ]
+    }
+  ],
+  "other_roles": [
+    {
+      "year": 2566,
+      "road": "BR4032",
+      "role": "safety efficiency",
+      "budget": 15000000,
+      "units": 1
+    },
+    {
+      "year": 2566,
+      "road": "BR3001",
+      "role": "shoulder bottleneck",
+      "budget": 25000000,
+      "units": 2
+    },
+    {
+      "year": 2566,
+      "road": "BR4013",
+      "role": "shoulder bottleneck",
+      "budget": 20000000,
+      "units": 1
+    },
+    {
+      "year": 2566,
+      "road": "BR5053",
+      "role": "shoulder bottleneck",
+      "budget": 10000000,
+      "units": 1
+    }
+  ],
+  "rights": "Public factual numerical rows only, no images or license assertion",
+  "actual_assets": null,
+  "actual_cost": null,
+  "actual_site_access": null,
+  "title": null,
+  "permissions": null,
+  "engineering": null,
+  "peace_efficacy": null,
+  "expected": {
+    "residuals": [
+      0,
+      0,
+      0
+    ],
+    "row_counts": [
+      5,
+      2,
+      3
+    ],
+    "planned_units": [
+      5,
+      2,
+      7
+    ],
+    "shared_64_65": [],
+    "shared_64_66": [],
+    "shared_65_66": [
+      "BR3001"
+    ],
+    "br3001_rates": [
+      "7000000",
+      "5000000"
+    ],
+    "fy66_other_role_overlap": [
+      "BR3001",
+      "BR4032"
+    ]
+  }
+}

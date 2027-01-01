@@ -1,0 +1,64 @@
+{
+  "schema": "historical basin aggregate",
+  "source": "https://digital.library.tu.ac.th/tu_dc/digital/api/DownloadDigitalFile/dowload/101597#page=66",
+  "cases": [
+    {
+      "id": "Mun-2520",
+      "months": [
+        "1.8",
+        "4.5",
+        "45.8",
+        "52.8",
+        "129.4",
+        "91.9",
+        "115.5",
+        "272.5",
+        "282.2",
+        "59.3",
+        "17.9",
+        "7.2"
+      ],
+      "summary": "1080",
+      "expect": {
+        "monthly_sum_mm": "1080.8",
+        "summary_mm": "1080",
+        "residual_mm": "0.8",
+        "may_july_mm": "336.8",
+        "aug_oct_mm": "614.0",
+        "actual_na_pho_rainfall": null,
+        "actual_site_water": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "Mun-2543",
+      "months": [
+        "6.1",
+        "33.8",
+        "15.2",
+        "146.7",
+        "247.7",
+        "242.5",
+        "221.1",
+        "308.7",
+        "172.4",
+        "105.0",
+        "1.9",
+        "0.0"
+      ],
+      "summary": "1500",
+      "expect": {
+        "monthly_sum_mm": "1501.1",
+        "summary_mm": "1500",
+        "residual_mm": "1.1",
+        "may_july_mm": "711.3",
+        "aug_oct_mm": "586.1",
+        "actual_na_pho_rainfall": null,
+        "actual_site_water": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    }
+  ]
+}

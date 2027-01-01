@@ -1,0 +1,66 @@
+{
+  "schema": "abstract only, partition toy",
+  "source": "https://doi.org/10.1111/pops.12324",
+  "cases": [
+    {
+      "id": "actual-abstract-pool-only",
+      "pool": 429,
+      "hypothetical_group_a": null,
+      "hypothetical_group_b": null,
+      "hypothetical_group_c": null,
+      "expect": {
+        "hypothesis_partition_matches_pool": false,
+        "actual_group_sizes": null,
+        "actual_kc_attitude_change": null,
+        "durable_peace": null,
+        "actual_site_supply": null,
+        "permission": null
+      }
+    },
+    {
+      "id": "toy-even-partition",
+      "pool": 429,
+      "hypothetical_group_a": 143,
+      "hypothetical_group_b": 143,
+      "hypothetical_group_c": 143,
+      "expect": {
+        "hypothesis_partition_matches_pool": true,
+        "actual_group_sizes": null,
+        "actual_kc_attitude_change": null,
+        "durable_peace": null,
+        "actual_site_supply": null,
+        "permission": null
+      }
+    },
+    {
+      "id": "toy-uneven-partition",
+      "pool": 429,
+      "hypothetical_group_a": 180,
+      "hypothetical_group_b": 170,
+      "hypothetical_group_c": 79,
+      "expect": {
+        "hypothesis_partition_matches_pool": true,
+        "actual_group_sizes": null,
+        "actual_kc_attitude_change": null,
+        "durable_peace": null,
+        "actual_site_supply": null,
+        "permission": null
+      }
+    },
+    {
+      "id": "toy-incomplete",
+      "pool": 429,
+      "hypothetical_group_a": 100,
+      "hypothetical_group_b": 100,
+      "hypothetical_group_c": null,
+      "expect": {
+        "hypothesis_partition_matches_pool": false,
+        "actual_group_sizes": null,
+        "actual_kc_attitude_change": null,
+        "durable_peace": null,
+        "actual_site_supply": null,
+        "permission": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "source": "https://opendata.dla.go.th/dataset/water",
+  "resource": "https://opendata.dla.go.th/dataset/water/resource/98505e37-d6e5-44bd-95ee-263a51404a45",
+  "dated": "2024-07-30",
+  "download_access": "not accessible through browser search",
+  "license": "not specified",
+  "scope": {
+    "maximum_m3": 2000000,
+    "fields": [
+      "province",
+      "district",
+      "local_authority",
+      "source_type",
+      "volume_m3",
+      "use",
+      "rai",
+      "ngan",
+      "square_wa",
+      "latitude",
+      "longitude",
+      "establishment_type"
+    ],
+    "asset_name": null,
+    "immutable_asset_id": null,
+    "volume_kind": null,
+    "observation_date": null,
+    "operation_status": null,
+    "site_membership": null,
+    "water_entitlement": null
+  },
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_site_stock": null,
+  "actual_peace_efficacy": null,
+  "cases": [
+    {
+      "id": "toy_zero_volume",
+      "volume": 0,
+      "kind": null,
+      "dated": null,
+      "asset_id": null,
+      "expect": {
+        "reported_volume": 0,
+        "dated_stock": null,
+        "unique_asset": false,
+        "actual_entitlement": null
+      }
+    },
+    {
+      "id": "toy_nominal_volume",
+      "volume": 70000,
+      "kind": "capacity",
+      "dated": "2024-07-30",
+      "asset_id": "toyA",
+      "expect": {
+        "reported_volume": 70000,
+        "dated_stock": null,
+        "unique_asset": true,
+        "actual_entitlement": null
+      }
+    },
+    {
+      "id": "toy_explicit_dated_stock",
+      "volume": 12,
+      "kind": "stock",
+      "dated": "2024-07-30",
+      "asset_id": "toyA",
+      "expect": {
+        "reported_volume": 12,
+        "dated_stock": 12,
+        "unique_asset": true,
+        "actual_entitlement": null
+      }
+    },
+    {
+      "id": "toy_missing_volume",
+      "volume": null,
+      "kind": "stock",
+      "dated": "2024-07-30",
+      "asset_id": "toyA",
+      "expect": {
+        "reported_volume": null,
+        "dated_stock": null,
+        "unique_asset": true,
+        "actual_entitlement": null
+      }
+    }
+  ]
+}

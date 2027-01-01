@@ -1,0 +1,35 @@
+{
+  "round": "KC-CF-R248",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "rows": [
+    {
+      "year_be": 2565,
+      "unit": "km",
+      "quantity": "1170.063",
+      "routine_thb": 53580000,
+      "construction_maintenance_thb": 452330000,
+      "parent_thb": 458034300,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "year_be": 2566,
+      "unit": "km",
+      "quantity": "1170.063",
+      "routine_thb": 73423000,
+      "construction_maintenance_thb": 891803000,
+      "parent_thb": 901947000,
+      "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    }
+  ],
+  "actual_spend": null,
+  "actual_network_length": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

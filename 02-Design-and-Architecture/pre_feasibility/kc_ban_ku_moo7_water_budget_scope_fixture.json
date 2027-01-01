@@ -1,0 +1,49 @@
+{
+  "round": "KC-CF-R223",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "source": {
+    "url": "https://www.banku.go.th/fileupload/5895985104.pdf#page=53",
+    "plan_period_be": [
+      2566,
+      2570
+    ],
+    "rows": [
+      {
+        "row": 21,
+        "kind": "large village water supply construction",
+        "village": "Ban Don Klang moo7",
+        "budget_thb": [
+          3000000,
+          3000000,
+          3000000,
+          3000000,
+          3000000
+        ]
+      },
+      {
+        "row": 22,
+        "kind": "box culvert bridge storage and circulation",
+        "village": "Ban Don Klang moo7",
+        "budget_thb": [
+          700000,
+          700000,
+          700000,
+          700000,
+          700000
+        ],
+        "kpi_count": 1
+      }
+    ]
+  },
+  "actual_spend": null,
+  "actual_accepted_assets": null,
+  "site_water": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

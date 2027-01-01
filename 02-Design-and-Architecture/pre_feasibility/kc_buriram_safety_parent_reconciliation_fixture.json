@@ -1,0 +1,66 @@
+{
+  "round": "KC-CF-R245",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "year_be": 2566,
+  "item_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45",
+  "plan_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/plan/bis61rchang2001_02310000.pdf#page=63",
+  "reported_parent_thb": 1159100000,
+  "reported_lighting_thb": 7100000,
+  "lighting_rows": [
+    {
+      "road": "BR.3009",
+      "quantity_place": 1,
+      "budget_thb": 1900000
+    },
+    {
+      "road": "BR.4011",
+      "quantity_place": 1,
+      "budget_thb": 5200000
+    }
+  ],
+  "prior_groups": [
+    {
+      "round": "R241",
+      "commit": "26ff338e133b76125a09367693ff08733d172f32",
+      "budget_thb": 206000000,
+      "row_count": 13,
+      "quantity_place": 13,
+      "activities": 3
+    },
+    {
+      "round": "R242",
+      "commit": "273c1ad27f5ba1c0195dccced0aaf3730bb2c187",
+      "budget_thb": 645000000,
+      "row_count": 28,
+      "quantity_place": 30,
+      "activities": 1
+    },
+    {
+      "round": "R243",
+      "commit": "c598ead0e27156194b9869c2db088471631dab42",
+      "budget_thb": 62000000,
+      "row_count": 5,
+      "quantity_place": 9,
+      "activities": 2
+    },
+    {
+      "round": "R244",
+      "commit": "a46f535153dc91d3c33009965f36060fb59b90e0",
+      "budget_thb": 239000000,
+      "row_count": 16,
+      "quantity_place": 21,
+      "activities": 1
+    }
+  ],
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

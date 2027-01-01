@@ -1,0 +1,46 @@
+{
+  "schema": "preliminary primary reported tests, not replication",
+  "source": "https://www.jointdatacenter.org/wp-content/uploads/2024/09/Silva-Vargas.pdf#page=33",
+  "cases": [
+    {
+      "id": "implicit-index",
+      "local_coef": "0.084",
+      "refugee_coef": "0.021",
+      "local_p": "0.017",
+      "refugee_p": "0.377",
+      "equality_p": "0.134",
+      "pooled": 650,
+      "missing_base": 56,
+      "missing_end": 44,
+      "expect": {
+        "coef_difference": "0.063",
+        "one_significant_at_005": true,
+        "equality_rejected_at_005": false,
+        "reported_obs_reconstructed": 1200,
+        "actual_kc_effect": null,
+        "durable_peace": null,
+        "site_permission": null
+      }
+    },
+    {
+      "id": "explicit-index",
+      "local_coef": "-0.056",
+      "refugee_coef": "-0.039",
+      "local_p": "0.093",
+      "refugee_p": "0.043",
+      "equality_p": "0.659",
+      "pooled": 650,
+      "missing_base": 56,
+      "missing_end": 44,
+      "expect": {
+        "coef_difference": "-0.017",
+        "one_significant_at_005": true,
+        "equality_rejected_at_005": false,
+        "reported_obs_reconstructed": 1200,
+        "actual_kc_effect": null,
+        "durable_peace": null,
+        "site_permission": null
+      }
+    }
+  ]
+}

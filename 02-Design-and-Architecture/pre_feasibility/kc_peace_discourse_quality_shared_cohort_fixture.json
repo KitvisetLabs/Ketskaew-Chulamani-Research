@@ -1,0 +1,50 @@
+{
+  "schema": "conditional shared cohort source and toy contrast",
+  "source": "https://doi.org/10.1111/spsr.12195",
+  "cases": [
+    {
+      "id": "reported-shared-study-signature",
+      "reported_randomized_counts": [
+        174,
+        174
+      ],
+      "same_cohort_signature": true,
+      "dqi_means": [
+        "4.79",
+        "4.71",
+        "4.92"
+      ],
+      "expect": {
+        "naive_sum": 348,
+        "known_unique_if_same_cohort": 174,
+        "dqi_treatment_minus_story": "0.08",
+        "dqi_treatment_minus_free": "-0.13",
+        "actual_kc_effect": null,
+        "durable_peace": null,
+        "site_supply": null
+      }
+    },
+    {
+      "id": "toy-unconfirmed-overlap",
+      "reported_randomized_counts": [
+        174,
+        174
+      ],
+      "same_cohort_signature": null,
+      "dqi_means": [
+        "4.79",
+        "4.71",
+        "4.92"
+      ],
+      "expect": {
+        "naive_sum": 348,
+        "known_unique_if_same_cohort": null,
+        "dqi_treatment_minus_story": "0.08",
+        "dqi_treatment_minus_free": "-0.13",
+        "actual_kc_effect": null,
+        "durable_peace": null,
+        "site_supply": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "jan6",
+      "inlet": 70,
+      "outlet": 7,
+      "rights": null,
+      "expect": {
+        "bod_pct": 90,
+        "accepted_use": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "feb13",
+      "inlet": 48,
+      "outlet": 19,
+      "rights": null,
+      "expect": {
+        "bod_pct": 60.42,
+        "accepted_use": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "jan13_missing",
+      "inlet": null,
+      "outlet": null,
+      "rights": null,
+      "expect": {
+        "bod_pct": null,
+        "accepted_use": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "apr8",
+      "inlet": 45,
+      "outlet": 12,
+      "rights": null,
+      "expect": {
+        "bod_pct": 73.33,
+        "accepted_use": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "synthetic_rights_failure",
+      "inlet": 70,
+      "outlet": 7,
+      "rights": false,
+      "expect": {
+        "bod_pct": 90,
+        "accepted_use": null,
+        "peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "KC-CF-R28",
+  "status": "actual_owner_proposed_subdistrict_land_use_reference_not_parcel",
+  "source": {
+    "creator": "สถานีพัฒนาที่ดินมหาสารคาม, สำนักงานพัฒนาที่ดินเขต 5, กรมพัฒนาที่ดิน, กระทรวงเกษตรและสหกรณ์",
+    "url": "https://service.ldd.go.th/lpd/node_modules/img/Landusedistrict/2567/r05_mkm_10.pdf",
+    "version": "แผนการใช้ที่ดินตำบลนาภู อำเภอยางสีสุราช จังหวัดมหาสารคาม, เอกสารวิชาการ 050/2566, กันยายน 2566, printed pp.2-9,6-4,6-5",
+    "rights": "Thai agency planning/report rights retained; selected factual numbers, no map or full table copied",
+    "accessed": "2026-12-29",
+    "point": "GIS-calculated subdistrict total and water/categorization planning figures; not land-title or approval"
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent conditions and correction from adverse evidence; not proof"
+  },
+  "area": {
+    "name": "ตำบลนาภู อำเภอยางสีสุราช จังหวัดมหาสารคาม",
+    "total_rai": 18118,
+    "water_rai": 923,
+    "natural_water_rai": 587,
+    "built_water_rai": 336,
+    "community_government_zone_rai": 1244,
+    "source_water_percent": 5.09,
+    "source_community_percent": 6.87
+  },
+  "derived": {
+    "water_percent": 5.094381278286787,
+    "community_percent": 6.866100011038746
+  },
+  "actual": {
+    "exact_parcel": null,
+    "parcel_area": null,
+    "parcel_current_use": null,
+    "land_title": null,
+    "legal_zoning": null,
+    "access_rights": null,
+    "water_rights": null,
+    "water_volume": null,
+    "soil_capacity": null,
+    "site_approval": null
+  },
+  "inputs": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C12",
+    "C14",
+    "C15",
+    "C20",
+    "C21"
+  ],
+  "limits": "Selected historical aggregate document values for correct proposed subdistrict. GIS mapped category and plan, not cadastral boundaries, legal zoning, available land, accessible water volume, permission or geotechnical condition. No inference parcel is in community/government zone or has water. Need exact parcel, source date and map metadata, field evidence, competent authorities, owner choice; Na Pho Buri Ram AWG different."
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "historical distinct station chart, synthetic negatives",
+  "source": "https://water.rid.go.th/hydrology/downloads/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%20Rating%20Curve.pdf#page=27",
+  "cases": [
+    {
+      "id": "RID-C13-2008-chart",
+      "bed": "1.452",
+      "zero": "5.00",
+      "same_datum": true,
+      "expect": {
+        "difference_m": "3.548",
+        "datum_consistent": true,
+        "zero_not_below_bed": true,
+        "actual_m108_zero": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-same-values",
+      "bed": "1.452",
+      "zero": "1.452",
+      "same_datum": true,
+      "expect": {
+        "difference_m": "0.000",
+        "datum_consistent": true,
+        "zero_not_below_bed": true,
+        "actual_m108_zero": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-below-bed",
+      "bed": "1.452",
+      "zero": "1.00",
+      "same_datum": true,
+      "expect": {
+        "difference_m": "-0.452",
+        "datum_consistent": true,
+        "zero_not_below_bed": false,
+        "actual_m108_zero": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-mixed-datum",
+      "bed": "1.452",
+      "zero": "5.00",
+      "same_datum": false,
+      "expect": {
+        "difference_m": null,
+        "datum_consistent": false,
+        "zero_not_below_bed": null,
+        "actual_m108_zero": null,
+        "actual_site_supply": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    }
+  ]
+}

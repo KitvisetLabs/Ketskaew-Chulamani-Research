@@ -1,0 +1,65 @@
+{
+  "schema": "historical reported district event, not site",
+  "sources": [
+    "https://www.tmd.go.th/climate/summaryweekly/281020241100",
+    "https://tmd.go.th/media/agro/7dayforecast2566/7day2567/agronews_131_67.pdf#page=3"
+  ],
+  "cases": [
+    {
+      "id": "two-TMD-bulletins-same-reported-event",
+      "records": [
+        {
+          "date": "2567-10-23",
+          "district": "Na Pho",
+          "quantity_mm": "186.0"
+        },
+        {
+          "date": "2567-10-23",
+          "district": "Na Pho",
+          "quantity_mm": "186.0"
+        }
+      ],
+      "expect": {
+        "report_count": 2,
+        "distinct_reported_event_keys": 1,
+        "naive_sum_mm": "372.0",
+        "one_reported_depth_mm": "186.0",
+        "exceeds_very_heavy_threshold": true,
+        "actual_site_rainfall": null,
+        "design_intensity": null,
+        "return_period": null,
+        "actual_site_flood": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-two-distinct-dates",
+      "records": [
+        {
+          "date": "toy-day-1",
+          "district": "toy",
+          "quantity_mm": "186.0"
+        },
+        {
+          "date": "toy-day-2",
+          "district": "toy",
+          "quantity_mm": "186.0"
+        }
+      ],
+      "expect": {
+        "report_count": 2,
+        "distinct_reported_event_keys": 2,
+        "naive_sum_mm": "372.0",
+        "one_reported_depth_mm": null,
+        "exceeds_very_heavy_threshold": true,
+        "actual_site_rainfall": null,
+        "design_intensity": null,
+        "return_period": null,
+        "actual_site_flood": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    }
+  ]
+}

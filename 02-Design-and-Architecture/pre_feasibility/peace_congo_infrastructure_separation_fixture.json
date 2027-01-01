@@ -1,0 +1,46 @@
+{
+  "source": "Mvukiyehe et al forthcoming issue2027, DOI2026.103896 preview",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "observed_study",
+      "infrastructure": true,
+      "cohesion": null,
+      "conflict_improves": null,
+      "voluntary": true,
+      "expect": "infrastructure_only"
+    },
+    {
+      "id": "unknown_rights",
+      "infrastructure": true,
+      "cohesion": true,
+      "conflict_improves": true,
+      "voluntary": null,
+      "expect": "hold"
+    },
+    {
+      "id": "coerced",
+      "infrastructure": true,
+      "cohesion": true,
+      "conflict_improves": true,
+      "voluntary": false,
+      "expect": "stop"
+    },
+    {
+      "id": "hypothetical_positive",
+      "infrastructure": true,
+      "cohesion": true,
+      "conflict_improves": true,
+      "voluntary": true,
+      "expect": "comparative_candidate"
+    },
+    {
+      "id": "nonmaterial",
+      "infrastructure": false,
+      "cohesion": true,
+      "conflict_improves": true,
+      "voluntary": true,
+      "expect": "comparative_candidate"
+    }
+  ]
+}

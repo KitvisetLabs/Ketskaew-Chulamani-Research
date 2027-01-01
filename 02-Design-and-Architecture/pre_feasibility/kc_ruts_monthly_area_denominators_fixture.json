@@ -1,0 +1,74 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "published",
+      "monthly": [
+        48135,
+        37170,
+        59507,
+        49849,
+        49594,
+        53954,
+        56390,
+        58847,
+        59969,
+        55201,
+        49399,
+        47993
+      ],
+      "areas": [
+        98053,
+        51799,
+        144775,
+        13354,
+        318027
+      ],
+      "nat": 45515,
+      "sai": 51799,
+      "trang": 318027,
+      "expect": {
+        "total": 626008,
+        "areas_match": true,
+        "max_min": 1.613,
+        "area_share": 50.8,
+        "natural_share": 87.87,
+        "reuse": null
+      }
+    },
+    {
+      "id": "synthetic_missing_month",
+      "monthly": [
+        48135,
+        37170,
+        59507,
+        49849,
+        49594,
+        53954,
+        56390,
+        58847,
+        59969,
+        55201,
+        49399
+      ],
+      "areas": [
+        98053,
+        51799,
+        144775,
+        13354,
+        318027
+      ],
+      "nat": 45515,
+      "sai": 51799,
+      "trang": 318027,
+      "expect": {
+        "total": 578015,
+        "areas_match": false,
+        "max_min": 1.613,
+        "area_share": null,
+        "natural_share": 87.87,
+        "reuse": null
+      }
+    }
+  ]
+}

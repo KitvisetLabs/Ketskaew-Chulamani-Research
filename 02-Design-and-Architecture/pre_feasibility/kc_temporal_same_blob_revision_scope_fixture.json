@@ -1,0 +1,74 @@
+{
+  "scope": "Actual same prior toy fixture bytes at two Git revisions; synthetic source claims only",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only; Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; fictional extension only, no source equation/raw reuse"
+  },
+  "expected_manifest": {
+    "source": "S1",
+    "path": "02-Design-and-Architecture/pre_feasibility/kc_temporal_independent_availability_policy_fixture.json",
+    "revision": "64c24da615b2ffbcf602d1a05e5a220d407b774a",
+    "blob": "0b75d2d498c88618a4b53f2ce9298bcc041e3e43"
+  },
+  "observed_revisions": [
+    "64c24da615b2ffbcf602d1a05e5a220d407b774a",
+    "c32e1b6dbf5a5b9b02b02987dff788b3ed381669"
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "change": "none"
+    },
+    {
+      "id": "later-observed",
+      "change": "later"
+    },
+    {
+      "id": "wrong-source",
+      "change": "source"
+    },
+    {
+      "id": "wrong-path",
+      "change": "path"
+    },
+    {
+      "id": "wrong-blob",
+      "change": "blob"
+    }
+  ],
+  "expected": {
+    "claimed_blob": 4,
+    "observed_tuple": 2,
+    "strict": 1,
+    "loose_count": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "strict_count": [
+      3,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}

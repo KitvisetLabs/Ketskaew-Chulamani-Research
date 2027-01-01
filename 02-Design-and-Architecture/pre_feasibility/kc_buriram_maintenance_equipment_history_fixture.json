@@ -1,0 +1,139 @@
+{
+  "scope": "Historic provincial DRR budget allocations not assets or engineering",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI only, WGS84"
+  },
+  "sources": [
+    {
+      "year": 2563,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud63/PDF/item/02310000.pdf#page=37",
+      "parent": 378925000,
+      "land_works": 367227000,
+      "equipment": 11698000,
+      "categories": [
+        {
+          "role": "transport",
+          "heading": 2848000,
+          "rows": [
+            868000,
+            1980000
+          ]
+        },
+        {
+          "role": "construction",
+          "heading": 7200000,
+          "rows": [
+            2700000,
+            4500000
+          ]
+        },
+        {
+          "role": "machinery",
+          "heading": 1650000,
+          "rows": [
+            1650000
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2564,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=32",
+      "parent": 473042000,
+      "land_works": 468280000,
+      "equipment": 4762000,
+      "categories": [
+        {
+          "role": "transport",
+          "heading": 1462000,
+          "rows": [
+            731000,
+            731000
+          ]
+        },
+        {
+          "role": "construction",
+          "heading": 3300000,
+          "rows": [
+            3300000
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2565,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=31",
+      "parent": 458034300,
+      "land_works": 452330000,
+      "equipment": 5704300,
+      "categories": [
+        {
+          "role": "transport",
+          "heading": 1824300,
+          "rows": [
+            732300,
+            1092000
+          ]
+        },
+        {
+          "role": "construction",
+          "heading": 2240000,
+          "rows": [
+            2240000
+          ]
+        },
+        {
+          "role": "machinery",
+          "heading": 1640000,
+          "rows": [
+            1640000
+          ]
+        }
+      ]
+    }
+  ],
+  "rights": "Public table facts only, no page images or license assertion",
+  "actual_assets": null,
+  "actual_cost": null,
+  "actual_site_access": null,
+  "title": null,
+  "permissions": null,
+  "engineering": null,
+  "peace_efficacy": null,
+  "expected": {
+    "category_residuals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "equipment_residuals": [
+      0,
+      0,
+      0
+    ],
+    "parent_residuals": [
+      0,
+      0,
+      0
+    ],
+    "planned_item_rows": [
+      5,
+      3,
+      4
+    ],
+    "machinery_heading_present": [
+      true,
+      false,
+      true
+    ],
+    "equipment_delta_64_65": 942300
+  }
+}

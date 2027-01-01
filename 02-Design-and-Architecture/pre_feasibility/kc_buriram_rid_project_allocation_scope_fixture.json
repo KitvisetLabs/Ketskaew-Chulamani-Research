@@ -1,0 +1,75 @@
+{
+  "task": "KC-CF-R215",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "issuer": "RID dry season plan hosted by Office of Permanent Secretary MOAC",
+      "url": "https://www.opsmoac.go.th/news-files-471991791206#page=171",
+      "table": 68,
+      "season": "2567/68"
+    },
+    {
+      "issuer": "RID",
+      "url": "https://water.rid.go.th/hwm/wmoc/planing/dry/manage_water2568-69.pdf#page=160",
+      "table": 39,
+      "season": "2568/69"
+    }
+  ],
+  "accessed": "2026-12-31",
+  "license": "Unknown; selected factual plan values only",
+  "scope": "Buriram irrigation project row, not province total, land or actual delivery",
+  "rows": [
+    {
+      "season": "2567/68",
+      "irrigation_area_rai": 82349,
+      "agri_water_million_m3": 8.18,
+      "domestic_million_m3": 11.87,
+      "ecology_million_m3": 0.18,
+      "total_million_m3": 20.23,
+      "rice_rai": 4300,
+      "field_crop_rai": 550,
+      "forecast_total_rai": 4850
+    },
+    {
+      "season": "2568/69",
+      "irrigation_area_rai": 82349,
+      "agri_water_million_m3": 4.81,
+      "domestic_million_m3": 11.87,
+      "ecology_million_m3": 1.02,
+      "total_million_m3": 17.7,
+      "rice_rai": 2800,
+      "field_crop_rai": 300,
+      "forecast_total_rai": 3100
+    }
+  ],
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_scope": {
+    "site_stock": null,
+    "site_demand": null,
+    "actual_delivered_water": null,
+    "actual_rice_intensity": null,
+    "water_quality": null,
+    "rights": null,
+    "permits": null,
+    "efficacy": null
+  },
+  "expected": {
+    "mixed_forecast_m3_per_rai": [
+      1686.5979,
+      1551.6129
+    ],
+    "rice_only_mismatched_proxy": [
+      1902.3256,
+      1717.8571
+    ],
+    "forecast_sum_matches": [
+      true,
+      true
+    ],
+    "actual_demand": null,
+    "site_coverage": null
+  }
+}

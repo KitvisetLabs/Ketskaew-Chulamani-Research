@@ -1,0 +1,164 @@
+{
+  "id": "KC-CF-R37",
+  "classification": "actual published RFD list entries cross-reference SAO village numbers, not forest map or legal tenure",
+  "sources": [
+    {
+      "creator": "Royal Forest Department, Community Forest Network section",
+      "url": "https://www.forest.go.th/ppd/network-30/",
+      "version": "live list accessed 2026-12-29, rows310–323",
+      "rights": "rights retained; numeric cross-reference only",
+      "entries": [
+        {
+          "row": 310,
+          "moo": 1
+        },
+        {
+          "row": 311,
+          "moo": 2
+        },
+        {
+          "row": 312,
+          "moo": 3
+        },
+        {
+          "row": 313,
+          "moo": 4
+        },
+        {
+          "row": 314,
+          "moo": 5
+        },
+        {
+          "row": 315,
+          "moo": 6
+        },
+        {
+          "row": 316,
+          "moo": 7
+        },
+        {
+          "row": 317,
+          "moo": 9
+        },
+        {
+          "row": 318,
+          "moo": 10
+        },
+        {
+          "row": 319,
+          "moo": 11
+        },
+        {
+          "row": 320,
+          "moo": 14
+        },
+        {
+          "row": 321,
+          "moo": 17
+        },
+        {
+          "row": 322,
+          "moo": 8
+        },
+        {
+          "row": 323,
+          "moo": 12
+        }
+      ]
+    },
+    {
+      "creator": "Royal Forest Department, Community Forest Network section",
+      "url": "https://www.forest.go.th/ppd/network30/",
+      "version": "public model community forest listing accessed 2026-12-29, rows311–324",
+      "rights": "rights retained, numeric cross-reference only",
+      "entries": [
+        {
+          "row": 311,
+          "moo": 1
+        },
+        {
+          "row": 312,
+          "moo": 2
+        },
+        {
+          "row": 313,
+          "moo": 3
+        },
+        {
+          "row": 314,
+          "moo": 4
+        },
+        {
+          "row": 315,
+          "moo": 5
+        },
+        {
+          "row": 316,
+          "moo": 6
+        },
+        {
+          "row": 317,
+          "moo": 7
+        },
+        {
+          "row": 318,
+          "moo": 9
+        },
+        {
+          "row": 319,
+          "moo": 10
+        },
+        {
+          "row": 320,
+          "moo": 11
+        },
+        {
+          "row": 321,
+          "moo": 14
+        },
+        {
+          "row": 322,
+          "moo": 17
+        },
+        {
+          "row": 323,
+          "moo": 8
+        },
+        {
+          "row": 324,
+          "moo": 12
+        }
+      ]
+    },
+    {
+      "creator": "Na Phu SAO",
+      "url": "https://www.tambolnaphu.go.th/index.php/basic-data/basic-information-general-condition",
+      "version": "living basic info accessed 2026-12-29; village numbers 1–17",
+      "rights": "All rights reserved",
+      "village_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "actual_KC_parcel": null,
+  "actual_forest_area": null,
+  "actual_forest_boundary": null,
+  "actual_legal_status": null,
+  "actual_land_use_permission": null
+}

@@ -1,0 +1,49 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "reported",
+      "traditional": 15000,
+      "initial": 21000,
+      "maintenance_pv": 3063,
+      "savings_pv": 8615,
+      "net_annual": 326.38,
+      "remaining_years": 18.6,
+      "early": -0.14,
+      "late": -0.115,
+      "rights": null,
+      "expect": {
+        "dynamic_pv": 15448,
+        "delta_pv": 448,
+        "nominal_payback": 18.38,
+        "nominal_remaining": 6070.67,
+        "point_ratio_pct": 82.14,
+        "actual_cost": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "synthetic_rights_stop",
+      "traditional": 15000,
+      "initial": 21000,
+      "maintenance_pv": 3063,
+      "savings_pv": 8615,
+      "net_annual": 326.38,
+      "remaining_years": 18.6,
+      "early": -0.14,
+      "late": -0.115,
+      "rights": false,
+      "expect": {
+        "dynamic_pv": 15448,
+        "delta_pv": 448,
+        "nominal_payback": 18.38,
+        "nominal_remaining": 6070.67,
+        "point_ratio_pct": 82.14,
+        "actual_cost": null,
+        "peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}

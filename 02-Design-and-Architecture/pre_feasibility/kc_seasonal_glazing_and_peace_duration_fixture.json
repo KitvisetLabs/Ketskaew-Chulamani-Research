@@ -1,0 +1,66 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "winter",
+      "kind": "season",
+      "temp_delta": -0.66,
+      "energy_delta": 7.07,
+      "expect": {
+        "cooler": true,
+        "less_energy": false,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "spring",
+      "kind": "season",
+      "temp_delta": -0.74,
+      "energy_delta": 1.04,
+      "expect": {
+        "cooler": true,
+        "less_energy": false,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "summer",
+      "kind": "season",
+      "temp_delta": -0.51,
+      "energy_delta": -2.72,
+      "expect": {
+        "cooler": true,
+        "less_energy": true,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "annual_scope",
+      "kind": "annual",
+      "total_saving": 7.07,
+      "cooling_saving": 15.16,
+      "expect": {
+        "difference_pp": 8.09,
+        "annual_from_season": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "peace_duration",
+      "kind": "peace",
+      "enrolled": 2597,
+      "locals": 1276,
+      "hours_low": 360,
+      "hours_high": 720,
+      "expect": {
+        "local_pct": 49.13,
+        "dose_ratio": 2,
+        "proven_benefit": false,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}

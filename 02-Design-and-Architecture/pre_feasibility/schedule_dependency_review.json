@@ -1,0 +1,107 @@
+{
+  "id": "KC-CF-R22",
+  "status": "synthetic_research_gate_scheduling_no_real_schedule",
+  "source": {
+    "creator": "US Government Accountability Office",
+    "url": "https://www.gao.gov/assets/gao-16-89g.pdf#page=89",
+    "version": "GAO-16-89G Schedule Assessment Guide, December 2015, Best Practice 6",
+    "rights": "US agency public source; independent factual method only, no figures/text copied",
+    "accessed": "2026-12-29",
+    "point": "longest logical path, delay and float depend on network and constraints; source not actual KC schedule"
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; reference and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent conditions and revision of assumptions; not technical proof"
+  },
+  "inputs": [
+    "C01",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21"
+  ],
+  "actual": {
+    "site": null,
+    "review_dates": null,
+    "critical_path": null,
+    "durations": null,
+    "crew": null,
+    "resource_calendar": null,
+    "construction_start": null,
+    "completion": null
+  },
+  "nodes": [
+    [
+      "A",
+      2,
+      []
+    ],
+    [
+      "B",
+      3,
+      [
+        "A"
+      ]
+    ],
+    [
+      "C",
+      5,
+      [
+        "A"
+      ]
+    ],
+    [
+      "D",
+      4,
+      [
+        "B",
+        "C"
+      ]
+    ]
+  ],
+  "cases": [
+    {
+      "id": "baseline",
+      "delta": {},
+      "expected": 11
+    },
+    {
+      "id": "B-plus-1",
+      "delta": {
+        "B": 1
+      },
+      "expected": 11
+    },
+    {
+      "id": "C-plus-1",
+      "delta": {
+        "C": 1
+      },
+      "expected": 12
+    },
+    {
+      "id": "B-plus-3",
+      "delta": {
+        "B": 3
+      },
+      "expected": 12
+    }
+  ],
+  "labels": {
+    "A": "synthetic brief review",
+    "B": "parallel hypothetical evidence review B",
+    "C": "parallel hypothetical evidence review C",
+    "D": "joined review only; not approval"
+  },
+  "limits": "Invented abstract review-task durations, unitless time, finish-to-start DAG, no real dates, weather, crews, dependencies, permits, resource leveling, risk, or construction method. Owner-confirmed real construction plus P007 values mandatory, actual site and qualified review unknown. No building sequence or work authorized.",
+  "next": "Owner-approved scope and genuine site/access, licensed architectural/structural engineers and permit authorities, accepted deliverables and resource calendars, then qualified scheduling/QS review and all eight lane milestones"
+}

@@ -1,0 +1,59 @@
+{
+  "round": "KC-CF-R233",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "sources": [
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+      "year_be": 2565,
+      "road": "BR.5045",
+      "role": "junction / connection improvement",
+      "count": 1,
+      "budget_thb": 12000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42",
+      "year_be": 2566,
+      "road": "BR.5045",
+      "role": "community-area improvement",
+      "count": 1,
+      "budget_thb": 15000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42",
+      "year_be": 2566,
+      "road": "BR.5024",
+      "role": "hazard location improvement",
+      "count": 2,
+      "budget_thb": 40000000
+    }
+  ],
+  "indexed_certificate_candidates": {
+    "url": "https://service.drr.go.th/certification/",
+    "scope": "search index only, direct page inaccessible",
+    "records": [
+      {
+        "road": "BR.5024",
+        "section": 2,
+        "id": "สบร.196/2569",
+        "date": "2026-08-14"
+      },
+      {
+        "road": "BR.5024",
+        "section": 3,
+        "id": "สบร.31/2569",
+        "date": "2026-07-22"
+      }
+    ]
+  },
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

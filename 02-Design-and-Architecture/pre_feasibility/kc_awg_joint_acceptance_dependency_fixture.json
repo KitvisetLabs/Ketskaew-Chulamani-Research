@@ -1,0 +1,127 @@
+{
+  "source": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/fce23f61b4b94b09daa5507c932171255d05f96d/docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "independent",
+      "a": [
+        "0.5",
+        "0.6"
+      ],
+      "b": [
+        "0.5",
+        "0.6"
+      ],
+      "relation": "independent",
+      "shared_evidence": false,
+      "rights": true,
+      "safety": true,
+      "expect": [
+        "-130",
+        "482",
+        "indeterminate"
+      ]
+    },
+    {
+      "id": "same_bounds_unproven_shared",
+      "a": [
+        "0.5",
+        "0.6"
+      ],
+      "b": [
+        "0.5",
+        "0.6"
+      ],
+      "relation": "shared",
+      "shared_evidence": false,
+      "rights": true,
+      "safety": true,
+      "expect": [
+        "-130",
+        "482",
+        "indeterminate"
+      ]
+    },
+    {
+      "id": "hypothetical_shared",
+      "a": [
+        "0.5",
+        "0.6"
+      ],
+      "b": [
+        "0.5",
+        "0.6"
+      ],
+      "relation": "shared",
+      "shared_evidence": true,
+      "rights": true,
+      "safety": true,
+      "expect": [
+        "160",
+        "192",
+        "conditional_daily"
+      ]
+    },
+    {
+      "id": "shared_zero_possible",
+      "a": [
+        "0",
+        "0.6"
+      ],
+      "b": [
+        "0",
+        "0.6"
+      ],
+      "relation": "shared",
+      "shared_evidence": true,
+      "rights": true,
+      "safety": true,
+      "expect": [
+        "0",
+        "192",
+        "indeterminate"
+      ]
+    },
+    {
+      "id": "rights_fail",
+      "a": [
+        "0.5",
+        "0.6"
+      ],
+      "b": [
+        "0.5",
+        "0.6"
+      ],
+      "relation": "shared",
+      "shared_evidence": true,
+      "rights": false,
+      "safety": true,
+      "expect": [
+        null,
+        null,
+        "stop"
+      ]
+    },
+    {
+      "id": "safety_unknown",
+      "a": [
+        "0.5",
+        "0.6"
+      ],
+      "b": [
+        "0.5",
+        "0.6"
+      ],
+      "relation": "shared",
+      "shared_evidence": true,
+      "rights": true,
+      "safety": null,
+      "expect": [
+        null,
+        null,
+        "hold"
+      ]
+    }
+  ]
+}

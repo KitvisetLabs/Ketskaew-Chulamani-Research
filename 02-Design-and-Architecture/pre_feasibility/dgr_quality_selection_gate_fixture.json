@@ -1,0 +1,47 @@
+{
+  "source": "https://data.go.th/th/dataset/elab",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "selected_catalog",
+      "passing": 20,
+      "total": 20,
+      "selection": "pass_only",
+      "same_scope": true,
+      "expect": null
+    },
+    {
+      "id": "missing_population",
+      "passing": 20,
+      "total": null,
+      "selection": "all_tested",
+      "same_scope": true,
+      "expect": null
+    },
+    {
+      "id": "unknown_scope",
+      "passing": 20,
+      "total": 30,
+      "selection": "all_tested",
+      "same_scope": null,
+      "expect": null
+    },
+    {
+      "id": "synthetic_all_tested",
+      "passing": 20,
+      "total": 30,
+      "selection": "all_tested",
+      "same_scope": true,
+      "expect": "2/3"
+    },
+    {
+      "id": "invalid_total",
+      "passing": 31,
+      "total": 30,
+      "selection": "all_tested",
+      "same_scope": true,
+      "expect": null
+    }
+  ]
+}

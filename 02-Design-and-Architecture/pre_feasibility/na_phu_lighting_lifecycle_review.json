@@ -1,0 +1,60 @@
+{
+  "id": "KC-CF-R35",
+  "classification": "actual municipal award and independent maintenance statement, no asset linkage",
+  "source_award": {
+    "creator": "Na Phu SAO",
+    "date": "2025-09-25",
+    "url": "https://www.tambolnaphu.go.th/index.php/announcement-of-bid-winners/389-f4",
+    "pdf": "https://www.tambolnaphu.go.th/attachments/article/389/f4.pdf",
+    "pages": [
+      1,
+      2
+    ],
+    "rights": "all rights reserved; facts visually read",
+    "scope": "foldable-base solar LED streetlights, purchase and installation",
+    "villages": [
+      10,
+      6,
+      5,
+      17,
+      8,
+      9,
+      12
+    ],
+    "quantity": 156,
+    "budget_thb": 9984000,
+    "reference_price_thb": 9984000,
+    "bids_thb": [
+      9984000,
+      9983000,
+      9982000
+    ],
+    "winning_thb": 9982000,
+    "delivery_proposed_days": 120,
+    "includes": "whole award includes taxes, transport, registration and other expenses"
+  },
+  "source_maintenance": {
+    "creator": "Na Phu SAO",
+    "date": "2026-12-29",
+    "url": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/982-415",
+    "rights": "all rights reserved; facts paraphrased",
+    "scope": "reported maintenance/repair of public lighting and solar systems",
+    "points": [
+      {
+        "moo": 10,
+        "reported_count": 1
+      },
+      {
+        "moo": 3,
+        "reported_count": 1
+      }
+    ]
+  },
+  "accessed": "2026-12-29",
+  "actual_asset_link": null,
+  "actual_installed_count": null,
+  "actual_maintenance_cost": null,
+  "actual_failure_rate": null,
+  "actual_KC_lighting": null,
+  "actual_KC_cost": null
+}

@@ -1,0 +1,111 @@
+{
+  "id": "KC-CF-R07",
+  "status": "synthetic daily water balance only, not tank sizing",
+  "date": "2026-12-29",
+  "requirements": [
+    "KC-REQ-005",
+    "KC-REQ-007",
+    "KC-REQ-010",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C21"
+  ],
+  "sources": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/61f64d9951d824e055c4ec2f4e65a7dd9319155c/02-Design-and-Architecture/pre_feasibility/construction_sheet.json",
+      "version": "61f64d9951d824e055c4ec2f4e65a7dd9319155c",
+      "license": "Apache-2.0 authorized originals; external rights separate",
+      "accessed": "2026-12-29",
+      "point": "R01 gross recirculation separated from makeup; actual water quantities null"
+    },
+    {
+      "creator": "U.S. Department of Energy Federal Energy Management Program",
+      "url": "https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources",
+      "version": "Living Best Management Practice #14 guidance, retrieved 2026-12-29",
+      "license": "Reference only; no site or copyrighted material reproduced; rights not changed",
+      "accessed": "2026-12-29",
+      "point": "Alternative supply/demand, potential storage quality and energy issues; no Thai-specific permit or potability claims"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Conditional relations as conceptual reminder; engineering accounting is independent"
+  },
+  "actual": {
+    "storage_capacity_l": null,
+    "initial_storage_l": null,
+    "usable_awh_l_day": null,
+    "losses_l_day": null,
+    "approved_additional_supply_l_day": null,
+    "operation_policy": null
+  },
+  "scenario": {
+    "label": "Invented abstract reserve inventory; daily lumped allocation, not actual flow timing or safe operating strategy. Demand represents requested net makeup, not gross loop and not actual losses when unmet.",
+    "capacity_l": 100,
+    "initial_l": 30,
+    "days": [
+      {
+        "id": "D1",
+        "awh_l": 10,
+        "other_supply_l": 0,
+        "requested_makeup_l": 50,
+        "gross_recirculation_l": 2400,
+        "expected": {
+          "provided_l": 40,
+          "unmet_l": 10,
+          "overflow_accounting_l": 0,
+          "end_l": 0
+        }
+      },
+      {
+        "id": "D2",
+        "awh_l": 140,
+        "other_supply_l": 0,
+        "requested_makeup_l": 20,
+        "gross_recirculation_l": 1800,
+        "expected": {
+          "provided_l": 20,
+          "unmet_l": 0,
+          "overflow_accounting_l": 20,
+          "end_l": 100
+        }
+      },
+      {
+        "id": "D3",
+        "awh_l": 0,
+        "other_supply_l": 0,
+        "requested_makeup_l": 60,
+        "gross_recirculation_l": 3200,
+        "expected": {
+          "provided_l": 60,
+          "unmet_l": 0,
+          "overflow_accounting_l": 0,
+          "end_l": 40
+        }
+      }
+    ],
+    "expected_totals": {
+      "awh_l": 150,
+      "other_supply_l": 0,
+      "requested_makeup_l": 130,
+      "provided_l": 120,
+      "unmet_l": 10,
+      "overflow_accounting_l": 20,
+      "gross_recirculation_l": 7400,
+      "end_l": 40
+    }
+  }
+}

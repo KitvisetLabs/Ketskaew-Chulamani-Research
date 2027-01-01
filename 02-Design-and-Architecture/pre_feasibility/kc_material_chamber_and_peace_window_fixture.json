@@ -1,0 +1,39 @@
+{
+  "actual_site": null,
+  "peace_efficacy": null,
+  "cases": [
+    {
+      "id": "method",
+      "area": 0.09,
+      "volume": 0.216,
+      "ach": 0.5,
+      "expect": {
+        "loading": 0.416667,
+        "multiplier": 1.2,
+        "room": null
+      }
+    },
+    {
+      "id": "abstract",
+      "area": 0.09,
+      "volume": 0.21,
+      "ach": 0.5,
+      "expect": {
+        "loading": 0.428571,
+        "multiplier": 1.166667,
+        "room": null
+      }
+    },
+    {
+      "id": "unknown_site",
+      "area": null,
+      "volume": null,
+      "ach": null,
+      "expect": {
+        "loading": null,
+        "multiplier": null,
+        "room": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "source": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/6e4066e936f99c7dd9118033e786d26deeec2d7b/docs/AW_G03U_KC_PG_STORAGE_AND_ACCEPTANCE_2026-12-29.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "five_day_week_end",
+      "duty": 5,
+      "draw": "end",
+      "initial": 0,
+      "expect": [
+        5200,
+        800,
+        1500,
+        2900
+      ]
+    },
+    {
+      "id": "five_day_operating_draw",
+      "duty": 5,
+      "draw": "daily",
+      "initial": 0,
+      "expect": [
+        5200,
+        800,
+        1180,
+        3220
+      ]
+    },
+    {
+      "id": "seven_day_end",
+      "duty": 7,
+      "draw": "end",
+      "initial": 0,
+      "expect": [
+        7280,
+        800,
+        3580,
+        2900
+      ]
+    },
+    {
+      "id": "unknown_initial",
+      "duty": 5,
+      "draw": "daily",
+      "initial": null,
+      "expect": null
+    }
+  ]
+}

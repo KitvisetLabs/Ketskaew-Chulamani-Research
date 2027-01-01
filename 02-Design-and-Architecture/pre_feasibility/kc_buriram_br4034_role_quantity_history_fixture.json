@@ -1,0 +1,66 @@
+{
+  "scope": "Historical civilian BR4034 selected planned roles/units only",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_pins": [
+    {
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_geometry_role_history_fixture.json",
+      "blob": "3b813ab047d976123cb46ea5f85734096f17ab4d"
+    },
+    {
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_bridge_widening_complete_history_fixture.json",
+      "blob": "67d253fd1e7dcb34a2ada4613dbee35582efd37f"
+    }
+  ],
+  "sources": {
+    "FY65p29": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+    "FY65p30": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30",
+    "FY66p44": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+  },
+  "records": [
+    [
+      "65",
+      "geometry",
+      1,
+      15000000
+    ],
+    [
+      "65",
+      "shoulder",
+      1,
+      30000000
+    ],
+    [
+      "66",
+      "bridge widening",
+      4,
+      21000000
+    ]
+  ],
+  "rights": "Public numeric facts only, no image reuse or license assertion",
+  "expected": {
+    "rows": 3,
+    "year_keys": 2,
+    "year_role_keys": 3,
+    "fy65_selected_amount": 45000000,
+    "fy66_selected_amount": 21000000,
+    "planned_units": [
+      1,
+      1,
+      4
+    ],
+    "fy65_selected_units": 2,
+    "fy66_selected_units": 4
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

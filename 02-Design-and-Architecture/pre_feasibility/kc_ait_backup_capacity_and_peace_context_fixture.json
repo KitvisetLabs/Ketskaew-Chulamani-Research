@@ -1,0 +1,54 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "ait_annual",
+      "monthly": [
+        33106,
+        25830,
+        28562,
+        24823,
+        28196,
+        29024,
+        29109,
+        33561,
+        32340,
+        31330,
+        29957,
+        24762
+      ],
+      "tank": 700,
+      "days": 365,
+      "peak": 33561,
+      "peak_days": 31,
+      "rights": null,
+      "expect": {
+        "total": 350600,
+        "annual_conditional_days": 0.729,
+        "peak_conditional_days": 0.647,
+        "actual_coverage": null,
+        "peace": null,
+        "rights": "unknown"
+      }
+    },
+    {
+      "id": "synthetic_empty",
+      "monthly": [
+        100
+      ],
+      "tank": 0,
+      "days": 10,
+      "peak": 100,
+      "peak_days": 10,
+      "rights": false,
+      "expect": {
+        "total": 100,
+        "annual_conditional_days": 0,
+        "peak_conditional_days": 0,
+        "actual_coverage": null,
+        "peace": null,
+        "rights": "hold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "scope": "Fictional independent typed availability source/policy declaration; no observed mobility or money",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "scope": "public POI only; Na Phu separate proposal"
+  },
+  "source": {
+    "citation": "Zeng et al. (2024), Cities 150, 105028",
+    "doi": "https://doi.org/10.1016/j.cities.2024.105028",
+    "alternate_section_index": "https://research-portal.uu.nl/ws/files/222089761/1-s2.0-S0264275124002427-main.pdf#page=5",
+    "rights": "All rights reserved; original fictional extension, no source equation/raw reuse"
+  },
+  "groups": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  ],
+  "budget": 8,
+  "known": {
+    "available": [
+      "b",
+      "d",
+      "f"
+    ],
+    "costs": [
+      2,
+      2
+    ],
+    "fee": 4
+  },
+  "candidate_costs": [
+    3,
+    2
+  ],
+  "candidate_fee": 3,
+  "expected_manifest": {
+    "source": "S1",
+    "version": 1,
+    "policy": "ordered-exact",
+    "available": [
+      "b",
+      "c",
+      "f"
+    ]
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "fields": {
+        "source": "S1",
+        "version": 1,
+        "policy": "ordered-exact",
+        "available": [
+          "b",
+          "c",
+          "f"
+        ]
+      }
+    },
+    {
+      "id": "self-set-policy",
+      "fields": {
+        "source": "S1",
+        "version": 1,
+        "policy": "set",
+        "available": [
+          "f",
+          "b",
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "wrong-source",
+      "fields": {
+        "source": "s1",
+        "version": 1,
+        "policy": "ordered-exact",
+        "available": [
+          "b",
+          "c",
+          "f"
+        ]
+      }
+    },
+    {
+      "id": "bool-version",
+      "fields": {
+        "source": "S1",
+        "version": true,
+        "policy": "ordered-exact",
+        "available": [
+          "b",
+          "c",
+          "f"
+        ]
+      }
+    },
+    {
+      "id": "missing-policy",
+      "fields": {
+        "source": "S1",
+        "version": 1,
+        "available": [
+          "b",
+          "c",
+          "f"
+        ]
+      }
+    },
+    {
+      "id": "unknown-field",
+      "fields": {
+        "source": "S1",
+        "version": 1,
+        "policy": "ordered-exact",
+        "available": [
+          "b",
+          "c",
+          "f"
+        ],
+        "verified": true
+      }
+    },
+    {
+      "id": "unknown-availability",
+      "fields": {
+        "source": "S1",
+        "version": 1,
+        "policy": "ordered-exact",
+        "available": null
+      }
+    }
+  ],
+  "expected": {
+    "set_projection": 6,
+    "exact_typed_policy": 3,
+    "strict_manifest": 1,
+    "loose_fixed": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      null
+    ],
+    "strict_fixed": [
+      "1/4",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "actual_site_route": null,
+  "actual_opening": null,
+  "actual_attendance": null,
+  "actual_demand": null,
+  "actual_rights": null,
+  "actual_permissions": null,
+  "peace_efficacy": null
+}

@@ -1,0 +1,112 @@
+{
+  "source_urls": [
+    "https://global-surface-water.appspot.com/download",
+    "https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/",
+    "https://storage.googleapis.com/water-world/downloads_ancillary/DataUsersGuidev2024_v.5.pdf#page=3"
+  ],
+  "candidate_objects": [
+    "download2024/Aggregated/VER1-5/occurrence/occurrence_100E_20N_v1_5_2024.tif",
+    "MonthlyHistory/2024/2024_12/monthlyhistory_100E_20N_v1_5_2024_12.tif"
+  ],
+  "actual_coverage": null,
+  "cases": [
+    {
+      "id": "listed-only",
+      "listed": true,
+      "coverage": false,
+      "value": null,
+      "expect": {
+        "synthetic_occurrence": null,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "missing-coverage",
+      "listed": true,
+      "coverage": true,
+      "value": null,
+      "expect": {
+        "synthetic_occurrence": null,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "nodata",
+      "listed": true,
+      "coverage": true,
+      "value": 255,
+      "expect": {
+        "synthetic_occurrence": null,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "not-water",
+      "listed": true,
+      "coverage": true,
+      "value": 0,
+      "expect": {
+        "synthetic_occurrence": 0,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "water",
+      "listed": true,
+      "coverage": true,
+      "value": 75,
+      "expect": {
+        "synthetic_occurrence": 75,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "invalid-over100",
+      "listed": true,
+      "coverage": true,
+      "value": 101,
+      "expect": {
+        "synthetic_occurrence": null,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "id": "unlisted",
+      "listed": false,
+      "coverage": false,
+      "value": null,
+      "expect": {
+        "synthetic_occurrence": null,
+        "actual_hazard": null,
+        "actual_water": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}

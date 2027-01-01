@@ -1,0 +1,83 @@
+{
+  "round": "KC-CF-R247",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "year_be": 2566,
+  "source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46",
+  "reported_equipment_thb": 10144000,
+  "reported_construction_thb": 891803000,
+  "reported_parent_thb": 901947000,
+  "reported_categories": {
+    "household": 76000,
+    "construction_equipment": 8253000,
+    "machinery": 1815000
+  },
+  "rows": [
+    {
+      "category": "household",
+      "label": "grass trimmer",
+      "location": "Buriram",
+      "unit": "machine",
+      "quantity": 2,
+      "budget_thb": 19000
+    },
+    {
+      "category": "household",
+      "label": "grass trimmer",
+      "location": "Nong Ki",
+      "unit": "machine",
+      "quantity": 2,
+      "budget_thb": 19000
+    },
+    {
+      "category": "household",
+      "label": "grass trimmer",
+      "location": "Prakhon Chai",
+      "unit": "machine",
+      "quantity": 2,
+      "budget_thb": 19000
+    },
+    {
+      "category": "household",
+      "label": "grass trimmer",
+      "location": "Phutthaisong",
+      "unit": "machine",
+      "quantity": 2,
+      "budget_thb": 19000
+    },
+    {
+      "category": "construction_equipment",
+      "label": "backhoe loader",
+      "location": "Nong Ki",
+      "unit": "vehicle",
+      "quantity": 1,
+      "budget_thb": 3520000
+    },
+    {
+      "category": "construction_equipment",
+      "label": "hydraulic excavator",
+      "location": "Buriram",
+      "unit": "vehicle",
+      "quantity": 1,
+      "budget_thb": 4733000
+    },
+    {
+      "category": "machinery",
+      "label": "grass loader",
+      "location": "Nong Ki",
+      "unit": "vehicle",
+      "quantity": 1,
+      "budget_thb": 1815000
+    }
+  ],
+  "actual_spend": null,
+  "actual_stock": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}

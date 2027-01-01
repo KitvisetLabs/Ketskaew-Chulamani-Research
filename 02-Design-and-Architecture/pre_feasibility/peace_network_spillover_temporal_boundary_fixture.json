@@ -1,0 +1,74 @@
+{
+  "source": "https://doi.org/10.1017/S0003055424000303",
+  "reported_mean_immediate": 2.5,
+  "reported_mean_followup": 1.1,
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "positive immediate",
+      "direct": true,
+      "followup": null,
+      "coverage": null,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "mixed followup",
+      "direct": true,
+      "followup": true,
+      "coverage": false,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "harm",
+      "direct": true,
+      "followup": true,
+      "coverage": true,
+      "rights": false,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "no direct outcome",
+      "direct": null,
+      "followup": true,
+      "coverage": true,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unknown followup",
+      "direct": true,
+      "followup": null,
+      "coverage": true,
+      "rights": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "hypothetical complete",
+      "direct": true,
+      "followup": true,
+      "coverage": true,
+      "rights": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    }
+  ]
+}

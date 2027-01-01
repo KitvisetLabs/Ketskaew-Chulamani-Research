@@ -1,0 +1,103 @@
+{
+  "id": "KC-CF-R08",
+  "status": "cross-repo interface timing research using original KC artificial quantities",
+  "date": "2026-12-29",
+  "project_sources": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/2d716df86b184c86c95a0eae54fff6f06fe85cce/docs/AW_M03D_IRRIGATION_RESERVE_2026-12-29.md",
+      "version": "2d716df86b184c86c95a0eae54fff6f06fe85cce",
+      "license": "Apache-2.0 for authorized originals; cited method/concepts, independently written model, no upstream code copied; third-party rights separate",
+      "accessed": "2026-12-29",
+      "point": "AW-M03D timing sensitivity, newly usable water at field inlet, not KC water loop; separate site and quality"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/beb2b924cce023de6c72c076a616ed788e0e087f/02-Design-and-Architecture/pre_feasibility/daily_reserve_fixture.json",
+      "version": "beb2b924cce023de6c72c076a616ed788e0e087f",
+      "license": "Apache-2.0 authorized original research metadata",
+      "accessed": "2026-12-29",
+      "point": "R07 hypothetical reserve inputs, not actual measurement or sizing"
+    }
+  ],
+  "source_boundary": {
+    "kc_proposed_area": "Na Phu/Yang Si Surat/Maha Sarakham; parcel unconfirmed",
+    "awg_original_context": "Na Pho/Buri Ram, separate AWG research context; no site transfer",
+    "contract_fields": [
+      "site_scope",
+      "interval_start_end",
+      "source_device_id",
+      "fresh_produced_l",
+      "quality_usable_l",
+      "treatment_loss_l",
+      "other_usable_supply_l",
+      "requested_net_makeup_l",
+      "storage_loss_l",
+      "overflow_l",
+      "gross_loop_l"
+    ],
+    "actual_contract": null,
+    "measurement_rule": "No transfer of AWG irrigation demand, capacity or quality inference. Usable delivery to KC after treatment and independently permissible allocation is distinct from gross generated water or farm inlet."
+  },
+  "actual": {
+    "site": null,
+    "usable_supply_l": null,
+    "real_makeup_l": null,
+    "capacity_l": null,
+    "measured_timing": null,
+    "storage_losses_l": null
+  },
+  "scenario": {
+    "label": "Same KC R07 invented daily sequence and arbitrary reserve cap; compare timing only with zero storage loss in toy scenarios; not real demand or capacity. AW-M03D used distinct data and 5% illustrative loss, not imported.",
+    "cap_l": 100,
+    "initial_l": 30,
+    "daily": [
+      {
+        "fresh_usable_l": 10,
+        "other_usable_l": 0,
+        "request_net_makeup_l": 50,
+        "gross_loop_l": 2400
+      },
+      {
+        "fresh_usable_l": 140,
+        "other_usable_l": 0,
+        "request_net_makeup_l": 20,
+        "gross_loop_l": 1800
+      },
+      {
+        "fresh_usable_l": 0,
+        "other_usable_l": 0,
+        "request_net_makeup_l": 60,
+        "gross_loop_l": 3200
+      }
+    ],
+    "expected": {
+      "supply_before_demand": {
+        "provided_l": 120,
+        "unmet_l": 10,
+        "overflow_l": 20,
+        "end_l": 40
+      },
+      "demand_before_supply": {
+        "provided_l": 100,
+        "unmet_l": 30,
+        "overflow_l": 40,
+        "end_l": 40
+      }
+    }
+  },
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Explicit distinct enabling conditions as analogy only, not physical evidence"
+  }
+}

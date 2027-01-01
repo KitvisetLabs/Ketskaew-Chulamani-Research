@@ -1,0 +1,91 @@
+{
+  "id": "KC-CF-R06",
+  "status": "reference thermochemistry only, not project energy demand",
+  "date": "2026-12-29",
+  "requirements": [
+    "KC-REQ-005",
+    "KC-REQ-006",
+    "KC-REQ-007",
+    "C14",
+    "C16"
+  ],
+  "sources": [
+    {
+      "creator": "NIST Chemistry WebBook SRD 69; Cox, Wagman and Medvedev (CODATA Key Values for Thermodynamics, 1984)",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=1",
+      "version": "1984 CODATA review, WebBook retrieved 2026-12-29",
+      "rights": "NIST SRD compilation copyright reserved, only individual factual reference value and citation, no table copied",
+      "point": "Gas standard enthalpy of formation (298.15 K) and molar mass"
+    },
+    {
+      "creator": "NIST Chemistry WebBook SRD 69; Cox, Wagman and Medvedev (CODATA Key Values for Thermodynamics, 1984)",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=2",
+      "version": "1984 CODATA review, WebBook retrieved 2026-12-29",
+      "rights": "NIST SRD compilation copyright reserved, only individual factual reference value and citation, no table copied",
+      "point": "Liquid standard enthalpy of formation (298.15 K)"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/docs/ATMOSPHERIC_WATER_HARVESTING.md",
+      "version": "37e538e49c98311352248033b781d75cb5cc104b",
+      "rights": "Apache-2.0 authorized originals; external rights separate",
+      "point": "Proposed MOF night sorption, solar regeneration, condenser, buffer; supply vs display",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "reference": {
+    "temperature_k": "298.15",
+    "molar_mass_g_mol": "18.0153",
+    "gas_formation_kj_mol": "-241.826",
+    "liquid_formation_kj_mol": "-285.830",
+    "gas_reported_uncertainty_kj_mol": "0.040",
+    "liquid_reported_uncertainty_kj_mol": "0.040",
+    "expected_kj_mol": "44.004",
+    "expected_kj_kg": "2442.590"
+  },
+  "scenarios": [
+    {
+      "mass_kg": "1",
+      "expected_phase_heat_kwh": "0.678"
+    },
+    {
+      "mass_kg": "10",
+      "expected_phase_heat_kwh": "6.785"
+    },
+    {
+      "mass_kg": "50",
+      "expected_phase_heat_kwh": "33.925"
+    }
+  ],
+  "scope": "Reference enthalpy difference between standard-state pure water vapor and liquid at 298.15 K; not a site condenser, humidity/sorption/desorption, COP, cooling capacity, electrical draw or minimum work of extracting water from air. Heat recovery, sensible loads and actual operating temperature change process energy. Do not treat gross loop water as new condensed mass.",
+  "actual": {
+    "site_kg_day": null,
+    "actual_cooling_kwh_day": null,
+    "electricity_kwh_day": null,
+    "solar_thermal_kwh_day": null,
+    "process_temperature_k": null
+  },
+  "missing": [
+    "Actual site weather and vapor partial pressure",
+    "Measured sorbent regeneration and adsorption enthalpy",
+    "Condenser temperature/airflow/heat transfer",
+    "Sensible heat and actual losses",
+    "Heat recovery and electricity metering/COP",
+    "Water quality, flow, buffer and pump energy",
+    "Qualified engineering and safe prototype review"
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Condition and dependency lens; not thermodynamic evidence"
+  }
+}

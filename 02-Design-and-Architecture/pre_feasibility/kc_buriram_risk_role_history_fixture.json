@@ -1,0 +1,115 @@
+{
+  "scope": "Historical public civilian risk-activity allocation only, not actual construction or safety outcome",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "source64": {
+    "publisher": "สำนักงบประมาณ",
+    "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29",
+    "heading": 116000000,
+    "rows": [
+      [
+        "BR3012",
+        10000000
+      ],
+      [
+        "BR3021",
+        12000000
+      ],
+      [
+        "BR3061",
+        15000000
+      ],
+      [
+        "BR4035",
+        12000000
+      ],
+      [
+        "BR4058",
+        15000000
+      ],
+      [
+        "BR4060",
+        12000000
+      ],
+      [
+        "BR4068",
+        15000000
+      ],
+      [
+        "BR4072",
+        15000000
+      ],
+      [
+        "BR5045",
+        10000000
+      ]
+    ]
+  },
+  "source65": {
+    "publisher": "สำนักงบประมาณ",
+    "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=29",
+    "heading": 70000000,
+    "rows": [
+      [
+        "BR5071",
+        30000000
+      ],
+      [
+        "BR4026",
+        25000000
+      ],
+      [
+        "BR4023",
+        15000000
+      ]
+    ]
+  },
+  "source66": {
+    "publisher": "สำนักงบประมาณ",
+    "urls": [
+      "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42",
+      "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43"
+    ],
+    "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_risk_portfolio_scope_fixture.json",
+    "prior_blob": "62ff390eb1fcc58cdbb1178b340bd7220c14ddf4",
+    "prior_scope": "R242 historical primary-source rows"
+  },
+  "rights": "Public factual numbers only, no images or license assertion",
+  "expected": {
+    "residual64": 0,
+    "residual65": 0,
+    "residual66": 0,
+    "rows": [
+      9,
+      3,
+      28
+    ],
+    "planned_units": [
+      9,
+      3,
+      30
+    ],
+    "common64_65": [],
+    "common64_66": [
+      "BR3012",
+      "BR3061",
+      "BR4035",
+      "BR4060"
+    ],
+    "common65_66": [
+      "BR4026",
+      "BR5071"
+    ]
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

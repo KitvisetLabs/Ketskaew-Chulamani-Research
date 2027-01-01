@@ -1,0 +1,77 @@
+{
+  "scope": "Historical civilian provincial maintenance allocation not performed works",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only"
+  },
+  "sources": [
+    {
+      "year": 2563,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud63/PDF/item/02310000.pdf#page=37",
+      "parent": 378925000,
+      "equipment": 11698000,
+      "land_works": 367227000,
+      "routine": 48580000,
+      "routine_km": "1138.874"
+    },
+    {
+      "year": 2564,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=32",
+      "parent": 473042000,
+      "equipment": 4762000,
+      "land_works": 468280000,
+      "routine": 53580000,
+      "routine_km": "1165.141"
+    },
+    {
+      "year": 2565,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=31",
+      "parent": 458034300,
+      "equipment": 5704300,
+      "land_works": 452330000,
+      "routine": 53580000,
+      "routine_km": "1170.063"
+    },
+    {
+      "year": 2566,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46",
+      "parent": 901947000,
+      "equipment": 10144000,
+      "land_works": 891803000,
+      "routine": 73423000,
+      "routine_km": "1170.063"
+    }
+  ],
+  "rights": "Public factual numeric rows only; no images or license assertion",
+  "actual_assets": null,
+  "actual_cost": null,
+  "actual_site_access": null,
+  "title": null,
+  "permissions": null,
+  "engineering": null,
+  "peace_efficacy": null,
+  "expected": {
+    "parent_residuals": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "land_less_routine": [
+      318647000,
+      414700000,
+      398750000,
+      818380000
+    ],
+    "fy65_66_delta": [
+      443912700,
+      4439700,
+      19843000,
+      419630000
+    ],
+    "delta_residual": 0,
+    "same_routine_km": true
+  }
+}

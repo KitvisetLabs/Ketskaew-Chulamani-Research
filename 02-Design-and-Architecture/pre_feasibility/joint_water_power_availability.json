@@ -1,0 +1,121 @@
+{
+  "id": "KC-CF-R14",
+  "status": "joint availability research evidence screen, not reliability forecast or equipment design",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "creator": "Francisco Albornoz, Camilo del Río, Virginia Carter, Rodrigo Escobar, Lucas Vásquez",
+      "url": "https://www.mdpi.com/2071-1050/15/22/15720",
+      "doi": "10.3390/su152215720",
+      "version": "Sustainability 15(22) 15720 (2023), §§3.1 and 3.3; accessed 2026-12-29",
+      "rights": "CC BY 4.0 article; authors and source credited; factual values only, no original table or underlying data copied",
+      "point": "Measured monthly fog yield at separate Atacama sites contrasts with modeled greenhouse power coverage 69% and 63% of hours, not uninterrupted or KC output."
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/a9b5eab87f6b7db93515f993727119f444a1d04c/docs/AW_G03B_FOG_AGRICULTURE_SOURCE_AUDIT_2026-12-29.md",
+      "version": "a9b5eab87f6b7db93515f993727119f444a1d04c",
+      "rights": "Apache-2.0 authorized originals; third-party rights separate",
+      "accessed": "2026-12-29",
+      "point": "Source audit verified separate location, seasons, modeled crop demand and power coverage, no Thai transfer"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Distinct necessary conditions and counterexamples; not physical reliability evidence"
+  },
+  "published_reference": {
+    "location_a": "Alto Patache",
+    "location_b": "Falda Verde label (source reports Las Lomitas observations for that series; unequal windows)",
+    "a_annual_gross_fog_L_m2_day": 2.94,
+    "b_annual_gross_fog_L_m2_day": 3.29,
+    "a_low_month_gross_fog_L_m2_day": 0.41,
+    "b_low_month_gross_fog_L_m2_day": 1.27,
+    "modeled_pv_full_demand_hours_pct": [
+      69,
+      63
+    ],
+    "scope": "Desert fog mesh measured gross water, crop ET and power modeled; not KC usable supply or real power demand."
+  },
+  "actual": {
+    "kc_site": null,
+    "paired_intervals": null,
+    "usable_water_met_fraction": null,
+    "power_met_fraction": null,
+    "joint_availability": null,
+    "actual_capacity": null
+  },
+  "scenario": {
+    "label": "Four abstract equal intervals, binary marked sufficient water and sufficient power as independent prerequisites only; no real operation or safety policy",
+    "cases": [
+      {
+        "id": "aligned",
+        "water": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "power": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "expected": {
+          "paired_intervals": 4,
+          "water_marked": 3,
+          "power_marked": 3,
+          "joint_marked": 3
+        }
+      },
+      {
+        "id": "offset",
+        "water": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "power": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "expected": {
+          "paired_intervals": 4,
+          "water_marked": 3,
+          "power_marked": 3,
+          "joint_marked": 2
+        }
+      },
+      {
+        "id": "unknown",
+        "water": [
+          true,
+          null,
+          true,
+          false
+        ],
+        "power": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "expected": null
+      }
+    ]
+  }
+}

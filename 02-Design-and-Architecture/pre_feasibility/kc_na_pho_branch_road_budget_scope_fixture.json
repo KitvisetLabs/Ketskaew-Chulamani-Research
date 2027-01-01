@@ -1,0 +1,102 @@
+{
+  "round": "KC-CF-R237",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "sources": [
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=33",
+      "year_be": 2564,
+      "edition": "item",
+      "road": "BR.5030",
+      "junction": "BR.5024",
+      "role": "maintenance",
+      "destination": "บ้านดอนดู่",
+      "quantity": 1,
+      "unit": "place",
+      "budget_thb": 1900000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/plan/bis61rchang2001_02310000.pdf#page=24",
+      "year_be": 2565,
+      "edition": "plan",
+      "road": "BR.5030",
+      "junction": "BR.5024",
+      "role": "maintenance",
+      "destination": "บ้านดอนดู่",
+      "quantity": 1,
+      "unit": "place",
+      "budget_thb": 30000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=32",
+      "year_be": 2565,
+      "edition": "item",
+      "road": "BR.5030",
+      "junction": "BR.5024",
+      "role": "maintenance",
+      "destination": "บ้านตอหมู่",
+      "quantity": 1,
+      "unit": "place",
+      "budget_thb": 30000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/plan/bis61rchang2001_02310000.pdf#page=25",
+      "year_be": 2565,
+      "edition": "plan",
+      "road": "BR.5030",
+      "junction": "BR.5024",
+      "role": "safety",
+      "destination": "บ้านดอนดู่",
+      "quantity": 1,
+      "unit": "place",
+      "budget_thb": 3000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=33",
+      "year_be": 2565,
+      "edition": "item",
+      "road": "BR.5030",
+      "junction": "BR.5024",
+      "role": "safety",
+      "destination": "บ้านดอนดู่",
+      "quantity": 1,
+      "unit": "place",
+      "budget_thb": 3000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/plan/bis61rchang2001_02310000.pdf#page=25",
+      "year_be": 2565,
+      "edition": "plan",
+      "road": "BR.5024",
+      "junction": null,
+      "role": "safety",
+      "destination": "บ้านหนองบัวลอง",
+      "quantity": 1,
+      "unit": "place",
+      "budget_thb": 3000000
+    },
+    {
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=33",
+      "year_be": 2565,
+      "edition": "item",
+      "road": "BR.5024",
+      "junction": null,
+      "role": "safety",
+      "destination": "บ้านหนองบัวลวง",
+      "quantity": 1,
+      "unit": "place",
+      "budget_thb": 3000000
+    }
+  ],
+  "actual_spend": null,
+  "actual_completion": null,
+  "site_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null,
+  "notes": "Destination text reflects extracted variants; visual resolution not established."
+}

@@ -1,0 +1,77 @@
+{
+  "source": "https://doi.org/10.1257/aer.20191780",
+  "actual_kc_effect": null,
+  "reported": {
+    "collaborative_index_sd": 0.23,
+    "adversarial_index_sd": -0.38,
+    "adversarial_p": 0.07
+  },
+  "cases": [
+    {
+      "id": "mixed evidence",
+      "rights": true,
+      "control": true,
+      "adverse_checked": false,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "adverse competition",
+      "rights": true,
+      "control": true,
+      "adverse_checked": true,
+      "safety": false,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unknown adverse",
+      "rights": true,
+      "control": true,
+      "adverse_checked": null,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "rights refusal",
+      "rights": false,
+      "control": true,
+      "adverse_checked": true,
+      "safety": true,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "missing control",
+      "rights": true,
+      "control": false,
+      "adverse_checked": true,
+      "safety": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "all hypothetical",
+      "rights": true,
+      "control": true,
+      "adverse_checked": true,
+      "safety": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    }
+  ]
+}

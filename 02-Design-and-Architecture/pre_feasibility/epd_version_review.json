@@ -1,0 +1,72 @@
+{
+  "id": "KC-CF-R21",
+  "status": "actual_public_epd_metadata_discrepancy_no_comparison",
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent conditions and missing observation; not empirical proof"
+  },
+  "records": [
+    {
+      "id": "spanish",
+      "creator": "Saint-Gobain Glass España / EPD International AB",
+      "catalog_url": "https://www.environdec.com/library/epd16331",
+      "pdf_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/8008511e-c19d-41c6-d3f0-08dcc81cf1ff/Documents",
+      "catalog_registration": "EPD-IES-0016331:003",
+      "pdf_registration": "0016331:002",
+      "catalog_pcr": "1.3.4",
+      "pdf_pcr": "2.0.1",
+      "catalog_version_date": "2026-05-05",
+      "pdf_version_date": "2026-05-05",
+      "pdf_pages": "cover, p.1, p.5",
+      "pdf_product": "CLIMALIT PLUS 6-16-6",
+      "declared_area_m2": 1,
+      "reference_service_years": 30,
+      "scope": "Spain/Portugal; PDF cradle-to-grave and D; 28 Spanish sites, 2024 data",
+      "rights": "EPD owner sole ownership, public factual metadata only; no copy of charts/table",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "greek",
+      "creator": "THERMOPLASTIKI S.A. / EPD International AB",
+      "catalog_url": "https://environdec.com/library/epd12612",
+      "pdf_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/9a462016-cd80-4e1c-37ab-08dc2e3a4f3f/Documents",
+      "catalog_registration": "EPD-IES-0012612:002 (S-P-12612)",
+      "pdf_registration": "S-P-12612",
+      "catalog_pcr": "1.3.4",
+      "pdf_pcr": "1.3.1",
+      "catalog_version_date": "2024-08-26",
+      "pdf_publication_date": "2024-02-16",
+      "pdf_pages": "cover, p.1, p.4, p.11, p.13",
+      "pdf_product": "representative double IGU 4-15-5",
+      "declared_area_m2": 1,
+      "reference_service_years": 30,
+      "scope": "Greece, 2023 production data, A1-A3/C1-C4/D shown in PDF core impact table",
+      "pdf_reported_A1_A3_GWP_total_kgCO2e_per_declared_m2": 35.1,
+      "pdf_reported_D_GWP_total_kgCO2e_per_declared_m2": -0.69,
+      "rights": "EPD owner sole ownership; two isolated factual values and metadata only; no table copied",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "actual": {
+    "site": null,
+    "material": null,
+    "area": null,
+    "bom": null,
+    "embodied_carbon": null,
+    "whole_life_carbon": null,
+    "actual_functional_equivalence": null,
+    "approval": null
+  },
+  "inputs": [
+    "C09",
+    "C17",
+    "C18",
+    "C19",
+    "C21"
+  ],
+  "limits": "Catalog vs downloaded PDF observed discrepancy, not assertion of invalid declaration or publisher error; no values from a mismatched PDF silently attributed to catalog version, no ranking/total/whole-life extrapolation or subtraction of D; parameters not comparable until versions and methodological alignment resolved. Greek numbers attributed only to retrieved PDF and not transferable to KC."
+}

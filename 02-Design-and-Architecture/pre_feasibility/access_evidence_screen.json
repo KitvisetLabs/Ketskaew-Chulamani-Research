@@ -1,0 +1,212 @@
+{
+  "id": "KC-CF-R11",
+  "status": "public access evidence screen, not legal compliance or evacuation design",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "creator": "Thai Royal Gazette, Ministry of Interior",
+      "url": "https://www.ratchakitcha.soc.go.th/DATA/PDF/2564/A/016/T_0019.PDF",
+      "version": "Vol. 138 Part 16 Kor, 4 March 2564 (2021), ministerial regulation amendment; pp.19–20 evidence of scope/refuge concept; accessed 2026-12-29",
+      "rights": "Official text cited as reference only; no source tables or text reproduced",
+      "point": "Historical official amendment: building facilities, surrounding areas, public-service categories and emergency refuge; current consolidated law/applicability must be checked with competent Thai authority"
+    },
+    {
+      "creator": "United Nations General Assembly",
+      "url": "https://mandates.un.org/mandate/A/RES/61/106",
+      "version": "A/RES/61/106 adopted 13 December 2006, Convention Article 9; accessed 2026-12-29",
+      "rights": "UN text referenced without copying; applicable legal and treaty scope separately reviewed",
+      "point": "Equal access to public physical environments and services; not proof facility complies"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/36dbf88cacbdcde58387981b369a047d34553b74/02-Design-and-Architecture/pre_feasibility/requirement_cost_trace.json",
+      "version": "36dbf88cacbdcde58387981b369a047d34553b74",
+      "rights": "Apache-2.0 authorized originals",
+      "accessed": "2026-12-29",
+      "point": "KC-REQ-010 C07/C20 public safety/access review and B06 package"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-DS-ROOTS",
+      "creator": "Theravāda Abhidhamma canon; Caroline A. F. Rhys Davids (translator); Wisdom Library digitization; Bhikkhu Sujato editing for SuttaCentral",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds2.3.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds2.3.1.html",
+      "locator": "Dhammasaṅgaṇī 2.3.1.1 Kusalattika",
+      "version": "Royal Asiatic Society London 1900, SuttaCentral 2016 archived adaptation; Pāli World Tipiṭaka Edition 2005",
+      "license": "English explicitly public domain; Pali edition linked as reference only; no copied passage",
+      "accessed": "2026-12-29",
+      "paraphrase": "The text describes alobha, adosa, amoha and their opposing roots in a doctrinal taxonomy. Project design may ask about exploitative incentives, hostility and confusion without diagnosing inner states."
+    },
+    "use": "Non-harm and non-exclusion as ethical questions; actual accessibility measurements and statutory review independent"
+  },
+  "requirements": [
+    {
+      "id": "AC01",
+      "topic": "Accessible arrival and exterior approach",
+      "needed": "Surveyed site/paths, route geometry, levels, crossing/transport and applicable rule review",
+      "actual_evidence": null,
+      "approved": false
+    },
+    {
+      "id": "AC02",
+      "topic": "Entry and interior circulation",
+      "needed": "Reviewed drawings, actual opening/route geometry, thresholds, obstacles and access aids",
+      "actual_evidence": null,
+      "approved": false
+    },
+    {
+      "id": "AC03",
+      "topic": "Equitable viewing and service access",
+      "needed": "Owner design/use brief, actual floor/route/service layout, community access consultation",
+      "actual_evidence": null,
+      "approved": false
+    },
+    {
+      "id": "AC04",
+      "topic": "Accessible sanitary facilities",
+      "needed": "Reviewed fixtures, spatial and maintenance requirements, official applicability review",
+      "actual_evidence": null,
+      "approved": false
+    },
+    {
+      "id": "AC05",
+      "topic": "Accessible information and wayfinding",
+      "needed": "Reviewed signs, communication methods, accessible alternatives, validation with willing users",
+      "actual_evidence": null,
+      "approved": false
+    },
+    {
+      "id": "AC06",
+      "topic": "Emergency assistance and accessible evacuation/refuge",
+      "needed": "Competent fire/safety professional review, tested procedures, actual routes/occupancy and applicable approval; no route design from fixture",
+      "actual_evidence": null,
+      "approved": false
+    }
+  ],
+  "actual_site": null,
+  "actual_plan": null,
+  "actual_applicable_rules_confirmed": false,
+  "scenario": {
+    "title": "Abstract reachability graph, no real building route/clearance/occupancy or fire design. 'marked' denotes fictional edge eligibility only.",
+    "nodes": [
+      "arrival",
+      "entry",
+      "information",
+      "view",
+      "service",
+      "exit"
+    ],
+    "start": "arrival",
+    "targets": [
+      "information",
+      "view",
+      "service",
+      "exit"
+    ],
+    "cases": [
+      {
+        "id": "all_marked",
+        "edges": [
+          [
+            "arrival",
+            "entry",
+            true
+          ],
+          [
+            "entry",
+            "information",
+            true
+          ],
+          [
+            "entry",
+            "view",
+            true
+          ],
+          [
+            "view",
+            "service",
+            true
+          ],
+          [
+            "view",
+            "exit",
+            true
+          ]
+        ],
+        "expected": []
+      },
+      {
+        "id": "missing_view_edge",
+        "edges": [
+          [
+            "arrival",
+            "entry",
+            true
+          ],
+          [
+            "entry",
+            "information",
+            true
+          ],
+          [
+            "entry",
+            "view",
+            null
+          ],
+          [
+            "view",
+            "service",
+            true
+          ],
+          [
+            "view",
+            "exit",
+            true
+          ]
+        ],
+        "expected": [
+          "exit",
+          "service",
+          "view"
+        ]
+      },
+      {
+        "id": "alternate_view_edge",
+        "edges": [
+          [
+            "arrival",
+            "entry",
+            true
+          ],
+          [
+            "entry",
+            "information",
+            true
+          ],
+          [
+            "entry",
+            "view",
+            false
+          ],
+          [
+            "information",
+            "view",
+            true
+          ],
+          [
+            "view",
+            "service",
+            true
+          ],
+          [
+            "view",
+            "exit",
+            true
+          ]
+        ],
+        "expected": []
+      }
+    ]
+  }
+}

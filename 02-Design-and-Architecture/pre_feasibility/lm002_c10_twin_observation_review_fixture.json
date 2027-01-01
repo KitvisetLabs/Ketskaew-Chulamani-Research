@@ -1,0 +1,94 @@
+{
+  "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/61c7fe591246971cfa57317142f4bd464a6899a2/datasets/drive-import/records/finance/LM-002-chulamani-financial-plan.jsonl#L144-L147",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "fresh_synthetic",
+      "now": 100,
+      "time": 95,
+      "age_limit": 10,
+      "value": 10,
+      "error": 2,
+      "unit": "mm",
+      "source_complete": true,
+      "calibrated": true,
+      "expect": [
+        8,
+        12
+      ]
+    },
+    {
+      "id": "stale",
+      "now": 100,
+      "time": 89,
+      "age_limit": 10,
+      "value": 10,
+      "error": 2,
+      "unit": "mm",
+      "source_complete": true,
+      "calibrated": true,
+      "expect": null
+    },
+    {
+      "id": "missing_uncertainty",
+      "now": 100,
+      "time": 95,
+      "age_limit": 10,
+      "value": 10,
+      "error": null,
+      "unit": "mm",
+      "source_complete": true,
+      "calibrated": true,
+      "expect": null
+    },
+    {
+      "id": "wrong_unit",
+      "now": 100,
+      "time": 95,
+      "age_limit": 10,
+      "value": 10,
+      "error": 2,
+      "unit": "cm",
+      "source_complete": true,
+      "calibrated": true,
+      "expect": null
+    },
+    {
+      "id": "future_time",
+      "now": 100,
+      "time": 101,
+      "age_limit": 10,
+      "value": 10,
+      "error": 2,
+      "unit": "mm",
+      "source_complete": true,
+      "calibrated": true,
+      "expect": null
+    },
+    {
+      "id": "no_provenance",
+      "now": 100,
+      "time": 95,
+      "age_limit": 10,
+      "value": 10,
+      "error": 2,
+      "unit": "mm",
+      "source_complete": false,
+      "calibrated": true,
+      "expect": null
+    },
+    {
+      "id": "uncalibrated",
+      "now": 100,
+      "time": 95,
+      "age_limit": 10,
+      "value": 10,
+      "error": 2,
+      "unit": "mm",
+      "source_complete": true,
+      "calibrated": false,
+      "expect": null
+    }
+  ]
+}

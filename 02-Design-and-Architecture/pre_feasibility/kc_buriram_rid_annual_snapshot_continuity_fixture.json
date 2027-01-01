@@ -1,0 +1,85 @@
+{
+  "task": "KC-CF-R217",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "url": "https://water.rid.go.th/hwm/wmoc/planing/dry/manage_water2567-68.pdf#page=136",
+      "issuer": "RID",
+      "table": 64,
+      "row": 242,
+      "date": "2024-11-01"
+    },
+    {
+      "url": "https://water.rid.go.th/hwm/wmoc/planing/dry/manage_water2568-69.pdf#page=133",
+      "issuer": "RID",
+      "table": 37,
+      "row": 252,
+      "date": "2025-11-01"
+    },
+    {
+      "url": "https://water.rid.go.th/hwm/wmoc/mwater/Documents/%E0%B8%9C%E0%B8%A5%E0%B8%87%E0%B8%B2%E0%B8%99_%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9E%E0%B8%B2%E0%B8%B0%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%A4%E0%B8%94%E0%B8%B9%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%87/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9E%E0%B8%B2%E0%B8%B0%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%9E%E0%B8%B7%E0%B8%8A%E0%B8%9B%E0%B8%B5%202569_70.pdf#page=134",
+      "issuer": "RID",
+      "table": 37,
+      "row": 260,
+      "date": "2026-11-01"
+    }
+  ],
+  "accessed": "2026-12-31",
+  "license": "Unknown; public factual fields only",
+  "scope": "three annual snapshot rows, prior/current column continuity not immutable asset identity",
+  "rows": [
+    {
+      "name_th": "ลำตะโคง",
+      "capacity": "7.531",
+      "minimum": "0.308",
+      "prior_stock": "10.056",
+      "stock": "5.328",
+      "reported_usable": "0.001"
+    },
+    {
+      "name_th": "ลำสะโอง",
+      "capacity": "7.531",
+      "minimum": "0.308",
+      "prior_stock": "5.328",
+      "stock": "6.628",
+      "reported_usable": "6.32"
+    },
+    {
+      "name_th": "ลำตะโคง",
+      "capacity": "7.531",
+      "minimum": "0.308",
+      "prior_stock": "6.628",
+      "stock": "8.46",
+      "reported_usable": "8.152"
+    }
+  ],
+  "owner_POI": [
+    15.6882795,
+    102.9898702
+  ],
+  "actual_scope": {
+    "same_asset": null,
+    "site_stock": null,
+    "site_delivery": null,
+    "water_quality": null,
+    "rights": null,
+    "permit": null,
+    "efficacy": null
+  },
+  "expected": {
+    "adjacent_exact_value_matches": 2,
+    "adjacent_exact_name_matches": 0,
+    "conditional_usable": [
+      "5.020",
+      "6.320",
+      "8.152"
+    ],
+    "reported_usable_numeric_match": [
+      false,
+      true,
+      true
+    ],
+    "asset_identity": null,
+    "site_delivery": null
+  }
+}

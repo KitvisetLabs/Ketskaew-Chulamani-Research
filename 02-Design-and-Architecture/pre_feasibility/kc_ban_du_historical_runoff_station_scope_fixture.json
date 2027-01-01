@@ -1,0 +1,93 @@
+{
+  "source_urls": [
+    "https://tiwrm.hii.or.th/web/attachments/25basins/05-moon.pdf#page=31",
+    "https://buriram.industry.go.th/web-upload/25x641d89dde305e34ef1925a8c05e1f1e9/202201/m_page/16316/3255/file_download/db19844d4e3bfd3db06165d957172f2e.pdf#page=36"
+  ],
+  "unit": "tenths million m3",
+  "cases": [
+    {
+      "station": "M.92",
+      "area": 1094,
+      "years": [
+        2521,
+        2529
+      ],
+      "annual": 2280,
+      "wet": 2167,
+      "dry": 113,
+      "id": "M.92",
+      "expect": {
+        "seasonal_sum_match": true,
+        "dry_fraction": "113/2280",
+        "actual_available_water": null,
+        "actual_hazard": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "station": "M.107",
+      "area": 1110,
+      "years": [
+        2524,
+        2528
+      ],
+      "annual": 2016,
+      "wet": 1700,
+      "dry": 316,
+      "id": "M.107",
+      "expect": {
+        "seasonal_sum_match": true,
+        "dry_fraction": "316/2016",
+        "actual_available_water": null,
+        "actual_hazard": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "station": "M.108",
+      "area": 1156,
+      "years": [
+        2524,
+        2528
+      ],
+      "annual": 1844,
+      "wet": 1394,
+      "dry": 450,
+      "id": "M.108",
+      "expect": {
+        "seasonal_sum_match": true,
+        "dry_fraction": "450/1844",
+        "actual_available_water": null,
+        "actual_hazard": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    },
+    {
+      "station": "M.112",
+      "area": 1156,
+      "years": [
+        2526,
+        2545
+      ],
+      "annual": 2412,
+      "wet": 2023,
+      "dry": 389,
+      "id": "M.112",
+      "expect": {
+        "seasonal_sum_match": true,
+        "dry_fraction": "389/2412",
+        "actual_available_water": null,
+        "actual_hazard": null,
+        "rights": null,
+        "peace_effect": null,
+        "hold": true
+      }
+    }
+  ]
+}

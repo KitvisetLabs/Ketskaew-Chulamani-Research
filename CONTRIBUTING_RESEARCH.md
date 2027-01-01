@@ -2,7 +2,7 @@
 
 ## 0. จุดเริ่มต้นบังคับ — อ่านก่อนเริ่มงานทุกสาย
 1. อ่าน [README.md](README.md) ส่วน “สาระสำคัญสูงสุดของโครงการ” ที่อยู่บนสุด
-2. อ่าน [FOUNDATIONAL_PEACE_PRINCIPLE.md](FOUNDATIONAL_PEACE_PRINCIPLE.md)
+2. อ่าน [FOUNDATIONAL_PEACE_PRINCIPLE.md](FOUNDATIONAL_PEACE_PRINCIPLE.md) และ [ทฤษฎีสันติภาพอาถรรพ์คอนโทรล](RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md) ก่อนงานก่อสร้าง; แยก H1–H5 และสถานะหลักฐาน
 3. อ่าน [RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md](RESEARCH/WHY_WEALTH_AND_POWER_MUST_BUILD_CHULAMANI.md)
 4. สรุปความเข้าใจว่าเหตุใดผู้มีทรัพย์และอำนาจจึงต้องร่วมสร้างจุฬามณี พร้อมแยกเจตนารมณ์ของเจ้าของโครงการออกจากหลักฐานวิชาการ
 5. จากนั้นจึงอ่านเอกสารเฉพาะสายและเริ่มงาน

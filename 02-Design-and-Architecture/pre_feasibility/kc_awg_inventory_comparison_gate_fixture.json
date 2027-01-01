@@ -1,0 +1,51 @@
+{
+  "source": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/e29c81abd1db92e1c2c0b353641899c8a78b6888/docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md",
+  "status": "actual_source_scope_and_synthetic_controls",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "ldd_vs_doae",
+      "left_scope": "Na Phu Yang Si Surat Maha Sarakham",
+      "right_scope": "Na Phu Yang Si Surat Maha Sarakham",
+      "left_category": "DGR registered borehole",
+      "right_category": "mixed groundwater and earthen water assets",
+      "left_period": "2023-05-26",
+      "right_period": "2023-2025",
+      "id_join": false,
+      "expect": "hold"
+    },
+    {
+      "id": "kc_vs_awg",
+      "left_scope": "Na Phu Yang Si Surat Maha Sarakham",
+      "right_scope": "Na Pho Buri Ram",
+      "left_category": "water source",
+      "right_category": "water source",
+      "left_period": "unknown",
+      "right_period": "unknown",
+      "id_join": false,
+      "expect": "hold"
+    },
+    {
+      "id": "same_label_no_ids",
+      "left_scope": "synthetic",
+      "right_scope": "synthetic",
+      "left_category": "well",
+      "right_category": "well",
+      "left_period": "synthetic-time",
+      "right_period": "synthetic-time",
+      "id_join": false,
+      "expect": "hold"
+    },
+    {
+      "id": "hypothetical_verified_join",
+      "left_scope": "synthetic",
+      "right_scope": "synthetic",
+      "left_category": "well",
+      "right_category": "well",
+      "left_period": "synthetic-time",
+      "right_period": "synthetic-time",
+      "id_join": true,
+      "expect": "comparison_candidate"
+    }
+  ]
+}

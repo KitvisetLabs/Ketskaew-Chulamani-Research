@@ -1,0 +1,48 @@
+{
+  "actual_site": null,
+  "peace_efficacy": null,
+  "cases": [
+    {
+      "id": "observed_aggregate",
+      "indoor": 28.6,
+      "outdoor": 32.5,
+      "site_high": 2,
+      "sites": 7,
+      "days": 2,
+      "expect": {
+        "ratio": 0.88,
+        "site_high_percent": 28.57,
+        "annual": null,
+        "site": null
+      }
+    },
+    {
+      "id": "synthetic_equal_aggregate",
+      "indoor": 28.6,
+      "outdoor": 32.5,
+      "site_high": 0,
+      "sites": 7,
+      "days": 2,
+      "expect": {
+        "ratio": 0.88,
+        "site_high_percent": 0,
+        "annual": null,
+        "site": null
+      }
+    },
+    {
+      "id": "missing_source",
+      "indoor": 28.6,
+      "outdoor": null,
+      "site_high": null,
+      "sites": 7,
+      "days": 2,
+      "expect": {
+        "ratio": null,
+        "site_high_percent": null,
+        "annual": null,
+        "site": null
+      }
+    }
+  ]
+}

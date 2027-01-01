@@ -1,0 +1,75 @@
+{
+  "source": "https://doi.org/10.1093/ej/ueag098",
+  "pdf_youth_n": 887,
+  "pdf_parent_n": 595,
+  "html_overview_youth_n": 888,
+  "actual_kc_effect": null,
+  "cases": [
+    {
+      "id": "participant only",
+      "participant": true,
+      "increment": true,
+      "spillover": null,
+      "safeguards": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "no additional benefit",
+      "participant": true,
+      "increment": false,
+      "spillover": true,
+      "safeguards": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "adverse",
+      "participant": true,
+      "increment": true,
+      "spillover": true,
+      "safeguards": false,
+      "expect": {
+        "state": "stop",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "unknown participant",
+      "participant": null,
+      "increment": true,
+      "spillover": true,
+      "safeguards": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "missing spillover",
+      "participant": true,
+      "increment": true,
+      "spillover": false,
+      "safeguards": true,
+      "expect": {
+        "state": "hold",
+        "efficacy": false
+      }
+    },
+    {
+      "id": "hypothetical complete",
+      "participant": true,
+      "increment": true,
+      "spillover": true,
+      "safeguards": true,
+      "expect": {
+        "state": "review_only",
+        "efficacy": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "neighboring local plan inventory, not site",
+  "source": "https://www.banku.go.th/fileupload/5895985104.pdf#page=5",
+  "cases": [
+    {
+      "id": "Ban-Ku-plan-repeated-list",
+      "sections": [
+        {
+          "pond_count": 22,
+          "stream_names": [
+            "Huai Siao",
+            "Huai Noi",
+            "Huai Sok Hoi",
+            "Huai Wa"
+          ]
+        },
+        {
+          "pond_count": 22,
+          "stream_names": [
+            "Huai Siao",
+            "Huai Noi",
+            "Huai Sok Hoi",
+            "Huai Wa"
+          ]
+        }
+      ],
+      "expect": {
+        "section_count": 2,
+        "naive_pond_sum": 44,
+        "repeated_reported_pond_count": 22,
+        "distinct_reported_stream_names": 4,
+        "actual_unique_assets": null,
+        "actual_storage": null,
+        "actual_site_supply": null,
+        "actual_site_quality": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    },
+    {
+      "id": "toy-conflicting-inventory",
+      "sections": [
+        {
+          "pond_count": 22,
+          "stream_names": [
+            "Huai Siao",
+            "Huai Noi",
+            "Huai Sok Hoi",
+            "Huai Wa"
+          ]
+        },
+        {
+          "pond_count": 23,
+          "stream_names": [
+            "Huai Siao",
+            "Huai Noi",
+            "Huai Sok Hoi",
+            "Huai Wa"
+          ]
+        }
+      ],
+      "expect": {
+        "section_count": 2,
+        "naive_pond_sum": 45,
+        "repeated_reported_pond_count": null,
+        "distinct_reported_stream_names": 4,
+        "actual_unique_assets": null,
+        "actual_storage": null,
+        "actual_site_supply": null,
+        "actual_site_quality": null,
+        "permission": null,
+        "peace_effect": null
+      }
+    }
+  ]
+}

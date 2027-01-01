@@ -1,0 +1,66 @@
+{
+  "source": "Sartipizadeh et al 2025 primary §3.1",
+  "actual_KC": null,
+  "cases": [
+    {
+      "id": "all_reaches",
+      "generated": 400,
+      "reaches": 400,
+      "collected": 40,
+      "accepted": 40,
+      "expect": [
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": "one_quarter_reaches",
+      "generated": 400,
+      "reaches": 100,
+      "collected": 40,
+      "accepted": 40,
+      "expect": [
+        0.1,
+        0.4,
+        0.1
+      ]
+    },
+    {
+      "id": "only_collection_reaches",
+      "generated": 400,
+      "reaches": 40,
+      "collected": 40,
+      "accepted": 40,
+      "expect": [
+        0.1,
+        1,
+        0.1
+      ]
+    },
+    {
+      "id": "quality_unknown",
+      "generated": 400,
+      "reaches": 100,
+      "collected": 40,
+      "accepted": null,
+      "expect": [
+        0.1,
+        0.4,
+        null
+      ]
+    },
+    {
+      "id": "reaches_unknown",
+      "generated": 400,
+      "reaches": null,
+      "collected": 40,
+      "accepted": 0,
+      "expect": [
+        0.1,
+        null,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "source_rows": [
+    {
+      "id": 4767,
+      "key": "hua-khua-village-water",
+      "stage": "draft",
+      "date": "2569-08-21",
+      "area": "Si Sawang",
+      "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4767/menu/1236"
+    },
+    {
+      "id": 4779,
+      "key": "hua-khua-village-water",
+      "stage": "contract_listing",
+      "date": "2569-09-03",
+      "area": "Si Sawang",
+      "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4779/menu/1236"
+    },
+    {
+      "id": 4780,
+      "key": "nong-waeng-pump",
+      "stage": "contract_listing",
+      "date": "2569-09-03",
+      "area": "Si Sawang",
+      "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4780/menu/1236"
+    },
+    {
+      "id": 4781,
+      "key": "na-pho-water-plant",
+      "stage": "contract_listing",
+      "date": "2569-09-03",
+      "area": "Na Pho municipality",
+      "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4781/menu/1236"
+    }
+  ],
+  "cases": [
+    {
+      "id": "four_documents_three_project_labels",
+      "items": [
+        {
+          "id": 4767,
+          "key": "hua-khua-village-water",
+          "stage": "draft",
+          "date": "2569-08-21",
+          "area": "Si Sawang",
+          "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4767/menu/1236"
+        },
+        {
+          "id": 4779,
+          "key": "hua-khua-village-water",
+          "stage": "contract_listing",
+          "date": "2569-09-03",
+          "area": "Si Sawang",
+          "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4779/menu/1236"
+        },
+        {
+          "id": 4780,
+          "key": "nong-waeng-pump",
+          "stage": "contract_listing",
+          "date": "2569-09-03",
+          "area": "Si Sawang",
+          "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4780/menu/1236"
+        },
+        {
+          "id": 4781,
+          "key": "na-pho-water-plant",
+          "stage": "contract_listing",
+          "date": "2569-09-03",
+          "area": "Na Pho municipality",
+          "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4781/menu/1236"
+        }
+      ],
+      "expect": {
+        "document_count": 4,
+        "distinct_named_projects": 3,
+        "verified_commissioned": null,
+        "actual_site_supply": null,
+        "site_permission": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "contract_only",
+      "items": [
+        {
+          "id": 4779,
+          "key": "hua-khua-village-water",
+          "stage": "contract_listing",
+          "date": "2569-09-03",
+          "area": "Si Sawang",
+          "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4779/menu/1236"
+        },
+        {
+          "id": 4780,
+          "key": "nong-waeng-pump",
+          "stage": "contract_listing",
+          "date": "2569-09-03",
+          "area": "Si Sawang",
+          "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4780/menu/1236"
+        },
+        {
+          "id": 4781,
+          "key": "na-pho-water-plant",
+          "stage": "contract_listing",
+          "date": "2569-09-03",
+          "area": "Na Pho municipality",
+          "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4781/menu/1236"
+        }
+      ],
+      "expect": {
+        "document_count": 3,
+        "distinct_named_projects": 3,
+        "verified_commissioned": null,
+        "actual_site_supply": null,
+        "site_permission": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "duplicate_same_project",
+      "items": [
+        {
+          "id": 4767,
+          "key": "hua-khua-village-water",
+          "stage": "draft",
+          "date": "2569-08-21",
+          "area": "Si Sawang",
+          "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4767/menu/1236"
+        },
+        {
+          "id": 4779,
+          "key": "hua-khua-village-water",
+          "stage": "contract_listing",
+          "date": "2569-09-03",
+          "area": "Si Sawang",
+          "url": "https://www.naphomuni.go.th/public/list/data/detail/id/4779/menu/1236"
+        }
+      ],
+      "expect": {
+        "document_count": 2,
+        "distinct_named_projects": 1,
+        "verified_commissioned": null,
+        "actual_site_supply": null,
+        "site_permission": null,
+        "peace_efficacy": null
+      }
+    },
+    {
+      "id": "empty",
+      "items": [],
+      "expect": {
+        "document_count": 0,
+        "distinct_named_projects": 0,
+        "verified_commissioned": null,
+        "actual_site_supply": null,
+        "site_permission": null,
+        "peace_efficacy": null
+      }
+    }
+  ]
+}

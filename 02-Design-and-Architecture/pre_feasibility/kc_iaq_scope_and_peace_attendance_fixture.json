@@ -1,0 +1,49 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "room_scope",
+      "kind": "air",
+      "monitored": 10,
+      "intervened": 1,
+      "ach": 0.4,
+      "expect": {
+        "intervention_pct": 10,
+        "time_constant_h": 2.5,
+        "clearance_verified": false,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "missing_ach",
+      "kind": "air",
+      "monitored": 10,
+      "intervened": 1,
+      "ach": null,
+      "expect": {
+        "intervention_pct": 10,
+        "time_constant_h": null,
+        "clearance_verified": false,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "attendance_scope",
+      "kind": "peace",
+      "total": 849,
+      "invited": 549,
+      "control": 300,
+      "declined": 5,
+      "never_attended": 84,
+      "expect": {
+        "assigned_reconciles": true,
+        "any_attendance": 460,
+        "attendance_pct": 83.79,
+        "completed": null,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}

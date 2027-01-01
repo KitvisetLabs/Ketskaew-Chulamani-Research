@@ -1,0 +1,56 @@
+{
+  "source": "Tuure et al 2019 Table 3; source counts; synthetic quality/rights",
+  "actual_site": null,
+  "cases": [
+    {
+      "id": "full_gross",
+      "overlap": 148,
+      "accepted": 365,
+      "voluntary": true,
+      "expect": {
+        "gross_union": 365,
+        "qualified_nights": 365
+      }
+    },
+    {
+      "id": "all_rejected",
+      "overlap": 148,
+      "accepted": 0,
+      "voluntary": true,
+      "expect": {
+        "gross_union": 365,
+        "qualified_nights": 0
+      }
+    },
+    {
+      "id": "unknown_quality",
+      "overlap": 148,
+      "accepted": null,
+      "voluntary": true,
+      "expect": {
+        "gross_union": 365,
+        "qualified_nights": null
+      }
+    },
+    {
+      "id": "max_overlap",
+      "overlap": 250,
+      "accepted": 263,
+      "voluntary": true,
+      "expect": {
+        "gross_union": 263,
+        "qualified_nights": 263
+      }
+    },
+    {
+      "id": "rights_denial",
+      "overlap": 148,
+      "accepted": 365,
+      "voluntary": false,
+      "expect": {
+        "gross_union": 365,
+        "qualified_nights": null
+      }
+    }
+  ]
+}

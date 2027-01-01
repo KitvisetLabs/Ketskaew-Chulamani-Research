@@ -1,0 +1,184 @@
+{
+  "id": "KC-CF-R24",
+  "status": "synthetic_concrete_sample_grouping_no_acceptance",
+  "sources": [
+    {
+      "creator": "American Concrete Institute",
+      "url": "https://www.concrete.org/frequentlyaskedquestions/faqid/13.aspx",
+      "version": "FAQ citing ACI 318-19 and ACI 301-20, access 2026-12-29",
+      "rights": "ACI copyright; factual grouping concepts only, no standard or text copied",
+      "accessed": "2026-12-29",
+      "point": "Test ages and sample grouping, average of at least 2 150x300 mm or 3 100x200 mm cylinders in cited edition; applicability not established in Thailand"
+    },
+    {
+      "creator": "US Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/pavement/materials/hmec/pubs/module_g/lesson01_wbt.pdf#page=61",
+      "version": "HMEC Module G Lesson 01, p.61 PDF, educational source",
+      "rights": "Agency reference, factual paraphrase only",
+      "accessed": "2026-12-29",
+      "point": "Field-cured and lab-cured cylinders reflect different contexts and strength alone does not establish overall quality"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation license unverified, link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent evidence conditions, not empirical proof"
+  },
+  "inputs": [
+    "C05",
+    "C08",
+    "C11",
+    "C17",
+    "C18",
+    "C20",
+    "C21"
+  ],
+  "actual": {
+    "site": null,
+    "design_strength": null,
+    "material_selection": null,
+    "batch": null,
+    "specimen": null,
+    "actual_test_result": null,
+    "engineer_approval": null
+  },
+  "cases": [
+    {
+      "id": "same_group",
+      "rows": [
+        [
+          "S1",
+          28,
+          "lab",
+          "150x300",
+          "MPa",
+          30
+        ],
+        [
+          "S1",
+          28,
+          "lab",
+          "150x300",
+          "MPa",
+          34
+        ]
+      ],
+      "expected": 32
+    },
+    {
+      "id": "mix_age",
+      "rows": [
+        [
+          "S1",
+          7,
+          "lab",
+          "150x300",
+          "MPa",
+          30
+        ],
+        [
+          "S1",
+          28,
+          "lab",
+          "150x300",
+          "MPa",
+          34
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "id": "mix_cure",
+      "rows": [
+        [
+          "S1",
+          28,
+          "field",
+          "150x300",
+          "MPa",
+          30
+        ],
+        [
+          "S1",
+          28,
+          "lab",
+          "150x300",
+          "MPa",
+          34
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "id": "mix_sample",
+      "rows": [
+        [
+          "S2",
+          28,
+          "lab",
+          "150x300",
+          "MPa",
+          30
+        ],
+        [
+          "S1",
+          28,
+          "lab",
+          "150x300",
+          "MPa",
+          34
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "id": "missing",
+      "rows": [
+        [
+          "S1",
+          28,
+          "lab",
+          "150x300",
+          "MPa",
+          30
+        ],
+        [
+          "S1",
+          28,
+          "lab",
+          "150x300",
+          "MPa",
+          null
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "id": "small_group_count",
+      "rows": [
+        [
+          "S1",
+          28,
+          "lab",
+          "100x200",
+          "MPa",
+          30
+        ],
+        [
+          "S1",
+          28,
+          "lab",
+          "100x200",
+          "MPa",
+          34
+        ]
+      ],
+      "expected": null
+    }
+  ],
+  "limits": "Toy data comparability mean only, no strength threshold, acceptance, structural calculation, formwork, material grade, mix design, cure procedure, Thai code applicability or actual specimens. Different size/sample/age/cure/unit not interchangeable.",
+  "next": "Qualified structural engineer/site-approved material and applicable Thai standards/test procedure, lab/field specimen chain of custody and calibrated testing, engineering review and independent actual inspection, all 8 lanes."
+}

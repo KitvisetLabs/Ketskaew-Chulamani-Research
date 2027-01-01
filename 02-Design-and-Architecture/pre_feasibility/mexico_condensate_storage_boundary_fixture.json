@@ -1,0 +1,31 @@
+{
+  "source": "https://doi.org/10.3390/su18168427",
+  "status": "published_field_and_arithmetic",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "field_primary_nominal",
+      "capacity": 3300,
+      "gross": 520,
+      "expect": "165/26"
+    },
+    {
+      "id": "field_cistern_nominal",
+      "capacity": 54000,
+      "gross": 520,
+      "expect": "1350/13"
+    },
+    {
+      "id": "no_input",
+      "capacity": 3300,
+      "gross": 0,
+      "expect": null
+    },
+    {
+      "id": "unknown_volume",
+      "capacity": null,
+      "gross": 520,
+      "expect": null
+    }
+  ]
+}

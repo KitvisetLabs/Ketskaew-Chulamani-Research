@@ -1,0 +1,113 @@
+{
+  "scope": "Historical civilian provincial bridge widening planned rows and units, not actual engineering or works",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_bridge_role_cross_history_fixture.json",
+  "prior_blob": "279af145b0f3f1306753cc9c031f958ce01ec680",
+  "source64": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30",
+    "heading": 24000000,
+    "rows": [
+      [
+        "BR2003",
+        1,
+        4000000
+      ],
+      [
+        "BR2016",
+        1,
+        4000000
+      ],
+      [
+        "BR3018",
+        1,
+        5000000
+      ],
+      [
+        "BR4013",
+        1,
+        6000000
+      ],
+      [
+        "BR5053",
+        1,
+        5000000
+      ]
+    ]
+  },
+  "source65": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30",
+    "heading": 11000000,
+    "rows": [
+      [
+        "BR3001",
+        1,
+        7000000
+      ],
+      [
+        "BR4056",
+        1,
+        4000000
+      ]
+    ]
+  },
+  "source66": {
+    "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+    "heading": 37000000,
+    "rows": [
+      [
+        "BR4032",
+        1,
+        6000000
+      ],
+      [
+        "BR3001",
+        2,
+        10000000
+      ],
+      [
+        "BR4034",
+        4,
+        21000000
+      ]
+    ]
+  },
+  "rights": "Public numerical facts only; no image reuse or license assertion",
+  "expected": {
+    "residuals": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      5,
+      2,
+      3
+    ],
+    "units": [
+      5,
+      2,
+      7
+    ],
+    "selected66_rows": 2,
+    "selected66_units": 5,
+    "selected66_residual": 10000000,
+    "selected66_unit_gap": 2,
+    "common65_66": [
+      "BR3001"
+    ],
+    "common64_65": [],
+    "common64_66": []
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

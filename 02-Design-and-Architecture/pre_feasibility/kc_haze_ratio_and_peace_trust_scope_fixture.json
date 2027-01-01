@@ -1,0 +1,46 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "bangkok_mean_ratio",
+      "kind": "ratio",
+      "indoor": 19.85,
+      "outdoor": 26.26,
+      "reported": 0.76,
+      "expect": {
+        "ratio": 0.76,
+        "reported_round_match": true,
+        "site": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "chiangmai_direction",
+      "kind": "direction",
+      "haze": 106.8,
+      "nonhaze": 5.52,
+      "haze_ratio": 0.91,
+      "nonhaze_ratio": 1.16,
+      "expect": {
+        "absolute_haze_over_nonhaze": 19.35,
+        "relative_direction_differs": true,
+        "outdoor_inferred": null,
+        "approved": false
+      }
+    },
+    {
+      "id": "peace_distinct_outcomes",
+      "kind": "peace",
+      "n": 716,
+      "attitude_positive": true,
+      "behavior_significant": false,
+      "perceived_discrimination_increase": true,
+      "expect": {
+        "behavior_verified": false,
+        "grievance_hold": true,
+        "actual_discrimination": null,
+        "kc_efficacy": false
+      }
+    }
+  ]
+}

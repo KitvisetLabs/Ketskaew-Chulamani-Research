@@ -1,0 +1,127 @@
+{
+  "scope": "Historical provincial allocation categories not assets, current costs or engineering",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "scope": "public POI WGS84 only"
+  },
+  "sources": [
+    {
+      "year": 2563,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud63/PDF/item/02310000.pdf#page=36",
+      "page": 36,
+      "parent": 51720000,
+      "roles": [
+        {
+          "label": "road-standard upgrading",
+          "budget": 39968000,
+          "unit": "km",
+          "rows": [
+            {
+              "quantity": 6.07,
+              "budget": 11968000
+            },
+            {
+              "quantity": 4.5,
+              "budget": 14000000
+            },
+            {
+              "quantity": 5,
+              "budget": 14000000
+            }
+          ]
+        },
+        {
+          "label": "development support",
+          "budget": 11752000,
+          "unit": "mixed"
+        }
+      ]
+    },
+    {
+      "year": 2565,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=30",
+      "page": 30,
+      "parent": 27635000,
+      "roles": [
+        {
+          "label": "medium bridge development",
+          "budget": 16000000,
+          "unit": "m"
+        },
+        {
+          "label": "development support",
+          "budget": 11635000,
+          "unit": "mixed"
+        }
+      ]
+    },
+    {
+      "year": 2566,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=45",
+      "page": 45,
+      "parent": 19292000,
+      "roles": [
+        {
+          "label": "road-standard upgrading",
+          "budget": 384000,
+          "unit": "set",
+          "rows": [
+            {
+              "quantity": 1,
+              "budget": 360000
+            },
+            {
+              "quantity": 1,
+              "budget": 24000
+            }
+          ]
+        },
+        {
+          "label": "medium bridge development",
+          "budget": 18270000,
+          "unit": "m"
+        },
+        {
+          "label": "development support",
+          "budget": 638000,
+          "unit": "mixed",
+          "support_source": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+        }
+      ]
+    }
+  ],
+  "source_rights": "Public factual numbers only, no page images or license assertion",
+  "actual_assets": null,
+  "actual_site_access": null,
+  "actual_title": null,
+  "permissions": null,
+  "actual_engineering": null,
+  "peace_efficacy": null,
+  "expected": {
+    "parent_residuals": [
+      0,
+      0,
+      0
+    ],
+    "road_standard_quantity": [
+      "1557/100",
+      "2"
+    ],
+    "road_standard_units": [
+      "km",
+      "set"
+    ],
+    "road_standard_budgets": [
+      39968000,
+      384000
+    ],
+    "medium_bridge_role_present": [
+      false,
+      true,
+      true
+    ],
+    "same_label_units_match": false
+  }
+}

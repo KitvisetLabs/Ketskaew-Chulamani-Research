@@ -1,0 +1,56 @@
+{
+  "source": "https://doi.org/10.1002/advs.76145",
+  "actual_kc_supply": null,
+  "cases": [
+    {
+      "id": "no supply",
+      "incoming": 0,
+      "matched": true,
+      "expect": {
+        "conditional_next_stock_g": 0.63,
+        "actual_liquid": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "replenished",
+      "incoming": 1.39,
+      "matched": true,
+      "expect": {
+        "conditional_next_stock_g": 2.02,
+        "actual_liquid": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "unknown",
+      "incoming": null,
+      "matched": true,
+      "expect": {
+        "conditional_next_stock_g": null,
+        "actual_liquid": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "not matched",
+      "incoming": 1.39,
+      "matched": null,
+      "expect": {
+        "conditional_next_stock_g": null,
+        "actual_liquid": null,
+        "actual_kc_supply": null
+      }
+    },
+    {
+      "id": "zero rest",
+      "incoming": 0,
+      "matched": false,
+      "expect": {
+        "conditional_next_stock_g": null,
+        "actual_liquid": null,
+        "actual_kc_supply": null
+      }
+    }
+  ]
+}

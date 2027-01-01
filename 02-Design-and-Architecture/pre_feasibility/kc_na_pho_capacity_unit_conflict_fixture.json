@@ -1,0 +1,23 @@
+{
+  "round": "KC-CF-R220",
+  "owner_poi": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84",
+    "label": "สวนสาระธรรมวาสนาบารมี"
+  },
+  "source": {
+    "url": "https://www.naphomuni.go.th/public/list_upload/backend/list_3290/files_9539_1.pdf#page=7",
+    "scope": "Na Pho municipality plan 2561–65, printed p6 §5.3 direct indexed PDF extraction, image unavailable; rights unknown",
+    "transfer_year_be": 2544,
+    "reported_daily_m3": 600,
+    "reported_monthly_m3": 1800,
+    "reported_tower_liters": 120000
+  },
+  "conditional_days": 30,
+  "actual_site_supply": null,
+  "actual_quality": null,
+  "actual_rights": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}

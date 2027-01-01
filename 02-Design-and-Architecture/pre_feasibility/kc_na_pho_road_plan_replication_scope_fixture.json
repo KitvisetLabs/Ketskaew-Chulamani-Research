@@ -1,0 +1,115 @@
+{
+  "round": "KC-CF-R231",
+  "owner_poi": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "datum": "WGS84"
+  },
+  "sources": [
+    {
+      "url": "https://mahasarakham.doae.go.th/nachueak/wp-content/uploads/2022/08/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B8%B3%E0%B8%9A%E0%B8%A5%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B9%8C-2566-2570.pdf#page=19",
+      "plan": "Nong Pho 2566-2570",
+      "origin": "Na Chueak",
+      "routes": [
+        {
+          "code": "219",
+          "destination": "Mueang",
+          "km": 52
+        },
+        {
+          "code": "219",
+          "destination": "Yang Si Surat",
+          "km": 14
+        },
+        {
+          "code": "2381",
+          "destination": "Na Dun",
+          "km": 23
+        },
+        {
+          "code": "219",
+          "destination": "Borabue",
+          "km": 28
+        },
+        {
+          "code": "5045",
+          "destination": "Na Pho",
+          "km": 25
+        }
+      ],
+      "map_source_year_be": 2565
+    },
+    {
+      "url": "https://mahasarakham.doae.go.th/nachueak/wp-content/uploads/sites/37/2025/12/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B8%B3%E0%B8%9A%E0%B8%A5%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B9%8C-2568.pdf#page=19",
+      "plan": "Nong Pho 2568",
+      "origin": "Na Chueak",
+      "routes": [
+        {
+          "code": "219",
+          "destination": "Mueang",
+          "km": 52
+        },
+        {
+          "code": "219",
+          "destination": "Yang Si Surat",
+          "km": 14
+        },
+        {
+          "code": "2381",
+          "destination": "Na Dun",
+          "km": 23
+        },
+        {
+          "code": "219",
+          "destination": "Borabue",
+          "km": 28
+        },
+        {
+          "code": "5045",
+          "destination": "Na Pho",
+          "km": 25
+        }
+      ],
+      "map_source_year_be": 2568
+    },
+    {
+      "url": "https://mahasarakham.doae.go.th/nachueak/wp-content/uploads/2022/08/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3%E0%B8%95%E0%B8%B3%E0%B8%9A%E0%B8%A5%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B8%87-2566-2570.pdf#page=16",
+      "plan": "Nong Kung 2566-2570",
+      "origin": "Na Chueak",
+      "routes": [
+        {
+          "code": "219",
+          "destination": "Mueang",
+          "km": 52
+        },
+        {
+          "code": "219",
+          "destination": "Yang Si Surat",
+          "km": 14
+        },
+        {
+          "code": "2381",
+          "destination": "Na Dun",
+          "km": 23
+        },
+        {
+          "code": "219",
+          "destination": "Borabue",
+          "km": 28
+        },
+        {
+          "code": "5045",
+          "destination": "Na Pho",
+          "km": 25
+        }
+      ],
+      "map_source_year_be": null
+    }
+  ],
+  "actual_route_geometry": null,
+  "actual_access": null,
+  "site_rights": null,
+  "site_permits": null,
+  "peace_efficacy": null
+}
