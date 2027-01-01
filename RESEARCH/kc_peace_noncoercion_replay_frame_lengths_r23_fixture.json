@@ -1,0 +1,42 @@
+{
+  "scope": "Fictional replay evidence header/body framing lengths not new consent, separate exact byte witness",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_header_bytes_r22_fixture.json",
+  "prior_blob": "4ef6da8ca56380d7229a364bd4226595fb70a7b1",
+  "serialization": {
+    "profile": "compact-insertion-v1",
+    "version": 1
+  },
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    "canonical",
+    "header-length-plus",
+    "body-length-plus",
+    "boundary-shift",
+    "bool-header-length",
+    "float-header-length",
+    "header-whitespace",
+    "body-trailing",
+    "body-same-length-change",
+    "swapped-frames"
+  ],
+  "expected": {
+    "cases": 10,
+    "total_declared_exact": 5,
+    "typed_declared_exact": 2,
+    "observed_lengths_exact": 5,
+    "strict_replay": 1,
+    "held": 9,
+    "new_consent": 0,
+    "protected_service_retained": 10,
+    "protected_appeal_retained": 10
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_rights": null,
+  "peace_efficacy": null
+}

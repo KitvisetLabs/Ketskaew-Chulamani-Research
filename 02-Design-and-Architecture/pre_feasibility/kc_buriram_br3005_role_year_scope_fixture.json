@@ -1,0 +1,100 @@
+{
+  "scope": "Historical BR3005 selected roles and place/year district labels with distinct nominal units, no actual site access",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numeric facts and citation only; no PDF or blanket reuse license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br3070_subject_reference_scope_fixture.json",
+  "prior_blob": "591c1c33814f79c558de91410c5c5b00b405b103",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 35,
+      "parent_page": 34,
+      "role": "road-safety",
+      "budget_thb": 15000000,
+      "parent_thb": 373666100,
+      "unit": "place",
+      "quantity": 1,
+      "district_label": "Satuek",
+      "subject": "BR3005",
+      "reference": "highway219",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=35",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=34"
+    },
+    {
+      "fy": 65,
+      "page": 28,
+      "parent_page": 28,
+      "role": "development",
+      "budget_thb": 50000000,
+      "parent_thb": 249000000,
+      "unit": "km",
+      "quantity": 4.594,
+      "district_label": "Khaen-Dong",
+      "subject": "BR3005",
+      "reference": "highway219",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=28",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "fy": 66,
+      "page": 44,
+      "parent_page": 44,
+      "role": "shoulder",
+      "budget_thb": 15000000,
+      "parent_thb": 239000000,
+      "unit": "place",
+      "quantity": 2,
+      "district_label": "Satuek",
+      "subject": "BR3005",
+      "reference": "highway219",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=44"
+    },
+    {
+      "fy": 66,
+      "page": 48,
+      "parent_page": 46,
+      "role": "maintenance",
+      "budget_thb": 20000000,
+      "parent_thb": 891803000,
+      "unit": "place",
+      "quantity": 1,
+      "district_label": "Satuek",
+      "subject": "BR3005",
+      "reference": "highway219",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=48",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=46"
+    }
+  ],
+  "expected": {
+    "rows": 4,
+    "places": 4,
+    "km": 4.594,
+    "years": {
+      "64": 15000000,
+      "65": 50000000,
+      "66": 35000000
+    },
+    "districts": 2,
+    "shares": [
+      "150000/3736661",
+      "50/249",
+      "15/239",
+      "20000/891803"
+    ]
+  },
+  "actual_assets": null,
+  "actual_delivery": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}
