@@ -1993,3 +1993,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_witness_frame_length_source_r59.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_witness_frame_length_source_r59.py' -v
+
+      - name: Check kc buriram br3020 role year scope
+        run: |
+          python scripts/analyze_kc_buriram_br3020_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_br3020_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay frame metadata source tuple revision r60
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_frame_metadata_source_tuple_revision_r60.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_frame_metadata_source_tuple_revision_r60.py' -v

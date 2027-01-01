@@ -2154,3 +2154,7 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R287 BR3036 historical civilian role-year and fictional R59
 - [Historical scope](kc_buriram_br3036_role_year_scope_fixture.json); FY64 shoulder12m/1, FY66 maintenance15m/1; FY65 indexed no match not zero. Nominal5/4 vs parent-share418500/891803, different roles, two planned place rows not actual assets. Owner POI 15.6882795 N, 102.9898702 E map only, no actual title/access/works/approval/design or peace efficacy; Na Phu distinct.
 - [Fictional R59](../../RESEARCH/kc_peace_noncoercion_replay_witness_frame_length_source_r59_fixture.json); independently scoped metadata/payload receipt, strict1/10 no new consent, protected service/appeal10/10 stipulated. Next metadata source tuple revision.
+
+### R288 BR3020 historical coded role-year and fictional R60
+- [Historical scope](kc_buriram_br3020_role_year_scope_fixture.json); FY64 11.8m FY65 15m FY66 31m; six coded place rows. FY64 uncoded development not assigned to this code; Nang Rong vs Non Suwan district labels differ. Maintenance nominal13/15 vs parent-share1176058/2675409. Owner POI 15.6882795 N, 102.9898702 E public map only, no title/access/works/approval/design or peace efficacy; Na Phu distinct.
+- [Fictional R60](../../RESEARCH/kc_peace_noncoercion_replay_frame_metadata_source_tuple_revision_r60_fixture.json); independent metadata source tuple revision, strict1/10 no new consent, protected service/appeal10/10 stipulated. Next independent raw source tuple encoding.
