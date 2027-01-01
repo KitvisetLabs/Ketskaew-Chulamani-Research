@@ -1,0 +1,45 @@
+{
+  "scope": "Fictional replay declaration raw digest and typed length compared to independent evidence; not new consent",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_digest_declaration_r27_fixture.json",
+  "prior_blob": "e35fe1819adc9f747e6c345651eb181ec3766481",
+  "expected_declaration": {
+    "algorithm": "sha256",
+    "version": 1,
+    "serialization": "compact-json"
+  },
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    "canonical",
+    "whitespace-self",
+    "reordered-self",
+    "escaped-self",
+    "duplicate-self",
+    "wrong-digest",
+    "wrong-length",
+    "bool-length",
+    "float-length",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "self_digest": 9,
+    "typed_observed_length": 7,
+    "expected_digest": 5,
+    "raw_declaration_exact": 6,
+    "body_exact": 9,
+    "strict_replay": 1,
+    "held": 9,
+    "new_consent": 0,
+    "protected_service_retained": 10,
+    "protected_appeal_retained": 10
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_rights": null,
+  "peace_efficacy": null
+}

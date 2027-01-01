@@ -1,0 +1,124 @@
+{
+  "scope": "Historical BR4050 selected role-year shares, same label and amounts not physical work identity",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citations only; no PDF or blanket reuse license.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br4046_role_year_scope_fixture.json",
+  "prior_blob": "45c11e27f28137e97046bf5a50e72db9a1a82b9b",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 31,
+      "parent_page": 30,
+      "role": "shoulder",
+      "budget_thb": 20000000,
+      "parent_thb": 334800000,
+      "planned_places": 1,
+      "subject": "BR4050",
+      "reference": "highway2166",
+      "district_label": "Nong-Hong",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=30"
+    },
+    {
+      "fy": 64,
+      "page": 33,
+      "parent_page": 32,
+      "role": "maintenance",
+      "budget_thb": 15000000,
+      "parent_thb": 468280000,
+      "planned_places": 1,
+      "subject": "BR4050",
+      "reference": "highway2166",
+      "district_label": "Nong-Hong",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=33",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=32"
+    },
+    {
+      "fy": 64,
+      "page": 35,
+      "parent_page": 34,
+      "role": "road-safety",
+      "budget_thb": 20000000,
+      "parent_thb": 373666100,
+      "planned_places": 1,
+      "subject": "BR4050",
+      "reference": "highway2166",
+      "district_label": "Nong-Hong",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=35",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=34"
+    },
+    {
+      "fy": 65,
+      "page": 32,
+      "parent_page": 31,
+      "role": "maintenance",
+      "budget_thb": 9750000,
+      "parent_thb": 452330000,
+      "planned_places": 1,
+      "subject": "BR4050",
+      "reference": "highway2166",
+      "district_label": "Nong-Hong",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=32",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "fy": 65,
+      "page": 33,
+      "parent_page": 32,
+      "role": "road-safety",
+      "budget_thb": 570000,
+      "parent_thb": 71536100,
+      "planned_places": 1,
+      "subject": "BR4050",
+      "reference": "highway2166",
+      "district_label": "Nong-Hong",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=33",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=32"
+    },
+    {
+      "fy": 66,
+      "page": 43,
+      "parent_page": 42,
+      "role": "risk",
+      "budget_thb": 13000000,
+      "parent_thb": 645000000,
+      "planned_places": 1,
+      "subject": "BR4050",
+      "reference": "highway2166",
+      "district_label": "Nong-Hong",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=43",
+      "parent_url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=42"
+    }
+  ],
+  "expected": {
+    "rows": 6,
+    "places": 6,
+    "years": {
+      "64": 55000000,
+      "65": 10320000,
+      "66": 13000000
+    },
+    "shares": [
+      "50/837",
+      "375/11707",
+      "200000/3736661",
+      "975/45233",
+      "5700/715361",
+      "13/645"
+    ]
+  },
+  "actual_assets": null,
+  "actual_delivery": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null
+}

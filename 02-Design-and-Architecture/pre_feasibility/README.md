@@ -2018,3 +2018,8 @@ Pin R09 blob `dd795ec0585a809e2eb22feaaa47f8e2caa2ddea`; [IFC/IDB institutional 
 ### R255: BR4046 historical role-year and separate fictional R27
 - [BR4046 selected evidence](kc_buriram_br4046_role_year_scope_fixture.json): FY64 shoulder12m/1 planned place, parent334.8m→10/279; FY66 risk13m/1 place, parent645m→13/645; FY65 indexed code no-match not zero. Owner public POI 15.6882795 N 102.9898702 E remains, no actual site access, rights, permits, design, works, costs, delivery or peace.
 - [Separate fictional R27](../../RESEARCH/kc_peace_noncoercion_replay_digest_declaration_r27_fixture.json): projection7/10, duplicate-free5/10, raw declaration2/10, body9/10, strict1/10. No new consent; stipulated protected service/appeal10/10. Next: independent raw declaration digest/length. No actual person, authority or legal applicability.
+
+
+### R256: BR4050 historical role-year and separate fictional R28
+- [BR4050 selected rows](kc_buriram_br4050_role_year_scope_fixture.json): FY64 shoulder20m/maintenance15m/safety20m (55m), FY65 maintenance9.75m/safety0.57m (10.32m), FY66 risk13m; six place units, category shares 50/837, 375/11707, 200000/3736661, 975/45233, 5700/715361, 13/645. Nominal source amounts only, no cross-year physical identity or actual rights/delivery/design/works/costs/peace. Owner public POI 15.6882795 N 102.9898702 E unchanged.
+- [Separate fictional R28](../../RESEARCH/kc_peace_noncoercion_replay_declaration_digest_length_r28_fixture.json): self-digest9/10, typed observed length7/10, expected digest5/10, raw declaration6/10, body9/10 strict1/10. No new consent; stipulated protected service/appeal10/10. Next: independent declaration receipt digest value type. No actual person, authority or legal applicability.
