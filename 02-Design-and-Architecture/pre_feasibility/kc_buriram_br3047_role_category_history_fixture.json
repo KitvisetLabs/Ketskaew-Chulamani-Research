@@ -1,0 +1,99 @@
+{
+  "scope": "Historical civilian BR3047 selected role/category rows",
+  "owner_site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "lat": 15.6882795,
+    "lon": 102.9898702,
+    "scope": "public POI WGS84 only; Na Phu separate proposal"
+  },
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_junction_role_history_fixture.json",
+  "prior_blob": "6577016f97d959c8841c418e8c6deb90bd71d9dc",
+  "sources": [
+    {
+      "year": "64",
+      "role": "junction",
+      "heading": 95500000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "year": "64",
+      "role": "community",
+      "heading": 40800000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "year": "64",
+      "role": "efficiency",
+      "heading": 114500000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "year": "64",
+      "role": "lighting",
+      "heading": 17000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=31"
+    },
+    {
+      "year": "66",
+      "role": "junction",
+      "heading": 90000000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=41"
+    }
+  ],
+  "records": [
+    [
+      "64",
+      "junction",
+      1,
+      9000000
+    ],
+    [
+      "64",
+      "community",
+      1,
+      9900000
+    ],
+    [
+      "64",
+      "efficiency",
+      1,
+      9500000
+    ],
+    [
+      "64",
+      "lighting",
+      1,
+      1000000
+    ],
+    [
+      "66",
+      "junction",
+      1,
+      15000000
+    ]
+  ],
+  "rights": "Public numeric facts only; no image reuse or license assertion",
+  "expected": {
+    "rows": 5,
+    "year_role_keys": 5,
+    "year_keys": 2,
+    "selected_remainders": [
+      86500000,
+      30900000,
+      105000000,
+      16000000,
+      75000000
+    ],
+    "selected_nominal_by_year": [
+      29400000,
+      15000000
+    ]
+  },
+  "actual_assets": null,
+  "actual_cost": null,
+  "site_title": null,
+  "site_access": null,
+  "site_permissions": null,
+  "site_engineering": null,
+  "peace_efficacy": null
+}

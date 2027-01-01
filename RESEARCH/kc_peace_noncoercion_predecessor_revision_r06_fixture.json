@@ -1,0 +1,125 @@
+{
+  "scope": "Fictional explicit successor consent event independently anchored to R05 predecessor",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_consent_revision_r05_fixture.json",
+  "prior_blob": "841cfd02e3464f958fec19d427ff3d2b4e23a156",
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "prior_id": "withdraw",
+      "prior_revision": 2,
+      "prior_choice": "decline",
+      "new_revision": 3,
+      "new_choice": "opt-in",
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "wrong-predecessor",
+      "prior_id": "re-opt-in",
+      "prior_revision": 2,
+      "prior_choice": "decline",
+      "new_revision": 3,
+      "new_choice": "opt-in",
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "stale-revision",
+      "prior_id": "withdraw",
+      "prior_revision": 2,
+      "prior_choice": "decline",
+      "new_revision": 2,
+      "new_choice": "opt-in",
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "skip-revision",
+      "prior_id": "withdraw",
+      "prior_revision": 2,
+      "prior_choice": "decline",
+      "new_revision": 4,
+      "new_choice": "opt-in",
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "wrong-prior-choice",
+      "prior_id": "withdraw",
+      "prior_revision": 2,
+      "prior_choice": "opt-in",
+      "new_revision": 3,
+      "new_choice": "opt-in",
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "unknown-consent",
+      "prior_id": "withdraw",
+      "prior_revision": 2,
+      "prior_choice": "decline",
+      "new_revision": 3,
+      "new_choice": "opt-in",
+      "explicit_change": null,
+      "service_continues": true,
+      "independent_appeal": true
+    },
+    {
+      "id": "service-suspended",
+      "prior_id": "withdraw",
+      "prior_revision": 2,
+      "prior_choice": "decline",
+      "new_revision": 3,
+      "new_choice": "opt-in",
+      "explicit_change": true,
+      "service_continues": false,
+      "independent_appeal": true
+    },
+    {
+      "id": "appeal-unknown",
+      "prior_id": "withdraw",
+      "prior_revision": 2,
+      "prior_choice": "decline",
+      "new_revision": 3,
+      "new_choice": "opt-in",
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": null
+    },
+    {
+      "id": "missing-predecessor",
+      "prior_revision": 2,
+      "prior_choice": "decline",
+      "new_revision": 3,
+      "new_choice": "opt-in",
+      "explicit_change": true,
+      "service_continues": true,
+      "independent_appeal": true
+    }
+  ],
+  "expected": {
+    "cases": 9,
+    "predecessor_exact": 6,
+    "adjacency_exact": 7,
+    "explicit_known": 8,
+    "service_continues": 8,
+    "appeal_known": 8,
+    "strict": 1
+  },
+  "actual_people": null,
+  "actual_rights": null,
+  "actual_service": null,
+  "actual_authority": null,
+  "actual_legal_applicability": null,
+  "peace_efficacy": null
+}
