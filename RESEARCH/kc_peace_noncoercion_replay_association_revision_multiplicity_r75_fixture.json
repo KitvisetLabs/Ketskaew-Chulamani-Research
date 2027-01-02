@@ -1,0 +1,347 @@
+{
+  "scope": "Synthetic batch association revision and exact multiplicity",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_receipt_identity_binding_r74_fixture.json",
+  "prior_blob": "8cc5d64a409086d193e0af2599003f7513b80c5c",
+  "cases": [
+    {
+      "id": "exact",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "duplicate",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "omit",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        }
+      ]
+    },
+    {
+      "id": "replace-with-duplicate",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "reorder",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "relabel",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "old-revision",
+      "revision": "R301",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "future-revision",
+      "revision": "R303",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "typed-revision",
+      "revision": 302,
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "extra-field",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one",
+          "actual": true
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    }
+  ],
+  "expected": {
+    "cases": 10,
+    "matched": 1,
+    "held": 9,
+    "decisions": {
+      "exact": "synthetic-match",
+      "duplicate": "held",
+      "omit": "held",
+      "replace-with-duplicate": "held",
+      "reorder": "held",
+      "relabel": "held",
+      "old-revision": "held",
+      "future-revision": "held",
+      "typed-revision": "held",
+      "extra-field": "held"
+    },
+    "new_consent": 0,
+    "protected_service": 10,
+    "protected_appeal": 10
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null,
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "public map POI only"
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_rights": null,
+  "peace_efficacy": null
+}
