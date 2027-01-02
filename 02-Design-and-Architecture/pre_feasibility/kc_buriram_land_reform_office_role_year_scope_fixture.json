@@ -1,0 +1,258 @@
+{
+  "scope": "Historical Agricultural Land Reform Office planned budget roles FY64-66; administrative and ICT allocations not property title/approval/actual operation",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citation only; no PDF redistribution or blanket licence.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_agricultural_extension_role_year_scope_fixture.json",
+  "prior_blob": "795e4e9fa1c5e45bf2f2e914eaac832b3f664cf6",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 21,
+      "category": "basic",
+      "role": "office vehicle",
+      "budget_thb": 854000,
+      "count": 1,
+      "unit": "vehicle",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 65,
+      "page": 23,
+      "category": "basic",
+      "role": "office vehicle",
+      "budget_thb": 854000,
+      "count": 1,
+      "unit": "vehicle",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=23"
+    },
+    {
+      "fy": 65,
+      "page": 23,
+      "category": "public-service ICT",
+      "role": "computer",
+      "budget_thb": 30000,
+      "count": 1,
+      "unit": "set",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=23"
+    },
+    {
+      "fy": 65,
+      "page": 23,
+      "category": "public-service ICT",
+      "role": "card-reader",
+      "budget_thb": 700,
+      "count": 1,
+      "unit": "set",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=23"
+    },
+    {
+      "fy": 65,
+      "page": 23,
+      "category": "public-service ICT",
+      "role": "thermal receipt printer",
+      "budget_thb": 13000,
+      "count": 1,
+      "unit": "set",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=23"
+    },
+    {
+      "fy": 65,
+      "page": 23,
+      "category": "allocation-office ICT",
+      "role": "access point",
+      "budget_thb": 5400,
+      "count": 1,
+      "unit": "set",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=23"
+    },
+    {
+      "fy": 66,
+      "page": 28,
+      "category": "basic",
+      "role": "passenger vehicle",
+      "budget_thb": 1358000,
+      "count": 1,
+      "unit": "vehicle",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "fy": 66,
+      "page": 28,
+      "category": "allocation-office ICT",
+      "role": "office software",
+      "budget_thb": 12000,
+      "count": 1,
+      "unit": "set",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=28"
+    },
+    {
+      "fy": 66,
+      "page": 29,
+      "category": "allocation-office ICT",
+      "role": "OS software",
+      "budget_thb": 3800,
+      "count": 1,
+      "unit": "set",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 66,
+      "page": 29,
+      "category": "allocation-office ICT",
+      "role": "computer",
+      "budget_thb": 22000,
+      "count": 1,
+      "unit": "set",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 66,
+      "page": 29,
+      "category": "allocation-office ICT",
+      "role": "network printer",
+      "budget_thb": 150800,
+      "count": 2,
+      "unit": "machine",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 66,
+      "page": 29,
+      "category": "allocation-office ICT",
+      "role": "multifunction printer",
+      "budget_thb": 60000,
+      "count": 4,
+      "unit": "machine",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 66,
+      "page": 29,
+      "category": "allocation-office ICT",
+      "role": "scanner",
+      "budget_thb": 16000,
+      "count": 1,
+      "unit": "machine",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=29"
+    },
+    {
+      "fy": 66,
+      "page": 29,
+      "category": "allocation-office ICT",
+      "role": "A3 scanner",
+      "budget_thb": 139000,
+      "count": 1,
+      "unit": "machine",
+      "subject": "Provincial Agricultural Land Reform Office",
+      "district_label": "Nai Mueang, Mueang",
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=29"
+    }
+  ],
+  "expected": {
+    "rows": 14,
+    "years": {
+      "64": 854000,
+      "65": 903100,
+      "66": 1761600
+    },
+    "year_category": {
+      "64": {
+        "basic": 854000
+      },
+      "65": {
+        "basic": 854000,
+        "public-service ICT": 43700,
+        "allocation-office ICT": 5400
+      },
+      "66": {
+        "basic": 1358000,
+        "allocation-office ICT": 403600
+      }
+    },
+    "units": {
+      "64": {
+        "vehicle": 1
+      },
+      "65": {
+        "vehicle": 1,
+        "set": 4
+      },
+      "66": {
+        "vehicle": 1,
+        "set": 3,
+        "machine": 8
+      }
+    },
+    "integrated_66_to_65": "4036/491",
+    "allocation_ict_66_to_65": "2018/27"
+  },
+  "actual_assets": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_delivery": null,
+  "actual_works": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null,
+  "actual_city_forecast": null,
+  "actual_population": null,
+  "parent_thb": 4499600,
+  "parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=20",
+  "unresolved_exact_label_fy65": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf",
+  "unresolved_exact_label_fy66": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf",
+  "actual_capacity": null,
+  "actual_currency_expenditures": null,
+  "actual_service": null,
+  "department_parent_thb": 10957800,
+  "department_parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=19",
+  "basic_plan_thb": 2902200,
+  "basic_plan_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=19",
+  "integrated_grant_parent_thb": 8055600,
+  "integrated_grant_parent_url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=20",
+  "department_totals": {
+    "64": 854000,
+    "65": 903100,
+    "66": 1761600
+  },
+  "integrated_grant_reference": {
+    "64": 8055600
+  },
+  "department_source_urls": {
+    "64": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=20",
+    "65": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=23",
+    "66": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=28"
+  },
+  "actual_title": null
+}
