@@ -1,0 +1,194 @@
+{
+  "scope": "Historical Department of Livestock Development annual activity-level planned budget role; no actual asset or supply",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citation only; no PDF redistribution or blanket licence.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_cooperative_audit_role_year_scope_fixture.json",
+  "prior_blob": "ee72472977c79241ad063eada3dd18b8cd1ad290",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 11,
+      "category": "strategic",
+      "role": "health",
+      "budget_thb": 84000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=11"
+    },
+    {
+      "fy": 64,
+      "page": 12,
+      "category": "strategic",
+      "role": "machinery-pool",
+      "budget_thb": 2075000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=12"
+    },
+    {
+      "fy": 64,
+      "page": 12,
+      "category": "integrated-regional",
+      "role": "quality-livestock",
+      "budget_thb": 15400000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=12"
+    },
+    {
+      "fy": 64,
+      "page": 12,
+      "category": "basic",
+      "role": "welfare",
+      "budget_thb": 152000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=12"
+    },
+    {
+      "fy": 64,
+      "page": 13,
+      "category": "basic",
+      "role": "surveillance",
+      "budget_thb": 3512600,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=13"
+    },
+    {
+      "fy": 64,
+      "page": 13,
+      "category": "basic",
+      "role": "breeding",
+      "budget_thb": 412000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=13"
+    },
+    {
+      "fy": 64,
+      "page": 13,
+      "category": "basic",
+      "role": "ICT",
+      "budget_thb": 34000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=13"
+    },
+    {
+      "fy": 64,
+      "page": 13,
+      "category": "integrated-grassroots",
+      "role": "livelihood",
+      "budget_thb": 50000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=13"
+    },
+    {
+      "fy": 65,
+      "page": 13,
+      "category": "strategic",
+      "role": "health",
+      "budget_thb": 33000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=13"
+    },
+    {
+      "fy": 65,
+      "page": 13,
+      "category": "basic",
+      "role": "welfare",
+      "budget_thb": 253200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=13"
+    },
+    {
+      "fy": 65,
+      "page": 14,
+      "category": "basic",
+      "role": "breeding",
+      "budget_thb": 2330000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=14"
+    },
+    {
+      "fy": 65,
+      "page": 14,
+      "category": "basic",
+      "role": "ICT",
+      "budget_thb": 435800,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=14"
+    },
+    {
+      "fy": 66,
+      "page": 15,
+      "category": "strategic",
+      "role": "quality",
+      "budget_thb": 30400,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=15"
+    },
+    {
+      "fy": 66,
+      "page": 16,
+      "category": "basic",
+      "role": "surveillance",
+      "budget_thb": 748900,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 66,
+      "page": 16,
+      "category": "basic",
+      "role": "breeding",
+      "budget_thb": 3750000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 66,
+      "page": 16,
+      "category": "basic",
+      "role": "feed",
+      "budget_thb": 54000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 66,
+      "page": 16,
+      "category": "basic",
+      "role": "ICT",
+      "budget_thb": 165400,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=16"
+    }
+  ],
+  "expected": {
+    "rows": 17,
+    "year_totals": {
+      "64": 21719600,
+      "65": 3052000,
+      "66": 4748700
+    },
+    "year_basic": {
+      "64": 4110600,
+      "65": 3019000,
+      "66": 4718300
+    },
+    "year_ict": {
+      "64": 34000,
+      "65": 435800,
+      "66": 165400
+    },
+    "year_strategic": {
+      "64": 2159000,
+      "65": 33000,
+      "66": 30400
+    },
+    "year_integrated": {
+      "64": 15450000,
+      "65": 0,
+      "66": 0
+    },
+    "ict_ratio_66_65": "827/2179"
+  },
+  "actual_title": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_assets": null,
+  "actual_works": null,
+  "actual_capacity": null,
+  "actual_service": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null,
+  "actual_delivery": null,
+  "actual_currency_expenditures": null,
+  "actual_population": null,
+  "actual_city_forecast": null
+}

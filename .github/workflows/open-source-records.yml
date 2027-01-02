@@ -2133,3 +2133,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_identity_evidence_receipt_r73.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_identity_evidence_receipt_r73.py' -v
+
+      - name: Check kc buriram livestock planned role scope
+        run: |
+          python scripts/analyze_kc_buriram_livestock_planned_role_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_livestock_planned_role_scope.py' -v
+
+      - name: Check kc peace noncoercion replay receipt identity binding r74
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_receipt_identity_binding_r74.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_receipt_identity_binding_r74.py' -v
