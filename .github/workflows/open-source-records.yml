@@ -2263,3 +2263,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_field_digest_context_r86.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_field_digest_context_r86.py' -v
+
+      - name: Check kc buriram pond nang rong krasang overlap scope
+        run: |
+          python scripts/analyze_kc_buriram_pond_nang_rong_krasang_overlap_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_pond_nang_rong_krasang_overlap_scope.py' -v
+
+      - name: Check kc peace noncoercion replay context algorithm serialization r87
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_context_algorithm_serialization_r87.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_context_algorithm_serialization_r87.py' -v
