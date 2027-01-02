@@ -1,0 +1,346 @@
+{
+  "scope": "BB selected historical planned pond locality-year matrix; district-qualified labels not actual asset identity",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citation only; no PDF redistribution or blanket licence.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_pond_krasang_satuek_locality_year_scope_fixture.json",
+  "prior_blob": "6a8e7549f92aeec2a06a3352391b10358947ab0a",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 16,
+      "subdistrict": "Don Mon",
+      "district": "Satuek",
+      "planned_ponds": 8,
+      "budget_thb": 142400,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 65,
+      "page": 18,
+      "subdistrict": "Don Mon",
+      "district": "Satuek",
+      "planned_ponds": 12,
+      "budget_thb": 222000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=18"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Don Mon",
+      "district": "Satuek",
+      "planned_ponds": 5,
+      "budget_thb": 103000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 64,
+      "page": 16,
+      "subdistrict": "Nikhom",
+      "district": "Satuek",
+      "planned_ponds": 14,
+      "budget_thb": 249200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 65,
+      "page": 18,
+      "subdistrict": "Nikhom",
+      "district": "Satuek",
+      "planned_ponds": 5,
+      "budget_thb": 92500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=18"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Nikhom",
+      "district": "Satuek",
+      "planned_ponds": 20,
+      "budget_thb": 412000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 64,
+      "page": 16,
+      "subdistrict": "Ron Thong",
+      "district": "Satuek",
+      "planned_ponds": 18,
+      "budget_thb": 320400,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 65,
+      "page": 18,
+      "subdistrict": "Ron Thong",
+      "district": "Satuek",
+      "planned_ponds": 12,
+      "budget_thb": 222000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=18"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Ron Thong",
+      "district": "Satuek",
+      "planned_ponds": 23,
+      "budget_thb": 473800,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 64,
+      "page": 16,
+      "subdistrict": "Krasang",
+      "district": "Satuek",
+      "planned_ponds": 9,
+      "budget_thb": 160200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 65,
+      "page": 18,
+      "subdistrict": "Krasang",
+      "district": "Satuek",
+      "planned_ponds": 15,
+      "budget_thb": 277500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=18"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Krasang",
+      "district": "Satuek",
+      "planned_ponds": 21,
+      "budget_thb": 432600,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 64,
+      "page": 16,
+      "subdistrict": "Hin Lek Fai",
+      "district": "Khu Mueang",
+      "planned_ponds": 21,
+      "budget_thb": 373800,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 65,
+      "page": 18,
+      "subdistrict": "Hin Lek Fai",
+      "district": "Khu Mueang",
+      "planned_ponds": 15,
+      "budget_thb": 277500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=18"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Hin Lek Fai",
+      "district": "Khu Mueang",
+      "planned_ponds": 15,
+      "budget_thb": 309000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 64,
+      "page": 16,
+      "subdistrict": "Tum Yai",
+      "district": "Khu Mueang",
+      "planned_ponds": 24,
+      "budget_thb": 427200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 65,
+      "page": 18,
+      "subdistrict": "Tum Yai",
+      "district": "Khu Mueang",
+      "planned_ponds": 15,
+      "budget_thb": 277500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=18"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Tum Yai",
+      "district": "Khu Mueang",
+      "planned_ponds": 22,
+      "budget_thb": 453200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 64,
+      "page": 16,
+      "subdistrict": "Phon Samran",
+      "district": "Khu Mueang",
+      "planned_ponds": 14,
+      "budget_thb": 249200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 65,
+      "page": 18,
+      "subdistrict": "Phon Samran",
+      "district": "Khu Mueang",
+      "planned_ponds": 12,
+      "budget_thb": 222000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=18"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Phon Samran",
+      "district": "Khu Mueang",
+      "planned_ponds": 10,
+      "budget_thb": 206000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 64,
+      "page": 16,
+      "subdistrict": "Ban Pao",
+      "district": "Phutthaisong",
+      "planned_ponds": 18,
+      "budget_thb": 320400,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Ban Pao",
+      "district": "Phutthaisong",
+      "planned_ponds": 11,
+      "budget_thb": 226600,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 64,
+      "page": 16,
+      "subdistrict": "Ban Waeng",
+      "district": "Phutthaisong",
+      "planned_ponds": 24,
+      "budget_thb": 427200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=16"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Ban Waeng",
+      "district": "Phutthaisong",
+      "planned_ponds": 5,
+      "budget_thb": 103000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    },
+    {
+      "fy": 65,
+      "page": 18,
+      "subdistrict": "Khu Mueang",
+      "district": "Khu Mueang",
+      "planned_ponds": 4,
+      "budget_thb": 74000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=18"
+    },
+    {
+      "fy": 66,
+      "page": 21,
+      "subdistrict": "Khu Mueang",
+      "district": "Khu Mueang",
+      "planned_ponds": 8,
+      "budget_thb": 164800,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=21"
+    }
+  ],
+  "expected": {
+    "rows": 27,
+    "selected_common_label_stats": {
+      "64": {
+        "quantity": 108,
+        "budget_thb": 1922400
+      },
+      "65": {
+        "quantity": 86,
+        "budget_thb": 1591000
+      },
+      "66": {
+        "quantity": 116,
+        "budget_thb": 2389600
+      }
+    },
+    "locality_year_matrix": {
+      "Don Mon|Satuek": {
+        "64": 8,
+        "65": 12,
+        "66": 5
+      },
+      "Nikhom|Satuek": {
+        "64": 14,
+        "65": 5,
+        "66": 20
+      },
+      "Ron Thong|Satuek": {
+        "64": 18,
+        "65": 12,
+        "66": 23
+      },
+      "Krasang|Satuek": {
+        "64": 9,
+        "65": 15,
+        "66": 21
+      },
+      "Hin Lek Fai|Khu Mueang": {
+        "64": 21,
+        "65": 15,
+        "66": 15
+      },
+      "Tum Yai|Khu Mueang": {
+        "64": 24,
+        "65": 15,
+        "66": 22
+      },
+      "Phon Samran|Khu Mueang": {
+        "64": 14,
+        "65": 12,
+        "66": 10
+      },
+      "Ban Pao|Phutthaisong": {
+        "64": 18,
+        "65": null,
+        "66": 11
+      },
+      "Ban Waeng|Phutthaisong": {
+        "64": 24,
+        "65": null,
+        "66": 5
+      },
+      "Khu Mueang|Khu Mueang": {
+        "64": null,
+        "65": 4,
+        "66": 8
+      }
+    },
+    "complete_common_labels": 7,
+    "incomplete_selected_labels": 3
+  },
+  "actual_title": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_assets": null,
+  "actual_works": null,
+  "actual_capacity": null,
+  "actual_service": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null,
+  "actual_delivery": null,
+  "actual_currency_expenditures": null,
+  "actual_population": null,
+  "actual_city_forecast": null,
+  "actual_pond_inventory": null,
+  "actual_site_water": null,
+  "actual_asset_association": null
+}
