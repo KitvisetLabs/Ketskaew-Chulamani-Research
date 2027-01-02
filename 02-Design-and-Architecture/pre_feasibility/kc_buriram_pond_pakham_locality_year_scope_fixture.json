@@ -1,0 +1,259 @@
+{
+  "scope": "BB selected historical planned pond locality-year matrix; district-qualified labels not asset identity",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citation only; no PDF redistribution or blanket licence.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_pond_lam_plai_mat_lahan_sai_scope_fixture.json",
+  "prior_blob": "c04b44da4cafbc9cf9651d610cfc6788952c9479",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 15,
+      "subdistrict": "Hu Tham Nop",
+      "district": "Pakham",
+      "planned_ponds": 24,
+      "budget_thb": 427200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=15"
+    },
+    {
+      "fy": 64,
+      "page": 15,
+      "subdistrict": "Pakham",
+      "district": "Pakham",
+      "planned_ponds": 10,
+      "budget_thb": 178000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=15"
+    },
+    {
+      "fy": 64,
+      "page": 15,
+      "subdistrict": "Khok Mamuang",
+      "district": "Pakham",
+      "planned_ponds": 9,
+      "budget_thb": 160200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=15"
+    },
+    {
+      "fy": 64,
+      "page": 15,
+      "subdistrict": "Nong Bua",
+      "district": "Pakham",
+      "planned_ponds": 12,
+      "budget_thb": 213600,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=15"
+    },
+    {
+      "fy": 64,
+      "page": 15,
+      "subdistrict": "Yai Yaem Watthana",
+      "district": "Chaloem Phra Kiat",
+      "planned_ponds": 5,
+      "budget_thb": 89000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=15"
+    },
+    {
+      "fy": 65,
+      "page": 17,
+      "subdistrict": "Hu Tham Nop",
+      "district": "Pakham",
+      "planned_ponds": 15,
+      "budget_thb": 277500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 17,
+      "subdistrict": "Pakham",
+      "district": "Pakham",
+      "planned_ponds": 15,
+      "budget_thb": 277500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 17,
+      "subdistrict": "Khok Mamuang",
+      "district": "Pakham",
+      "planned_ponds": 4,
+      "budget_thb": 74000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 17,
+      "subdistrict": "Nong Bua",
+      "district": "Pakham",
+      "planned_ponds": 10,
+      "budget_thb": 185000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 17,
+      "subdistrict": "Yai Yaem Watthana",
+      "district": "Chaloem Phra Kiat",
+      "planned_ponds": 10,
+      "budget_thb": 185000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 66,
+      "page": 19,
+      "subdistrict": "Hu Tham Nop",
+      "district": "Pakham",
+      "planned_ponds": 20,
+      "budget_thb": 412000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 19,
+      "subdistrict": "Pakham",
+      "district": "Pakham",
+      "planned_ponds": 10,
+      "budget_thb": 206000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 19,
+      "subdistrict": "Khok Mamuang",
+      "district": "Pakham",
+      "planned_ponds": 9,
+      "budget_thb": 185400,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 19,
+      "subdistrict": "Nong Bua",
+      "district": "Pakham",
+      "planned_ponds": 21,
+      "budget_thb": 432600,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 19,
+      "subdistrict": "Yai Yaem Watthana",
+      "district": "Chaloem Phra Kiat",
+      "planned_ponds": 9,
+      "budget_thb": 185400,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 65,
+      "page": 17,
+      "subdistrict": "Thai Charoen",
+      "district": "Pakham",
+      "planned_ponds": 9,
+      "budget_thb": 166500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 66,
+      "page": 19,
+      "subdistrict": "Thai Charoen",
+      "district": "Pakham",
+      "planned_ponds": 11,
+      "budget_thb": 226600,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 64,
+      "page": 15,
+      "subdistrict": "Lam Nang Rong",
+      "district": "Non Din Daeng",
+      "planned_ponds": 5,
+      "budget_thb": 89000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=15"
+    },
+    {
+      "fy": 66,
+      "page": 19,
+      "subdistrict": "Lam Nang Rong",
+      "district": "Non Din Daeng",
+      "planned_ponds": 12,
+      "budget_thb": 247200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=19"
+    }
+  ],
+  "expected": {
+    "rows": 19,
+    "selected_common_label_stats": {
+      "64": {
+        "quantity": 60,
+        "budget_thb": 1068000
+      },
+      "65": {
+        "quantity": 54,
+        "budget_thb": 999000
+      },
+      "66": {
+        "quantity": 69,
+        "budget_thb": 1421400
+      }
+    },
+    "locality_year_matrix": {
+      "Hu Tham Nop|Pakham": {
+        "64": 24,
+        "65": 15,
+        "66": 20
+      },
+      "Pakham|Pakham": {
+        "64": 10,
+        "65": 15,
+        "66": 10
+      },
+      "Khok Mamuang|Pakham": {
+        "64": 9,
+        "65": 4,
+        "66": 9
+      },
+      "Nong Bua|Pakham": {
+        "64": 12,
+        "65": 10,
+        "66": 21
+      },
+      "Yai Yaem Watthana|Chaloem Phra Kiat": {
+        "64": 5,
+        "65": 10,
+        "66": 9
+      },
+      "Thai Charoen|Pakham": {
+        "64": null,
+        "65": 9,
+        "66": 11
+      },
+      "Lam Nang Rong|Non Din Daeng": {
+        "64": 5,
+        "65": null,
+        "66": 12
+      }
+    },
+    "complete_common_labels": 5,
+    "incomplete_selected_labels": 2
+  },
+  "actual_title": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_assets": null,
+  "actual_works": null,
+  "actual_capacity": null,
+  "actual_service": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null,
+  "actual_delivery": null,
+  "actual_currency_expenditures": null,
+  "actual_population": null,
+  "actual_city_forecast": null,
+  "actual_pond_inventory": null,
+  "actual_site_water": null,
+  "actual_asset_association": null
+}

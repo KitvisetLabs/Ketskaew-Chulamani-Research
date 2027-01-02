@@ -2213,3 +2213,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_transform_revision_collision_r81.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_transform_revision_collision_r81.py' -v
+
+      - name: Check kc buriram pond pakham locality year scope
+        run: |
+          python scripts/analyze_kc_buriram_pond_pakham_locality_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_pond_pakham_locality_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay collision group witness r82
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_collision_group_witness_r82.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_collision_group_witness_r82.py' -v
