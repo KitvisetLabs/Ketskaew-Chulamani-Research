@@ -2163,3 +2163,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_independent_order_multiset_r76.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_independent_order_multiset_r76.py' -v
+
+      - name: Check kc buriram erosion planned unit scope
+        run: |
+          python scripts/analyze_kc_buriram_erosion_planned_unit_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_erosion_planned_unit_scope.py' -v
+
+      - name: Check kc peace noncoercion replay policy batch serialization r77
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_policy_batch_serialization_r77.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_policy_batch_serialization_r77.py' -v
