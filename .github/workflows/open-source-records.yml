@@ -2193,3 +2193,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_nonascii_byte_codepoint_r79.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_nonascii_byte_codepoint_r79.py' -v
+
+      - name: Check kc buriram pond chani locality year scope
+        run: |
+          python scripts/analyze_kc_buriram_pond_chani_locality_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_pond_chani_locality_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay independent unicode policy r80
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_independent_unicode_policy_r80.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_independent_unicode_policy_r80.py' -v
