@@ -2023,3 +2023,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_metadata_tuple_frame_evidence_class_r62.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_metadata_tuple_frame_evidence_class_r62.py' -v
+
+      - name: Check kc buriram na pho role parent share scope
+        run: |
+          python scripts/analyze_kc_buriram_na_pho_role_parent_share_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_na_pho_role_parent_share_scope.py' -v
+
+      - name: Check kc peace noncoercion replay population evidence scope r63
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_population_evidence_scope_r63.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_population_evidence_scope_r63.py' -v
