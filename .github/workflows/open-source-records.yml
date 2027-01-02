@@ -2153,3 +2153,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_association_revision_multiplicity_r75.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_association_revision_multiplicity_r75.py' -v
+
+      - name: Check kc buriram agri map planned rai denominator
+        run: |
+          python scripts/analyze_kc_buriram_agri_map_planned_rai_denominator.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_agri_map_planned_rai_denominator.py' -v
+
+      - name: Check kc peace noncoercion replay independent order multiset r76
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_independent_order_multiset_r76.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_independent_order_multiset_r76.py' -v
