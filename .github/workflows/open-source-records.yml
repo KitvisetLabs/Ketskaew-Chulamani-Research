@@ -2083,3 +2083,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_partition_cost_uncertain_signal_r68.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_partition_cost_uncertain_signal_r68.py' -v
+
+      - name: Check kc buriram sericulture role year scope
+        run: |
+          python scripts/analyze_kc_buriram_sericulture_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_sericulture_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay coupled signal fee interval r69
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_coupled_signal_fee_interval_r69.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_coupled_signal_fee_interval_r69.py' -v
