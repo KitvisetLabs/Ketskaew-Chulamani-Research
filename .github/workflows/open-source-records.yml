@@ -2273,3 +2273,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_context_algorithm_serialization_r87.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_context_algorithm_serialization_r87.py' -v
+
+      - name: Check kc buriram pond selected source role dedup scope
+        run: |
+          python scripts/analyze_kc_buriram_pond_selected_source_role_dedup_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_pond_selected_source_role_dedup_scope.py' -v
+
+      - name: Check kc peace noncoercion replay manifest digest length revision r88
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_manifest_digest_length_revision_r88.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_manifest_digest_length_revision_r88.py' -v
