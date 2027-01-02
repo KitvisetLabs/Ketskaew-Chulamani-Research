@@ -2173,3 +2173,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_policy_batch_serialization_r77.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_policy_batch_serialization_r77.py' -v
+
+      - name: Check kc buriram farm pond planned unit scope
+        run: |
+          python scripts/analyze_kc_buriram_farm_pond_planned_unit_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_farm_pond_planned_unit_scope.py' -v
+
+      - name: Check kc peace noncoercion replay raw envelope hash length r78
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_raw_envelope_hash_length_r78.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_raw_envelope_hash_length_r78.py' -v
