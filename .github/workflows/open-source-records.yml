@@ -2063,3 +2063,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_robust_common_decision_r66.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_robust_common_decision_r66.py' -v
+
+      - name: Check kc buriram agricultural extension role year scope
+        run: |
+          python scripts/analyze_kc_buriram_agricultural_extension_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_agricultural_extension_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay partial information partition r67
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_partial_information_partition_r67.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_partial_information_partition_r67.py' -v
