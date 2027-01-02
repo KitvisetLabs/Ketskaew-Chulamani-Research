@@ -2013,3 +2013,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_frame_metadata_source_tuple_encoding_r61.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_frame_metadata_source_tuple_encoding_r61.py' -v
+
+      - name: Check kc buriram na pho subject reference reconciliation
+        run: |
+          python scripts/analyze_kc_buriram_na_pho_subject_reference_reconciliation.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_na_pho_subject_reference_reconciliation.py' -v
+
+      - name: Check kc peace noncoercion replay metadata tuple frame evidence class r62
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_metadata_tuple_frame_evidence_class_r62.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_metadata_tuple_frame_evidence_class_r62.py' -v
