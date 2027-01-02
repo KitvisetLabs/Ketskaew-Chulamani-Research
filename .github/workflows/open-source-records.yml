@@ -2043,3 +2043,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_population_denominator_missing_data_r64.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_population_denominator_missing_data_r64.py' -v
+
+      - name: Check kc buriram cooperative grants parent role reconciliation
+        run: |
+          python scripts/analyze_kc_buriram_cooperative_grants_parent_role_reconciliation.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_cooperative_grants_parent_role_reconciliation.py' -v
+
+      - name: Check kc peace noncoercion replay group specific missing data r65
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_group_specific_missing_data_r65.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_group_specific_missing_data_r65.py' -v
