@@ -2033,3 +2033,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_population_evidence_scope_r63.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_population_evidence_scope_r63.py' -v
+
+      - name: Check kc buriram na pho agricultural cooperative planned roles
+        run: |
+          python scripts/analyze_kc_buriram_na_pho_agricultural_cooperative_planned_roles.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_na_pho_agricultural_cooperative_planned_roles.py' -v
+
+      - name: Check kc peace noncoercion replay population denominator missing data r64
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_population_denominator_missing_data_r64.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_population_denominator_missing_data_r64.py' -v
