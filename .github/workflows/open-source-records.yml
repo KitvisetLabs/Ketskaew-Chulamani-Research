@@ -2093,3 +2093,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_coupled_signal_fee_interval_r69.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_coupled_signal_fee_interval_r69.py' -v
+
+      - name: Check kc buriram rice department role scope
+        run: |
+          python scripts/analyze_kc_buriram_rice_department_role_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_rice_department_role_scope.py' -v
+
+      - name: Check kc peace noncoercion replay independent interval support completeness r70
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_independent_interval_support_completeness_r70.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_independent_interval_support_completeness_r70.py' -v
