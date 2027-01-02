@@ -2113,3 +2113,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_partial_disclosure_identification_r71.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_partial_disclosure_identification_r71.py' -v
+
+      - name: Check kc buriram fisheries role scope
+        run: |
+          python scripts/analyze_kc_buriram_fisheries_role_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_fisheries_role_scope.py' -v
+
+      - name: Check kc peace noncoercion replay count identity disclosure refinement r72
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_count_identity_disclosure_refinement_r72.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_count_identity_disclosure_refinement_r72.py' -v
