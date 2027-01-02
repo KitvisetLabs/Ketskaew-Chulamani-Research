@@ -2253,3 +2253,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_frame_field_offsets_r85.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_frame_field_offsets_r85.py' -v
+
+      - name: Check kc buriram pond mueang prakhon locality scope
+        run: |
+          python scripts/analyze_kc_buriram_pond_mueang_prakhon_locality_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_pond_mueang_prakhon_locality_scope.py' -v
+
+      - name: Check kc peace noncoercion replay field digest context r86
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_field_digest_context_r86.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_field_digest_context_r86.py' -v

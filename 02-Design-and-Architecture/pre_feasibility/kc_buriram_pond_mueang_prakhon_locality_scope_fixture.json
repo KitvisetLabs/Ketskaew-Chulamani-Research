@@ -1,0 +1,314 @@
+{
+  "scope": "BB selected historical planned pond locality-year matrix; district-qualified labels not actual asset identity",
+  "source_publisher": "Thailand Budget Bureau",
+  "rights": "Numerical facts/citation only; no PDF redistribution or blanket licence.",
+  "prior_path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_pond_na_pho_prakhon_chai_locality_scope_fixture.json",
+  "prior_blob": "23c3a43b5b2132d090feda168b2f8b740d582229",
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "Public POI not survey/title/access; Na Phu proposal distinct"
+  },
+  "rows": [
+    {
+      "fy": 64,
+      "page": 17,
+      "subdistrict": "Phaisan",
+      "district": "Prakhon Chai",
+      "planned_ponds": 15,
+      "budget_thb": 267000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 19,
+      "subdistrict": "Phaisan",
+      "district": "Prakhon Chai",
+      "planned_ponds": 5,
+      "budget_thb": 92500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 22,
+      "subdistrict": "Phaisan",
+      "district": "Prakhon Chai",
+      "planned_ponds": 15,
+      "budget_thb": 309000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=22"
+    },
+    {
+      "fy": 64,
+      "page": 17,
+      "subdistrict": "Khok Ma",
+      "district": "Prakhon Chai",
+      "planned_ponds": 10,
+      "budget_thb": 178000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 19,
+      "subdistrict": "Khok Ma",
+      "district": "Prakhon Chai",
+      "planned_ponds": 10,
+      "budget_thb": 185000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 22,
+      "subdistrict": "Khok Ma",
+      "district": "Prakhon Chai",
+      "planned_ponds": 12,
+      "budget_thb": 247200,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=22"
+    },
+    {
+      "fy": 64,
+      "page": 17,
+      "subdistrict": "Mueang Fang",
+      "district": "Mueang Buriram",
+      "planned_ponds": 18,
+      "budget_thb": 320400,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 19,
+      "subdistrict": "Mueang Fang",
+      "district": "Mueang Buriram",
+      "planned_ponds": 10,
+      "budget_thb": 185000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 22,
+      "subdistrict": "Mueang Fang",
+      "district": "Mueang Buriram",
+      "planned_ponds": 23,
+      "budget_thb": 473800,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=22"
+    },
+    {
+      "fy": 64,
+      "page": 17,
+      "subdistrict": "Sakae Sa",
+      "district": "Mueang Buriram",
+      "planned_ponds": 15,
+      "budget_thb": 267000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 19,
+      "subdistrict": "Sakae Sa",
+      "district": "Mueang Buriram",
+      "planned_ponds": 10,
+      "budget_thb": 185000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 22,
+      "subdistrict": "Sakae Sa",
+      "district": "Mueang Buriram",
+      "planned_ponds": 23,
+      "budget_thb": 473800,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=22"
+    },
+    {
+      "fy": 64,
+      "page": 17,
+      "subdistrict": "Samet",
+      "district": "Mueang Buriram",
+      "planned_ponds": 10,
+      "budget_thb": 178000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 19,
+      "subdistrict": "Samet",
+      "district": "Mueang Buriram",
+      "planned_ponds": 5,
+      "budget_thb": 92500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 23,
+      "subdistrict": "Samet",
+      "district": "Mueang Buriram",
+      "planned_ponds": 21,
+      "budget_thb": 432600,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=23"
+    },
+    {
+      "fy": 64,
+      "page": 17,
+      "subdistrict": "Lum Puk",
+      "district": "Mueang Buriram",
+      "planned_ponds": 20,
+      "budget_thb": 356000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 65,
+      "page": 19,
+      "subdistrict": "Lum Puk",
+      "district": "Mueang Buriram",
+      "planned_ponds": 9,
+      "budget_thb": 166500,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 23,
+      "subdistrict": "Lum Puk",
+      "district": "Mueang Buriram",
+      "planned_ponds": 23,
+      "budget_thb": 473800,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=23"
+    },
+    {
+      "fy": 64,
+      "page": 17,
+      "subdistrict": "Lak Khet",
+      "district": "Mueang Buriram",
+      "planned_ponds": 10,
+      "budget_thb": 178000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud64/PDF/item/02310000.pdf#page=17"
+    },
+    {
+      "fy": 66,
+      "page": 22,
+      "subdistrict": "Lak Khet",
+      "district": "Mueang Buriram",
+      "planned_ponds": 15,
+      "budget_thb": 309000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=22"
+    },
+    {
+      "fy": 65,
+      "page": 19,
+      "subdistrict": "Ban Bua",
+      "district": "Mueang Buriram",
+      "planned_ponds": 10,
+      "budget_thb": 185000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 22,
+      "subdistrict": "Ban Bua",
+      "district": "Mueang Buriram",
+      "planned_ponds": 14,
+      "budget_thb": 288400,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=22"
+    },
+    {
+      "fy": 65,
+      "page": 19,
+      "subdistrict": "Nong Tat",
+      "district": "Mueang Buriram",
+      "planned_ponds": 10,
+      "budget_thb": 185000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud65/PDF/item/02310000.pdf#page=19"
+    },
+    {
+      "fy": 66,
+      "page": 22,
+      "subdistrict": "Nong Tat",
+      "district": "Mueang Buriram",
+      "planned_ponds": 5,
+      "budget_thb": 103000,
+      "url": "https://www.bb.go.th/web/budget/province/province_bud66/PDF/item/02310000.pdf#page=22"
+    }
+  ],
+  "expected": {
+    "rows": 24,
+    "selected_common_label_stats": {
+      "64": {
+        "quantity": 88,
+        "budget_thb": 1566400
+      },
+      "65": {
+        "quantity": 49,
+        "budget_thb": 906500
+      },
+      "66": {
+        "quantity": 117,
+        "budget_thb": 2410200
+      }
+    },
+    "locality_year_matrix": {
+      "Phaisan|Prakhon Chai": {
+        "64": 15,
+        "65": 5,
+        "66": 15
+      },
+      "Khok Ma|Prakhon Chai": {
+        "64": 10,
+        "65": 10,
+        "66": 12
+      },
+      "Mueang Fang|Mueang Buriram": {
+        "64": 18,
+        "65": 10,
+        "66": 23
+      },
+      "Sakae Sa|Mueang Buriram": {
+        "64": 15,
+        "65": 10,
+        "66": 23
+      },
+      "Samet|Mueang Buriram": {
+        "64": 10,
+        "65": 5,
+        "66": 21
+      },
+      "Lum Puk|Mueang Buriram": {
+        "64": 20,
+        "65": 9,
+        "66": 23
+      },
+      "Lak Khet|Mueang Buriram": {
+        "64": 10,
+        "65": null,
+        "66": 15
+      },
+      "Ban Bua|Mueang Buriram": {
+        "64": null,
+        "65": 10,
+        "66": 14
+      },
+      "Nong Tat|Mueang Buriram": {
+        "64": null,
+        "65": 10,
+        "66": 5
+      }
+    },
+    "complete_common_labels": 6,
+    "incomplete_selected_labels": 3
+  },
+  "actual_title": null,
+  "actual_access": null,
+  "actual_rights": null,
+  "actual_assets": null,
+  "actual_works": null,
+  "actual_capacity": null,
+  "actual_service": null,
+  "actual_cost": null,
+  "actual_permits": null,
+  "peace_efficacy": null,
+  "actual_delivery": null,
+  "actual_currency_expenditures": null,
+  "actual_population": null,
+  "actual_city_forecast": null,
+  "actual_pond_inventory": null,
+  "actual_site_water": null,
+  "actual_asset_association": null
+}
