@@ -1,0 +1,631 @@
+{
+  "scope": "Synthetic independent parsed frame offsets and strict boundary consumption",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_framing_domain_tuple_r84_fixture.json",
+  "prior_blob": "86f3973fafc4f9be2bcb6f962bc3c9a8c7ea3219",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "aae0d2c82596ceac9d376ed6ce5308b9841504fa2392416d504d8f4e38f68921",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "offset-shift",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "aae0d2c82596ceac9d376ed6ce5308b9841504fa2392416d504d8f4e38f68921",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 31,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "length-shift",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "aae0d2c82596ceac9d376ed6ce5308b9841504fa2392416d504d8f4e38f68921",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 76,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "end-shift",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "aae0d2c82596ceac9d376ed6ce5308b9841504fa2392416d504d8f4e38f68921",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 115
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "overlap",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "aae0d2c82596ceac9d376ed6ce5308b9841504fa2392416d504d8f4e38f68921",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 26,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-swap",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "aae0d2c82596ceac9d376ed6ce5308b9841504fa2392416d504d8f4e38f68921",
+        "offsets": [
+          {
+            "label": "commit",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "row-reorder",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "aae0d2c82596ceac9d376ed6ce5308b9841504fa2392416d504d8f4e38f68921",
+        "offsets": [
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          }
+        ]
+      }
+    },
+    {
+      "id": "missing-field",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "aae0d2c82596ceac9d376ed6ce5308b9841504fa2392416d504d8f4e38f68921",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          }
+        ]
+      }
+    },
+    {
+      "id": "typed-offset",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "aae0d2c82596ceac9d376ed6ce5308b9841504fa2392416d504d8f4e38f68921",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": "26",
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "self-hash-trailing",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 308,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e0000002862363965326131353235316536376230383735383333376639373461373037363638656337613535000000403537633064386263326365303039353235316632616433323538356466643336313431373661356138376362653738666332653661373365346334356264333400",
+        "digest": "acc9c96f1b4575a4e15bb1fbdd2f2c8c9002388a4dec964e6f9716354829fdb2",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "self-hash-truncated",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 306,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000284b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e000000286236396532613135323531653637623038373538333337663937346137303736363865633761353500000040353763306438626332636530303935323531663261643332353835646664333631343137366135613837636265373866633265366137336534633435626433",
+        "digest": "b94a468bd22729416a00cb39d69443f8c2d54965c57aed48ce452321e3a9df5e",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "self-hash-prefix",
+      "receipt": {
+        "scheme": "be32-utf8-v1",
+        "byte_length": 307,
+        "payload_hex": "53594e5448455449432d47524f55502d534f555243452d563100000000294b697476697365744c6162732f4b6574736b6165772d4368756c616d616e692d526573656172636800000028656532346633303837363331353033333664383462643030386535393935653833373031633863350000004d52455345415243482f6b635f70656163655f6e6f6e636f657263696f6e5f7265706c61795f636f6c6c6973696f6e5f67726f75705f7769746e6573735f7238325f666978747572652e6a736f6e00000028623639653261313532353165363762303837353833333766393734613730373636386563376135350000004035376330643862633263653030393532353166326164333235383564666433363134313736613561383763626537386663326536613733653463343562643334",
+        "digest": "47d1536e6b592be0b44943a3f0bb02f09794799fe9d7d5d3d43da022d53cf885",
+        "offsets": [
+          {
+            "label": "repository",
+            "prefix_offset": 26,
+            "payload_offset": 30,
+            "length": 40,
+            "end": 70
+          },
+          {
+            "label": "commit",
+            "prefix_offset": 70,
+            "payload_offset": 74,
+            "length": 40,
+            "end": 114
+          },
+          {
+            "label": "path",
+            "prefix_offset": 114,
+            "payload_offset": 118,
+            "length": 77,
+            "end": 195
+          },
+          {
+            "label": "blob",
+            "prefix_offset": 195,
+            "payload_offset": 199,
+            "length": 40,
+            "end": 239
+          },
+          {
+            "label": "group_witness",
+            "prefix_offset": 239,
+            "payload_offset": 243,
+            "length": 64,
+            "end": 307
+          }
+        ]
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "frame_bytes": 307,
+    "offsets": [
+      {
+        "label": "repository",
+        "prefix_offset": 26,
+        "payload_offset": 30,
+        "length": 40,
+        "end": 70
+      },
+      {
+        "label": "commit",
+        "prefix_offset": 70,
+        "payload_offset": 74,
+        "length": 40,
+        "end": 114
+      },
+      {
+        "label": "path",
+        "prefix_offset": 114,
+        "payload_offset": 118,
+        "length": 77,
+        "end": 195
+      },
+      {
+        "label": "blob",
+        "prefix_offset": 195,
+        "payload_offset": 199,
+        "length": 40,
+        "end": 239
+      },
+      {
+        "label": "group_witness",
+        "prefix_offset": 239,
+        "payload_offset": 243,
+        "length": 64,
+        "end": 307
+      }
+    ],
+    "decisions": {
+      "exact": "synthetic-match",
+      "offset-shift": "held",
+      "length-shift": "held",
+      "end-shift": "held",
+      "overlap": "held",
+      "label-swap": "held",
+      "row-reorder": "held",
+      "missing-field": "held",
+      "typed-offset": "held",
+      "self-hash-trailing": "held",
+      "self-hash-truncated": "held",
+      "self-hash-prefix": "held"
+    },
+    "new_consent": 0,
+    "protected_service": 12,
+    "protected_appeal": 12
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null,
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "public map POI only"
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_rights": null,
+  "peace_efficacy": null
+}

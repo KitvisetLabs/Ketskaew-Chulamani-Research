@@ -2243,3 +2243,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_framing_domain_tuple_r84.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_framing_domain_tuple_r84.py' -v
+
+      - name: Check kc buriram pond na pho prakhon chai locality scope
+        run: |
+          python scripts/analyze_kc_buriram_pond_na_pho_prakhon_chai_locality_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_pond_na_pho_prakhon_chai_locality_scope.py' -v
+
+      - name: Check kc peace noncoercion replay frame field offsets r85
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_frame_field_offsets_r85.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_frame_field_offsets_r85.py' -v
