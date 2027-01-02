@@ -1,0 +1,300 @@
+{
+  "scope": "Synthetic independent NFC transform revision and raw collision multiplicity",
+  "prior_path": "RESEARCH/kc_peace_noncoercion_replay_independent_unicode_policy_r80_fixture.json",
+  "prior_blob": "61bcb3a40434a84c49c0dcb474bd415186964bdb",
+  "cases": [
+    {
+      "id": "ordered-exact",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "ordered",
+        "rows": [
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "decomposed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "multiset-exact",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "multiset",
+        "rows": [
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "decomposed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "multiset-permutation",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "multiset",
+        "rows": [
+          {
+            "reference_id": "decomposed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ordered-permutation",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "ordered",
+        "rows": [
+          {
+            "reference_id": "decomposed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "projection-dedup",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "multiset",
+        "rows": [
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-collapse",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "multiset",
+        "rows": [
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "candidate-revision",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v2",
+        "batch_policy": "ordered",
+        "rows": [
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "decomposed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "typed-revision",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": 1,
+        "batch_policy": "ordered",
+        "rows": [
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "decomposed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "transform-swap",
+      "receipt": {
+        "transform": "NFD",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "ordered",
+        "rows": [
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "decomposed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "policy-swap",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "multiset",
+        "rows": [
+          {
+            "reference_id": "decomposed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reference-alias",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "ordered",
+        "rows": [
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          },
+          {
+            "reference_id": "composed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extra-field",
+      "receipt": {
+        "transform": "NFC",
+        "transform_revision": "synthetic-nfc-v1",
+        "batch_policy": "ordered",
+        "rows": [
+          {
+            "reference_id": "composed",
+            "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+            "actual": true
+          },
+          {
+            "reference_id": "decomposed",
+            "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+            "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+          }
+        ]
+      }
+    }
+  ],
+  "policies": {
+    "ordered-exact": "ordered",
+    "multiset-exact": "multiset",
+    "multiset-permutation": "multiset",
+    "ordered-permutation": "ordered",
+    "projection-dedup": "multiset",
+    "raw-collapse": "multiset",
+    "candidate-revision": "ordered",
+    "typed-revision": "ordered",
+    "transform-swap": "ordered",
+    "policy-swap": "ordered",
+    "reference-alias": "ordered",
+    "extra-field": "ordered"
+  },
+  "expected": {
+    "cases": 12,
+    "matched": 3,
+    "held": 9,
+    "raw_distinct": 2,
+    "projected_distinct": 1,
+    "decisions": {
+      "ordered-exact": "synthetic-match",
+      "multiset-exact": "synthetic-match",
+      "multiset-permutation": "synthetic-match",
+      "ordered-permutation": "held",
+      "projection-dedup": "held",
+      "raw-collapse": "held",
+      "candidate-revision": "held",
+      "typed-revision": "held",
+      "transform-swap": "held",
+      "policy-swap": "held",
+      "reference-alias": "held",
+      "extra-field": "held"
+    },
+    "new_consent": 0,
+    "protected_service": 12,
+    "protected_appeal": 12
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null,
+  "source": {
+    "publisher": "IFC and IDB Invest",
+    "url": "https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks",
+    "scope": "Institutional comparator only; no legal applicability"
+  },
+  "owner_site": {
+    "label": "สวนสาระธรรมวาสนาบารมี",
+    "wgs84_lat": 15.6882795,
+    "wgs84_lon": 102.9898702,
+    "scope": "public map POI only"
+  },
+  "actual_people": null,
+  "actual_service": null,
+  "actual_rights": null,
+  "peace_efficacy": null
+}
