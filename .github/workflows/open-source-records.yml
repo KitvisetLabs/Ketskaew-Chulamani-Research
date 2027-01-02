@@ -2123,3 +2123,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_count_identity_disclosure_refinement_r72.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_count_identity_disclosure_refinement_r72.py' -v
+
+      - name: Check kc buriram cooperative audit role year scope
+        run: |
+          python scripts/analyze_kc_buriram_cooperative_audit_role_year_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_cooperative_audit_role_year_scope.py' -v
+
+      - name: Check kc peace noncoercion replay identity evidence receipt r73
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_identity_evidence_receipt_r73.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_identity_evidence_receipt_r73.py' -v
