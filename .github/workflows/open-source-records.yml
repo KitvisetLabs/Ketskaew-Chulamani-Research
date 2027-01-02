@@ -2183,3 +2183,13 @@ jobs:
         run: |
           python scripts/analyze_kc_peace_noncoercion_replay_raw_envelope_hash_length_r78.py
           python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_raw_envelope_hash_length_r78.py' -v
+
+      - name: Check kc buriram pond cross year place scope
+        run: |
+          python scripts/analyze_kc_buriram_pond_cross_year_place_scope.py
+          python -m unittest discover -s scripts -p 'test_kc_buriram_pond_cross_year_place_scope.py' -v
+
+      - name: Check kc peace noncoercion replay nonascii byte codepoint r79
+        run: |
+          python scripts/analyze_kc_peace_noncoercion_replay_nonascii_byte_codepoint_r79.py
+          python -m unittest discover -s scripts -p 'test_kc_peace_noncoercion_replay_nonascii_byte_codepoint_r79.py' -v
